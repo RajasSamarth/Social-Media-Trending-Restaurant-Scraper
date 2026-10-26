@@ -27,7 +27,7 @@ Lighter cloud alternatives (no local install):
 import os
 import re
 import shutil
-from typing import Dict, List, Optional
+from typing import Any, Dict, List, Optional, Tuple
 
 from rich.console import Console
 
