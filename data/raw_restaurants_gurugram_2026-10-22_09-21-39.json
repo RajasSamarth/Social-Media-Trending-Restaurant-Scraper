@@ -1,0 +1,867 @@
+{
+  "category": "restaurants",
+  "location": "Gurugram",
+  "sources": [
+    "venues",
+    "google"
+  ],
+  "scraped_at": "2026-10-22_09-21-39",
+  "count": 95,
+  "records": [
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Farmville Restaurant",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Farmville Restaurant (Restaurant) located in Gurugram",
+      "value": 90,
+      "scraped_at": "2026-10-22T09:21:04.662602"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Saahib'S",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Saahib's (Restaurant) located in Gurugram",
+      "value": 90,
+      "scraped_at": "2026-10-22T09:21:04.663607"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Long Finish",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Long Finish (Restaurant) located in Gurugram",
+      "value": 90,
+      "scraped_at": "2026-10-22T09:21:04.663607"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Boju'S",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Boju's (Restaurant) located in Gurugram",
+      "value": 90,
+      "scraped_at": "2026-10-22T09:21:04.663607"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Manny'S Waffle",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Manny's Waffle (Restaurant) located in Gurugram",
+      "value": 90,
+      "scraped_at": "2026-10-22T09:21:04.663607"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Pizza Hut",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Pizza Hut (Restaurant) located in Gurugram",
+      "value": 90,
+      "scraped_at": "2026-10-22T09:21:04.663607"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "مطعم نصيب",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: مطعم نصيب (Restaurant) located in Gurugram",
+      "value": 90,
+      "scraped_at": "2026-10-22T09:21:04.663607"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "مطعم عربي لبناني",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: مطعم عربي لبناني (Restaurant) located in Gurugram",
+      "value": 90,
+      "scraped_at": "2026-10-22T09:21:04.663607"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "مطعم ابو احمد",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: مطعم ابو احمد (Restaurant) located in Gurugram",
+      "value": 90,
+      "scraped_at": "2026-10-22T09:21:04.663607"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Adda",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: ADDA (Restaurant) located in Gurugram",
+      "value": 90,
+      "scraped_at": "2026-10-22T09:21:04.663607"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Spaghetti Kitchen & Bar",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Spaghetti Kitchen & Bar (Restaurant) located in Gurugram",
+      "value": 90,
+      "scraped_at": "2026-10-22T09:21:04.663607"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Gung The Palace",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Gung the palace (Restaurant) located in Gurugram",
+      "value": 90,
+      "scraped_at": "2026-10-22T09:21:04.663607"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Swagath",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Swagath (Restaurant) located in Gurugram",
+      "value": 90,
+      "scraped_at": "2026-10-22T09:21:04.663607"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Laila By Ebowla",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: LAILA BY EBOWLA (Restaurant) located in Gurugram",
+      "value": 90,
+      "scraped_at": "2026-10-22T09:21:04.663607"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Kaku Pizza & Restaurant",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Kaku Pizza & Restaurant (Restaurant) located in Gurugram",
+      "value": 90,
+      "scraped_at": "2026-10-22T09:21:04.663607"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Loving Hut",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Loving Hut (Restaurant) located in Gurugram",
+      "value": 90,
+      "scraped_at": "2026-10-22T09:21:04.663607"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "The Oriental Bloom (Chinese And Thai",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: The Oriental Bloom (Chinese and Thai (Restaurant) located in Gurugram",
+      "value": 90,
+      "scraped_at": "2026-10-22T09:21:04.663607"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Gola Sizzles",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Gola Sizzles (Restaurant) located in Gurugram",
+      "value": 90,
+      "scraped_at": "2026-10-22T09:21:04.686795"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Black Mambaa",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Black Mambaa (Restaurant) located in Gurugram",
+      "value": 90,
+      "scraped_at": "2026-10-22T09:21:04.686795"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Park Baluchi",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Park Baluchi (Restaurant) located in Gurugram",
+      "value": 90,
+      "scraped_at": "2026-10-22T09:21:04.686795"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Bikaner Sweet",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Bikaner Sweet (Restaurant) located in Gurugram",
+      "value": 90,
+      "scraped_at": "2026-10-22T09:21:04.687795"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Dhaba",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Dhaba (Restaurant) located in Gurugram",
+      "value": 90,
+      "scraped_at": "2026-10-22T09:21:06.837826"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Cafe Coffee Day",
+      "venue_type": "Cafe",
+      "text": "Verified venue: Cafe Coffee Day (Cafe) located in Gurugram",
+      "value": 90,
+      "scraped_at": "2026-10-22T09:21:08.784113"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Café Coffee Day",
+      "venue_type": "Cafe",
+      "text": "Verified venue: Café Coffee Day (Cafe) located in Gurugram",
+      "value": 90,
+      "scraped_at": "2026-10-22T09:21:08.784113"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Costa",
+      "venue_type": "Cafe",
+      "text": "Verified venue: Costa (Cafe) located in Gurugram",
+      "value": 90,
+      "scraped_at": "2026-10-22T09:21:08.784113"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "I'M Somewhere",
+      "venue_type": "Cafe",
+      "text": "Verified venue: I'm Somewhere (Cafe) located in Gurugram",
+      "value": 90,
+      "scraped_at": "2026-10-22T09:21:08.784113"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Roots",
+      "venue_type": "Cafe",
+      "text": "Verified venue: Roots (Cafe) located in Gurugram",
+      "value": 90,
+      "scraped_at": "2026-10-22T09:21:08.784113"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Coffee Island",
+      "venue_type": "Cafe",
+      "text": "Verified venue: Coffee Island (Cafe) located in Gurugram",
+      "value": 90,
+      "scraped_at": "2026-10-22T09:21:08.784113"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Carnatic Cafe",
+      "venue_type": "Cafe",
+      "text": "Verified venue: Carnatic Cafe (Cafe) located in Gurugram",
+      "value": 90,
+      "scraped_at": "2026-10-22T09:21:08.784113"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Monique",
+      "venue_type": "Cafe",
+      "text": "Verified venue: monique (Cafe) located in Gurugram",
+      "value": 90,
+      "scraped_at": "2026-10-22T09:21:08.784113"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Kaffee Stories",
+      "venue_type": "Cafe",
+      "text": "Verified venue: Kaffee Stories (Cafe) located in Gurugram",
+      "value": 90,
+      "scraped_at": "2026-10-22T09:21:08.785112"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Chai Point",
+      "venue_type": "Cafe",
+      "text": "Verified venue: Chai Point (Cafe) located in Gurugram",
+      "value": 90,
+      "scraped_at": "2026-10-22T09:21:08.785112"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Tealogy Cafe",
+      "venue_type": "Cafe",
+      "text": "Verified venue: Tealogy cafe (Cafe) located in Gurugram",
+      "value": 90,
+      "scraped_at": "2026-10-22T09:21:08.785112"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Cafe Espresso Nook",
+      "venue_type": "Cafe",
+      "text": "Verified venue: Cafe Espresso Nook (Cafe) located in Gurugram",
+      "value": 90,
+      "scraped_at": "2026-10-22T09:21:08.785112"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "3Lue Farms Cafe",
+      "venue_type": "Cafe",
+      "text": "Verified venue: 3lue Farms Cafe (Cafe) located in Gurugram",
+      "value": 90,
+      "scraped_at": "2026-10-22T09:21:08.785112"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "The Waffle Go",
+      "venue_type": "Cafe",
+      "text": "Verified venue: The Waffle Go (Cafe) located in Gurugram",
+      "value": 90,
+      "scraped_at": "2026-10-22T09:21:08.785112"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Cafe Sandoz",
+      "venue_type": "Cafe",
+      "text": "Verified venue: Cafe Sandoz (Cafe) located in Gurugram",
+      "value": 90,
+      "scraped_at": "2026-10-22T09:21:08.785112"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Chaayos",
+      "venue_type": "Cafe",
+      "text": "Verified venue: Chaayos (Cafe) located in Gurugram",
+      "value": 90,
+      "scraped_at": "2026-10-22T09:21:08.785112"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Flavours - All Time Snacks",
+      "venue_type": "Cafe",
+      "text": "Verified venue: Flavours - All Time Snacks (Cafe) located in Gurugram",
+      "value": 90,
+      "scraped_at": "2026-10-22T09:21:08.785112"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Ninis Snacks",
+      "venue_type": "Cafe",
+      "text": "Verified venue: Ninis Snacks (Cafe) located in Gurugram",
+      "value": 90,
+      "scraped_at": "2026-10-22T09:21:08.785112"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Pehle Chai",
+      "venue_type": "Cafe",
+      "text": "Verified venue: Pehle Chai (Cafe) located in Gurugram",
+      "value": 90,
+      "scraped_at": "2026-10-22T09:21:08.785112"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Drunken Monkey",
+      "venue_type": "Cafe",
+      "text": "Verified venue: Drunken Monkey (Cafe) located in Gurugram",
+      "value": 90,
+      "scraped_at": "2026-10-22T09:21:08.785112"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Belgian Waffle",
+      "venue_type": "Cafe",
+      "text": "Verified venue: Belgian Waffle (Cafe) located in Gurugram",
+      "value": 90,
+      "scraped_at": "2026-10-22T09:21:08.785112"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Gurugram",
+      "query": "best restaurants in gurugram",
+      "rank": 1,
+      "value": 100,
+      "scraped_at": "2026-10-22T09:21:04.180704"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Gurugram",
+      "query": "best restaurants in gurugram for lunch",
+      "rank": 2,
+      "value": 95,
+      "scraped_at": "2026-10-22T09:21:04.180704"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Gurugram",
+      "query": "best restaurants in gurugram for dinner",
+      "rank": 3,
+      "value": 90,
+      "scraped_at": "2026-10-22T09:21:04.180704"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Gurugram",
+      "query": "best restaurants in gurugram haryana",
+      "rank": 4,
+      "value": 85,
+      "scraped_at": "2026-10-22T09:21:04.180704"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Gurugram",
+      "query": "best restaurants in gurugram haryana india",
+      "rank": 5,
+      "value": 80,
+      "scraped_at": "2026-10-22T09:21:04.180704"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Gurugram",
+      "query": "best restaurants in gurugram for couples",
+      "rank": 6,
+      "value": 75,
+      "scraped_at": "2026-10-22T09:21:04.180704"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Gurugram",
+      "query": "best restaurants in gurugram near me",
+      "rank": 7,
+      "value": 70,
+      "scraped_at": "2026-10-22T09:21:04.180704"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Gurugram",
+      "query": "best restaurants in gurugram reddit",
+      "rank": 8,
+      "value": 65,
+      "scraped_at": "2026-10-22T09:21:04.180704"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Gurugram",
+      "query": "best food in gurugram",
+      "rank": 9,
+      "value": 60,
+      "scraped_at": "2026-10-22T09:21:04.180704"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Gurugram",
+      "query": "good restaurants in gurugram",
+      "rank": 10,
+      "value": 55,
+      "scraped_at": "2026-10-22T09:21:04.180704"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Gurugram",
+      "query": "famous restaurants in gurugram",
+      "rank": 1,
+      "value": 100,
+      "scraped_at": "2026-10-22T09:21:04.545237"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Gurugram",
+      "query": "best restaurants in gurugram",
+      "rank": 2,
+      "value": 95,
+      "scraped_at": "2026-10-22T09:21:04.545237"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Gurugram",
+      "query": "best restaurants in gurugram for dinner",
+      "rank": 3,
+      "value": 90,
+      "scraped_at": "2026-10-22T09:21:04.545237"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Gurugram",
+      "query": "top restaurants in gurugram",
+      "rank": 4,
+      "value": 85,
+      "scraped_at": "2026-10-22T09:21:04.546253"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Gurugram",
+      "query": "best restaurants in gurugram haryana",
+      "rank": 5,
+      "value": 80,
+      "scraped_at": "2026-10-22T09:21:04.546253"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Gurugram",
+      "query": "best restaurants in gurugram for lunch",
+      "rank": 6,
+      "value": 75,
+      "scraped_at": "2026-10-22T09:21:04.546253"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Gurugram",
+      "query": "best restaurants in gurugram haryana india",
+      "rank": 7,
+      "value": 70,
+      "scraped_at": "2026-10-22T09:21:04.546253"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Gurugram",
+      "query": "famous places to eat in gurugram",
+      "rank": 8,
+      "value": 65,
+      "scraped_at": "2026-10-22T09:21:04.546253"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Gurugram",
+      "query": "best restaurants in gurugram for couples",
+      "rank": 9,
+      "value": 60,
+      "scraped_at": "2026-10-22T09:21:04.546253"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Gurugram",
+      "query": "popular restaurants in gurugram",
+      "rank": 10,
+      "value": 55,
+      "scraped_at": "2026-10-22T09:21:04.546253"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Gurugram",
+      "query": "top restaurants in gurugram",
+      "rank": 1,
+      "value": 100,
+      "scraped_at": "2026-10-22T09:21:04.962597"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Gurugram",
+      "query": "best restaurants in gurugram",
+      "rank": 2,
+      "value": 95,
+      "scraped_at": "2026-10-22T09:21:04.962597"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Gurugram",
+      "query": "good restaurants in gurugram",
+      "rank": 3,
+      "value": 90,
+      "scraped_at": "2026-10-22T09:21:04.962597"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Gurugram",
+      "query": "best restaurants in gurugram for dinner",
+      "rank": 4,
+      "value": 85,
+      "scraped_at": "2026-10-22T09:21:04.962597"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Gurugram",
+      "query": "fine dining restaurants in gurugram",
+      "rank": 5,
+      "value": 80,
+      "scraped_at": "2026-10-22T09:21:04.962597"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Gurugram",
+      "query": "best restaurants in gurugram haryana",
+      "rank": 6,
+      "value": 75,
+      "scraped_at": "2026-10-22T09:21:04.962597"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Gurugram",
+      "query": "best restaurants in gurugram for lunch",
+      "rank": 7,
+      "value": 70,
+      "scraped_at": "2026-10-22T09:21:04.962597"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Gurugram",
+      "query": "best restaurants in gurugram haryana india",
+      "rank": 8,
+      "value": 65,
+      "scraped_at": "2026-10-22T09:21:04.962597"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Gurugram",
+      "query": "best restaurants in gurugram for couples",
+      "rank": 9,
+      "value": 60,
+      "scraped_at": "2026-10-22T09:21:04.962597"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Gurugram",
+      "query": "best restaurants in gurugram near me",
+      "rank": 10,
+      "value": 55,
+      "scraped_at": "2026-10-22T09:21:04.962597"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "must visit restaurants in Gurugram",
+      "query": "must visit restaurants in gurugram",
+      "rank": 1,
+      "value": 100,
+      "scraped_at": "2026-10-22T09:21:05.363674"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "must visit restaurants in Gurugram",
+      "query": "must try restaurants in gurugram",
+      "rank": 2,
+      "value": 95,
+      "scraped_at": "2026-10-22T09:21:05.363674"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "must visit restaurants in Gurugram",
+      "query": "must visit restaurants in gurgaon",
+      "rank": 3,
+      "value": 90,
+      "scraped_at": "2026-10-22T09:21:05.363674"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "must visit restaurants in Gurugram",
+      "query": "must try restaurants in gurgaon",
+      "rank": 4,
+      "value": 85,
+      "scraped_at": "2026-10-22T09:21:05.363674"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "must visit restaurants in Gurugram",
+      "query": "must go restaurants in gurgaon",
+      "rank": 5,
+      "value": 80,
+      "scraped_at": "2026-10-22T09:21:05.363674"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "must visit restaurants in Gurugram",
+      "query": "must eat restaurants in gurgaon",
+      "rank": 6,
+      "value": 75,
+      "scraped_at": "2026-10-22T09:21:05.363674"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "must visit restaurants in Gurugram",
+      "query": "must try restaurants in gurgaon reddit",
+      "rank": 7,
+      "value": 70,
+      "scraped_at": "2026-10-22T09:21:05.363674"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Gurugram",
+      "query": "best restaurants in gurugram",
+      "rank": 1,
+      "value": 100,
+      "scraped_at": "2026-10-22T09:21:05.764004"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Gurugram",
+      "query": "best restaurants in gurugram for dinner",
+      "rank": 2,
+      "value": 95,
+      "scraped_at": "2026-10-22T09:21:05.764004"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Gurugram",
+      "query": "top restaurants in gurugram",
+      "rank": 3,
+      "value": 90,
+      "scraped_at": "2026-10-22T09:21:05.764004"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Gurugram",
+      "query": "famous restaurants in gurugram",
+      "rank": 4,
+      "value": 85,
+      "scraped_at": "2026-10-22T09:21:05.764004"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Gurugram",
+      "query": "best restaurants in gurugram haryana",
+      "rank": 5,
+      "value": 80,
+      "scraped_at": "2026-10-22T09:21:05.764004"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Gurugram",
+      "query": "best restaurants in gurugram for lunch",
+      "rank": 6,
+      "value": 75,
+      "scraped_at": "2026-10-22T09:21:05.764004"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Gurugram",
+      "query": "popular restaurants in gurgaon",
+      "rank": 7,
+      "value": 70,
+      "scraped_at": "2026-10-22T09:21:05.764004"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Gurugram",
+      "query": "top 10 restaurants in gurugram",
+      "rank": 8,
+      "value": 65,
+      "scraped_at": "2026-10-22T09:21:05.764004"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Gurugram",
+      "query": "best veg restaurants in gurugram",
+      "rank": 9,
+      "value": 60,
+      "scraped_at": "2026-10-22T09:21:05.764004"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Gurugram",
+      "query": "best italian restaurants in gurugram",
+      "rank": 10,
+      "value": 55,
+      "scraped_at": "2026-10-22T09:21:05.764004"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "trending restaurants in Gurugram",
+      "query": "popular restaurants in gurugram",
+      "rank": 1,
+      "value": 100,
+      "scraped_at": "2026-10-22T09:21:06.147491"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "trending restaurants in Gurugram",
+      "query": "trending restaurants in gurgaon",
+      "rank": 2,
+      "value": 95,
+      "scraped_at": "2026-10-22T09:21:06.147491"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "trending restaurants in Gurugram",
+      "query": "trending restaurants in delhi",
+      "rank": 3,
+      "value": 90,
+      "scraped_at": "2026-10-22T09:21:06.147491"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "trending restaurants in Gurugram",
+      "query": "trending restaurants in pune",
+      "rank": 4,
+      "value": 85,
+      "scraped_at": "2026-10-22T09:21:06.147491"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "trending restaurants in Gurugram",
+      "query": "restaurants in gr",
+      "rank": 5,
+      "value": 80,
+      "scraped_at": "2026-10-22T09:21:06.147491"
+    }
+  ]
+}

@@ -1,0 +1,1909 @@
+{
+  "category": "restaurants",
+  "location": "Amritsar",
+  "sources": [
+    "instagram",
+    "facebook",
+    "google_maps",
+    "google",
+    "venues"
+  ],
+  "scraped_at": "2026-10-24_07-26-03",
+  "count": 195,
+  "records": [
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Haveli",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Haveli (Restaurant) located in Amritsar",
+      "value": 90,
+      "scraped_at": "2026-10-24T07:18:18.469103"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Arora Restaurant",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Arora Restaurant (Restaurant) located in Amritsar",
+      "value": 90,
+      "scraped_at": "2026-10-24T07:18:18.469103"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Crafty Bean(",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: crafty bean( (Restaurant) located in Amritsar",
+      "value": 90,
+      "scraped_at": "2026-10-24T07:18:18.469103"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "The Yellow Chilli",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: The Yellow Chilli (Restaurant) located in Amritsar",
+      "value": 90,
+      "scraped_at": "2026-10-24T07:18:18.469103"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "The Eternity",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: The Eternity (Restaurant) located in Amritsar",
+      "value": 90,
+      "scraped_at": "2026-10-24T07:18:18.469103"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Laavista Cafe & Restaurant",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Laavista Cafe & Restaurant (Restaurant) located in Amritsar",
+      "value": 90,
+      "scraped_at": "2026-10-24T07:18:18.469103"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Makhan Fish",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Makhan Fish (Restaurant) located in Amritsar",
+      "value": 90,
+      "scraped_at": "2026-10-24T07:18:18.469103"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Arts Cafe",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Arts Cafe (Restaurant) located in Amritsar",
+      "value": 90,
+      "scraped_at": "2026-10-24T07:18:18.469103"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Ramesh Sharma Sweet Shop",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Ramesh Sharma Sweet Shop (Restaurant) located in Amritsar",
+      "value": 90,
+      "scraped_at": "2026-10-24T07:18:18.469103"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Café Kebab",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Café Kebab (Restaurant) located in Amritsar",
+      "value": 90,
+      "scraped_at": "2026-10-24T07:18:18.469103"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Novelty Restaurant",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Novelty Restaurant (Restaurant) located in Amritsar",
+      "value": 90,
+      "scraped_at": "2026-10-24T07:18:18.469103"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Bansal Bakers",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Bansal Bakers (Restaurant) located in Amritsar",
+      "value": 90,
+      "scraped_at": "2026-10-24T07:18:18.469103"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Charming Chicken",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Charming Chicken (Restaurant) located in Amritsar",
+      "value": 90,
+      "scraped_at": "2026-10-24T07:18:18.469103"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Makhan Fish Corner",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Makhan Fish Corner (Restaurant) located in Amritsar",
+      "value": 90,
+      "scraped_at": "2026-10-24T07:18:18.482380"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Beera Chicken House",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Beera Chicken House (Restaurant) located in Amritsar",
+      "value": 90,
+      "scraped_at": "2026-10-24T07:18:18.482380"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "The Pisa Pizza",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: The Pisa Pizza (Restaurant) located in Amritsar",
+      "value": 90,
+      "scraped_at": "2026-10-24T07:18:18.482380"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "South Indian Madrasi Dosa Wali",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: South Indian Madrasi Dosa Wali (Restaurant) located in Amritsar",
+      "value": 90,
+      "scraped_at": "2026-10-24T07:18:18.482380"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "New Kundan Dhaba",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: New Kundan Dhaba (Restaurant) located in Amritsar",
+      "value": 90,
+      "scraped_at": "2026-10-24T07:18:18.482380"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Food Bowl",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Food Bowl (Restaurant) located in Amritsar",
+      "value": 90,
+      "scraped_at": "2026-10-24T07:18:18.483179"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Irctc Food Plaza",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: IRCTC Food Plaza (Restaurant) located in Amritsar",
+      "value": 90,
+      "scraped_at": "2026-10-24T07:18:18.483179"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Makhan",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Makhan (Restaurant) located in Amritsar",
+      "value": 90,
+      "scraped_at": "2026-10-24T07:18:18.483179"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Crystal Restaurant",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Crystal Restaurant (Restaurant) located in Amritsar",
+      "value": 90,
+      "scraped_at": "2026-10-24T07:18:18.483179"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Bharawan Da Dhaba",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Bharawan Da Dhaba (Restaurant) located in Amritsar",
+      "value": 90,
+      "scraped_at": "2026-10-24T07:18:20.978446"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Bade Bhai Ka Brothers' Dhaba",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Bade Bhai Ka Brothers' Dhaba (Restaurant) located in Amritsar",
+      "value": 90,
+      "scraped_at": "2026-10-24T07:18:20.978446"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Kesar Da Dhaba",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Kesar Da Dhaba (Restaurant) located in Amritsar",
+      "value": 90,
+      "scraped_at": "2026-10-24T07:18:20.978446"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Raj Bhai Da Dhaba",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Raj Bhai Da Dhaba (Restaurant) located in Amritsar",
+      "value": 90,
+      "scraped_at": "2026-10-24T07:18:20.978446"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Punjabi Dhaba",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Punjabi Dhaba (Restaurant) located in Amritsar",
+      "value": 90,
+      "scraped_at": "2026-10-24T07:18:20.978446"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Brother’S Amritsari Dhaba",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Brother’s Amritsari Dhaba (Restaurant) located in Amritsar",
+      "value": 90,
+      "scraped_at": "2026-10-24T07:18:20.978446"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Saroj Vaishno Dhaba",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Saroj Vaishno Dhaba (Restaurant) located in Amritsar",
+      "value": 90,
+      "scraped_at": "2026-10-24T07:18:20.978446"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Raj Punjabi Dhaba",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Raj Punjabi Dhaba (Restaurant) located in Amritsar",
+      "value": 90,
+      "scraped_at": "2026-10-24T07:18:20.978446"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Mehra Dhaba",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Mehra Dhaba (Restaurant) located in Amritsar",
+      "value": 90,
+      "scraped_at": "2026-10-24T07:18:20.978446"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Balle Balle Dhaba",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Balle Balle Dhaba (Restaurant) located in Amritsar",
+      "value": 90,
+      "scraped_at": "2026-10-24T07:18:20.978446"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "La Roma Dhaba",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: La Roma Dhaba (Restaurant) located in Amritsar",
+      "value": 90,
+      "scraped_at": "2026-10-24T07:18:20.979441"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Shawa Shawa Dhaba",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Shawa Shawa Dhaba (Restaurant) located in Amritsar",
+      "value": 90,
+      "scraped_at": "2026-10-24T07:18:20.979441"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Baked Incarnation",
+      "venue_type": "Cafe",
+      "text": "Verified venue: Baked Incarnation (Cafe) located in Amritsar",
+      "value": 90,
+      "scraped_at": "2026-10-24T07:18:21.835702"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Farmer'S Cafe",
+      "venue_type": "Cafe",
+      "text": "Verified venue: Farmer's Cafe (Cafe) located in Amritsar",
+      "value": 90,
+      "scraped_at": "2026-10-24T07:18:21.835702"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Churi House",
+      "venue_type": "Cafe",
+      "text": "Verified venue: Churi House (Cafe) located in Amritsar",
+      "value": 90,
+      "scraped_at": "2026-10-24T07:18:21.835702"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Starbucks",
+      "venue_type": "Cafe",
+      "text": "Verified venue: Starbucks (Cafe) located in Amritsar",
+      "value": 90,
+      "scraped_at": "2026-10-24T07:18:21.835702"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Cafe Green",
+      "venue_type": "Cafe",
+      "text": "Verified venue: Cafe Green (Cafe) located in Amritsar",
+      "value": 90,
+      "scraped_at": "2026-10-24T07:18:21.835702"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "The Best Chai And People",
+      "venue_type": "Cafe",
+      "text": "Verified venue: The best chai and people (Cafe) located in Amritsar",
+      "value": 90,
+      "scraped_at": "2026-10-24T07:18:21.835702"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Rajasthani Chat Bhandar",
+      "venue_type": "Cafe",
+      "text": "Verified venue: Rajasthani Chat Bhandar (Cafe) located in Amritsar",
+      "value": 90,
+      "scraped_at": "2026-10-24T07:18:21.836530"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Gully Cafe",
+      "venue_type": "Cafe",
+      "text": "Verified venue: Gully Cafe (Cafe) located in Amritsar",
+      "value": 90,
+      "scraped_at": "2026-10-24T07:18:21.836530"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Free Chai",
+      "venue_type": "Cafe",
+      "text": "Verified venue: Free chai (Cafe) located in Amritsar",
+      "value": 90,
+      "scraped_at": "2026-10-24T07:18:21.836530"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Nescafé",
+      "venue_type": "Cafe",
+      "text": "Verified venue: Nescafé (Cafe) located in Amritsar",
+      "value": 90,
+      "scraped_at": "2026-10-24T07:18:21.836530"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Cafe Lunch",
+      "venue_type": "Cafe",
+      "text": "Verified venue: Cafe Lunch (Cafe) located in Amritsar",
+      "value": 90,
+      "scraped_at": "2026-10-24T07:18:21.836530"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Nh354",
+      "venue_type": "Cafe",
+      "text": "Verified venue: NH354 (Cafe) located in Amritsar",
+      "value": 90,
+      "scraped_at": "2026-10-24T07:18:21.836530"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Nh503A",
+      "venue_type": "Cafe",
+      "text": "Verified venue: NH503A (Cafe) located in Amritsar",
+      "value": 90,
+      "scraped_at": "2026-10-24T07:18:21.836530"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Amritsar",
+      "query": "best restaurants in amritsar",
+      "rank": 1,
+      "value": 100,
+      "scraped_at": "2026-10-24T07:18:17.443253"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Amritsar",
+      "query": "best restaurants in amritsar ranjit avenue",
+      "rank": 2,
+      "value": 95,
+      "scraped_at": "2026-10-24T07:18:17.443253"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Amritsar",
+      "query": "best restaurants in amritsar near golden temple",
+      "rank": 3,
+      "value": 90,
+      "scraped_at": "2026-10-24T07:18:17.443253"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Amritsar",
+      "query": "best restaurants in amritsar for dinner",
+      "rank": 4,
+      "value": 85,
+      "scraped_at": "2026-10-24T07:18:17.443253"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Amritsar",
+      "query": "best restaurants in amritsar punjab",
+      "rank": 5,
+      "value": 80,
+      "scraped_at": "2026-10-24T07:18:17.443253"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Amritsar",
+      "query": "best restaurants in amritsar for family",
+      "rank": 6,
+      "value": 75,
+      "scraped_at": "2026-10-24T07:18:17.443253"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Amritsar",
+      "query": "best restaurants in amritsar for couples",
+      "rank": 7,
+      "value": 70,
+      "scraped_at": "2026-10-24T07:18:17.443253"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Amritsar",
+      "query": "best restaurants in amritsar fine dining",
+      "rank": 8,
+      "value": 65,
+      "scraped_at": "2026-10-24T07:18:17.443253"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Amritsar",
+      "query": "best restaurants in amritsar non veg",
+      "rank": 9,
+      "value": 60,
+      "scraped_at": "2026-10-24T07:18:17.443253"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Amritsar",
+      "query": "best restaurants in amritsar for family with price",
+      "rank": 10,
+      "value": 55,
+      "scraped_at": "2026-10-24T07:18:17.443253"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Amritsar",
+      "query": "famous restaurants in amritsar",
+      "rank": 1,
+      "value": 100,
+      "scraped_at": "2026-10-24T07:18:17.839524"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Amritsar",
+      "query": "famous restaurants in amritsar near golden temple",
+      "rank": 2,
+      "value": 95,
+      "scraped_at": "2026-10-24T07:18:17.839524"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Amritsar",
+      "query": "famous restaurants in amritsar for dinner",
+      "rank": 3,
+      "value": 90,
+      "scraped_at": "2026-10-24T07:18:17.839524"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Amritsar",
+      "query": "best restaurants in amritsar",
+      "rank": 4,
+      "value": 85,
+      "scraped_at": "2026-10-24T07:18:17.839524"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Amritsar",
+      "query": "best restaurants in amritsar ranjit avenue",
+      "rank": 5,
+      "value": 80,
+      "scraped_at": "2026-10-24T07:18:17.839524"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Amritsar",
+      "query": "famous places to eat in amritsar",
+      "rank": 6,
+      "value": 75,
+      "scraped_at": "2026-10-24T07:18:17.839524"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Amritsar",
+      "query": "best restaurants in amritsar near golden temple",
+      "rank": 7,
+      "value": 70,
+      "scraped_at": "2026-10-24T07:18:17.839524"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Amritsar",
+      "query": "best restaurants in amritsar for family",
+      "rank": 8,
+      "value": 65,
+      "scraped_at": "2026-10-24T07:18:17.839524"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Amritsar",
+      "query": "best restaurants in amritsar for couples",
+      "rank": 9,
+      "value": 60,
+      "scraped_at": "2026-10-24T07:18:17.839524"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Amritsar",
+      "query": "best restaurants in amritsar for dinner",
+      "rank": 10,
+      "value": 55,
+      "scraped_at": "2026-10-24T07:18:17.839524"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Amritsar",
+      "query": "top restaurants in amritsar",
+      "rank": 1,
+      "value": 100,
+      "scraped_at": "2026-10-24T07:18:18.250643"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Amritsar",
+      "query": "top restaurants in amritsar for dinner",
+      "rank": 2,
+      "value": 95,
+      "scraped_at": "2026-10-24T07:18:18.250643"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Amritsar",
+      "query": "top restaurants in amritsar ranjit avenue",
+      "rank": 3,
+      "value": 90,
+      "scraped_at": "2026-10-24T07:18:18.250643"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Amritsar",
+      "query": "top restaurants in amritsar for couples",
+      "rank": 4,
+      "value": 85,
+      "scraped_at": "2026-10-24T07:18:18.250643"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Amritsar",
+      "query": "best restaurants in amritsar ranjit avenue",
+      "rank": 5,
+      "value": 80,
+      "scraped_at": "2026-10-24T07:18:18.250643"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Amritsar",
+      "query": "good restaurants in amritsar",
+      "rank": 6,
+      "value": 75,
+      "scraped_at": "2026-10-24T07:18:18.250643"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Amritsar",
+      "query": "best restaurants in amritsar near golden temple",
+      "rank": 7,
+      "value": 70,
+      "scraped_at": "2026-10-24T07:18:18.250643"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Amritsar",
+      "query": "best restaurants in amritsar for family",
+      "rank": 8,
+      "value": 65,
+      "scraped_at": "2026-10-24T07:18:18.250643"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Amritsar",
+      "query": "top places to eat in amritsar",
+      "rank": 9,
+      "value": 60,
+      "scraped_at": "2026-10-24T07:18:18.250643"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Amritsar",
+      "query": "best restaurants in amritsar punjab",
+      "rank": 10,
+      "value": 55,
+      "scraped_at": "2026-10-24T07:18:18.250643"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "must visit restaurants in Amritsar",
+      "query": "must visit restaurants in amritsar",
+      "rank": 1,
+      "value": 100,
+      "scraped_at": "2026-10-24T07:18:18.685021"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "must visit restaurants in Amritsar",
+      "query": "must eat restaurants in amritsar",
+      "rank": 2,
+      "value": 95,
+      "scraped_at": "2026-10-24T07:18:18.685021"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Amritsar",
+      "query": "popular restaurants in amritsar",
+      "rank": 1,
+      "value": 100,
+      "scraped_at": "2026-10-24T07:18:19.083951"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Amritsar",
+      "query": "best restaurants in amritsar",
+      "rank": 2,
+      "value": 95,
+      "scraped_at": "2026-10-24T07:18:19.083951"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Amritsar",
+      "query": "famous restaurants in amritsar",
+      "rank": 3,
+      "value": 90,
+      "scraped_at": "2026-10-24T07:18:19.083951"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Amritsar",
+      "query": "best restaurants in amritsar ranjit avenue",
+      "rank": 4,
+      "value": 85,
+      "scraped_at": "2026-10-24T07:18:19.083951"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Amritsar",
+      "query": "best restaurants in amritsar near golden temple",
+      "rank": 5,
+      "value": 80,
+      "scraped_at": "2026-10-24T07:18:19.083951"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Amritsar",
+      "query": "best restaurants in amritsar for family",
+      "rank": 6,
+      "value": 75,
+      "scraped_at": "2026-10-24T07:18:19.083951"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Amritsar",
+      "query": "best restaurants in amritsar for couples",
+      "rank": 7,
+      "value": 70,
+      "scraped_at": "2026-10-24T07:18:19.083951"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Amritsar",
+      "query": "best restaurants in amritsar for dinner",
+      "rank": 8,
+      "value": 65,
+      "scraped_at": "2026-10-24T07:18:19.083951"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Amritsar",
+      "query": "best restaurants in amritsar punjab",
+      "rank": 9,
+      "value": 60,
+      "scraped_at": "2026-10-24T07:18:19.083951"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Amritsar",
+      "query": "best restaurants in amritsar for birthday party",
+      "rank": 10,
+      "value": 55,
+      "scraped_at": "2026-10-24T07:18:19.083951"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "trending restaurants in Amritsar",
+      "query": "popular restaurants in amritsar",
+      "rank": 1,
+      "value": 100,
+      "scraped_at": "2026-10-24T07:18:19.492446"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "trending restaurants in Amritsar",
+      "query": "most popular restaurants in amritsar",
+      "rank": 2,
+      "value": 95,
+      "scraped_at": "2026-10-24T07:18:19.492446"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "trending restaurants in Amritsar",
+      "query": "5 star restaurants in amritsar",
+      "rank": 3,
+      "value": 90,
+      "scraped_at": "2026-10-24T07:18:19.492446"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "trending restaurants in Amritsar",
+      "query": "food outlets in amritsar",
+      "rank": 4,
+      "value": 85,
+      "scraped_at": "2026-10-24T07:18:19.492446"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "trending restaurants in Amritsar",
+      "query": "trending restaurants in pune",
+      "rank": 5,
+      "value": 80,
+      "scraped_at": "2026-10-24T07:18:19.492446"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "trending restaurants in Amritsar",
+      "query": "beautiful restaurants in amritsar",
+      "rank": 6,
+      "value": 75,
+      "scraped_at": "2026-10-24T07:18:19.492446"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous restaurants in Amritsar",
+      "text": "Dining in Amritsar , Amritsar District: See 18,209 Tripadvisor traveller reviews of 622 Amritsar restaurants and search by cuisine, price, location, and more.",
+      "scraped_at": "2026-10-24T07:18:20.502070"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous restaurants in Amritsar",
+      "text": "Best Dining in Amritsar , Amritsar District: See 18,209 Tripadvisor traveler reviews of 622 Amritsar restaurants and search by cuisine, price, location, and more.",
+      "scraped_at": "2026-10-24T07:18:20.502070"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous restaurants in Amritsar",
+      "text": "Find best places to eat and drink at in Amritsar and nearby. View menus and photo, read users' reviews and choose a restaurant near you.",
+      "scraped_at": "2026-10-24T07:18:20.502070"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous restaurants in Amritsar",
+      "text": "Discover the 7 best restaurants in Amritsar & indulge in a culinary journey like never before. Get details about the restaurants and their popular dishes here.",
+      "scraped_at": "2026-10-24T07:18:20.502070"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous restaurants in Amritsar",
+      "text": "Discover the best dining out options in Amritsar . Check menus, photos, ratings, reviews, and book a table on Zomato for great deals.",
+      "scraped_at": "2026-10-24T07:18:20.502070"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous restaurants in Amritsar",
+      "text": "Discover the best food places in Amritsar , from iconic street food like Amritsari kulcha to must-try restaurants serving authentic Punjabi cuisine. Explore top dining spots for a delicious culinary experience.",
+      "scraped_at": "2026-10-24T07:18:20.502070"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous restaurants in Amritsar",
+      "text": "Dining in Amritsar District, Punjab: See 18,394 Tripadvisor traveller reviews of 650 Amritsar District restaurants and search by cuisine, price, location, and more.",
+      "scraped_at": "2026-10-24T07:18:20.502070"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous restaurants in Amritsar",
+      "text": "Best Dining in Amritsar District, Punjab: See 18,392 Tripadvisor traveler reviews of 650 Amritsar District restaurants and search by cuisine, price, location, and more.",
+      "scraped_at": "2026-10-24T07:18:20.502070"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous restaurants in Amritsar",
+      "text": "Amritsar , a city steeped in rich history and vibrant culture, is not just famous for its Golden Temple but also for its incredible food scene. From traditional Punjabi thalis to mouth-watering street food, this city offers a culinary journey that will tantalize your taste buds. Whether you're a meat lover or a vegetarian, Amritsar has something for everyone, with a mix of iconic eateries and ...",
+      "scraped_at": "2026-10-24T07:18:20.502070"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous restaurants in Amritsar",
+      "text": "Best Dining in Amritsar , Amritsar District: See 18,209 Tripadvisor traveller reviews of 622 Amritsar restaurants and search by cuisine, price, location, and more.",
+      "scraped_at": "2026-10-24T07:18:20.502070"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous restaurants in Amritsar",
+      "text": "www.tripadvisor.in/Restaurants-g303884-Amritsar_Amritsar_District_Punjab.html",
+      "scraped_at": "2026-10-24T07:18:20.503068"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous restaurants in Amritsar",
+      "text": "www.tripadvisor.com/Restaurants-g303884-Amritsar_Amritsar_District_Punjab.html",
+      "scraped_at": "2026-10-24T07:18:20.503068"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous restaurants in Amritsar",
+      "text": "www.restaurant-guru.in/Amritsar",
+      "scraped_at": "2026-10-24T07:18:20.503068"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous restaurants in Amritsar",
+      "text": "www.cityamritsar.com/top-7-restaurants-for-culinary-delights-in-amritsar/",
+      "scraped_at": "2026-10-24T07:18:20.503068"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous restaurants in Amritsar",
+      "text": "www.zomato.com/amritsar/restaurants",
+      "scraped_at": "2026-10-24T07:18:20.503068"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous restaurants in Amritsar",
+      "text": "www.revv.co.in/blogs/best-food-places-in-amritsar/",
+      "scraped_at": "2026-10-24T07:18:20.503068"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous restaurants in Amritsar",
+      "text": "www.tripadvisor.in/Restaurants-g12399809-Amritsar_District_Punjab.html",
+      "scraped_at": "2026-10-24T07:18:20.503068"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous restaurants in Amritsar",
+      "text": "www.tripadvisor.com/Restaurants-g12399809-Amritsar_District_Punjab.html",
+      "scraped_at": "2026-10-24T07:18:20.503068"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous restaurants in Amritsar",
+      "text": "wanderlog.com/list/geoCategory/74145/where-to-eat-best-restaurants-in-amritsar",
+      "scraped_at": "2026-10-24T07:18:20.503068"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous restaurants in Amritsar",
+      "text": "www.tripadvisor.co.uk/Restaurants-g303884-Amritsar_Amritsar_District_Punjab.html",
+      "scraped_at": "2026-10-24T07:18:20.503068"
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "Hangries Amritsar",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: Hangries Amritsar - 169, Sultanwind Rd, near Kalra Hospital, Ajit Nagar, Katra Ahluwalia, Amritsar, Amritsar Cantt., Punjab 143006 | 4.9 | 6036 (https://www.google.com/maps/place/Hangries+Amritsar/data=!4m7!3m6!1s0x39197ddf6f95a5eb:0xb30497a50361fe4c!8m2!3d31.6177304!4d74.8869978!16s%2Fg%2F11plg4ccyq!19sChIJ66WVb999GTkRTP5hA6WXBLM?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 94,
+      "scraped_at": "2026-10-24T07:19:18.323998+00:00",
+      "address": "169, Sultanwind Rd, near Kalra Hospital, Ajit Nagar, Katra Ahluwalia, Amritsar, Amritsar Cantt., Punjab 143006",
+      "rating": "4.9",
+      "reviews": "6036",
+      "place_url": "https://www.google.com/maps/place/Hangries+Amritsar/data=!4m7!3m6!1s0x39197ddf6f95a5eb:0xb30497a50361fe4c!8m2!3d31.6177304!4d74.8869978!16s%2Fg%2F11plg4ccyq!19sChIJ66WVb999GTkRTP5hA6WXBLM?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "082913 82913",
+      "website": "https://www.hangries.in/",
+      "hours": "",
+      "category": "Eclectic restaurant",
+      "latitude": 31.6177304,
+      "longitude": 74.8869978
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "Makhan Fish and Chicken Corner Amritsar SINCE 1962 - Best Restaurant In Amritsar",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: Makhan Fish and Chicken Corner Amritsar SINCE 1962 - Best Restaurant In Amritsar - Makhan Chowk, 21A, Majitha Rd, near Madaan Hospital, Sehaj Avenue, Amritsar, Punjab 143001 | 4.0 | 13865 (https://www.google.com/maps/place/Makhan+Fish+and+Chicken+Corner+Amritsar+SINCE+1962+-+Best+Restaurant+In+Amritsar/data=!4m7!3m6!1s0x3919635b21e6bfa1:0x153b412a460d2192!8m2!3d31.6434611!4d74.8844794!16s%2Fg%2F11ddxjzmw0!19sChIJob_mIVtjGTkRkiENRipBOxU?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 86,
+      "scraped_at": "2026-10-24T07:19:18.323998+00:00",
+      "address": "Makhan Chowk, 21A, Majitha Rd, near Madaan Hospital, Sehaj Avenue, Amritsar, Punjab 143001",
+      "rating": "4.0",
+      "reviews": "13865",
+      "place_url": "https://www.google.com/maps/place/Makhan+Fish+and+Chicken+Corner+Amritsar+SINCE+1962+-+Best+Restaurant+In+Amritsar/data=!4m7!3m6!1s0x3919635b21e6bfa1:0x153b412a460d2192!8m2!3d31.6434611!4d74.8844794!16s%2Fg%2F11ddxjzmw0!19sChIJob_mIVtjGTkRkiENRipBOxU?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "098151 93241",
+      "website": "http://www.makhanfish.com/",
+      "hours": "",
+      "category": "Family restaurant",
+      "latitude": 31.6434611,
+      "longitude": 74.8844794
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "Ziva",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: Ziva - Holiday Inn Amritsar Ranjit Avenue District Shopping Complex, Ranjit Avenue, Amritsar, Punjab 143001 | 4.6 | 231 (https://www.google.com/maps/place/Ziva/data=!4m7!3m6!1s0x39196596a1dddb05:0xe703f6d207b21229!8m2!3d31.6536251!4d74.863102!16s%2Fg%2F11lg3k4jdv!19sChIJBdvdoZZlGTkRKRKyB9L2A-c?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 91,
+      "scraped_at": "2026-10-24T07:19:18.323998+00:00",
+      "address": "Holiday Inn Amritsar Ranjit Avenue District Shopping Complex, Ranjit Avenue, Amritsar, Punjab 143001",
+      "rating": "4.6",
+      "reviews": "231",
+      "place_url": "https://www.google.com/maps/place/Ziva/data=!4m7!3m6!1s0x39196596a1dddb05:0xe703f6d207b21229!8m2!3d31.6536251!4d74.863102!16s%2Fg%2F11lg3k4jdv!19sChIJBdvdoZZlGTkRKRKyB9L2A-c?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "085588 09115",
+      "website": "",
+      "hours": "",
+      "category": "North Indian restaurant",
+      "latitude": 31.6536251,
+      "longitude": 74.863102
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "Masala Darbaar",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: Masala Darbaar - Kot, 568, Mahana Singh Rd, opposite braham buta market, Jallan Wala Bagh, Katra Ahluwalia, Amritsar, Amritsar Cantt., Punjab 143006 | 4.6 | 1647 (https://www.google.com/maps/place/Masala+Darbaar/data=!4m7!3m6!1s0x39197d3b2cc259c1:0x780ebdc8668c6011!8m2!3d31.6202441!4d74.8795703!16s%2Fg%2F11h4k6dc_l!19sChIJwVnCLDt9GTkREWCMZsi9Dng?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 91,
+      "scraped_at": "2026-10-24T07:19:18.323998+00:00",
+      "address": "Kot, 568, Mahana Singh Rd, opposite braham buta market, Jallan Wala Bagh, Katra Ahluwalia, Amritsar, Amritsar Cantt., Punjab 143006",
+      "rating": "4.6",
+      "reviews": "1647",
+      "place_url": "https://www.google.com/maps/place/Masala+Darbaar/data=!4m7!3m6!1s0x39197d3b2cc259c1:0x780ebdc8668c6011!8m2!3d31.6202441!4d74.8795703!16s%2Fg%2F11h4k6dc_l!19sChIJwVnCLDt9GTkREWCMZsi9Dng?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "088378 36669",
+      "website": "https://masaladarbaar.com/",
+      "hours": "",
+      "category": "North Indian restaurant",
+      "latitude": 31.6202441,
+      "longitude": 74.8795703
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "Crystal Restaurant",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: Crystal Restaurant - Crystal Chowk, Queens Rd, Maharaja Ranjit Singh Nagar, Near, Company Bagh, Amritsar, Punjab 143001 | 3.9 | 4769 (https://www.google.com/maps/place/Crystal+Restaurant/data=!4m7!3m6!1s0x39196356442cbb77:0x613bb6d17791d7ba!8m2!3d31.635587!4d74.8757449!16s%2Fg%2F11b67kl4h8!19sChIJd7ssRFZjGTkRuteRd9G2O2E?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 85,
+      "scraped_at": "2026-10-24T07:19:18.323998+00:00",
+      "address": "Crystal Chowk, Queens Rd, Maharaja Ranjit Singh Nagar, Near, Company Bagh, Amritsar, Punjab 143001",
+      "rating": "3.9",
+      "reviews": "4769",
+      "place_url": "https://www.google.com/maps/place/Crystal+Restaurant/data=!4m7!3m6!1s0x39196356442cbb77:0x613bb6d17791d7ba!8m2!3d31.635587!4d74.8757449!16s%2Fg%2F11b67kl4h8!19sChIJd7ssRFZjGTkRuteRd9G2O2E?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "0183 222 5555",
+      "website": "https://crystalrestaurant.shop/",
+      "hours": "",
+      "category": "Punjabi restaurant",
+      "latitude": 31.635587,
+      "longitude": 74.8757449
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "Pyramid Amritsar",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: Pyramid Amritsar - SCO 11-12, 6th Floor, above Haveli, Gumtala Sub Urban, D - Block, Ranjit Avenue, Amritsar, Punjab 143001 | 4.7 | 1807 (https://www.google.com/maps/place/Pyramid+Amritsar/data=!4m7!3m6!1s0x391965f2dbf00f25:0x8a7d0a89fedae9f!8m2!3d31.6559253!4d74.8578196!16s%2Fg%2F11l6rm4gv3!19sChIJJQ_w2_JlGTkRn67tn6jQpwg?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 92,
+      "scraped_at": "2026-10-24T07:19:18.323998+00:00",
+      "address": "SCO 11-12, 6th Floor, above Haveli, Gumtala Sub Urban, D - Block, Ranjit Avenue, Amritsar, Punjab 143001",
+      "rating": "4.7",
+      "reviews": "1807",
+      "place_url": "https://www.google.com/maps/place/Pyramid+Amritsar/data=!4m7!3m6!1s0x391965f2dbf00f25:0x8a7d0a89fedae9f!8m2!3d31.6559253!4d74.8578196!16s%2Fg%2F11l6rm4gv3!19sChIJJQ_w2_JlGTkRn67tn6jQpwg?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "085499 00002",
+      "website": "https://pyramidcafe.in/",
+      "hours": "",
+      "category": "Restaurant",
+      "latitude": 31.6559253,
+      "longitude": 74.8578196
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "Kava Grill & Lounge - Fairfield by Marriott Amritsar",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: Kava Grill & Lounge - Fairfield by Marriott Amritsar - Albert Rd, INA Colony, Amritsar, Punjab 143001 | 4.6 | 178 (https://www.google.com/maps/place/Kava+Grill+%26+Lounge+-+Fairfield+by+Marriott+Amritsar/data=!4m7!3m6!1s0x3919658620a6ee1b:0xf54e0b348c523206!8m2!3d31.6361014!4d74.8670002!16s%2Fg%2F11jdd4ztsr!19sChIJG-6mIIZlGTkRBjJSjDQLTvU?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 91,
+      "scraped_at": "2026-10-24T07:19:18.323998+00:00",
+      "address": "Albert Rd, INA Colony, Amritsar, Punjab 143001",
+      "rating": "4.6",
+      "reviews": "178",
+      "place_url": "https://www.google.com/maps/place/Kava+Grill+%26+Lounge+-+Fairfield+by+Marriott+Amritsar/data=!4m7!3m6!1s0x3919658620a6ee1b:0xf54e0b348c523206!8m2!3d31.6361014!4d74.8670002!16s%2Fg%2F11jdd4ztsr!19sChIJG-6mIIZlGTkRBjJSjDQLTvU?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "077172 44440",
+      "website": "https://www.marriott.com/hotels/travel/atqfi-fairfield-amritsar/",
+      "hours": "",
+      "category": "North Indian restaurant",
+      "latitude": 31.6361014,
+      "longitude": 74.8670002
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "Firangi Dhaba Amritsa",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: Firangi Dhaba Amritsa - SCO 117, Gumtala Sub Urban, B - Block, Ranjit Avenue, Amritsar, Punjab 143001 | 4.2 | 1279 (https://www.google.com/maps/place/Firangi+Dhaba+Amritsa/data=!4m7!3m6!1s0x39196545ea76356b:0xe09b6f69d7696261!8m2!3d31.6560168!4d74.862426!16s%2Fg%2F11fnql_f5q!19sChIJazV26kVlGTkRYWJp12lvm-A?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 88,
+      "scraped_at": "2026-10-24T07:19:18.323998+00:00",
+      "address": "SCO 117, Gumtala Sub Urban, B - Block, Ranjit Avenue, Amritsar, Punjab 143001",
+      "rating": "4.2",
+      "reviews": "1279",
+      "place_url": "https://www.google.com/maps/place/Firangi+Dhaba+Amritsa/data=!4m7!3m6!1s0x39196545ea76356b:0xe09b6f69d7696261!8m2!3d31.6560168!4d74.862426!16s%2Fg%2F11fnql_f5q!19sChIJazV26kVlGTkRYWJp12lvm-A?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "087594 00009",
+      "website": "https://m.facebook.com/FirangiAmritsar/?tsid=0.6128804552379565&source=result",
+      "hours": "",
+      "category": "North Indian restaurant",
+      "latitude": 31.6560168,
+      "longitude": 74.862426
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "Ambrocia Restaurant",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: Ambrocia Restaurant - 34B, 100 Feet Rd, East Mohan Nagar, Amritsar, Amritsar Cantt., Punjab 143006 | 4.7 | 245 (https://www.google.com/maps/place/Ambrocia+Restaurant/data=!4m7!3m6!1s0x39197dd2b6f500a9:0x3643b817280521ee!8m2!3d31.6162831!4d74.8932717!16s%2Fg%2F11rvlscp2m!19sChIJqQD1ttJ9GTkR7iEFKBe4QzY?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 92,
+      "scraped_at": "2026-10-24T07:19:18.323998+00:00",
+      "address": "34B, 100 Feet Rd, East Mohan Nagar, Amritsar, Amritsar Cantt., Punjab 143006",
+      "rating": "4.7",
+      "reviews": "245",
+      "place_url": "https://www.google.com/maps/place/Ambrocia+Restaurant/data=!4m7!3m6!1s0x39197dd2b6f500a9:0x3643b817280521ee!8m2!3d31.6162831!4d74.8932717!16s%2Fg%2F11rvlscp2m!19sChIJqQD1ttJ9GTkR7iEFKBe4QzY?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "082838 41988",
+      "website": "https://www.ambrociarestaurant.com/",
+      "hours": "",
+      "category": "Punjabi restaurant",
+      "latitude": 31.6162831,
+      "longitude": 74.8932717
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "Swagath",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: Swagath - SCO 54-55, above mcdonalds, Gumtala Sub Urban, D - Block, Ranjit Avenue, Amritsar, Punjab 143001 | 4.5 | 735 (https://www.google.com/maps/place/Swagath/data=!4m7!3m6!1s0x39196533024329b1:0x86cb57da1e4007a9!8m2!3d31.6572157!4d74.8548889!16s%2Fg%2F11v0pwdwht!19sChIJsSlDAjNlGTkRqQdAHtpXy4Y?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 90,
+      "scraped_at": "2026-10-24T07:19:18.323998+00:00",
+      "address": "SCO 54-55, above mcdonalds, Gumtala Sub Urban, D - Block, Ranjit Avenue, Amritsar, Punjab 143001",
+      "rating": "4.5",
+      "reviews": "735",
+      "place_url": "https://www.google.com/maps/place/Swagath/data=!4m7!3m6!1s0x39196533024329b1:0x86cb57da1e4007a9!8m2!3d31.6572157!4d74.8548889!16s%2Fg%2F11v0pwdwht!19sChIJsSlDAjNlGTkRqQdAHtpXy4Y?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "098759 01635",
+      "website": "",
+      "hours": "",
+      "category": "Indian restaurant",
+      "latitude": 31.6572157,
+      "longitude": 74.8548889
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "Astoria Food Pavilion",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: Astoria Food Pavilion - District Shopping Centre, Sco.-38, Basement, Ground & 1stFloor, B - Block, Ranjit Avenue, Amritsar, Punjab 143001 | 4.2 | 1472 (https://www.google.com/maps/place/Astoria+Food+Pavilion/data=!4m7!3m6!1s0x39196491ca7ed4a1:0xed880390b024b2c2!8m2!3d31.6518734!4d74.8647717!16s%2Fg%2F1tgw3dv_!19sChIJodR-ypFkGTkRwrIksJADiO0?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 88,
+      "scraped_at": "2026-10-24T07:19:18.323998+00:00",
+      "address": "District Shopping Centre, Sco.-38, Basement, Ground & 1stFloor, B - Block, Ranjit Avenue, Amritsar, Punjab 143001",
+      "rating": "4.2",
+      "reviews": "1472",
+      "place_url": "https://www.google.com/maps/place/Astoria+Food+Pavilion/data=!4m7!3m6!1s0x39196491ca7ed4a1:0xed880390b024b2c2!8m2!3d31.6518734!4d74.8647717!16s%2Fg%2F1tgw3dv_!19sChIJodR-ypFkGTkRwrIksJADiO0?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "0183 250 5722",
+      "website": "https://www.astoriaamritsar.com/",
+      "hours": "",
+      "category": "Indian restaurant",
+      "latitude": 31.6518734,
+      "longitude": 74.8647717
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "Kake Da Hotel",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: Kake Da Hotel - First Floor, SCO 38, above KFC, Gumtala Sub Urban, D - Block, Ranjit Avenue, Amritsar, Punjab 143001 | 4.4 | 405 (https://www.google.com/maps/place/Kake+Da+Hotel/data=!4m7!3m6!1s0x3919655d6c8a936d:0x6ffa08795bdf7419!8m2!3d31.655927!4d74.8556326!16s%2Fg%2F11trjq9f2_!19sChIJbZOKbF1lGTkRGXTfW3kI-m8?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 89,
+      "scraped_at": "2026-10-24T07:19:18.323998+00:00",
+      "address": "First Floor, SCO 38, above KFC, Gumtala Sub Urban, D - Block, Ranjit Avenue, Amritsar, Punjab 143001",
+      "rating": "4.4",
+      "reviews": "405",
+      "place_url": "https://www.google.com/maps/place/Kake+Da+Hotel/data=!4m7!3m6!1s0x3919655d6c8a936d:0x6ffa08795bdf7419!8m2!3d31.655927!4d74.8556326!16s%2Fg%2F11trjq9f2_!19sChIJbZOKbF1lGTkRGXTfW3kI-m8?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "072058 31999",
+      "website": "https://www.instagram.com/kakedahotelamritsar",
+      "hours": "",
+      "category": "North Indian restaurant",
+      "latitude": 31.655927,
+      "longitude": 74.8556326
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "The Gram Amritsar",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: The Gram Amritsar - The, 36-A, Mall Rd, Green Avenue, Amritsar, Punjab 143001 | 3.9 | 488 (https://www.google.com/maps/place/The+Gram+Amritsar/data=!4m7!3m6!1s0x391964a706d17bb9:0x8ba52baca7f298f6!8m2!3d31.641997!4d74.871571!16s%2Fg%2F11fyx9q7jn!19sChIJuXvRBqdkGTkR9pjyp6wrpYs?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 85,
+      "scraped_at": "2026-10-24T07:19:18.323998+00:00",
+      "address": "The, 36-A, Mall Rd, Green Avenue, Amritsar, Punjab 143001",
+      "rating": "3.9",
+      "reviews": "488",
+      "place_url": "https://www.google.com/maps/place/The+Gram+Amritsar/data=!4m7!3m6!1s0x391964a706d17bb9:0x8ba52baca7f298f6!8m2!3d31.641997!4d74.871571!16s%2Fg%2F11fyx9q7jn!19sChIJuXvRBqdkGTkR9pjyp6wrpYs?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "095929 43926",
+      "website": "https://m.facebook.com/tabooamritsar",
+      "hours": "",
+      "category": "Fine dining restaurant",
+      "latitude": 31.641997,
+      "longitude": 74.871571
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "Bade Bhai Ka Brothers Dhaba",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: Bade Bhai Ka Brothers Dhaba - near Town Hall, Town Hall, Katra Ahluwalia, Amritsar, Punjab 143006 | 4.1 | 10144 (https://www.google.com/maps/place/Bade+Bhai+Ka+Brothers+Dhaba/data=!4m7!3m6!1s0x39197ca949aaaa9f:0x9ccac514da651049!8m2!3d31.6257794!4d74.8774967!16s%2Fg%2F1262btw55!19sChIJn6qqSal8GTkRSRBl2hTFypw?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 87,
+      "scraped_at": "2026-10-24T07:19:18.323998+00:00",
+      "address": "near Town Hall, Town Hall, Katra Ahluwalia, Amritsar, Punjab 143006",
+      "rating": "4.1",
+      "reviews": "10144",
+      "place_url": "https://www.google.com/maps/place/Bade+Bhai+Ka+Brothers+Dhaba/data=!4m7!3m6!1s0x39197ca949aaaa9f:0x9ccac514da651049!8m2!3d31.6257794!4d74.8774967!16s%2Fg%2F1262btw55!19sChIJn6qqSal8GTkRSRBl2hTFypw?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "098884 11226",
+      "website": "http://www.brothersdhaba.com/",
+      "hours": "",
+      "category": "Punjabi restaurant",
+      "latitude": 31.6257794,
+      "longitude": 74.8774967
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "QUEZON RESTAURANT CITY CENTRE AMRITSAR",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: QUEZON RESTAURANT CITY CENTRE AMRITSAR - 70, City Centre, Amritsar, Punjab 143006 | 4.9 | 96 (https://www.google.com/maps/place/QUEZON+RESTAURANT+CITY+CENTRE+AMRITSAR/data=!4m7!3m6!1s0x39197d007e256f25:0x7c09f5db9ef155d7!8m2!3d31.6288356!4d74.8867018!16s%2Fg%2F11x5s2q32w!19sChIJJW8lfgB9GTkR11Xxntv1CXw?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 94,
+      "scraped_at": "2026-10-24T07:19:18.323998+00:00",
+      "address": "70, City Centre, Amritsar, Punjab 143006",
+      "rating": "4.9",
+      "reviews": "96",
+      "place_url": "https://www.google.com/maps/place/QUEZON+RESTAURANT+CITY+CENTRE+AMRITSAR/data=!4m7!3m6!1s0x39197d007e256f25:0x7c09f5db9ef155d7!8m2!3d31.6288356!4d74.8867018!16s%2Fg%2F11x5s2q32w!19sChIJJW8lfgB9GTkR11Xxntv1CXw?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "098759 31339",
+      "website": "http://www.quezon.co.in/",
+      "hours": "",
+      "category": "Eclectic restaurant",
+      "latitude": 31.6288356,
+      "longitude": 74.8867018
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "Temptation Restaurant",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: Temptation Restaurant - 103, Circular Rd, opp. pf office, near trillium mall, Nirankari Colony, Amritsar, Punjab 143001 | 4.2 | 1123 (https://www.google.com/maps/place/Temptation+Restaurant/data=!4m7!3m6!1s0x3919649dc248bd09:0xd10305a5a78ff59b!8m2!3d31.6569484!4d74.8729631!16s%2Fg%2F1hc5qkl5p!19sChIJCb1Iwp1kGTkRm_WPp6UFA9E?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 88,
+      "scraped_at": "2026-10-24T07:19:18.323998+00:00",
+      "address": "103, Circular Rd, opp. pf office, near trillium mall, Nirankari Colony, Amritsar, Punjab 143001",
+      "rating": "4.2",
+      "reviews": "1123",
+      "place_url": "https://www.google.com/maps/place/Temptation+Restaurant/data=!4m7!3m6!1s0x3919649dc248bd09:0xd10305a5a78ff59b!8m2!3d31.6569484!4d74.8729631!16s%2Fg%2F1hc5qkl5p!19sChIJCb1Iwp1kGTkRm_WPp6UFA9E?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "098555 52098",
+      "website": "https://temptationamritsar.in/",
+      "hours": "",
+      "category": "Family restaurant",
+      "latitude": 31.6569484,
+      "longitude": 74.8729631
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "Muskaan Restaurants and Outdoor Caterer",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: Muskaan Restaurants and Outdoor Caterer - SCO 105, 1st Floor, B - Block, Ranjit Avenue, Amritsar, Punjab 143001 | 4.2 | 2359 (https://www.google.com/maps/place/Muskaan+Restaurants+and+Outdoor+Caterer/data=!4m7!3m6!1s0x3919649086677381:0x28582af5b32cae1f!8m2!3d31.657067!4d74.861839!16s%2Fg%2F11h9qdpyp0!19sChIJgXNnhpBkGTkRH64ss_UqWCg?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 88,
+      "scraped_at": "2026-10-24T07:19:18.323998+00:00",
+      "address": "SCO 105, 1st Floor, B - Block, Ranjit Avenue, Amritsar, Punjab 143001",
+      "rating": "4.2",
+      "reviews": "2359",
+      "place_url": "https://www.google.com/maps/place/Muskaan+Restaurants+and+Outdoor+Caterer/data=!4m7!3m6!1s0x3919649086677381:0x28582af5b32cae1f!8m2!3d31.657067!4d74.861839!16s%2Fg%2F11h9qdpyp0!19sChIJgXNnhpBkGTkRH64ss_UqWCg?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "0183 250 2200",
+      "website": "https://www.facebook.com/MuskaanRestaurants/",
+      "hours": "",
+      "category": "North Indian restaurant",
+      "latitude": 31.657067,
+      "longitude": 74.861839
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "ALASKA RESTAURANT & CAFE",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: ALASKA RESTAURANT & CAFE - S.K TOWER, PASSPORT BUILDING, 14, Mall Rd, opp. Income Tax Office, Kennedy Avenue, Amritsar, Punjab 143001 | 4.3 | 611 (https://www.google.com/maps/place/ALASKA+RESTAURANT+%26+CAFE/data=!4m7!3m6!1s0x391965f80c9183db:0x5d3a7944a990702a!8m2!3d31.6422563!4d74.8655031!16s%2Fg%2F11kbp9t2mx!19sChIJ24ORDPhlGTkRKnCQqUR5Ol0?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 88,
+      "scraped_at": "2026-10-24T07:19:18.323998+00:00",
+      "address": "S.K TOWER, PASSPORT BUILDING, 14, Mall Rd, opp. Income Tax Office, Kennedy Avenue, Amritsar, Punjab 143001",
+      "rating": "4.3",
+      "reviews": "611",
+      "place_url": "https://www.google.com/maps/place/ALASKA+RESTAURANT+%26+CAFE/data=!4m7!3m6!1s0x391965f80c9183db:0x5d3a7944a990702a!8m2!3d31.6422563!4d74.8655031!16s%2Fg%2F11kbp9t2mx!19sChIJ24ORDPhlGTkRKnCQqUR5Ol0?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "075082 00222",
+      "website": "",
+      "hours": "",
+      "category": "Cafe",
+      "latitude": 31.6422563,
+      "longitude": 74.8655031
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "Bhai Kulwant Singh Kulchian Wale",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: Bhai Kulwant Singh Kulchian Wale - Bazar Bikaneria, Near Golden Temple, Katra Ahluwalia, Amritsar, Punjab 143006 | 4.3 | 6287 (https://www.google.com/maps/place/Bhai+Kulwant+Singh+Kulchian+Wale/data=!4m7!3m6!1s0x39197cadcada1f8d:0xf5b0c41258a5f3c7!8m2!3d31.6218502!4d74.8783999!16s%2Fg%2F1yg4ntctm!19sChIJjR_ayq18GTkRx_OlWBLEsPU?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 88,
+      "scraped_at": "2026-10-24T07:19:18.323998+00:00",
+      "address": "Bazar Bikaneria, Near Golden Temple, Katra Ahluwalia, Amritsar, Punjab 143006",
+      "rating": "4.3",
+      "reviews": "6287",
+      "place_url": "https://www.google.com/maps/place/Bhai+Kulwant+Singh+Kulchian+Wale/data=!4m7!3m6!1s0x39197cadcada1f8d:0xf5b0c41258a5f3c7!8m2!3d31.6218502!4d74.8783999!16s%2Fg%2F1yg4ntctm!19sChIJjR_ayq18GTkRx_OlWBLEsPU?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "098155 11905",
+      "website": "",
+      "hours": "",
+      "category": "Punjabi restaurant",
+      "latitude": 31.6218502,
+      "longitude": 74.8783999
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "La Moda Cafe & Restaurant",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: La Moda Cafe & Restaurant - SCO - 44, 2nd Floor, D- Block Ranjit Avenue, 97, Acre Scheme, Amritsar, Punjab 143001 | 4.7 | 793 (https://www.google.com/maps/place/La+Moda+Cafe+%26+Restaurant/data=!4m7!3m6!1s0x391965df7cfc2793:0xb4b9ae5380655a0f!8m2!3d31.6562105!4d74.8550992!16s%2Fg%2F11tnc_0bgm!19sChIJkyf8fN9lGTkRD1plgFOuubQ?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 92,
+      "scraped_at": "2026-10-24T07:19:18.323998+00:00",
+      "address": "SCO - 44, 2nd Floor, D- Block Ranjit Avenue, 97, Acre Scheme, Amritsar, Punjab 143001",
+      "rating": "4.7",
+      "reviews": "793",
+      "place_url": "https://www.google.com/maps/place/La+Moda+Cafe+%26+Restaurant/data=!4m7!3m6!1s0x391965df7cfc2793:0xb4b9ae5380655a0f!8m2!3d31.6562105!4d74.8550992!16s%2Fg%2F11tnc_0bgm!19sChIJkyf8fN9lGTkRD1plgFOuubQ?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "099155 17638",
+      "website": "http://www.lamodahospitalities.com/",
+      "hours": "",
+      "category": "North Indian restaurant",
+      "latitude": 31.6562105,
+      "longitude": 74.8550992
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "Foodeez Multicuisine Restaurant",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: Foodeez Multicuisine Restaurant - Grand Trunk Rd, Rani Ka Bagh, INA Colony, Amritsar, Punjab 143001 | 4.2 | 2228 (https://www.google.com/maps/place/Foodeez+Multicuisine+Restaurant/data=!4m7!3m6!1s0x391964b75e6cf02b:0x7f9637b110a7624d!8m2!3d31.63723!4d74.856033!16s%2Fg%2F1q6b3n2v5!19sChIJK_BsXrdkGTkRTWKnELE3ln8?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 88,
+      "scraped_at": "2026-10-24T07:19:18.323998+00:00",
+      "address": "Grand Trunk Rd, Rani Ka Bagh, INA Colony, Amritsar, Punjab 143001",
+      "rating": "4.2",
+      "reviews": "2228",
+      "place_url": "https://www.google.com/maps/place/Foodeez+Multicuisine+Restaurant/data=!4m7!3m6!1s0x391964b75e6cf02b:0x7f9637b110a7624d!8m2!3d31.63723!4d74.856033!16s%2Fg%2F1q6b3n2v5!19sChIJK_BsXrdkGTkRTWKnELE3ln8?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "097801 00216",
+      "website": "https://foodeezmulticuisinerestaurant.shop/",
+      "hours": "",
+      "category": "Indian restaurant",
+      "latitude": 31.63723,
+      "longitude": 74.856033
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "Sangat Rasoi",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: Sangat Rasoi - Gurdwara, Shaheeda Sahib Rd, near Sangat Store, inside Ramgarhia Gate, Chowk Chabutra, Nimak Mandi, Amritsar, Amritsar Cantt., Punjab 143006 | 4.5 | 643 (https://www.google.com/maps/place/Sangat+Rasoi/data=!4m7!3m6!1s0x39197d7f7c271491:0xa8a6ce59e47aff1d!8m2!3d31.6122634!4d74.8789093!16s%2Fg%2F11vm7mpyqr!19sChIJkRQnfH99GTkRHf965FnOpqg?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 90,
+      "scraped_at": "2026-10-24T07:19:18.323998+00:00",
+      "address": "Gurdwara, Shaheeda Sahib Rd, near Sangat Store, inside Ramgarhia Gate, Chowk Chabutra, Nimak Mandi, Amritsar, Amritsar Cantt., Punjab 143006",
+      "rating": "4.5",
+      "reviews": "643",
+      "place_url": "https://www.google.com/maps/place/Sangat+Rasoi/data=!4m7!3m6!1s0x39197d7f7c271491:0xa8a6ce59e47aff1d!8m2!3d31.6122634!4d74.8789093!16s%2Fg%2F11vm7mpyqr!19sChIJkRQnfH99GTkRHf965FnOpqg?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "072040 00029",
+      "website": "",
+      "hours": "",
+      "category": "Restaurant",
+      "latitude": 31.6122634,
+      "longitude": 74.8789093
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Amritsari Restaurants",
+      "url": "https://www.facebook.com/people/Amritsari-Restaurants/pfbid0zDmgYdzVau3jTHKMYL7S2mow8CbUuzNVwCjyCxUPYcVv15wS7h5dBHSrMQ2xYARLl",
+      "text": "Facebook page: Amritsari Restaurants (https://www.facebook.com/people/Amritsari-Restaurants/pfbid0zDmgYdzVau3jTHKMYL7S2mow8CbUuzNVwCjyCxUPYcVv15wS7h5dBHSrMQ2xYARLl)",
+      "value": 60,
+      "scraped_at": "2026-10-24T07:18:26.723606"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Jogi Restaurants Aachen",
+      "url": "https://www.facebook.com/jogi.restaurantsaachen",
+      "text": "Facebook page: Jogi Restaurants Aachen (https://www.facebook.com/jogi.restaurantsaachen)",
+      "value": 60,
+      "scraped_at": "2026-10-24T07:18:26.723606"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Fauji Restaurants",
+      "url": "https://www.facebook.com/people/Fauji-Restaurants/pfbid033dLC1H3jQx9sjWqyNqcz2SS8hnV7s7cGhtfV5iqvLzZ8xq8T5GoG3Q9qkZC6uVexl",
+      "text": "Facebook page: Fauji Restaurants (https://www.facebook.com/people/Fauji-Restaurants/pfbid033dLC1H3jQx9sjWqyNqcz2SS8hnV7s7cGhtfV5iqvLzZ8xq8T5GoG3Q9qkZC6uVexl)",
+      "value": 60,
+      "scraped_at": "2026-10-24T07:18:26.724171"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "ItalianFusion Restaurants",
+      "url": "https://www.facebook.com/people/ItalianFusion-Restaurants/pfbid02vybqwTKkQmuz8FQm7QEjdR3znnyqjFbsfMEr7cB3ffoWFmyAtVfEyzpmPr4bpMPTl",
+      "text": "Facebook page: ItalianFusion Restaurants (https://www.facebook.com/people/ItalianFusion-Restaurants/pfbid02vybqwTKkQmuz8FQm7QEjdR3znnyqjFbsfMEr7cB3ffoWFmyAtVfEyzpmPr4bpMPTl)",
+      "value": 60,
+      "scraped_at": "2026-10-24T07:18:26.724171"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "ItalianFusion Restaurants",
+      "url": "https://www.facebook.com/people/ItalianFusion-Restaurants/pfbid02vybqwTKkQmuz8FQm7QEjdR3znnyqjFbsfMEr7cB3ffoWFmyAtVfEyzpmPr4bpMPTl",
+      "text": "Facebook page: ItalianFusion Restaurants (https://www.facebook.com/people/ItalianFusion-Restaurants/pfbid02vybqwTKkQmuz8FQm7QEjdR3znnyqjFbsfMEr7cB3ffoWFmyAtVfEyzpmPr4bpMPTl)",
+      "value": 60,
+      "scraped_at": "2026-10-24T07:18:33.385897"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Jogi Restaurants Aachen",
+      "url": "https://www.facebook.com/jogi.restaurantsaachen",
+      "text": "Facebook page: Jogi Restaurants Aachen (https://www.facebook.com/jogi.restaurantsaachen)",
+      "value": 60,
+      "scraped_at": "2026-10-24T07:18:33.386897"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Fauji Restaurants",
+      "url": "https://www.facebook.com/people/Fauji-Restaurants/pfbid033dLC1H3jQx9sjWqyNqcz2SS8hnV7s7cGhtfV5iqvLzZ8xq8T5GoG3Q9qkZC6uVexl",
+      "text": "Facebook page: Fauji Restaurants (https://www.facebook.com/people/Fauji-Restaurants/pfbid033dLC1H3jQx9sjWqyNqcz2SS8hnV7s7cGhtfV5iqvLzZ8xq8T5GoG3Q9qkZC6uVexl)",
+      "value": 60,
+      "scraped_at": "2026-10-24T07:18:33.386897"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Amritsari Restaurants",
+      "url": "https://www.facebook.com/people/Amritsari-Restaurants/pfbid0zDmgYdzVau3jTHKMYL7S2mow8CbUuzNVwCjyCxUPYcVv15wS7h5dBHSrMQ2xYARLl",
+      "text": "Facebook page: Amritsari Restaurants (https://www.facebook.com/people/Amritsari-Restaurants/pfbid0zDmgYdzVau3jTHKMYL7S2mow8CbUuzNVwCjyCxUPYcVv15wS7h5dBHSrMQ2xYARLl)",
+      "value": 60,
+      "scraped_at": "2026-10-24T07:18:33.386897"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Amritsari Restaurants",
+      "url": "https://www.facebook.com/people/Amritsari-Restaurants/pfbid0zDmgYdzVau3jTHKMYL7S2mow8CbUuzNVwCjyCxUPYcVv15wS7h5dBHSrMQ2xYARLl",
+      "text": "Facebook page: Amritsari Restaurants (https://www.facebook.com/people/Amritsari-Restaurants/pfbid0zDmgYdzVau3jTHKMYL7S2mow8CbUuzNVwCjyCxUPYcVv15wS7h5dBHSrMQ2xYARLl)",
+      "value": 60,
+      "scraped_at": "2026-10-24T07:18:40.416444"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Jogi Restaurants Aachen",
+      "url": "https://www.facebook.com/jogi.restaurantsaachen",
+      "text": "Facebook page: Jogi Restaurants Aachen (https://www.facebook.com/jogi.restaurantsaachen)",
+      "value": 60,
+      "scraped_at": "2026-10-24T07:18:40.417443"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Fauji Restaurants",
+      "url": "https://www.facebook.com/people/Fauji-Restaurants/pfbid033dLC1H3jQx9sjWqyNqcz2SS8hnV7s7cGhtfV5iqvLzZ8xq8T5GoG3Q9qkZC6uVexl",
+      "text": "Facebook page: Fauji Restaurants (https://www.facebook.com/people/Fauji-Restaurants/pfbid033dLC1H3jQx9sjWqyNqcz2SS8hnV7s7cGhtfV5iqvLzZ8xq8T5GoG3Q9qkZC6uVexl)",
+      "value": 60,
+      "scraped_at": "2026-10-24T07:18:40.417443"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "ItalianFusion Restaurants",
+      "url": "https://www.facebook.com/people/ItalianFusion-Restaurants/pfbid02vybqwTKkQmuz8FQm7QEjdR3znnyqjFbsfMEr7cB3ffoWFmyAtVfEyzpmPr4bpMPTl",
+      "text": "Facebook page: ItalianFusion Restaurants (https://www.facebook.com/people/ItalianFusion-Restaurants/pfbid02vybqwTKkQmuz8FQm7QEjdR3znnyqjFbsfMEr7cB3ffoWFmyAtVfEyzpmPr4bpMPTl)",
+      "value": 60,
+      "scraped_at": "2026-10-24T07:18:40.417443"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Amritsar Food Explore",
+      "url": "https://www.facebook.com/amritsarfoodexplore",
+      "text": "Facebook page: Amritsar Food Explore (https://www.facebook.com/amritsarfoodexplore)",
+      "value": 60,
+      "scraped_at": "2026-10-24T07:18:48.278913"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Seth Foodblogger",
+      "url": "https://www.facebook.com/sethFoodBlogger2005",
+      "text": "Facebook page: Seth Foodblogger (https://www.facebook.com/sethFoodBlogger2005)",
+      "value": 60,
+      "scraped_at": "2026-10-24T07:18:48.278913"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Amritsari Foods",
+      "url": "https://www.facebook.com/people/Amritsari-Foods/pfbid02xTKELXBwTuUwwMYc8dnBmy7WRHQWsrFSx5VCbChfHCyyZsjzhzGK6A6mkd9fBxpl",
+      "text": "Facebook page: Amritsari Foods (https://www.facebook.com/people/Amritsari-Foods/pfbid02xTKELXBwTuUwwMYc8dnBmy7WRHQWsrFSx5VCbChfHCyyZsjzhzGK6A6mkd9fBxpl)",
+      "value": 60,
+      "scraped_at": "2026-10-24T07:18:48.278913"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Gurfateh Ghumman (Singh food corner)",
+      "url": "https://www.facebook.com/people/Gurfateh-Ghumman/pfbid0oB31daxkqmicxEp2WS6gUbxRhe5HpJATxbnrgGcQqbHuxDYXDYWE3Vt3L14G1SRUl",
+      "text": "Facebook page: Gurfateh Ghumman (Singh food corner) (https://www.facebook.com/people/Gurfateh-Ghumman/pfbid0oB31daxkqmicxEp2WS6gUbxRhe5HpJATxbnrgGcQqbHuxDYXDYWE3Vt3L14G1SRUl)",
+      "value": 60,
+      "scraped_at": "2026-10-24T07:18:48.278913"
+    },
+    {
+      "source": "facebook",
+      "type": "hashtag_post",
+      "hashtag": "amritsarrestaurants",
+      "text": "Rohit Yadav is in Jaipur. August 5 · I tried Rajasthan biggest Maharaja Thali Yes it’s true Amritsar Haveli serve Maharaja thali , and also who finish this thali in 10 minute they won 2100₹ with free thali. The amritsar haveli thali easily fulfill 2-3 person in one thali. Recommend Maharaja thali Main Ajm-Jaipur Expy, Palu Kalan, Mozamabad Rajasthan Co no: 9853110000, 9802214399 Follow Rohit Yadav #thali #amritsar #foodporn #maharajathali #foodiepanda_jaipur",
+      "value": 55,
+      "scraped_at": "2026-10-24T07:19:01.317318"
+    },
+    {
+      "source": "facebook",
+      "type": "hashtag_post",
+      "hashtag": "amritsarfoodie",
+      "text": "Shiney Arora is in Redding, CA, United States. July 17, 2025 · Today is all about Amritsari Dinner #amritsarfood #foodblogger #facebookreelsviral #desiinusa #indianfood",
+      "value": 55,
+      "scraped_at": "2026-10-24T07:19:19.328738"
+    },
+    {
+      "source": "facebook",
+      "type": "hashtag_post",
+      "hashtag": "amritsarfood",
+      "text": "Dr. Ashok Kumar Gadiya August 28, 2025 · Chairman Dr. Ashok Kumar Gadiya, Mewar University, recently visited Amritsar. During his visit, he paid homage at the Golden Temple, witnessed the patriotic ceremony at the Attari-Wagah Border JCP (Joint Check Post), and explored historic and cultural landmarks including Jallianwala Bagh, Durgiana Temple, the Punjab State War Heroes Memorial & Museum, and Sada Pind Amritsar. This journey beautifully blended spirituality, history, patriotism, and cultural heritage. #MewarUniversity #punjab #ashokkumargadiya #goldentemple #amritsar #wagahborderceremony #JallianwalaBagh #durgianatemple #punjabwarheroesmemorial #sadapind #heritage #culture #leadership #inspiration #amritsardiaries #attariborder #JaiHind #incridibleindia #indiancluture #warheroes #amritsarfood +21",
+      "value": 55,
+      "scraped_at": "2026-10-24T07:19:35.802958"
+    },
+    {
+      "source": "facebook",
+      "type": "hashtag_post",
+      "hashtag": "amritsareats",
+      "text": "Foodsout-Homemade Snacks & Recipes is in Amritsar. February 10 · Golden kunafa wrapped around velvety ice cream at Snowberry Amritsar – pure dessert heaven! Sweet, crunchy, Insta-worthy bliss that’ll make you crave it NOW. Who’s trying this? #AmritsarEats Location: Snowberry, Amritsar | Must-try viral treat! #Kunafa #ice #cream #icecream #snowberry #Amritsar",
+      "value": 55,
+      "scraped_at": "2026-10-24T07:19:55.135807"
+    },
+    {
+      "source": "facebook",
+      "type": "hashtag_post",
+      "hashtag": "amritsarfoodblogger",
+      "text": "Shiney Arora is in Redding, CA, United States. July 17, 2025 · Today is all about Amritsari Dinner #amritsarfood #foodblogger #facebookreelsviral #desiinusa #indianfood",
+      "value": 55,
+      "scraped_at": "2026-10-24T07:20:14.019733"
+    },
+    {
+      "source": "facebook",
+      "type": "hashtag_post",
+      "hashtag": "bestrestaurantsamritsar",
+      "text": "Shiva Soule August 26 · ﻿Dekha Ek Khwab - With Dialogue By Amitabh · Lata Mangeshkar · Famous Poori Chole of Jammu Kashmir Welcome to Shiva Soule Food Vlogs – Exploring the Best Food Across India! Shiva Soule Food Vlogs brings you authentic food reviews, street food discoveries, luxury dining experiences, cafe reviews, restaurant recommendations, hidden food gems, and travel experiences from Jammu & Kashmir and across India. From Jammu, Katra, Srinagar, Delhi, Mumbai, Chandigarh, Amritsar, Jaipur, Bangalore, Hyderabad, Pune, Goa, and beyond, we explore famous food spots, viral dishes, local specialties, and must-visit restaurants. Food Reviews | Street Food | Cafe Reviews | Restaurant Reviews | Travel & Lifestyle Restaurants, Cafes, Hotels, Resorts, Food Brands, Tourism Companies, and Local Businesses can collaborate with Shiva Soule Food Vlogs for reviews, promotions, influencer marketi",
+      "value": 55,
+      "scraped_at": "2026-10-24T07:20:32.930993"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "amritsarrestaurants",
+      "text": "Contact Uploading & Non-Users",
+      "tag_description": "",
+      "scraped_at": "2026-10-24T07:18:34.101713"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "amritsarfoodie",
+      "text": "Contact Uploading & Non-Users",
+      "tag_description": "",
+      "scraped_at": "2026-10-24T07:18:52.014480"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "amritsareats",
+      "text": "Contact Uploading & Non-Users",
+      "tag_description": "",
+      "scraped_at": "2026-10-24T07:19:10.095924"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "amritsarfood",
+      "text": "Still recovering from the food high! 😍 Kulcha’s so good it made me emotional, Bun Muska that could start a cult, nutri kulcha dreams, gulab jamun therapy, and of course, lassi like a warm hug! Two days weren’t enough and I still missed way too many bites.\nDrop your secret spots in the comments!\n.\n#whatsupdilli #delhifoodblogger #amritsar #amritsarfood",
+      "tag_description": "Watch short videos about amritsarfood from people around the world.",
+      "scraped_at": "2026-10-24T07:19:28.592719"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "amritsarfood",
+      "text": "Save this reel & Thank me later ❤️\nFyp,reel,amritsar,food",
+      "tag_description": "Watch short videos about amritsarfood from people around the world.",
+      "scraped_at": "2026-10-24T07:19:28.592719"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "amritsarfood",
+      "text": "🔥 ₹20 ਵਿੱਚ Breakfast! 😱🍽️ | Amritsar ਵਿੱਚ ਸਿਰਫ਼ ₹20 ਨਾਲ ਪੇਟ ਭਰ ਕੇ ਖਾਓ ❤️ | Aam Lokan Da Favourite! 🔥 \n\n#AmritsarFood #AmritsariFood #PunjabFood #StreetFood #FoodBlogViral",
+      "tag_description": "Watch short videos about amritsarfood from people around the world.",
+      "scraped_at": "2026-10-24T07:19:28.592719"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "amritsarfood",
+      "text": "Kesar Da Dhaba vibes = pure Punjabi swaad! 🤤🔥 From rich, desi flavours to that iconic Amritsari touch—this is one food stop every foodie should experience! ❤️🍛\n\n#KesarDaDhaba #AmritsarFood #PunjabiFood #Foodie #FoodLovers AmritsarDiaries DesiFood StreetFood FoodReels IncredibleIndia",
+      "tag_description": "Watch short videos about amritsarfood from people around the world.",
+      "scraped_at": "2026-10-24T07:19:28.592719"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "amritsarfood",
+      "text": "Finally tried the famous kulchas from Premnath Kulchewale in Amritsar and now I get the hype 🤤🤤\n\n(Amritsar food, things to eat in Amritsar, Amritsar food guide)\n#amritsarfood #amritsardiaries",
+      "tag_description": "Watch short videos about amritsarfood from people around the world.",
+      "scraped_at": "2026-10-24T07:19:28.592719"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "amritsarfood",
+      "text": "Amritsar Food 🍱 Always On Top 🔥 #amritsar #travel #explore #reels #explorepage",
+      "tag_description": "Watch short videos about amritsarfood from people around the world.",
+      "scraped_at": "2026-10-24T07:19:28.592719"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "amritsarfood",
+      "text": "Best Saag Roti Combo InAmritsar😍\n\n📍LOC:/-GillwaiGate,opp Police station, AMRITSAR-👈🏻\n\n#viral #amritsar #trending #reelsinstagram #viralvideos saag saagroti bestfoodever dailyfoodfeed food foodblogger foodexplorer explorer vlogger travelphotography punjab famous majha jatt",
+      "tag_description": "Watch short videos about amritsarfood from people around the world.",
+      "scraped_at": "2026-10-24T07:19:28.592719"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "amritsarfood",
+      "text": "5 Must-Try Food Spots in Amritsar\n\nWe share 5 iconic food spots in Amritsar, from Gyaani Tea Stall’s 80-year-old tea and bun maska to Ram Patti Kulcha’s must-try patti kulcha, including Brijwasi Chaat’s bun tikki, Golden Temple’s Rs. 5 Pepsi, and Gyan Di Lassi’s 103-year-old peda lassi.\n\n✅Save this for your next trip.\n\nFollow @bhukkad.baaz for more food content \n#food #viral #reels #trending #explore",
+      "tag_description": "Watch short videos about amritsarfood from people around the world.",
+      "scraped_at": "2026-10-24T07:19:28.592719"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "amritsarfood",
+      "text": "My top food recommendations from Amritsar 🌸✨\n\nComment “link” for all my outfit details in your dm’s 🤍\n\n#fyp #growth #amritsar",
+      "tag_description": "Watch short videos about amritsarfood from people around the world.",
+      "scraped_at": "2026-10-24T07:19:28.592719"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "amritsarfood",
+      "text": "Amritsar ke famous Billa Chicken Corner ka Tandoori Chicken \n\n#trending #explore #reels #viralvideos #chicken \n\n( Tandoori Chicken Amritsar, Tandoori Chicken in Amritsar, Aloo Chicken Amritsar, Aloo Tandoori Chicken Amritsar, Aloo in Amritsar, Amritsar Aloo, Bella Chicken Corner Amritsar, Bella Chicken Corner, Amritsar Food, Amritsar Food Blogger, Amritsar Famous Food, Amritsar Non Veg Food, Amritsari Chicken, Amritsar Chicken, Best Tandoori Chicken Amritsar, Best Chicken in Amritsar, Amritsar Street Food, Punjabi Food, Punjabi Chicken, North Indian Non Veg, Chicken Lovers Amritsar, Juicy Tandoori Chicken, Smoky Tandoori Chicken )",
+      "tag_description": "Watch short videos about amritsarfood from people around the world.",
+      "scraped_at": "2026-10-24T07:19:28.592719"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "amritsarfood",
+      "text": "Bring @the_machhiwala magic home tonight.\nWho’s ordering it? \n\n[Amritsar food, Amritsar diaries, Amritsargram, Amritsar takeaway, the machhiwala, Makhan fish, order now, dinner ideas, food delivery, commercial takeaway, explore page, reelitfeelit]",
+      "tag_description": "Watch short videos about amritsarfood from people around the world.",
+      "scraped_at": "2026-10-24T07:19:28.592719"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "amritsarfood",
+      "text": "You can’t miss this whenever you’re in Amritsar 🤩\nLocation- Ram Patty Kulcha , Near golden temple, Amritsar \n.\nIt was damn good 😍\nMust try!! \n.\nDo Share with Street Food Lovers ❤️\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n#amritsar #amritsarfood #streetfood #indianstreetfood #streetfoodindia kulcha cholekulche amritsarikulcha indianfood amritsardiaries spicyfood foodreels viral",
+      "tag_description": "Watch short videos about amritsarfood from people around the world.",
+      "scraped_at": "2026-10-24T07:19:28.592719"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "amritsarfood",
+      "text": "Tag someone with whom you want to go Amritsar!!!❤️\n.\n[ Amritsar, Amritsar Food, Punjab, Viral, Harmandir Sahib, Gurudware, reels, viral reels, shopping, food, religious, instagram, for you, explore, explore page]\n.\n#amritsar #instagood #insta #instagram #reelsinstagram #réel #viral #instalike #instalike #explore #foryou #reels #foodlover #amritsarfood #punjab #reel #explore #explorepage",
+      "tag_description": "Watch short videos about amritsarfood from people around the world.",
+      "scraped_at": "2026-10-24T07:19:28.592719"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "amritsarfood",
+      "text": "Tell me your fav food spot in Amritsar which I should definitely try on my next visit?😍\n.\n.\n.\n.\n.\n#amritsar #trendingnow #viralreels #fyp #relatable \n( Amritsar, food guide, trending now, golden Temple, viral reel, explore page, fyp, streetfood of Amritsar, kesar da dabha, lubhaya ram, Heera paneer Wala, a one kulfa, giani Di lassi, giani tea stall, bharawan da dabha, Punjabi food)",
+      "tag_description": "Watch short videos about amritsarfood from people around the world.",
+      "scraped_at": "2026-10-24T07:19:28.592719"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "amritsarfood",
+      "text": "Save these for your next Amritsar trip 🤍✨\n\nFood, Amritsar food, places to eat in Amritsar, Amritsar food spots, best food in Amritsar, Amritsar, Golden Temple, Kulcha in Amritsar",
+      "tag_description": "Watch short videos about amritsarfood from people around the world.",
+      "scraped_at": "2026-10-24T07:19:28.592719"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "amritsarfood",
+      "text": "meal marathon 🏃 with my fav @prabhnoorb \n\nSave this for your Amritsar trip!!\n.\n.\n\n(Couple, Amritsar Food, Things to do in Amritsar, relatable, reels)\n\n#couplevideos #amritsar #explorepage #food #fyp",
+      "tag_description": "Watch short videos about amritsarfood from people around the world.",
+      "scraped_at": "2026-10-24T07:19:28.592719"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "amritsarfood",
+      "text": "Best Amritsari kulche in Chandigarh \n\n📍Comment for exact location \n\n#cholekulche #amritsarfood #food #foodblogger #amritsar",
+      "tag_description": "Watch short videos about amritsarfood from people around the world.",
+      "scraped_at": "2026-10-24T07:19:28.592719"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "amritsarfood",
+      "text": "Amritsar Food❤️ #unbiased_sethi #foodvlogger #punjab #foodlover",
+      "tag_description": "Watch short videos about amritsarfood from people around the world.",
+      "scraped_at": "2026-10-24T07:19:28.592719"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "amritsarfood",
+      "text": "An experience that begins with the eyes, comes alive with the flavours, and stays with you long after the last bite. \n\n[ Dining Experience, Good Food, Restaurant, Amritsar Food, Amritsar Foodies, Food Photography, Food Reel, Must Try, Taste Experience, Chef’s Special, Indulgent Bites, Weekend Dining, Premium Dining, Restaurants in Amritsar ]",
+      "tag_description": "Watch short videos about amritsarfood from people around the world.",
+      "scraped_at": "2026-10-24T07:19:28.592719"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "amritsarfood",
+      "text": "When in Punjab\nEat like a Punjabi\n\n(Amritsar food, Punjabi food, Amritsari kulche, Amritsari fish, Amritsari chole)",
+      "tag_description": "Watch short videos about amritsarfood from people around the world.",
+      "scraped_at": "2026-10-24T07:19:28.592719"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "amritsarfood",
+      "text": "Daily Amritsar To Kharar 📌 For Making Amritsari Kulcha 😍\n📌Guru Tegh Bahadur Nagar Opp.Bus Stand , Kharar \n☎️8427307539\n\n( Chandigarh, Mohali , Kharar , Amritsar, Amritsari Kulche , Kulcha King , Breakfast Punjab , Lunch , Streetfood , Delhi street food , Punjab food , viral food , Food reels , Chandigarh university, Panjab university, Sd college , Khalsa college , Dav college , Fyp , Kharar food , Chandigarh foodies , Chandigarh food reels , Chandigarh Viral food places , Kulchas , Best Amritsari Kulche , Sardar Ji , Amritsar Food , Amritsari Food , Best Kulche , Chandigarh best , Sukhna lake , Elante mall , Food tour , Punjab Kulche makers , reelitfeelit , Canada , Toronto Kulche ) \n.\n#amritsarikulcha #chandigarh #amritsar #explorepage #explore",
+      "tag_description": "Watch short videos about amritsarfood from people around the world.",
+      "scraped_at": "2026-10-24T07:19:28.592719"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "amritsarfood",
+      "text": "Amritsar Food >>>>😍\n\n#fypppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp #amritsar #punjab #tour #foodlover",
+      "tag_description": "Watch short videos about amritsarfood from people around the world.",
+      "scraped_at": "2026-10-24T07:19:28.592719"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "amritsarfood",
+      "text": "Amritsar, we love you with all our heart. ❤️ \nWho all are from the city this beautiful? Comment and let us know what is the best thing you feel about Amritsar! ❤️\n\n#amritsar #amritsarsahib #amritsarfood #amritsardiaries❤️ #goldentemple",
+      "tag_description": "Watch short videos about amritsarfood from people around the world.",
+      "scraped_at": "2026-10-24T07:19:28.592719"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "amritsarfood",
+      "text": "🥇No:1 BUN TIKKI Rs60/-🤤Location📍Hindu sabha Clg: (Brijwasi Chat Bhandar) ☎️order place 98156-38703 (Follow for Amritsar Food) @contentof_raj \n@vikaskhannagroup 🍽️\n.\n#food #foodlover #capcut #trendingreels #viral #contentcreator #amritsar #tasty #vikaskhanna #chief #dish #brijwasi #buntikki #famous #foodie #spicy #tomato #grow #growingup #foodvlog #promotion",
+      "tag_description": "Watch short videos about amritsarfood from people around the world.",
+      "scraped_at": "2026-10-24T07:19:28.592719"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "amritsarfood",
+      "text": "Mix veg  kulcha \n.\n.\n📍Ahuja food sec 54 Gurgaon \n.\n#kulcha #amritsarikulcha #amritsar #reels \n.\nAmritsar \nPunjab \nKulcha \nAmritsari kulcha \nTrending \nViral \nEast delhi \nNorth delhi \nWest Delhi \nSouth delhi \nGurgaon \nRohini \nPritampura \nMushroom \nAmritsari style \nSouth Delhi North Delhi\nRajouri Garden \nDwarka \nUttam Nagar \nVikaspuri \nJanakpuri \nMoti Nagar \nModel Town \nKamla nagar \nSubhash Nagar \nPaschim Vihar \nBest kulcha in Gurgaon",
+      "tag_description": "Watch short videos about amritsarfood from people around the world.",
+      "scraped_at": "2026-10-24T07:19:28.592719"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "amritsarfood",
+      "text": "Chak de fatte ho gi with Amritsar food 💕💕.\n.\n.\n.\nViral trend , Amritsar food , Amritsar foodie , best friend who love food , viral trend video , Amritsari kulche",
+      "tag_description": "Watch short videos about amritsarfood from people around the world.",
+      "scraped_at": "2026-10-24T07:19:28.592719"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "amritsarfood",
+      "text": "Most Viral Authentic Amritsari Kulche in Derabassi , Wo Bhi Bas just 70/- mein mil rahe hai \n\n📍Anaj mandi road , near sunder paint, Derabassi \n\n#amritsarfood #cholekulche #indianstreetfood #foodporn #foodies \n\nAuthentic amritsar kulche in Tricity , food under 100 , trending reels , chur chur kulcha , patty kulcha , punjabi famous food , affordable food",
+      "tag_description": "Watch short videos about amritsarfood from people around the world.",
+      "scraped_at": "2026-10-24T07:19:28.592719"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "amritsarfood",
+      "text": "Have you tried this dal at Kesar da Dhaba? 💖\n\n[best dal in Amritsar, must try food in amritsar, best North Indian food in amritsar, kesar da dhaba] #kesardadhaba #amritsarfood #musttryfoodinamritsar #northindianfood #instaepicure",
+      "tag_description": "Watch short videos about amritsarfood from people around the world.",
+      "scraped_at": "2026-10-24T07:19:28.592719"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "amritsarfood",
+      "text": "📸If you’re in Amritsar, then don’t forget to visit these spots🫰🏻\n.\nTag your friends🥰\n—————————\nFollow @khana_yahin_milega for more foodie content ❤️\n—————————\n[Amritsari Kulche, Kulche, Amritsar Food, Amritsari kulcha, best amritsari kulcha, amritsar street food, ambarsar, darbar sahab, kulche in amritsar, bheega kulcha, paneer bhurji, kanha sweets, kesar dhaba, trending, explore]",
+      "tag_description": "Watch short videos about amritsarfood from people around the world.",
+      "scraped_at": "2026-10-24T07:19:28.592719"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "amritsarfood",
+      "text": "Aaj Amritsar ka MATTHI KULCHA yaad aa gaya\n\n[ Amritsar food, Punjab trip, Punjabi food, indian street food, Amritsari kulcha ]",
+      "tag_description": "Watch short videos about amritsarfood from people around the world.",
+      "scraped_at": "2026-10-24T07:19:28.592719"
+    },
+    {
+      "source": "instagram_ocr",
+      "type": "ocr_reel",
+      "hashtag": "amritsarfood",
+      "post_url": "https://www.instagram.com/reel/DUclzpck4wn/",
+      "spot": "Bhrawan Da Dhaba",
+      "text": "Bhrawan Da Dhaba",
+      "scraped_at": "2026-10-24T07:21:27.784960"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bestrestaurantsamritsar",
+      "text": "Contact Uploading & Non-Users",
+      "tag_description": "",
+      "scraped_at": "2026-10-24T07:25:45.483087"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "amritsardining",
+      "text": "Contact Uploading & Non-Users",
+      "tag_description": "",
+      "scraped_at": "2026-10-24T07:26:03.532210"
+    }
+  ]
+}

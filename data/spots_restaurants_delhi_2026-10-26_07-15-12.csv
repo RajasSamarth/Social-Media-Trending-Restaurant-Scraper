@@ -1,0 +1,91 @@
+rank,spot,category,location,trend_score,mention_count,sources,sample_context,extracted_at
+1,Rajinder Da Dhaba,restaurants,Delhi,82,1,google_maps,"Google Maps place: Rajinder Da Dhaba - AB-14B, नौरोजी नगर मार्ग, opposite Safdarjung Enclave, New Delhi, Delhi 110029 | 4.2 | 51425 (https://www.google.com/maps/place/Rajinder+Da+Dhaba/data=!4m7!3m6!1s0x390ce27993649fc7:0x2b810781a0970e9d!8m2!3d28.5655965!4d77.1993187!16s%2Fg%2F11b69bzg1d!19sChIJx59kk3niDDkRnQ6XoIEHgSs?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",2026-10-26T07:15:12.126484
+2,Viva All-day Dining Holiday Inn Aerocity,restaurants,Delhi,81,1,google_maps,"Google Maps place: Viva all-day dining Holiday Inn Aerocity - Asset Area 12 Hospitality District, Holiday Inn New Delhi International Airport, Asset Area 12,, Hospitality District, Aerocity, Indira Gandhi International Airport, Aerocity, New Delhi, Delhi 110037 | 4.7 | 2260 (https://www.google.com/maps/place/Viva+all-day+dining+Holiday+Inn+Aerocity/data=!4m7!3m6!1s0x390d1c6a32bf98df:0x86c0007fe3df78f6!8m2!3d28.5500169!4d77.1230354!16s%2Fg%2F1pwfv5c5f!19sChIJ35i_MmocDTkR9njf438AwIY?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",2026-10-26T07:15:12.126484
+3,Yiga Restaurant,restaurants,Delhi,80,1,google_maps,Google Maps place: Yiga Restaurant - 4.9 | 456 (https://www.google.com/maps/place/Yiga+Restaurant/data=!4m7!3m6!1s0x390cfd022e00552d:0xf0cfd332b21dae05!8m2!3d28.7030226!4d77.227871!16s%2Fg%2F11jsj97c8x!19sChIJLVUALgL9DDkRBa4dsjLTz_A?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1),2026-10-26T07:15:12.126484
+4,Spezia Bistro,restaurants,Delhi,80,1,google_maps,"Google Maps place: Spezia Bistro - 2525, First Floor, near Metro Station, Hudson Lane, GTB Nagar, New Delhi, Delhi, 110009 | 4.4 | 5450 (https://www.google.com/maps/place/Spezia+Bistro/data=!4m7!3m6!1s0x390cfd47419925bf:0x5acef7865b0646eb!8m2!3d28.6948586!4d77.2042882!16s%2Fg%2F11k3pywxkq!19sChIJvyWZQUf9DDkR60YGW4b3zlo?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",2026-10-26T07:15:12.126484
+5,Tamra Restaurant,restaurants,Delhi,80,1,google_maps,"Google Maps place: Tamra Restaurant - Level 1 Shangri-La Eros New Delhi, 19, Ashoka Rd, Janpath, Connaught Place, New Delhi, Delhi 110001 | 4.4 | 5237 (https://www.google.com/maps/place/Tamra+Restaurant/data=!4m7!3m6!1s0x390cfd375c42903b:0xee81c91f1df72220!8m2!3d28.62096!4d77.218162!16s%2Fg%2F1vg6s3cg!19sChIJO5BCXDf9DDkRICL3HR_Jge4?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",2026-10-26T07:15:12.126484
+6,Daryaganj Restaurant,restaurants,Delhi,80,1,google_maps,Google Maps place: Daryaganj Restaurant - 4.4 | 3725 (https://www.google.com/maps/place/Daryaganj+Restaurant/data=!4m7!3m6!1s0x390cfd9d99706035:0xade2cd0fa29734f6!8m2!3d28.6300558!4d77.2174404!16s%2Fg%2F11h4_s5wz6!19sChIJNWBwmZ39DDkR9jSXog_N4q0?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1),2026-10-26T07:15:12.126484
+7,Pindi Restaurant,restaurants,Delhi,80,1,google_maps,"Google Maps place: Pindi Restaurant Delhi - 16, Pandara Rd, Pandara Flats, Market, New Delhi, Delhi 110003 | 4.2 | 3518 (https://www.google.com/maps/place/Pindi+Restaurant+Delhi/data=!4m7!3m6!1s0x1467f753b0aec1e1:0xff8915987672298b!8m2!3d28.6078991!4d77.2296411!16s%2Fg%2F1tdgn680!19sChIJ4cGusFP3ZxQRiylydpgVif8?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",2026-10-26T07:15:12.126484
+8,PLATS RESTAURANT,restaurants,Delhi,79,1,google_maps,"Google Maps place: PLATS RESTAURANT - ground floor, C-51, Shivalik Rd, Block C, Shivalik Colony, Malviya Nagar, New Delhi, Delhi 110017 | 4.5 | 1071 (https://www.google.com/maps/place/PLATS+RESTAURANT/data=!4m7!3m6!1s0x390ce34c51b525fb:0x3725de7aae5ca846!8m2!3d28.5389786!4d77.2121424!16s%2Fg%2F11fnqls5r3!19sChIJ-yW1UUzjDDkRRqhcrnreJTc?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",2026-10-26T07:15:12.126484
+9,INJA Restaurant,restaurants,Delhi,79,1,google_maps,"Google Maps place: INJA Restaurant - INJA Restaurant, The Manor Hotel, 77, NH-19, Friends Colony West, New Delhi, Delhi, 110065 | 4.6 | 582 (https://www.google.com/maps/place/INJA+Restaurant/data=!4m7!3m6!1s0x390ce3dd2ca5f7e3:0xdecb1153a6aec022!8m2!3d28.570486!4d77.2566362!16s%2Fg%2F11sjrsjr9n!19sChIJ4_elLN3jDDkRIsCuplMRy94?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",2026-10-26T07:15:12.126484
+10,Raajsik - Indian Cuisine Restaurant,restaurants,Delhi,79,1,google_maps,"Google Maps place: Raajsik - Indian Cuisine Restaurant - National Highway 48, Rajokri Rd, D Block, 6:Samalkha, New Delhi, Delhi 110097 | 4.6 | 410 (https://www.google.com/maps/place/Raajsik+-+Indian+Cuisine+Restaurant/data=!4m7!3m6!1s0x390d1b8379d5a60d:0xb8667c9600644a2d!8m2!3d28.5256632!4d77.0985268!16s%2Fg%2F11gjj825kh!19sChIJDabVeYMbDTkRLUpkAJZ8Zrg?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",2026-10-26T07:15:12.126484
+11,1911 Restaurant,restaurants,Delhi,78,1,google_maps,"Google Maps place: 1911 Restaurant - The Imperial Hotel, Janpath, Connaught Place, New Delhi, Delhi 110001 | 4.4 | 333 (https://www.google.com/maps/place/1911+Restaurant/data=!4m7!3m6!1s0x390cfdbeb0c7a051:0x1a0e318be0eb755!8m2!3d28.6250845!4d77.2179346!16s%2Fg%2F11r4q0b31q!19sChIJUaDHsL79DDkRVbcOvhjjoAE?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",2026-10-26T07:15:12.126484
+12,Rajouri Garden,restaurants,Delhi,55,7,instagram,"It’s finally in West Delhi!!!😳
+
+The cafe got Spacious Modern Interior, Lively corners, Delicious food, and the best serv...",2026-10-26T07:15:12.126484
+13,Burger King,restaurants,Delhi,50,1,instagram,"Your new waffle spot in South Delhi is here 🧇🎀🤎
+
+Sweet cravings? You know where to go! ✨
+
+📍 Waffle Chaupaal, A-23, Devli...",2026-10-26T07:15:12.126484
+14,Restaurants Deli,restaurants,Delhi,47,2,facebook,Facebook page: Restaurants Deli (https://www.facebook.com/people/Restaurants-Deli/pfbid026goMQJfs8G8W8kNz9tL3z9hSAKBCP2vLY1JWPZ11g15xKSUbD4etKSDdmajjqpfpl),2026-10-26T07:15:12.126484
+15,Safe Sky Kitchen,restaurants,Delhi,47,2,facebook,foodhuntersgang October 1 at 11:00 AM · Ramesh Nagar में 200+ Recipes Sizzling Non-Veg Platter | Safe Sky Kitchen Delhi...,2026-10-26T07:15:12.126484
+16,The Darshini Cafe,restaurants,Delhi,47,2,instagram,"South Indian cravings, sorted! 🤍✨ From buttery Benne Masala Dosa to softest Thatte Idli and refreshing Filter Coffee — T...",2026-10-26T07:15:12.126484
+17,Prajapati Food Point,restaurants,Delhi,47,2,instagram,"South Delhi ke Aya Nagar mein khana khane ka asli mazaa yahin hai! 😋🔥
+Garam-garam, fresh, aur tasty food — Prajapati Foo...",2026-10-26T07:15:12.126484
+18,A One Hotel,restaurants,Delhi,47,2,instagram,"To kab chlein fir nalli nihari khane?.
+@.
+.
+.
+.
+.
+.
+#DelhiFood #DelhiFoodie #FoodieAleena #DelhiEats #FoodReels
+.
+.
+(Del...",2026-10-26T07:15:12.126484
+19,The Ramen Bar,restaurants,Delhi,47,2,instagram,"NEW RAMEN SPOT IN DELHI 🍜🇯🇵
+
+📍 Oichii – The Ramen Bar
+62-J, Humayunpur, Safdarjung Enclave, New Delhi
+@oichiitheramenbar...",2026-10-26T07:15:12.126484
+20,Male Muslim,restaurants,Delhi,45,1,reddit,"Hey guys, Looking for a Male Muslim roommate to share a PG in Laxmi Nagar. Rent is ₹9000/month and food's included. The place is clean, chill, and in a good location (metro nearby). Wi-Fi, washing machine, and all basic stuff sorted. If you're a student or working professional and want a peaceful setup, hit me up in DMs for pics and more details.",2026-10-26T07:15:12.126484
+21,Rent,restaurants,Delhi,45,1,reddit,"Hey guys, Looking for a Male Muslim roommate to share a PG in Laxmi Nagar. Rent is ₹9000/month and food's included. The place is clean, chill, and in a good location (metro nearby). Wi-Fi, washing machine, and all basic stuff sorted. If you're a student or working professional and want a peaceful setup, hit me up in DMs for pics and more details.",2026-10-26T07:15:12.126484
+22,Tusskiny Pizza,restaurants,Delhi,45,1,instagram_ocr_llm,tusskiny pizza,2026-10-26T07:15:12.126484
+23,Sikkim Restaurants,restaurants,Delhi,45,1,facebook,Facebook page: Sikkim Restaurants Delhi (https://www.facebook.com/sikkim.restaurants.delhi),2026-10-26T07:15:12.126484
+24,Alif Restaurants,restaurants,Delhi,45,1,facebook,Facebook page: Alif Restaurants Delhi (https://www.facebook.com/people/Alif-Restaurants-Delhi/pfbid0ebNB4VuywRzye4pcqRLT8f99LuwrFmF3cgjYrJqYisYMTrAh4SCojedRpTNe4z19l),2026-10-26T07:15:12.126484
+25,Darbar Restaurants,restaurants,Delhi,45,1,facebook,Facebook page: Delhi Darbar Restaurants (https://www.facebook.com/people/Delhi-Darbar-Restaurants/pfbid02PYLetPJYxfmFbbZ8tCVJ2XVRZTG1FaoySVgjvdnzFVr7h3jib2rDDSsLiA4PLopKl),2026-10-26T07:15:12.126484
+26,Shree Shyam Restaurants,restaurants,Delhi,45,1,facebook,Facebook page: Shree Shyam Restaurants Delhi (https://www.facebook.com/people/Shree-Shyam-Restaurants-Delhi/pfbid02oaxDJTGYEqccXSvHsxYM5xvxyTqrqEx45TiqR3RCR9H7o1wENMdVCEweADM5b2zDl),2026-10-26T07:15:12.126484
+27,Restaurants Yard (Restaurant Accessories Yard),restaurants,Delhi,45,1,facebook,Facebook page: Restaurants Yard (Restaurant accessories yard) (https://www.facebook.com/people/Restaurants-Yard/pfbid02aRgat1Rfs95YzUxPvC5yRhFmXwGCQdWLhwYxursXGtzgWGH232o4uVmbQCU6uTNJl),2026-10-26T07:15:12.126484
+28,Shalimar Restaurants,restaurants,Delhi,45,1,facebook,Facebook page: Shalimar Restaurants (https://www.facebook.com/people/Shalimar-Restaurants/pfbid0EAN8c7sJBc3E1S1SuHZ3H46PJMCjvXqkBnQvW6VnsHj3Bf3oWia7U6oi7GiwWNAJl),2026-10-26T07:15:12.126484
+29,Swaranjali Restaurants,restaurants,Delhi,45,1,facebook,Facebook page: Swaranjali Restaurants (https://www.facebook.com/people/Swaranjali-Restaurants/pfbid0b68H6ZzW5sfo1AwwApBqujTkNr1j74JYgLJ5xXdFG6d8vFFWfTngtD8QqhWBecnXl),2026-10-26T07:15:12.126484
+30,Tasteofchamparan Foods,restaurants,Delhi,45,1,facebook,Facebook page: Tasteofchamparan Foods (https://www.facebook.com/tasteofchamparan.restaurants.9),2026-10-26T07:15:12.126484
+31,Gangaur Restaurants,restaurants,Delhi,45,1,facebook,Facebook page: Gangaur Restaurants Delhi (https://www.facebook.com/people/Gangaur-Restaurants-Delhi/pfbid0LhDRZB3UhXCh4wKXwqH7M3VL1mVgTytivAEp5so5LRVBVJX4EEfZxjDszxjx9hpZl),2026-10-26T07:15:12.126484
+32,Dili Restaurants,restaurants,Delhi,45,1,facebook,Facebook page: Dili Restaurants (https://www.facebook.com/people/Dili-Restaurants/pfbid02L72jqHGkr2dz5ALk7n8DaSxnTFZxuBxVrTNomPZiZ1Gj9AzQb3CG3Muoa6Dj1LhCl),2026-10-26T07:15:12.126484
+33,Restaurants Jobs,restaurants,Delhi,45,1,facebook,Facebook page: Restaurants Jobs (https://www.facebook.com/people/Restaurants-Jobs/pfbid02APHhELyESiycNAWpEXDDQjWSJz6AaXh4pffL6xEnZUPeLfefGdc3HaAtnxayzbt8l),2026-10-26T07:15:12.126484
+34,Naazmughlai Restaurants,restaurants,Delhi,45,1,facebook,Facebook page: Naazmughlai Restaurants (https://www.facebook.com/naazmughlai.restaurants),2026-10-26T07:15:12.126484
+35,Foods Bloggers Wala,restaurants,Delhi,45,1,facebook,Facebook page: Foods Bloggers Wala (https://www.facebook.com/people/Foods-Bloggers-Wala/pfbid0gUuN1muw6NWGNAYNyYY5P58y27kcU6X3YNTfgZKrQQdujsPaRETi56EAatq6vNJ2l),2026-10-26T07:15:12.126484
+36,Atc Foods Rice Mill,restaurants,Delhi,45,1,facebook,Facebook page: Atc Foods Rice Mill (https://www.facebook.com/atc.foods.rice.mill),2026-10-26T07:15:12.126484
+37,Inthefood Kalkaji (In The Food),restaurants,Delhi,45,1,facebook,Facebook page: Inthefood Kalkaji (In the food) (https://www.facebook.com/people/Inthefood-Kalkaji/pfbid027zGGvMC8dX4yfx7xqKmLZudt75ccP61i7wSok9JQMV3WsmrZFK7ZWDR3JCDN22pml),2026-10-26T07:15:12.126484
+38,Amaare Breeze Bar,restaurants,Delhi,45,1,instagram,"📍Amaare Breeze Bar, Aurbindo Marg, Adchini, New Delhi
+
+( amaare delhi m cafe explore cafe hopping friends new places res...",2026-10-26T07:15:12.126484
+39,Cafe Lota,restaurants,Delhi,45,1,instagram,"My fav cafe in whole of Delhi-NCR!
+Cafe Lota in Pragati Maidan is located inside Crafts Museum and serves Indian food wi...",2026-10-26T07:15:12.126484
+40,Most Royal Restaurant,restaurants,Delhi,45,1,instagram,"#CTDiscovery New Delhi’s Most Royal Restaurant
+
+📍 Begam, Third Floor, D 5, Block D, Defence Colony, Defence Colony, New...",2026-10-26T07:15:12.126484
+41,Hot Mess Express,restaurants,Delhi,45,1,instagram,"LITERALLY THE BEST SANDWICHES IN DELHI 🥪🔥
+
+Sandwiches are honestly so underrated, and I found the most perfect spot at @...",2026-10-26T07:15:12.126484
+42,Unmutton Dhaba Curry,restaurants,Delhi,45,1,instagram,We got a BIG thumbs up from the OGs 🙌🏻🙌🏻 Here’s what chefs across India have to say about our Unmutton Dhaba Curry! We j...,2026-10-26T07:15:12.126484
+43,Cafe Sandoz,restaurants,Delhi,45,1,instagram,"It’s finally in West Delhi!!!😳
+
+The cafe got Spacious Modern Interior, Lively corners, Delicious food, and the best serv...",2026-10-26T07:15:12.126484
+44,Keshav Puram/Tri Nagar,restaurants,Delhi,45,1,instagram,"📍 Location: Dilli Cartel, Shop No. 5, Bus Stand, C-8 Ln, B-4 Block, Keshav Puram, Tri Nagar, Delhi, 110035.
+
+I ordered —...",2026-10-26T07:15:12.126484
+45,University Of Cafe,restaurants,Delhi,45,1,instagram,"A little café discovery that was too good not to share. 🤎🍫
+
+📍9 C23A, Vijay Nagar, North Campus, University of Delhi
+
+Caf...",2026-10-26T07:15:12.126484
+46,Cafe Hawkers,restaurants,Delhi,45,1,instagram,"cafes i’m currently obsessed with as a delhi college girl ☕️🍝 
+
+📍Call Chotu, Greater Kailash 
+cozy all-day diner with co...",2026-10-26T07:15:12.126484
+47,Defence Colony,restaurants,Delhi,45,1,instagram,"Aapne kabhi ye jagah try ki because this is Not just a meal, a whole experience 🌍✨
+India’s only earthquake dining restau...",2026-10-26T07:15:12.126484
+48,Amble Cafe West,restaurants,Delhi,45,1,instagram,"Bhai, kya fries bana diye in logo ne! So this is a newly opened, beautiful cafe in West Delhi, and they are going crazy...",2026-10-26T07:15:12.126484
+49,Cafe Hopping,restaurants,Delhi,45,1,instagram,"Bhai, kya fries bana diye in logo ne! So this is a newly opened, beautiful cafe in West Delhi, and they are going crazy...",2026-10-26T07:15:12.126484
+50,Newly Opened Cafe,restaurants,Delhi,45,1,instagram,"Bhai, kya fries bana diye in logo ne! So this is a newly opened, beautiful cafe in West Delhi, and they are going crazy...",2026-10-26T07:15:12.126484

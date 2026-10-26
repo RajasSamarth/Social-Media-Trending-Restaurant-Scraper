@@ -1,0 +1,662 @@
+{
+  "category": "cafes",
+  "location": "Nagpur",
+  "sources": [
+    "venues",
+    "google_maps"
+  ],
+  "scraped_at": "2026-10-17T12:59:36.387476",
+  "total_spots": 50,
+  "spots": [
+    {
+      "rank": 1,
+      "spot": "Sam'S Cafe",
+      "category": "cafes",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Sam's Cafe (Cafe) located in Nagpur",
+      "extracted_at": "2026-10-17T12:59:36.378640"
+    },
+    {
+      "rank": 2,
+      "spot": "All About Coffee",
+      "category": "cafes",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: All About Coffee (Cafe) located in Nagpur",
+      "extracted_at": "2026-10-17T12:59:36.378640"
+    },
+    {
+      "rank": 3,
+      "spot": "Amrut Chai",
+      "category": "cafes",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Amrut Chai (Cafe) located in Nagpur",
+      "extracted_at": "2026-10-17T12:59:36.378640"
+    },
+    {
+      "rank": 4,
+      "spot": "Cafe Coffee Day",
+      "category": "cafes",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Cafe Coffee Day (Cafe) located in Nagpur",
+      "extracted_at": "2026-10-17T12:59:36.378640"
+    },
+    {
+      "rank": 5,
+      "spot": "Twinklink - The Coffee Hub",
+      "category": "cafes",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: TwinkLink - The Coffee Hub (Cafe) located in Nagpur",
+      "extracted_at": "2026-10-17T12:59:36.378640"
+    },
+    {
+      "rank": 6,
+      "spot": "Bouffage Cafe And Bistro",
+      "category": "cafes",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Bouffage Cafe And Bistro (Cafe) located in Nagpur",
+      "extracted_at": "2026-10-17T12:59:36.378640"
+    },
+    {
+      "rank": 7,
+      "spot": "Infusion - Coffee & You",
+      "category": "cafes",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Infusion - Coffee & You (Cafe) located in Nagpur",
+      "extracted_at": "2026-10-17T12:59:36.378640"
+    },
+    {
+      "rank": 8,
+      "spot": "The Belgian Waffle Co",
+      "category": "cafes",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: The Belgian Waffle Co (Cafe) located in Nagpur",
+      "extracted_at": "2026-10-17T12:59:36.378640"
+    },
+    {
+      "rank": 9,
+      "spot": "Icing On The Cake",
+      "category": "cafes",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Icing on the cake (Cafe) located in Nagpur",
+      "extracted_at": "2026-10-17T12:59:36.378640"
+    },
+    {
+      "rank": 10,
+      "spot": "Bombay Chaat",
+      "category": "cafes",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Bombay Chaat (Cafe) located in Nagpur",
+      "extracted_at": "2026-10-17T12:59:36.378640"
+    },
+    {
+      "rank": 11,
+      "spot": "I Love Momos",
+      "category": "cafes",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: I love momos (Cafe) located in Nagpur",
+      "extracted_at": "2026-10-17T12:59:36.378640"
+    },
+    {
+      "rank": 12,
+      "spot": "Sapling'S Cafe",
+      "category": "cafes",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Sapling's Cafe (Cafe) located in Nagpur",
+      "extracted_at": "2026-10-17T12:59:36.378640"
+    },
+    {
+      "rank": 13,
+      "spot": "Cafe Illusions",
+      "category": "cafes",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Cafe Illusions (Cafe) located in Nagpur",
+      "extracted_at": "2026-10-17T12:59:36.378640"
+    },
+    {
+      "rank": 14,
+      "spot": "22Nd Bridge Coffee Roasters",
+      "category": "cafes",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: 22nd Bridge Coffee Roasters (Cafe) located in Nagpur",
+      "extracted_at": "2026-10-17T12:59:36.378640"
+    },
+    {
+      "rank": 15,
+      "spot": "Nh353I",
+      "category": "cafes",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: NH353I (Cafe) located in Nagpur",
+      "extracted_at": "2026-10-17T12:59:36.378640"
+    },
+    {
+      "rank": 16,
+      "spot": "Café Coffee Day",
+      "category": "cafes",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Café Coffee Day (Cafe) located in Nagpur",
+      "extracted_at": "2026-10-17T12:59:36.378640"
+    },
+    {
+      "rank": 17,
+      "spot": "Amrutatulya Chaha",
+      "category": "cafes",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Amrutatulya Chaha (Cafe) located in Nagpur",
+      "extracted_at": "2026-10-17T12:59:36.378640"
+    },
+    {
+      "rank": 18,
+      "spot": "Radha Cafe And Restaurant",
+      "category": "cafes",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Radha cafe and restaurant (Cafe) located in Nagpur",
+      "extracted_at": "2026-10-17T12:59:36.378640"
+    },
+    {
+      "rank": 19,
+      "spot": "Meethas Cafe",
+      "category": "cafes",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Meethas cafe (Cafe) located in Nagpur",
+      "extracted_at": "2026-10-17T12:59:36.378640"
+    },
+    {
+      "rank": 20,
+      "spot": "Sugar",
+      "category": "cafes",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Sugar (Cafe) located in Nagpur",
+      "extracted_at": "2026-10-17T12:59:36.378640"
+    },
+    {
+      "rank": 21,
+      "spot": "Capsule Cafe",
+      "category": "cafes",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Capsule Cafe (Cafe) located in Nagpur",
+      "extracted_at": "2026-10-17T12:59:36.378640"
+    },
+    {
+      "rank": 22,
+      "spot": "Sandwich Cafe",
+      "category": "cafes",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Sandwich Cafe (Restaurant) located in Nagpur",
+      "extracted_at": "2026-10-17T12:59:36.378640"
+    },
+    {
+      "rank": 23,
+      "spot": "Maha Chai",
+      "category": "cafes",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Maha Chai (Restaurant) located in Nagpur",
+      "extracted_at": "2026-10-17T12:59:36.378640"
+    },
+    {
+      "rank": 24,
+      "spot": "Chinese Cafe",
+      "category": "cafes",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Chinese Cafe (Restaurant) located in Nagpur",
+      "extracted_at": "2026-10-17T12:59:36.378640"
+    },
+    {
+      "rank": 25,
+      "spot": "Siddhi Cafe",
+      "category": "cafes",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Siddhi Cafe (Restaurant) located in Nagpur",
+      "extracted_at": "2026-10-17T12:59:36.378640"
+    },
+    {
+      "rank": 26,
+      "spot": "Tandoori Villa",
+      "category": "cafes",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Tandoori Villa (Restaurant) located in Nagpur",
+      "extracted_at": "2026-10-17T12:59:36.378640"
+    },
+    {
+      "rank": 27,
+      "spot": "Hotel Indian Tandoori",
+      "category": "cafes",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Hotel Indian Tandoori (Restaurant) located in Nagpur",
+      "extracted_at": "2026-10-17T12:59:36.378640"
+    },
+    {
+      "rank": 28,
+      "spot": "Ghate Restaurant",
+      "category": "cafes",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Ghate Restaurant (Restaurant) located in Nagpur",
+      "extracted_at": "2026-10-17T12:59:36.378640"
+    },
+    {
+      "rank": 29,
+      "spot": "Abhi Restaurant",
+      "category": "cafes",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Abhi Restaurant (Restaurant) located in Nagpur",
+      "extracted_at": "2026-10-17T12:59:36.378640"
+    },
+    {
+      "rank": 30,
+      "spot": "Shrisant Kirpa Family Restaurant",
+      "category": "cafes",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Shrisant Kirpa Family Restaurant (Restaurant) located in Nagpur",
+      "extracted_at": "2026-10-17T12:59:36.378640"
+    },
+    {
+      "rank": 31,
+      "spot": "Shrinath Farsan",
+      "category": "cafes",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Shrinath Farsan (Restaurant) located in Nagpur",
+      "extracted_at": "2026-10-17T12:59:36.378640"
+    },
+    {
+      "rank": 32,
+      "spot": "Shashi'S Barbeque Kitchen",
+      "category": "cafes",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Shashi's Barbeque Kitchen (Restaurant) located in Nagpur",
+      "extracted_at": "2026-10-17T12:59:36.378640"
+    },
+    {
+      "rank": 33,
+      "spot": "Jagdish Restaurant & Mess",
+      "category": "cafes",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Jagdish Restaurant & Mess (Restaurant) located in Nagpur",
+      "extracted_at": "2026-10-17T12:59:36.378640"
+    },
+    {
+      "rank": 34,
+      "spot": "Gokul Brindaban South Indian",
+      "category": "cafes",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Gokul Brindaban South Indian (Restaurant) located in Nagpur",
+      "extracted_at": "2026-10-17T12:59:36.378640"
+    },
+    {
+      "rank": 35,
+      "spot": "Fiona Restaurant",
+      "category": "cafes",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Fiona Restaurant (Restaurant) located in Nagpur",
+      "extracted_at": "2026-10-17T12:59:36.378640"
+    },
+    {
+      "rank": 36,
+      "spot": "Amaira Atharvam",
+      "category": "cafes",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Amaira Atharvam (Restaurant) located in Nagpur",
+      "extracted_at": "2026-10-17T12:59:36.378640"
+    },
+    {
+      "rank": 37,
+      "spot": "Calcutta Rolls",
+      "category": "cafes",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Calcutta Rolls (Restaurant) located in Nagpur",
+      "extracted_at": "2026-10-17T12:59:36.378640"
+    },
+    {
+      "rank": 38,
+      "spot": "Hungry Puttar Restaurant",
+      "category": "cafes",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: HUNGRY PUTTAR RESTAURANT (Restaurant) located in Nagpur",
+      "extracted_at": "2026-10-17T12:59:36.378640"
+    },
+    {
+      "rank": 39,
+      "spot": "Cafe-Holics",
+      "category": "cafes",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: CAFE-HOLICS (Restaurant) located in Nagpur",
+      "extracted_at": "2026-10-17T12:59:36.378640"
+    },
+    {
+      "rank": 40,
+      "spot": "Cluckers",
+      "category": "cafes",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Cluckers (Restaurant) located in Nagpur",
+      "extracted_at": "2026-10-17T12:59:36.378640"
+    },
+    {
+      "rank": 41,
+      "spot": "Shreeji Thali",
+      "category": "cafes",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Shreeji Thali (Restaurant) located in Nagpur",
+      "extracted_at": "2026-10-17T12:59:36.378640"
+    },
+    {
+      "rank": 42,
+      "spot": "Uttar Dakshin",
+      "category": "cafes",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Uttar Dakshin (Restaurant) located in Nagpur",
+      "extracted_at": "2026-10-17T12:59:36.378640"
+    },
+    {
+      "rank": 43,
+      "spot": "Gayatri Bhojanalaya",
+      "category": "cafes",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Gayatri Bhojanalaya (Restaurant) located in Nagpur",
+      "extracted_at": "2026-10-17T12:59:36.378640"
+    },
+    {
+      "rank": 44,
+      "spot": "Punjabi Dhaba",
+      "category": "cafes",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Punjabi Dhaba (Restaurant) located in Nagpur",
+      "extracted_at": "2026-10-17T12:59:36.378640"
+    },
+    {
+      "rank": 45,
+      "spot": "Dashmesh Dhaba",
+      "category": "cafes",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Dashmesh Dhaba (Restaurant) located in Nagpur",
+      "extracted_at": "2026-10-17T12:59:36.378640"
+    },
+    {
+      "rank": 46,
+      "spot": "Rajkamal Dhaba",
+      "category": "cafes",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Rajkamal Dhaba (Restaurant) located in Nagpur",
+      "extracted_at": "2026-10-17T12:59:36.378640"
+    },
+    {
+      "rank": 47,
+      "spot": "Adwani Dhaba",
+      "category": "cafes",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Adwani Dhaba (Restaurant) located in Nagpur",
+      "extracted_at": "2026-10-17T12:59:36.378640"
+    },
+    {
+      "rank": 48,
+      "spot": "Savji Dhaba And Bhojanalaya",
+      "category": "cafes",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Savji Dhaba and Bhojanalaya (Restaurant) located in Nagpur",
+      "extracted_at": "2026-10-17T12:59:36.378640"
+    },
+    {
+      "rank": 49,
+      "spot": "Ashu Da Dhaba Family Restaurant",
+      "category": "cafes",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Ashu Da Dhaba Family Restaurant (Restaurant) located in Nagpur",
+      "extracted_at": "2026-10-17T12:59:36.378640"
+    },
+    {
+      "rank": 50,
+      "spot": "Khalsa Dhaba",
+      "category": "cafes",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Khalsa Dhaba (Hotel) located in Nagpur",
+      "extracted_at": "2026-10-17T12:59:36.378640"
+    }
+  ]
+}

@@ -1,0 +1,341 @@
+{
+  "category": "restaurants",
+  "location": "Greater Noida",
+  "sources": [
+    "instagram",
+    "facebook",
+    "google_maps",
+    "google",
+    "venues"
+  ],
+  "scraped_at": "2026-10-24T06:53:52.437303",
+  "total_spots": 25,
+  "spots": [
+    {
+      "rank": 1,
+      "spot": "Kake Da Hotel",
+      "category": "restaurants",
+      "location": "Greater Noida",
+      "mention_count": 2,
+      "trend_score": 86,
+      "sources": [
+        "google_maps",
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Kake Da Hotel (Restaurant) located in Greater Noida",
+      "extracted_at": "2026-10-24T06:53:52.406536"
+    },
+    {
+      "rank": 2,
+      "spot": "Do-Do-S Cafe & Restaurant | Restaurant In",
+      "category": "restaurants",
+      "location": "Greater Noida",
+      "mention_count": 1,
+      "trend_score": 83,
+      "sources": [
+        "google_maps"
+      ],
+      "sample_context": "Google Maps place: Do-Do-S Cafe & Restaurant | Restaurant in Greater Noida - 1st Floor, Sun Twilight Market, F1 & F2, opposite Metro Station Delta 1, Block B, Jaypee Greens, Greater Noida, Brahmpur Rajraula Urf Nawada, Uttar Pradesh 201315 | 4.6 | 202 (https://www.google.com/maps/place/Do-Do-S+Cafe+%26+Restaurant+%7C+Restaurant+in+Greater+Noida/data=!4m7!3m6!1s0x390ceb4140e6f795:0xaba3ea6de389cfc2!8m2!3d28.4778636!4d77.5267418!16s%2Fg%2F11z3lftn5q!19sChIJlffmQEHrDDkRws-J423qo6s?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "extracted_at": "2026-10-24T06:53:52.406536"
+    },
+    {
+      "rank": 3,
+      "spot": "Bekal Cafe",
+      "category": "restaurants",
+      "location": "Greater Noida",
+      "mention_count": 1,
+      "trend_score": 81,
+      "sources": [
+        "google_maps"
+      ],
+      "sample_context": "Google Maps place: Bekal Cafe - Unit 9, Golden I, Tech Zone IV, Amrapali Leisure Valley, Greater Noida, Uttar Pradesh 201318 | 4.7 | 2619 (https://www.google.com/maps/place/Bekal+Cafe/data=!4m7!3m6!1s0x390cef003aa41cf1:0xc0c5c4d5d7c6fd48!8m2!3d28.5907487!4d77.4354531!16s%2Fg%2F11vrvdmmq6!19sChIJ8RykOgDvDDkRSP3G19XExcA?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "extracted_at": "2026-10-24T06:53:52.406536"
+    },
+    {
+      "rank": 4,
+      "spot": "D' Wood Cafe",
+      "category": "restaurants",
+      "location": "Greater Noida",
+      "mention_count": 1,
+      "trend_score": 80,
+      "sources": [
+        "google_maps"
+      ],
+      "sample_context": "Google Maps place: D' Wood Cafe - 2nd Floor, FGJ2+C26 GM Mall, Jagat Farm, Block E, Chandila, Gamma 1, Greater Noida, Uttar Pradesh 201310 | 4.4 | 3003 (https://www.google.com/maps/place/D%27+Wood+Cafe/data=!4m7!3m6!1s0x390cea6e8928e079:0x124c79ebcd7cd27f!8m2!3d28.4810485!4d77.5000127!16s%2Fg%2F11c6yzb3ld!19sChIJeeAoiW7qDDkRf9J8zet5TBI?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "extracted_at": "2026-10-24T06:53:52.406536"
+    },
+    {
+      "rank": 5,
+      "spot": "Swagath Restaurant",
+      "category": "restaurants",
+      "location": "Greater Noida",
+      "mention_count": 1,
+      "trend_score": 79,
+      "sources": [
+        "google_maps"
+      ],
+      "sample_context": "Google Maps place: Swagath Restaurant - Wegmans Business Park, Plot No-3, Ecotech-II, Knowledge Park III, Greater Noida, Gujarpur, Uttar Pradesh 201306 | 4.3 | 1121 (https://www.google.com/maps/place/Swagath+Restaurant/data=!4m7!3m6!1s0x390cea1055555551:0xffedf1d42df38353!8m2!3d28.4915235!4d77.4893663!16s%2Fg%2F124t59gb6!19sChIJUVVVVRDqDDkRU4PzLdTx7f8?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "extracted_at": "2026-10-24T06:53:52.406536"
+    },
+    {
+      "rank": 6,
+      "spot": "Rubaab Restaurant",
+      "category": "restaurants",
+      "location": "Greater Noida",
+      "mention_count": 1,
+      "trend_score": 78,
+      "sources": [
+        "google_maps"
+      ],
+      "sample_context": "Google Maps place: Rubaab Restaurant - First Floor, Gamma Shopping Mall, S-2, Jagat Farm, Block E, Chandila, Gamma 1, Greater Noida, Uttar Pradesh 201310 | 4.1 | 1188 (https://www.google.com/maps/place/Rubaab+Restaurant/data=!4m7!3m6!1s0x390cea6c227983b3:0x3ecb6829face0584!8m2!3d28.4820294!4d77.4983053!16s%2Fg%2F124t3044q!19sChIJs4N5ImzqDDkRhAXO-iloyz4?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "extracted_at": "2026-10-24T06:53:52.406536"
+    },
+    {
+      "rank": 7,
+      "spot": "Mosaic - Global Cuisine Restaurant",
+      "category": "restaurants",
+      "location": "Greater Noida",
+      "mention_count": 1,
+      "trend_score": 77,
+      "sources": [
+        "google_maps"
+      ],
+      "sample_context": "Google Maps place: Mosaic - Global Cuisine Restaurant - Crowne Plaza, Chowk Institutional Green 1, Surajpur, Greater Noida, Delhi, Uttar Pradesh 201306 | 4.2 | 274 (https://www.google.com/maps/place/Mosaic+-+Global+Cuisine+Restaurant/data=!4m7!3m6!1s0x390ce97e0c87b117:0xf7e7efc5f4dc4a0f!8m2!3d28.5143316!4d77.4690745!16s%2Fg%2F11b6lh_js9!19sChIJF7GHDH7pDDkRD0rc9MXv5_c?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "extracted_at": "2026-10-24T06:53:52.406536"
+    },
+    {
+      "rank": 8,
+      "spot": "Raja Dhaba",
+      "category": "restaurants",
+      "location": "Greater Noida",
+      "mention_count": 1,
+      "trend_score": 74,
+      "sources": [
+        "google_maps"
+      ],
+      "sample_context": "Google Maps place: Raja Dhaba - behind Amrit plaza, Jagat Farm, Block E, Chandila, Gamma 1, Greater Noida, Uttar Pradesh 201310 | 3.7 | 5927 (https://www.google.com/maps/place/Raja+Dhaba/data=!4m7!3m6!1s0x390cea6c28a2fea7:0xde46e83e467eff37!8m2!3d28.4801826!4d77.4998474!16s%2Fg%2F11r9nmyq2!19sChIJp_6iKGzqDDkRN_9-Rj7oRt4?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "extracted_at": "2026-10-24T06:53:52.406536"
+    },
+    {
+      "rank": 9,
+      "spot": "Nescafe",
+      "category": "restaurants",
+      "location": "Greater Noida",
+      "mention_count": 1,
+      "trend_score": 69,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Nescafe (Cafe) located in Greater Noida",
+      "extracted_at": "2026-10-24T06:53:52.406536"
+    },
+    {
+      "rank": 10,
+      "spot": "Authentic South Iindian Food Cafe",
+      "category": "restaurants",
+      "location": "Greater Noida",
+      "mention_count": 4,
+      "trend_score": 49,
+      "sources": [
+        "instagram_ocr"
+      ],
+      "sample_context": "Authentic South IIndian Food Cafe",
+      "extracted_at": "2026-10-24T06:53:52.406536"
+    },
+    {
+      "rank": 11,
+      "spot": "Swaadam Restaurants",
+      "category": "restaurants",
+      "location": "Greater Noida",
+      "mention_count": 3,
+      "trend_score": 48,
+      "sources": [
+        "facebook"
+      ],
+      "sample_context": "Facebook page: Swaadam Restaurants (https://www.facebook.com/people/Swaadam-Restaurants/pfbid06XWw2bVt8FVg3xmmWWuUhKJNvNGxKxWppxb9jGLhUezo7qRZuUJ1nSzH9bKoWE9Xl)",
+      "extracted_at": "2026-10-24T06:53:52.406536"
+    },
+    {
+      "rank": 12,
+      "spot": "Nayda Restaurants",
+      "category": "restaurants",
+      "location": "Greater Noida",
+      "mention_count": 2,
+      "trend_score": 47,
+      "sources": [
+        "facebook"
+      ],
+      "sample_context": "Facebook page: Nayda Restaurants (https://www.facebook.com/people/Nayda-Restaurants/pfbid036ToT5G3DhPbvAg8xFQj59Jk6n3MDot4LKuMki1XVpkGfXByz9zX9XS6Dz17ugAszl)",
+      "extracted_at": "2026-10-24T06:53:52.406536"
+    },
+    {
+      "rank": 13,
+      "spot": "Restaurants Nata",
+      "category": "restaurants",
+      "location": "Greater Noida",
+      "mention_count": 2,
+      "trend_score": 47,
+      "sources": [
+        "facebook"
+      ],
+      "sample_context": "Facebook page: Restaurants Nata (https://www.facebook.com/restaurants.nata)",
+      "extracted_at": "2026-10-24T06:53:52.406536"
+    },
+    {
+      "rank": 14,
+      "spot": "Shree Jee Restaurants",
+      "category": "restaurants",
+      "location": "Greater Noida",
+      "mention_count": 2,
+      "trend_score": 47,
+      "sources": [
+        "facebook"
+      ],
+      "sample_context": "Facebook page: Shree Jee Restaurants (https://www.facebook.com/people/Shree-Jee-Restaurants/pfbid02yBp9v9k4Ujzm6nhmQpZvPXmnYASffurFPkTFnhbw2XDbMEXZAq6dQ94sskYTCwXil)",
+      "extracted_at": "2026-10-24T06:53:52.406536"
+    },
+    {
+      "rank": 15,
+      "spot": "Vishnupriya Restaurants",
+      "category": "restaurants",
+      "location": "Greater Noida",
+      "mention_count": 2,
+      "trend_score": 47,
+      "sources": [
+        "facebook"
+      ],
+      "sample_context": "Facebook page: Vishnupriya Restaurants (https://www.facebook.com/people/Vishnupriya-Restaurants/pfbid037ieMQSStvJ7AV64PgwxiTY6we53H8JYsDEvp9raBw2bcUJxF3EtgUeGN6wdbi4G6l)",
+      "extracted_at": "2026-10-24T06:53:52.406536"
+    },
+    {
+      "rank": 16,
+      "spot": "Namaskaram Restaurants",
+      "category": "restaurants",
+      "location": "Greater Noida",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "facebook"
+      ],
+      "sample_context": "Facebook page: Namaskaram Restaurants (https://www.facebook.com/people/Namaskaram-Restaurants/pfbid02hkjAT5wDZcuw4ZP2icpRkrMRKbnRFNzGjip8zYAVRHHffFxUWgeuWkqNFGfyBCk3l)",
+      "extracted_at": "2026-10-24T06:53:52.406536"
+    },
+    {
+      "rank": 17,
+      "spot": "Restaurants Naty",
+      "category": "restaurants",
+      "location": "Greater Noida",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "facebook"
+      ],
+      "sample_context": "Facebook page: Restaurants Naty (https://www.facebook.com/people/Restaurants-Naty/pfbid02eUvM8rCv4CPV8eHbzw2idn4ER8YxbHzMcWUmw4GSW6JiKXkzvPYzKzogFptQjwwel)",
+      "extracted_at": "2026-10-24T06:53:52.406536"
+    },
+    {
+      "rank": 18,
+      "spot": "P K Famliy Restaurants",
+      "category": "restaurants",
+      "location": "Greater Noida",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "facebook"
+      ],
+      "sample_context": "Facebook page: P K Famliy Restaurants (https://www.facebook.com/pkfamliy.restaurants)",
+      "extracted_at": "2026-10-24T06:53:52.406536"
+    },
+    {
+      "rank": 19,
+      "spot": "Restaurants Niyody",
+      "category": "restaurants",
+      "location": "Greater Noida",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "facebook"
+      ],
+      "sample_context": "Facebook page: Restaurants Niyody (https://www.facebook.com/people/Restaurants-Niyody/pfbid0JsptH8Sm9LH6qUqtE1xxmZpTeQvtw8cKVvUcHSMMUNzJ4AiWdYF25h9tJ9xpbst4l)",
+      "extracted_at": "2026-10-24T06:53:52.406536"
+    },
+    {
+      "rank": 20,
+      "spot": "Restaurants Nadia",
+      "category": "restaurants",
+      "location": "Greater Noida",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "facebook"
+      ],
+      "sample_context": "Facebook page: Restaurants Nadia (https://www.facebook.com/people/Restaurants-Nadia/pfbid0VAmXFgBmmh1VXUTXyyt9MoJdnwksMkbM9a3NgUYVQWJ2aja3Esrn6ZzQENqSAQhal)",
+      "extracted_at": "2026-10-24T06:53:52.406536"
+    },
+    {
+      "rank": 21,
+      "spot": "Chawla Restaurants",
+      "category": "restaurants",
+      "location": "Greater Noida",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "facebook"
+      ],
+      "sample_context": "Facebook page: Chawla Restaurants (https://www.facebook.com/chawla.restaurants)",
+      "extracted_at": "2026-10-24T06:53:52.406536"
+    },
+    {
+      "rank": 22,
+      "spot": "Daddus Restaurants",
+      "category": "restaurants",
+      "location": "Greater Noida",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "facebook"
+      ],
+      "sample_context": "Facebook page: Daddus Restaurants (https://www.facebook.com/daddus.restaurants)",
+      "extracted_at": "2026-10-24T06:53:52.406536"
+    },
+    {
+      "rank": 23,
+      "spot": "Greater Clevelands Restaurants",
+      "category": "restaurants",
+      "location": "Greater Noida",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "facebook"
+      ],
+      "sample_context": "Facebook page: Greater Clevelands Restaurants (https://www.facebook.com/greaterclevelands.restaurants)",
+      "extracted_at": "2026-10-24T06:53:52.406536"
+    },
+    {
+      "rank": 24,
+      "spot": "Gaur Farmaiye Restaurants",
+      "category": "restaurants",
+      "location": "Greater Noida",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "facebook"
+      ],
+      "sample_context": "Facebook page: Gaur Farmaiye Restaurants (https://www.facebook.com/gaur.farmaiye.71)",
+      "extracted_at": "2026-10-24T06:53:52.406536"
+    },
+    {
+      "rank": 25,
+      "spot": "Restaurant Innoida",
+      "category": "restaurants",
+      "location": "Greater Noida",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "instagram_ocr"
+      ],
+      "sample_context": "RESTAURANT INNOIDA",
+      "extracted_at": "2026-10-24T06:53:52.406536"
+    }
+  ]
+}

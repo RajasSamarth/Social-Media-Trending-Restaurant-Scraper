@@ -1,0 +1,13 @@
+{
+  "category": "restaurants",
+  "location": "indore",
+  "sources": [
+    "instagram",
+    "facebook",
+    "google_maps",
+    "google"
+  ],
+  "scraped_at": "2026-10-22T12:40:23.402409",
+  "total_spots": 0,
+  "spots": []
+}

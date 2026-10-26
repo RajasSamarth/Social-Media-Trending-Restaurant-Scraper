@@ -1,0 +1,2939 @@
+{
+  "category": "restaurants",
+  "location": "Pune",
+  "sources": [
+    "instagram",
+    "facebook",
+    "reddit",
+    "google_maps",
+    "google"
+  ],
+  "scraped_at": "2026-10-26_08-23-52",
+  "count": 316,
+  "records": [
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Pune",
+      "query": "best restaurants in pune",
+      "rank": 1,
+      "value": 100,
+      "scraped_at": "2026-10-26T08:09:18.740726"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Pune",
+      "query": "best restaurants in pune for family dinner",
+      "rank": 2,
+      "value": 95,
+      "scraped_at": "2026-10-26T08:09:18.740726"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Pune",
+      "query": "best restaurants in pune for birthday celebration",
+      "rank": 3,
+      "value": 90,
+      "scraped_at": "2026-10-26T08:09:18.740726"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Pune",
+      "query": "best restaurants in pune for family lunch",
+      "rank": 4,
+      "value": 85,
+      "scraped_at": "2026-10-26T08:09:18.740726"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Pune",
+      "query": "best restaurants in pune for non veg",
+      "rank": 5,
+      "value": 80,
+      "scraped_at": "2026-10-26T08:09:18.740726"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Pune",
+      "query": "best restaurants in pune for family dinner veg",
+      "rank": 6,
+      "value": 75,
+      "scraped_at": "2026-10-26T08:09:18.740726"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Pune",
+      "query": "best restaurants in pune for dinner",
+      "rank": 7,
+      "value": 70,
+      "scraped_at": "2026-10-26T08:09:18.740726"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Pune",
+      "query": "best restaurants in pune for couples",
+      "rank": 8,
+      "value": 65,
+      "scraped_at": "2026-10-26T08:09:18.740726"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Pune",
+      "query": "best restaurants in pune for lunch",
+      "rank": 9,
+      "value": 60,
+      "scraped_at": "2026-10-26T08:09:18.740726"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Pune",
+      "query": "best restaurants in pune for family dinner non veg",
+      "rank": 10,
+      "value": 55,
+      "scraped_at": "2026-10-26T08:09:18.740726"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Pune",
+      "query": "famous restaurants in pune",
+      "rank": 1,
+      "value": 100,
+      "scraped_at": "2026-10-26T08:09:19.116796"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Pune",
+      "query": "famous restaurants in pune city",
+      "rank": 2,
+      "value": 95,
+      "scraped_at": "2026-10-26T08:09:19.116796"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Pune",
+      "query": "famous restaurants in pune for non veg",
+      "rank": 3,
+      "value": 90,
+      "scraped_at": "2026-10-26T08:09:19.116796"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Pune",
+      "query": "famous restaurants in pune camp",
+      "rank": 4,
+      "value": 85,
+      "scraped_at": "2026-10-26T08:09:19.116796"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Pune",
+      "query": "famous restaurants in pune near me",
+      "rank": 5,
+      "value": 80,
+      "scraped_at": "2026-10-26T08:09:19.116796"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Pune",
+      "query": "famous restaurants in pune veg",
+      "rank": 6,
+      "value": 75,
+      "scraped_at": "2026-10-26T08:09:19.116796"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Pune",
+      "query": "famous restaurant in pune fc road",
+      "rank": 7,
+      "value": 70,
+      "scraped_at": "2026-10-26T08:09:19.116796"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Pune",
+      "query": "best restaurants in pune",
+      "rank": 8,
+      "value": 65,
+      "scraped_at": "2026-10-26T08:09:19.116796"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Pune",
+      "query": "best restaurants in pune for family dinner",
+      "rank": 9,
+      "value": 60,
+      "scraped_at": "2026-10-26T08:09:19.116796"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Pune",
+      "query": "top restaurants in pune",
+      "rank": 10,
+      "value": 55,
+      "scraped_at": "2026-10-26T08:09:19.116796"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Pune",
+      "query": "top restaurants in pune",
+      "rank": 1,
+      "value": 100,
+      "scraped_at": "2026-10-26T08:09:19.518909"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Pune",
+      "query": "top restaurants in pune for dinner",
+      "rank": 2,
+      "value": 95,
+      "scraped_at": "2026-10-26T08:09:19.518909"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Pune",
+      "query": "top restaurants in pune for lunch",
+      "rank": 3,
+      "value": 90,
+      "scraped_at": "2026-10-26T08:09:19.518909"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Pune",
+      "query": "top restaurants in pune koregaon park",
+      "rank": 4,
+      "value": 85,
+      "scraped_at": "2026-10-26T08:09:19.518909"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Pune",
+      "query": "top restaurants in pune camp",
+      "rank": 5,
+      "value": 80,
+      "scraped_at": "2026-10-26T08:09:19.518909"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Pune",
+      "query": "top restaurants in pune viman nagar",
+      "rank": 6,
+      "value": 75,
+      "scraped_at": "2026-10-26T08:09:19.518909"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Pune",
+      "query": "best restaurants in pune",
+      "rank": 7,
+      "value": 70,
+      "scraped_at": "2026-10-26T08:09:19.518909"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Pune",
+      "query": "best restaurants in pune for family dinner",
+      "rank": 8,
+      "value": 65,
+      "scraped_at": "2026-10-26T08:09:19.518909"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Pune",
+      "query": "good restaurants in pune",
+      "rank": 9,
+      "value": 60,
+      "scraped_at": "2026-10-26T08:09:19.518909"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Pune",
+      "query": "best restaurants in pune for family",
+      "rank": 10,
+      "value": 55,
+      "scraped_at": "2026-10-26T08:09:19.518909"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "must visit restaurants in Pune",
+      "query": "must visit restaurants in pune",
+      "rank": 1,
+      "value": 100,
+      "scraped_at": "2026-10-26T08:09:19.886437"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "must visit restaurants in Pune",
+      "query": "must try restaurants in pune",
+      "rank": 2,
+      "value": 95,
+      "scraped_at": "2026-10-26T08:09:19.886437"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "must visit restaurants in Pune",
+      "query": "must visit eateries in pune",
+      "rank": 3,
+      "value": 90,
+      "scraped_at": "2026-10-26T08:09:19.886437"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "must visit restaurants in Pune",
+      "query": "must visit veg restaurants in pune",
+      "rank": 4,
+      "value": 85,
+      "scraped_at": "2026-10-26T08:09:19.886437"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "must visit restaurants in Pune",
+      "query": "must visit restaurants in camp pune",
+      "rank": 5,
+      "value": 80,
+      "scraped_at": "2026-10-26T08:09:19.886437"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "must visit restaurants in Pune",
+      "query": "must try non veg restaurants in pune",
+      "rank": 6,
+      "value": 75,
+      "scraped_at": "2026-10-26T08:09:19.886437"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "must visit restaurants in Pune",
+      "query": "what is famous in pune for eating",
+      "rank": 7,
+      "value": 70,
+      "scraped_at": "2026-10-26T08:09:19.886437"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "must visit restaurants in Pune",
+      "query": "famous pure veg restaurants in pune",
+      "rank": 8,
+      "value": 65,
+      "scraped_at": "2026-10-26T08:09:19.886437"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Pune",
+      "query": "popular restaurants in pune",
+      "rank": 1,
+      "value": 100,
+      "scraped_at": "2026-10-26T08:09:20.277587"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Pune",
+      "query": "best restaurants in pune",
+      "rank": 2,
+      "value": 95,
+      "scraped_at": "2026-10-26T08:09:20.277587"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Pune",
+      "query": "best restaurants in pune for family dinner",
+      "rank": 3,
+      "value": 90,
+      "scraped_at": "2026-10-26T08:09:20.277587"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Pune",
+      "query": "top restaurants in pune",
+      "rank": 4,
+      "value": 85,
+      "scraped_at": "2026-10-26T08:09:20.277587"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Pune",
+      "query": "famous restaurants in pune",
+      "rank": 5,
+      "value": 80,
+      "scraped_at": "2026-10-26T08:09:20.277587"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Pune",
+      "query": "best restaurants in pune for family",
+      "rank": 6,
+      "value": 75,
+      "scraped_at": "2026-10-26T08:09:20.277587"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Pune",
+      "query": "best restaurants in pune for dinner",
+      "rank": 7,
+      "value": 70,
+      "scraped_at": "2026-10-26T08:09:20.277587"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Pune",
+      "query": "best restaurants in pune for couples",
+      "rank": 8,
+      "value": 65,
+      "scraped_at": "2026-10-26T08:09:20.277587"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Pune",
+      "query": "best restaurants in pune for lunch",
+      "rank": 9,
+      "value": 60,
+      "scraped_at": "2026-10-26T08:09:20.277587"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Pune",
+      "query": "best restaurants in pune for family dinner veg",
+      "rank": 10,
+      "value": 55,
+      "scraped_at": "2026-10-26T08:09:20.277587"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "trending restaurants in Pune",
+      "query": "trending restaurants in pune",
+      "rank": 1,
+      "value": 100,
+      "scraped_at": "2026-10-26T08:09:20.657851"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "trending restaurants in Pune",
+      "query": "trendy restaurants in pune",
+      "rank": 2,
+      "value": 95,
+      "scraped_at": "2026-10-26T08:09:20.657851"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "trending restaurants in Pune",
+      "query": "popular restaurants in pune",
+      "rank": 3,
+      "value": 90,
+      "scraped_at": "2026-10-26T08:09:20.657851"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "trending restaurants in Pune",
+      "query": "cool restaurants in pune",
+      "rank": 4,
+      "value": 85,
+      "scraped_at": "2026-10-26T08:09:20.657851"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "trending restaurants in Pune",
+      "query": "top trending restaurants in pune",
+      "rank": 5,
+      "value": 80,
+      "scraped_at": "2026-10-26T08:09:20.657851"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "trending restaurants in Pune",
+      "query": "most popular restaurants in pune",
+      "rank": 6,
+      "value": 75,
+      "scraped_at": "2026-10-26T08:09:20.657851"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "trending restaurants in Pune",
+      "query": "popular veg restaurants in pune",
+      "rank": 7,
+      "value": 70,
+      "scraped_at": "2026-10-26T08:09:20.657851"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "trending restaurants in Pune",
+      "query": "trending restaurants in bangalore",
+      "rank": 8,
+      "value": 65,
+      "scraped_at": "2026-10-26T08:09:20.657851"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "trending restaurants in Pune",
+      "query": "pune famous items",
+      "rank": 9,
+      "value": 60,
+      "scraped_at": "2026-10-26T08:09:20.657851"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "trending restaurants in Pune",
+      "query": "iconic pune restaurants",
+      "rank": 10,
+      "value": 55,
+      "scraped_at": "2026-10-26T08:09:20.657851"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous restaurants in Pune",
+      "text": "Dining in Pune , Pune District: See 70,743 Tripadvisor traveller reviews of 5,902 Pune restaurants and search by cuisine, price, location, and more.",
+      "scraped_at": "2026-10-26T08:09:22.060664"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous restaurants in Pune",
+      "text": "Best Fine Dining Restaurants in Pune , Pune District: Find Tripadvisor traveler reviews of THE BEST Pune Fine Dining Restaurants and search by price, location, and more.",
+      "scraped_at": "2026-10-26T08:09:22.060664"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous restaurants in Pune",
+      "text": "10 Iconic Pune Eateries You Must Try for Authentic Flavors Pune is home to many iconic eateries that have earned loyal customers over the years. From South Indian breakfasts to Maharashtrian thalis, Pan-Asian dishes to Parsi delicacies, these restaurants are known for their signature flavors and consistent quality. Here's a look at some of the city's most loved food spots and what makes ...",
+      "scraped_at": "2026-10-26T08:09:22.060664"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous restaurants in Pune",
+      "text": "Planning to visit best eateries in Pune ? Checkout these 24 eateries including iconic restaurants and enjoy best food & indulge in wholesome culinary experience.",
+      "scraped_at": "2026-10-26T08:09:22.060664"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous restaurants in Pune",
+      "text": "Best Fine Dining Restaurants in Pune , Pune District: Find Tripadvisor traveler reviews of THE BEST Pune Fine Dining Restaurants and search by price, location, and more.",
+      "scraped_at": "2026-10-26T08:09:22.060664"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous restaurants in Pune",
+      "text": "Best Dining in Pune , Pune District: See 70,720 Tripadvisor traveler reviews of 5,901 Pune restaurants and search by cuisine, price, location, and more.",
+      "scraped_at": "2026-10-26T08:09:22.060664"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous restaurants in Pune",
+      "text": "Best Dining in Pune District, Maharashtra: See 84,534 Tripadvisor traveler reviews of 6,654 Pune District restaurants and search by cuisine, price, location, and more.",
+      "scraped_at": "2026-10-26T08:09:22.060664"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous restaurants in Pune",
+      "text": "Check out the list of all the best dining restaurants near you in Pune . View Menus, Pictures, Ratings, Reviews & book through Zomato to get various offers.",
+      "scraped_at": "2026-10-26T08:09:22.060664"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous restaurants in Pune",
+      "text": "We've collected the most-often-mentioned 50 places from other articles, including favorites like Malaka Spice, Kayani Bakery, and German Bakery",
+      "scraped_at": "2026-10-26T08:09:22.060664"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous restaurants in Pune",
+      "text": "Elevate your dining experience at these fine dining restaurants . Enjoy world-class cuisines, impeccable service, and a luxurious ambiance that will leave you wanting more.",
+      "scraped_at": "2026-10-26T08:09:22.060664"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous restaurants in Pune",
+      "text": "www.tripadvisor.in/Restaurants-g297654-Pune_Pune_District_Maharashtra.html",
+      "scraped_at": "2026-10-26T08:09:22.062664"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous restaurants in Pune",
+      "text": "www.tripadvisor.in/Restaurants-g297654-zfp10954-Pune_Pune_District_Maharashtra.html",
+      "scraped_at": "2026-10-26T08:09:22.062664"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous restaurants in Pune",
+      "text": "www.mypunepulse.com/best-places-to-eat-in-pune-11-iconic-restaurants-loved-by-locals/",
+      "scraped_at": "2026-10-26T08:09:22.062664"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous restaurants in Pune",
+      "text": "lbb.in/pune/iconic-restaurants-in-pune/",
+      "scraped_at": "2026-10-26T08:09:22.062664"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous restaurants in Pune",
+      "text": "www.tripadvisor.com/Restaurants-g297654-zfp10954-Pune_Pune_District_Maharashtra.html",
+      "scraped_at": "2026-10-26T08:09:22.062664"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous restaurants in Pune",
+      "text": "www.tripadvisor.com.ph/Restaurants-g297654-Pune_Pune_District_Maharashtra.html",
+      "scraped_at": "2026-10-26T08:09:22.062664"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous restaurants in Pune",
+      "text": "www.tripadvisor.com/Restaurants-g12400025-Pune_District_Maharashtra.html",
+      "scraped_at": "2026-10-26T08:09:22.062664"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous restaurants in Pune",
+      "text": "www.zomato.com/pune/dine-out",
+      "scraped_at": "2026-10-26T08:09:22.062664"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous restaurants in Pune",
+      "text": "wanderlog.com/list/geoCategory/36528/most-famous-restaurants-in-pune",
+      "scraped_at": "2026-10-26T08:09:22.062664"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous restaurants in Pune",
+      "text": "www.zomato.com/pune/collection/fine-dining-restaurants",
+      "scraped_at": "2026-10-26T08:09:22.062664"
+    },
+    {
+      "source": "reddit",
+      "text": "I used to love Naturals, but this Summer I got very disappointed, the Ice Creams are not what they used to be. I got a Tub of Roasted almond few days back and it was tasting icy and not creamy. I thought may be the Tub is old, but I had a scoop today of different ice cream at the location itself and still the same issue. Not sure if the issue is location related or others also observed the same.",
+      "context": "Has Naturals Ice Cream degraded in quality?",
+      "permalink": "https://www.reddit.com/r/pune/comments/1sybid3/has_naturals_ice_cream_degraded_in_quality/",
+      "subreddit": "pune",
+      "upvotes": 13,
+      "num_comments": 6,
+      "sentiment": -0.2469135802469136,
+      "reddit_post_id": "1sybid3",
+      "spot": "Ice Creams",
+      "value": 55
+    },
+    {
+      "source": "reddit",
+      "text": "Namaskar Punekars! A huge thank you to everyone who commented on my last post. The response was incredible and made us even more excited to bring this café to life. As we're getting closer to opening, we're now looking for the people who'll help build it from day one. We're hiring: **Baristas** **Kitchen Team (Chef / Commis)** **Guest Experience Associates** This is a startup, so we're not looking for years of experience. Passion, curiosity, a positive attitude, and a willingness to learn matter far more than a polished résumé. Freshers and interns are absolutely welcome. We're looking for people who want to take ownership, grow with us, and help create a space where people genuinely enjoy spending time. If you're excited about specialty coffee, hospitality, and being part of building something from the ground up, we'd love to hear from you. If this sounds like someone you know, please t",
+      "context": "Follow-up: We’re looking for the founding team for our specialty coffee café in Viman Nagar ☕",
+      "permalink": "https://www.reddit.com/r/pune/comments/1v83zi5/followup_were_looking_for_the_founding_team_for/",
+      "subreddit": "pune",
+      "upvotes": 3,
+      "num_comments": 2,
+      "sentiment": 0.05291005291005291,
+      "reddit_post_id": "1v83zi5",
+      "spot": "Namaskar Punekars",
+      "value": 55
+    },
+    {
+      "source": "reddit",
+      "text": "Namaskar Punekars! A huge thank you to everyone who commented on my last post. The response was incredible and made us even more excited to bring this café to life. As we're getting closer to opening, we're now looking for the people who'll help build it from day one. We're hiring: **Baristas** **Kitchen Team (Chef / Commis)** **Guest Experience Associates** This is a startup, so we're not looking for years of experience. Passion, curiosity, a positive attitude, and a willingness to learn matter far more than a polished résumé. Freshers and interns are absolutely welcome. We're looking for people who want to take ownership, grow with us, and help create a space where people genuinely enjoy spending time. If you're excited about specialty coffee, hospitality, and being part of building something from the ground up, we'd love to hear from you. If this sounds like someone you know, please t",
+      "context": "Follow-up: We’re looking for the founding team for our specialty coffee café in Viman Nagar ☕",
+      "permalink": "https://www.reddit.com/r/pune/comments/1v83zi5/followup_were_looking_for_the_founding_team_for/",
+      "subreddit": "pune",
+      "upvotes": 3,
+      "num_comments": 2,
+      "sentiment": 0.05291005291005291,
+      "reddit_post_id": "1v83zi5",
+      "spot": "Kitchen Team",
+      "value": 55
+    },
+    {
+      "source": "reddit",
+      "text": "Namaskar Punekars! A huge thank you to everyone who commented on my last post. The response was incredible and made us even more excited to bring this café to life. As we're getting closer to opening, we're now looking for the people who'll help build it from day one. We're hiring: **Baristas** **Kitchen Team (Chef / Commis)** **Guest Experience Associates** This is a startup, so we're not looking for years of experience. Passion, curiosity, a positive attitude, and a willingness to learn matter far more than a polished résumé. Freshers and interns are absolutely welcome. We're looking for people who want to take ownership, grow with us, and help create a space where people genuinely enjoy spending time. If you're excited about specialty coffee, hospitality, and being part of building something from the ground up, we'd love to hear from you. If this sounds like someone you know, please t",
+      "context": "Follow-up: We’re looking for the founding team for our specialty coffee café in Viman Nagar ☕",
+      "permalink": "https://www.reddit.com/r/pune/comments/1v83zi5/followup_were_looking_for_the_founding_team_for/",
+      "subreddit": "pune",
+      "upvotes": 3,
+      "num_comments": 2,
+      "sentiment": 0.05291005291005291,
+      "reddit_post_id": "1v83zi5",
+      "spot": "Baristas",
+      "value": 55
+    },
+    {
+      "spot": "Egg Mayo Mustard",
+      "source": "reddit",
+      "text": "It has to be Egg Mayo Mustard sauce Garlic sauce and some veg oil is what i feel",
+      "context": "Camp burger sauce recipe ?",
+      "permalink": "https://www.reddit.com/r/pune/comments/1v88pzh/camp_burger_sauce_recipe/p07b9gq/",
+      "subreddit": "pune",
+      "upvotes": 93,
+      "num_comments": 66,
+      "value": 55,
+      "sentiment": 0.0,
+      "reddit_post_id": "1v88pzh",
+      "mention_count": 1
+    },
+    {
+      "spot": "Narrative",
+      "source": "reddit",
+      "text": "I think they do. Both of them serve good food. Narrative is more chill, is less crowded, and has great ambiance. If you don't like Foo, you can go to Doolally, which is right across from it.",
+      "context": "Evening date suggestions, restaurant/bar that aren't crowded and food should be good.",
+      "permalink": "https://www.reddit.com/r/pune/comments/1wqk7xy/evening_date_suggestions_restaurantbar_that_arent/pc4opin/",
+      "subreddit": "pune",
+      "upvotes": 1,
+      "num_comments": 6,
+      "value": 55,
+      "sentiment": 0.0,
+      "reddit_post_id": "1wqk7xy",
+      "mention_count": 1
+    },
+    {
+      "spot": "Metro Hotel OP",
+      "source": "reddit",
+      "text": "Metro Hotel OP",
+      "context": "Best places to eat around Pune station (affordable) (urgent)",
+      "permalink": "https://www.reddit.com/r/pune/comments/1ogdrga/best_places_to_eat_around_pune_station_affordable/nlg1qsa/",
+      "subreddit": "pune",
+      "upvotes": 4,
+      "num_comments": 5,
+      "value": 55,
+      "sentiment": 0.0,
+      "reddit_post_id": "1ogdrga",
+      "mention_count": 1
+    },
+    {
+      "spot": "Vohuman",
+      "source": "reddit",
+      "text": "Vohuman cafe,Cane yard",
+      "context": "Best places to eat around Pune station (affordable) (urgent)",
+      "permalink": "https://www.reddit.com/r/pune/comments/1ogdrga/best_places_to_eat_around_pune_station_affordable/nlfw7bb/",
+      "subreddit": "pune",
+      "upvotes": 4,
+      "num_comments": 5,
+      "value": 55,
+      "sentiment": 0.0,
+      "reddit_post_id": "1ogdrga",
+      "mention_count": 1
+    },
+    {
+      "spot": "Irish",
+      "source": "reddit",
+      "text": "We went to Irish hotel in phoenix mall. Let me know if you want something near balewadi high street also",
+      "context": "Office lunch place recommendations",
+      "permalink": "https://www.reddit.com/r/pune/comments/1syp3af/office_lunch_place_recommendations/oj1q65n/",
+      "subreddit": "pune",
+      "upvotes": 2,
+      "num_comments": 1,
+      "value": 55,
+      "sentiment": 0.0,
+      "reddit_post_id": "1syp3af",
+      "mention_count": 1
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "Malaka Spice",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: Malaka Spice - Siddharth Chambers, GVPW+VRH, Lane, off North Main Road, Koregaon Park, Pune, Maharashtra 411001 | 4.3 | 9451 (https://www.google.com/maps/place/Malaka+Spice/data=!4m7!3m6!1s0x3bc2c106f443b2cd:0x560643cfbfe60533!8m2!3d18.5375106!4d73.8975166!16s%2Fg%2F11c5_4j1fs!19sChIJzbJD9AbBwjsRMwXmv89DBlY?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 88,
+      "scraped_at": "2026-10-26T08:12:08.885352+00:00",
+      "address": "Siddharth Chambers, GVPW+VRH, Lane, off North Main Road, Koregaon Park, Pune, Maharashtra 411001",
+      "rating": "4.3",
+      "reviews": "9451",
+      "place_url": "https://www.google.com/maps/place/Malaka+Spice/data=!4m7!3m6!1s0x3bc2c106f443b2cd:0x560643cfbfe60533!8m2!3d18.5375106!4d73.8975166!16s%2Fg%2F11c5_4j1fs!19sChIJzbJD9AbBwjsRMwXmv89DBlY?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "075070 11226",
+      "website": "http://www.malakaspice.com/",
+      "hours": "",
+      "category": "Thai restaurant",
+      "latitude": 18.5375106,
+      "longitude": 73.8975166
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "Koji",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: Koji - Lobby Level, 7, Mangaldas Rd, Sangamvadi, Pune, Maharashtra 411001 | 4.7 | 1192 (https://www.google.com/maps/place/Koji/data=!4m7!3m6!1s0x3bc2c0fed45bb83f:0x5244073d13d45a71!8m2!3d18.5350031!4d73.883325!16s%2Fg%2F11c2jkkvr9!19sChIJP7hb1P7AwjsRcVrUEz0HRFI?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 92,
+      "scraped_at": "2026-10-26T08:12:08.885352+00:00",
+      "address": "Lobby Level, 7, Mangaldas Rd, Sangamvadi, Pune, Maharashtra 411001",
+      "rating": "4.7",
+      "reviews": "1192",
+      "place_url": "https://www.google.com/maps/place/Koji/data=!4m7!3m6!1s0x3bc2c0fed45bb83f:0x5244073d13d45a71!8m2!3d18.5350031!4d73.883325!16s%2Fg%2F11c2jkkvr9!19sChIJP7hb1P7AwjsRcVrUEz0HRFI?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "020 6745 6745",
+      "website": "http://conradhotels3.hilton.com/en/hotels/india/conrad-pune-PNQCICI/amenities/restaurants.html",
+      "hours": "",
+      "category": "Asian restaurant",
+      "latitude": 18.5350031,
+      "longitude": 73.883325
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "Spice Kitchen",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: Spice Kitchen - Lobby Level, West JW Marriott, Senapati Bapat Rd, Laxmi Society, Model Colony, Shivajinagar, Pune, Maharashtra 411016 | 4.4 | 3291 (https://www.google.com/maps/place/Spice+Kitchen/data=!4m7!3m6!1s0x3bc2bf7750b6353f:0xa46d9a759a66e680!8m2!3d18.5320462!4d73.8296485!16s%2Fg%2F1hd_n08qz!19sChIJPzW2UHe_wjsRgOZmmnWabaQ?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 89,
+      "scraped_at": "2026-10-26T08:12:08.885352+00:00",
+      "address": "Lobby Level, West JW Marriott, Senapati Bapat Rd, Laxmi Society, Model Colony, Shivajinagar, Pune, Maharashtra 411016",
+      "rating": "4.4",
+      "reviews": "3291",
+      "place_url": "https://www.google.com/maps/place/Spice+Kitchen/data=!4m7!3m6!1s0x3bc2bf7750b6353f:0xa46d9a759a66e680!8m2!3d18.5320462!4d73.8296485!16s%2Fg%2F1hd_n08qz!19sChIJPzW2UHe_wjsRgOZmmnWabaQ?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "020 6683 2345",
+      "website": "https://www.marriott.com/hotels/hotel-information/restaurant/pnqmc-jw-marriott-hotel-pune/",
+      "hours": "",
+      "category": "Buffet restaurant",
+      "latitude": 18.5320462,
+      "longitude": 73.8296485
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "George Restaurant",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: George Restaurant - 2436, General Thimayya Road, East St, Camp, Pune, Maharashtra 411001 | 4.1 | 17596 (https://www.google.com/maps/place/George+Restaurant/data=!4m7!3m6!1s0x3bc2c04fa7f55113:0x71f5938ce54115b4!8m2!3d18.5174086!4d73.8793602!16s%2Fg%2F1tj87wpf!19sChIJE1H1p0_AwjsRtBVB5YyT9XE?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 87,
+      "scraped_at": "2026-10-26T08:12:08.885352+00:00",
+      "address": "2436, General Thimayya Road, East St, Camp, Pune, Maharashtra 411001",
+      "rating": "4.1",
+      "reviews": "17596",
+      "place_url": "https://www.google.com/maps/place/George+Restaurant/data=!4m7!3m6!1s0x3bc2c04fa7f55113:0x71f5938ce54115b4!8m2!3d18.5174086!4d73.8793602!16s%2Fg%2F1tj87wpf!19sChIJE1H1p0_AwjsRtBVB5YyT9XE?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "085529 04066",
+      "website": "",
+      "hours": "",
+      "category": "Family restaurant",
+      "latitude": 18.5174086,
+      "longitude": 73.8793602
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "Blue Nile",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: Blue Nile - 102, Bund Garden Rd, Agarkar Nagar, Pune, Maharashtra 411001 | 4.1 | 18424 (https://www.google.com/maps/place/Blue+Nile/data=!4m7!3m6!1s0x3bc2c05074135b17:0xa422fee8ff1347dd!8m2!3d18.5218633!4d73.8774587!16s%2Fg%2F1w0j2n91!19sChIJF1sTdFDAwjsR3UcT_-j-IqQ?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 87,
+      "scraped_at": "2026-10-26T08:12:08.885352+00:00",
+      "address": "102, Bund Garden Rd, Agarkar Nagar, Pune, Maharashtra 411001",
+      "rating": "4.1",
+      "reviews": "18424",
+      "place_url": "https://www.google.com/maps/place/Blue+Nile/data=!4m7!3m6!1s0x3bc2c05074135b17:0xa422fee8ff1347dd!8m2!3d18.5218633!4d73.8774587!16s%2Fg%2F1w0j2n91!19sChIJF1sTdFDAwjsR3UcT_-j-IqQ?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "020 2612 5238",
+      "website": "",
+      "hours": "",
+      "category": "Biryani restaurant",
+      "latitude": 18.5218633,
+      "longitude": 73.8774587
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "High Garden",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: High Garden - 8th Floor, Next Gen Avenue, Senapati Bapat Rd, near Icc Trade Tower, Bahiratwadi, Shivajinagar, Pune, Maharashtra 411016 | 4.4 | 1464 (https://www.google.com/maps/place/High+Garden/data=!4m7!3m6!1s0x3bc2bf02dc73734f:0x1e183e4f3b994c51!8m2!3d18.5346922!4d73.8279414!16s%2Fg%2F11qfr9h5kd!19sChIJT3Nz3AK_wjsRUUyZO08-GB4?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 89,
+      "scraped_at": "2026-10-26T08:12:08.885352+00:00",
+      "address": "8th Floor, Next Gen Avenue, Senapati Bapat Rd, near Icc Trade Tower, Bahiratwadi, Shivajinagar, Pune, Maharashtra 411016",
+      "rating": "4.4",
+      "reviews": "1464",
+      "place_url": "https://www.google.com/maps/place/High+Garden/data=!4m7!3m6!1s0x3bc2bf02dc73734f:0x1e183e4f3b994c51!8m2!3d18.5346922!4d73.8279414!16s%2Fg%2F11qfr9h5kd!19sChIJT3Nz3AK_wjsRUUyZO08-GB4?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "075582 02453",
+      "website": "https://highgardenpune.theexperiences.co.in/",
+      "hours": "",
+      "category": "Restaurant",
+      "latitude": 18.5346922,
+      "longitude": 73.8279414
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "The Mills",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: The Mills - 5, Raja Bahadur Mill Rd, Behind Hotel Grand Sheraton, Sangamvadi, Pune, Maharashtra 411001 | 4.5 | 1373 (https://www.google.com/maps/place/The+Mills/data=!4m7!3m6!1s0x3bc2c109dadf6efd:0x95155f605ce5a6d8!8m2!3d18.5320614!4d73.8708819!16s%2Fg%2F11fl_nt0pz!19sChIJ_W7f2gnBwjsR2KblXGBfFZU?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 90,
+      "scraped_at": "2026-10-26T08:12:08.885352+00:00",
+      "address": "5, Raja Bahadur Mill Rd, Behind Hotel Grand Sheraton, Sangamvadi, Pune, Maharashtra 411001",
+      "rating": "4.5",
+      "reviews": "1373",
+      "place_url": "https://www.google.com/maps/place/The+Mills/data=!4m7!3m6!1s0x3bc2c109dadf6efd:0x95155f605ce5a6d8!8m2!3d18.5320614!4d73.8708819!16s%2Fg%2F11fl_nt0pz!19sChIJ_W7f2gnBwjsR2KblXGBfFZU?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "",
+      "website": "http://www.themillspune.com/",
+      "hours": "",
+      "category": "Restaurant",
+      "latitude": 18.5320614,
+      "longitude": 73.8708819
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "Nusara Restaurant",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: Nusara Restaurant - 4.6 | 1739 (https://www.google.com/maps/place/Nusara+Restaurant/data=!4m7!3m6!1s0x3bc2c0812c3623cb:0xa9fbc62677c3d33d!8m2!3d18.5204641!4d73.843538!16s%2Fg%2F11byxh2lr3!19sChIJyyM2LIHAwjsRPdPDdybG-6k?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 91,
+      "scraped_at": "2026-10-26T08:12:08.885352+00:00",
+      "address": "",
+      "rating": "4.6",
+      "reviews": "1739",
+      "place_url": "https://www.google.com/maps/place/Nusara+Restaurant/data=!4m7!3m6!1s0x3bc2c0812c3623cb:0xa9fbc62677c3d33d!8m2!3d18.5204641!4d73.843538!16s%2Fg%2F11byxh2lr3!19sChIJyyM2LIHAwjsRPdPDdybG-6k?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "",
+      "website": "",
+      "hours": "",
+      "category": "restaurants",
+      "latitude": 18.5204641,
+      "longitude": 73.843538
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "HER HIGHNESS RESTAURANT & COCKTAIL BAR",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: HER HIGHNESS RESTAURANT & COCKTAIL BAR - 4.4 | 1307 (https://www.google.com/maps/place/HER+HIGHNESS+RESTAURANT+%26+COCKTAIL+BAR/data=!4m7!3m6!1s0x3bc2c13f7426699d:0x59a4b0095dc2e38!8m2!3d18.5534105!4d73.8998009!16s%2Fg%2F11hktltywy!19sChIJnWkmdD_BwjsROC7clQBLmgU?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 89,
+      "scraped_at": "2026-10-26T08:12:08.885352+00:00",
+      "address": "",
+      "rating": "4.4",
+      "reviews": "1307",
+      "place_url": "https://www.google.com/maps/place/HER+HIGHNESS+RESTAURANT+%26+COCKTAIL+BAR/data=!4m7!3m6!1s0x3bc2c13f7426699d:0x59a4b0095dc2e38!8m2!3d18.5534105!4d73.8998009!16s%2Fg%2F11hktltywy!19sChIJnWkmdD_BwjsROC7clQBLmgU?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "",
+      "website": "",
+      "hours": "",
+      "category": "restaurants",
+      "latitude": 18.5534105,
+      "longitude": 73.8998009
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "Vaishali Restaurant",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: Vaishali Restaurant - 1218/1, Ferguson College Rd, Ganeshwadi, Shivajinagar, Pune, Maharashtra 411004 | 4.3 | 18729 (https://www.google.com/maps/place/Vaishali+Restaurant/data=!4m7!3m6!1s0x3bc2bf0f2dfc1f77:0x91569070e0816020!8m2!3d18.5208789!4d73.841237!16s%2Fg%2F11j10vz1k5!19sChIJdx_8LQ-_wjsRIGCB4HCQVpE?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 88,
+      "scraped_at": "2026-10-26T08:12:08.885352+00:00",
+      "address": "1218/1, Ferguson College Rd, Ganeshwadi, Shivajinagar, Pune, Maharashtra 411004",
+      "rating": "4.3",
+      "reviews": "18729",
+      "place_url": "https://www.google.com/maps/place/Vaishali+Restaurant/data=!4m7!3m6!1s0x3bc2bf0f2dfc1f77:0x91569070e0816020!8m2!3d18.5208789!4d73.841237!16s%2Fg%2F11j10vz1k5!19sChIJdx_8LQ-_wjsRIGCB4HCQVpE?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "020 2553 1244",
+      "website": "http://www.vaishalihotel.in/",
+      "hours": "",
+      "category": "South Indian restaurant",
+      "latitude": 18.5208789,
+      "longitude": 73.841237
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "Sukanta Thali",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: Sukanta Thali - K. Ramchandra Sonaba Karpe Rd, Pulachi Wadi, Deccan Gymkhana, Pune, Maharashtra 411004 | 4.1 | 21702 (https://www.google.com/maps/place/Sukanta+Thali/@18.5168369,73.8441892,17z/data=!3m1!4b1!4m6!3m5!1s0x3bc2c07780ed2ca7:0x4fc848b31ccbab4e!8m2!3d18.5168369!4d73.8441892!16s%2Fg%2F1tgy_0t4?authuser=0&hl=en&entry=ttu&g_ep=EgoyMDI2MTAyMC4wIKXMDSoASAFQAw%3D%3D)",
+      "value": 87,
+      "scraped_at": "2026-10-26T08:12:08.885352+00:00",
+      "address": "K. Ramchandra Sonaba Karpe Rd, Pulachi Wadi, Deccan Gymkhana, Pune, Maharashtra 411004",
+      "rating": "4.1",
+      "reviews": "21702",
+      "place_url": "https://www.google.com/maps/place/Sukanta+Thali/@18.5168369,73.8441892,17z/data=!3m1!4b1!4m6!3m5!1s0x3bc2c07780ed2ca7:0x4fc848b31ccbab4e!8m2!3d18.5168369!4d73.8441892!16s%2Fg%2F1tgy_0t4?authuser=0&hl=en&entry=ttu&g_ep=EgoyMDI2MTAyMC4wIKXMDSoASAFQAw%3D%3D",
+      "phone": "073859 07371",
+      "website": "http://sukantathali.in/",
+      "hours": "",
+      "category": "North Indian restaurant",
+      "latitude": 18.5168369,
+      "longitude": 73.8441892
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "Exotica AKA Zafraan",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: Exotica AKA Zafraan - 7th Floor, Panchshil Tech park, Don Bosco School Rd, Shastrinagar, Yerawada, Pune, Maharashtra 411006 | 4.3 | 9267 (https://www.google.com/maps/place/Exotica+AKA+Zafraan/@18.5534301,73.8929003,17z/data=!3m1!4b1!4m6!3m5!1s0x3bc2c11f1c155555:0x45656a282e32eb38!8m2!3d18.5534301!4d73.8929003!16s%2Fg%2F1tf1966c?authuser=0&hl=en&entry=ttu&g_ep=EgoyMDI2MTAyMC4wIKXMDSoASAFQAw%3D%3D)",
+      "value": 88,
+      "scraped_at": "2026-10-26T08:12:08.885352+00:00",
+      "address": "7th Floor, Panchshil Tech park, Don Bosco School Rd, Shastrinagar, Yerawada, Pune, Maharashtra 411006",
+      "rating": "4.3",
+      "reviews": "9267",
+      "place_url": "https://www.google.com/maps/place/Exotica+AKA+Zafraan/@18.5534301,73.8929003,17z/data=!3m1!4b1!4m6!3m5!1s0x3bc2c11f1c155555:0x45656a282e32eb38!8m2!3d18.5534301!4d73.8929003!16s%2Fg%2F1tf1966c?authuser=0&hl=en&entry=ttu&g_ep=EgoyMDI2MTAyMC4wIKXMDSoASAFQAw%3D%3D",
+      "phone": "072763 05566",
+      "website": "",
+      "hours": "",
+      "category": "Buffet restaurant",
+      "latitude": 18.5534301,
+      "longitude": 73.8929003
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "Vohuman Cafe",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: Vohuman Cafe - Millenium Star, Chatrapati Shahu Maharaj Rd, near Ruby Hall, Sangamvadi, Pune, Maharashtra 411001 | 4.3 | 15329 (https://www.google.com/maps/place/Vohuman+Cafe/data=!4m7!3m6!1s0x3bc2c0580f2b091d:0x17824b3c0a333279!8m2!3d18.5325972!4d73.8768405!16s%2Fg%2F1yfprvc1p!19sChIJHQkrD1jAwjsReTIzCjxLghc?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 88,
+      "scraped_at": "2026-10-26T08:12:08.885352+00:00",
+      "address": "Millenium Star, Chatrapati Shahu Maharaj Rd, near Ruby Hall, Sangamvadi, Pune, Maharashtra 411001",
+      "rating": "4.3",
+      "reviews": "15329",
+      "place_url": "https://www.google.com/maps/place/Vohuman+Cafe/data=!4m7!3m6!1s0x3bc2c0580f2b091d:0x17824b3c0a333279!8m2!3d18.5325972!4d73.8768405!16s%2Fg%2F1yfprvc1p!19sChIJHQkrD1jAwjsReTIzCjxLghc?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "093733 23263",
+      "website": "https://m.facebook.com/vohumancafe/",
+      "hours": "",
+      "category": "Cafe",
+      "latitude": 18.5325972,
+      "longitude": 73.8768405
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "Shabree Restaurant-Pune",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: Shabree Restaurant-Pune - 1199, 1A, behind Tukaram Paduka Temple, Shivajinagar, Pune, Maharashtra 411004 | 4.2 | 5309 (https://www.google.com/maps/place/Shabree+Restaurant-Pune/data=!4m7!3m6!1s0x3bc2bf809ebc9bdf:0x6070b950ffd406ab!8m2!3d18.5245066!4d73.8416289!16s%2Fg%2F11gfjbj7l1!19sChIJ35u8noC_wjsRqwbU_1C5cGA?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 88,
+      "scraped_at": "2026-10-26T08:12:08.885352+00:00",
+      "address": "1199, 1A, behind Tukaram Paduka Temple, Shivajinagar, Pune, Maharashtra 411004",
+      "rating": "4.2",
+      "reviews": "5309",
+      "place_url": "https://www.google.com/maps/place/Shabree+Restaurant-Pune/data=!4m7!3m6!1s0x3bc2bf809ebc9bdf:0x6070b950ffd406ab!8m2!3d18.5245066!4d73.8416289!16s%2Fg%2F11gfjbj7l1!19sChIJ35u8noC_wjsRqwbU_1C5cGA?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "020 2553 1511",
+      "website": "",
+      "hours": "",
+      "category": "Restaurant",
+      "latitude": 18.5245066,
+      "longitude": 73.8416289
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "1000 Oaks",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: 1000 Oaks - 2417, East St, Camp, Pune, Maharashtra 411001 | 4.2 | 5515 (https://www.google.com/maps/place/1000+Oaks/data=!4m7!3m6!1s0x3bc2c0484b64c717:0xab75907a9ee651fd!8m2!3d18.5106225!4d73.8799989!16s%2Fg%2F1q5bllsyy!19sChIJF8dkS0jAwjsR_VHmnnqQdas?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 88,
+      "scraped_at": "2026-10-26T08:12:08.885352+00:00",
+      "address": "2417, East St, Camp, Pune, Maharashtra 411001",
+      "rating": "4.2",
+      "reviews": "5515",
+      "place_url": "https://www.google.com/maps/place/1000+Oaks/data=!4m7!3m6!1s0x3bc2c0484b64c717:0xab75907a9ee651fd!8m2!3d18.5106225!4d73.8799989!16s%2Fg%2F1q5bllsyy!19sChIJF8dkS0jAwjsR_VHmnnqQdas?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "020 2634 3194",
+      "website": "http://www.1000oaksindia.com/",
+      "hours": "",
+      "category": "North Indian restaurant",
+      "latitude": 18.5106225,
+      "longitude": 73.8799989
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "Arthur's Theme",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: Arthur's Theme - SHOP NO 2, VRINDAVAN APARTMENTS, Lane No. 6, opp. COSMOS BANK, Ganga Fortune Society, Meera Nagar, Koregaon Park, Pune, Maharashtra 411001 | 4.3 | 3298 (https://www.google.com/maps/place/Arthur%27s+Theme/data=!4m7!3m6!1s0x3bc2c10679d8bc1d:0x6130d1bbdbf295d8!8m2!3d18.5385035!4d73.8985874!16s%2Fg%2F11c6f06qrr!19sChIJHbzYeQbBwjsR2JXy27vRMGE?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 88,
+      "scraped_at": "2026-10-26T08:12:08.885352+00:00",
+      "address": "SHOP NO 2, VRINDAVAN APARTMENTS, Lane No. 6, opp. COSMOS BANK, Ganga Fortune Society, Meera Nagar, Koregaon Park, Pune, Maharashtra 411001",
+      "rating": "4.3",
+      "reviews": "3298",
+      "place_url": "https://www.google.com/maps/place/Arthur%27s+Theme/data=!4m7!3m6!1s0x3bc2c10679d8bc1d:0x6130d1bbdbf295d8!8m2!3d18.5385035!4d73.8985874!16s%2Fg%2F11c6f06qrr!19sChIJHbzYeQbBwjsR2JXy27vRMGE?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "020 2615 2710",
+      "website": "http://www.arthurstheme.com/",
+      "hours": "",
+      "category": "Modern European restaurant",
+      "latitude": 18.5385035,
+      "longitude": 73.8985874
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "Savya Rasa",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: Savya Rasa - Gera Serenity Building, CTS No. 15, near Starbucks Cafe, Koregaon Park, Pune, Maharashtra 411001 | 4.5 | 4116 (https://www.google.com/maps/place/Savya+Rasa/data=!4m7!3m6!1s0x3bc2c0fddaed0f03:0x12deb40aec3cac92!8m2!3d18.5388527!4d73.8866766!16s%2Fg%2F11bwgw690p!19sChIJAw_t2v3AwjsRkqw87Aq03hI?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 90,
+      "scraped_at": "2026-10-26T08:12:08.885352+00:00",
+      "address": "Gera Serenity Building, CTS No. 15, near Starbucks Cafe, Koregaon Park, Pune, Maharashtra 411001",
+      "rating": "4.5",
+      "reviews": "4116",
+      "place_url": "https://www.google.com/maps/place/Savya+Rasa/data=!4m7!3m6!1s0x3bc2c0fddaed0f03:0x12deb40aec3cac92!8m2!3d18.5388527!4d73.8866766!16s%2Fg%2F11bwgw690p!19sChIJAw_t2v3AwjsRkqw87Aq03hI?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "091300 95522",
+      "website": "https://savyarasa.com/",
+      "hours": "",
+      "category": "South Indian restaurant",
+      "latitude": 18.5388527,
+      "longitude": 73.8866766
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "Coriander Kitchen",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: Coriander Kitchen - 4.3 | 868 (https://www.google.com/maps/place/Coriander+Kitchen/data=!4m7!3m6!1s0x3bc2c0f92a9e79d1:0xb93b509be1d64d57!8m2!3d18.5351!4d73.883051!16s%2Fg%2F11c13_rr5b!19sChIJ0XmeKvnAwjsRV03W4ZtQO7k?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 88,
+      "scraped_at": "2026-10-26T08:12:08.885352+00:00",
+      "address": "",
+      "rating": "4.3",
+      "reviews": "868",
+      "place_url": "https://www.google.com/maps/place/Coriander+Kitchen/data=!4m7!3m6!1s0x3bc2c0f92a9e79d1:0xb93b509be1d64d57!8m2!3d18.5351!4d73.883051!16s%2Fg%2F11c13_rr5b!19sChIJ0XmeKvnAwjsRV03W4ZtQO7k?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "",
+      "website": "",
+      "hours": "",
+      "category": "restaurants",
+      "latitude": 18.5351,
+      "longitude": 73.883051
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "The Place Touche the Sizzler",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: The Place Touche the Sizzler - 4.2 | 4598 (https://www.google.com/maps/place/The+Place+Touche+the+Sizzler/data=!4m7!3m6!1s0x3bc2c04ff5ee0dc7:0xc172adbb0a29dcb0!8m2!3d18.5184803!4d73.8785311!16s%2Fg%2F1tdd88x4!19sChIJxw3u9U_AwjsRsNwpCrutcsE?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 88,
+      "scraped_at": "2026-10-26T08:12:08.885352+00:00",
+      "address": "",
+      "rating": "4.2",
+      "reviews": "4598",
+      "place_url": "https://www.google.com/maps/place/The+Place+Touche+the+Sizzler/data=!4m7!3m6!1s0x3bc2c04ff5ee0dc7:0xc172adbb0a29dcb0!8m2!3d18.5184803!4d73.8785311!16s%2Fg%2F1tdd88x4!19sChIJxw3u9U_AwjsRsNwpCrutcsE?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "",
+      "website": "",
+      "hours": "",
+      "category": "restaurants",
+      "latitude": 18.5184803,
+      "longitude": 73.8785311
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "ZENZI Restaurant Cafe",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: ZENZI Restaurant Cafe - Dhole Patil Road,Next To Hotel Quality Inn Mint, behind Desai House, Pune, Maharashtra 411001 | 5.0 | 1119 (https://www.google.com/maps/place/ZENZI+Restaurant+Cafe/data=!4m7!3m6!1s0x3bc2c1f483072a41:0x1bfda927ae5b2fc3!8m2!3d18.5356005!4d73.8749616!16s%2Fg%2F11r3l78dwr!19sChIJQSoHg_TBwjsRwy9briep_Rs?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 95,
+      "scraped_at": "2026-10-26T08:12:08.885352+00:00",
+      "address": "Dhole Patil Road,Next To Hotel Quality Inn Mint, behind Desai House, Pune, Maharashtra 411001",
+      "rating": "5.0",
+      "reviews": "1119",
+      "place_url": "https://www.google.com/maps/place/ZENZI+Restaurant+Cafe/data=!4m7!3m6!1s0x3bc2c1f483072a41:0x1bfda927ae5b2fc3!8m2!3d18.5356005!4d73.8749616!16s%2Fg%2F11r3l78dwr!19sChIJQSoHg_TBwjsRwy9briep_Rs?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "075173 28661",
+      "website": "",
+      "hours": "",
+      "category": "North Indian restaurant",
+      "latitude": 18.5356005,
+      "longitude": 73.8749616
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "Latitude",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: Latitude - Blue Diamond-IHCL SeleQtions, 11, Koregaon Rd, Koregaon Park, Pune, Maharashtra 411001 | 4.3 | 550 (https://www.google.com/maps/place/Latitude/data=!4m7!3m6!1s0x3bc2c0fdd2868345:0xc10015ee428073d9!8m2!3d18.5382145!4d73.8863123!16s%2Fg%2F11b5yjvvxs!19sChIJRYOG0v3AwjsR2XOAQu4VAME?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 88,
+      "scraped_at": "2026-10-26T08:12:08.885352+00:00",
+      "address": "Blue Diamond-IHCL SeleQtions, 11, Koregaon Rd, Koregaon Park, Pune, Maharashtra 411001",
+      "rating": "4.3",
+      "reviews": "550",
+      "place_url": "https://www.google.com/maps/place/Latitude/data=!4m7!3m6!1s0x3bc2c0fdd2868345:0xc10015ee428073d9!8m2!3d18.5382145!4d73.8863123!16s%2Fg%2F11b5yjvvxs!19sChIJRYOG0v3AwjsR2XOAQu4VAME?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "020 6602 5555",
+      "website": "https://www.seleqtionshotels.com/en-in/hotels/blue-diamond-pune/restaurants/latitude-restaurant?utm_source=google&utm_medium=local&utm_campaign=latitude-restaurant-cla&utm_content=latitude-restaurant-cla-gmb",
+      "hours": "",
+      "category": "Buffet restaurant",
+      "latitude": 18.5382145,
+      "longitude": 73.8863123
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "Haldiram's Pune Station",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: Haldiram's Pune Station - Platform No. 6, Side, Circulating Area, PUNE RAILWAY STATION, Tadiwala Rd, near DRM Office, Sangamvadi, Pune, Maharashtra 411001 | 4.7 | 11899 (https://www.google.com/maps/place/Haldiram%27s+Pune+Station/data=!4m7!3m6!1s0x3bc2c1a3ce6edfa1:0x97ade35eb4e64f8f!8m2!3d18.530279!4d73.8731734!16s%2Fg%2F11vklffvt_!19sChIJod9uzqPBwjsRj0_mtF7jrZc?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 92,
+      "scraped_at": "2026-10-26T08:12:08.885352+00:00",
+      "address": "Platform No. 6, Side, Circulating Area, PUNE RAILWAY STATION, Tadiwala Rd, near DRM Office, Sangamvadi, Pune, Maharashtra 411001",
+      "rating": "4.7",
+      "reviews": "11899",
+      "place_url": "https://www.google.com/maps/place/Haldiram%27s+Pune+Station/data=!4m7!3m6!1s0x3bc2c1a3ce6edfa1:0x97ade35eb4e64f8f!8m2!3d18.530279!4d73.8731734!16s%2Fg%2F11vklffvt_!19sChIJod9uzqPBwjsRj0_mtF7jrZc?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "070300 00146",
+      "website": "http://www.haldirams.com/",
+      "hours": "",
+      "category": "Family restaurant",
+      "latitude": 18.530279,
+      "longitude": 73.8731734
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "11 East Street Cafe - Restaurant & Bar",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: 11 East Street Cafe - Restaurant & Bar - Virvani Plaza, 11, East St, Camp, Pune, Maharashtra 411001 | 4.0 | 4145 (https://www.google.com/maps/place/11+East+Street+Cafe+-+Restaurant+%26+Bar/data=!4m7!3m6!1s0x3bc2c11122467bb1:0xf7da602ed178337a!8m2!3d18.5126242!4d73.8801956!16s%2Fg%2F11r8xj6cj!19sChIJsXtGIhHBwjsRejN40S5g2vc?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 86,
+      "scraped_at": "2026-10-26T08:12:08.885352+00:00",
+      "address": "Virvani Plaza, 11, East St, Camp, Pune, Maharashtra 411001",
+      "rating": "4.0",
+      "reviews": "4145",
+      "place_url": "https://www.google.com/maps/place/11+East+Street+Cafe+-+Restaurant+%26+Bar/data=!4m7!3m6!1s0x3bc2c11122467bb1:0xf7da602ed178337a!8m2!3d18.5126242!4d73.8801956!16s%2Fg%2F11r8xj6cj!19sChIJsXtGIhHBwjsRejN40S5g2vc?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "099606 17811",
+      "website": "",
+      "hours": "",
+      "category": "Bar & grill",
+      "latitude": 18.5126242,
+      "longitude": 73.8801956
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Restaurants Café Job Pune",
+      "url": "https://www.facebook.com/people/Restaurants-Caf%C3%A9-Job-Pune/pfbid03532DDLsMWiCzvrkzk9Z417vk6tdSu3M1ivN15oqywhehA2HkPyS6bnek4DoBDAsal",
+      "text": "Facebook page: Restaurants Café Job Pune (https://www.facebook.com/people/Restaurants-Caf%C3%A9-Job-Pune/pfbid03532DDLsMWiCzvrkzk9Z417vk6tdSu3M1ivN15oqywhehA2HkPyS6bnek4DoBDAsal)",
+      "value": 60,
+      "scraped_at": "2026-10-26T08:09:23.811988"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Awadh Restaurants Pune",
+      "url": "https://www.facebook.com/people/Awadh-Restaurants-Pune/pfbid0LQqJ8mqHSaeXCkX3WUvT37pvX8zaPXGchkZQ5GWkwJnnkYqn7CLT7FqHSqgU36Bbl",
+      "text": "Facebook page: Awadh Restaurants Pune (https://www.facebook.com/people/Awadh-Restaurants-Pune/pfbid0LQqJ8mqHSaeXCkX3WUvT37pvX8zaPXGchkZQ5GWkwJnnkYqn7CLT7FqHSqgU36Bbl)",
+      "value": 60,
+      "scraped_at": "2026-10-26T08:09:23.811988"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Utsav Restaurants Pune",
+      "url": "https://www.facebook.com/utsav.restaurantspune",
+      "text": "Facebook page: Utsav Restaurants Pune (https://www.facebook.com/utsav.restaurantspune)",
+      "value": 60,
+      "scraped_at": "2026-10-26T08:09:23.811988"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Annapurna Restaurants",
+      "url": "https://www.facebook.com/people/Annapurna-Restaurants/pfbid02kNrm17CaJJCgXznFeLLV63Nj6o2CnxoCwhv3kdGb1aVY5ZrPqxBXGcorZW2BCZdkl",
+      "text": "Facebook page: Annapurna Restaurants (https://www.facebook.com/people/Annapurna-Restaurants/pfbid02kNrm17CaJJCgXznFeLLV63Nj6o2CnxoCwhv3kdGb1aVY5ZrPqxBXGcorZW2BCZdkl)",
+      "value": 60,
+      "scraped_at": "2026-10-26T08:09:23.811988"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Rajwada Restaurant Pune punvile",
+      "url": "https://www.facebook.com/rajwada.restaurant.pune.punvile",
+      "text": "Facebook page: Rajwada Restaurant Pune punvile (https://www.facebook.com/rajwada.restaurant.pune.punvile)",
+      "value": 60,
+      "scraped_at": "2026-10-26T08:09:23.811988"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Ashapuri Restaurants",
+      "url": "https://www.facebook.com/ashapuri.restaurants",
+      "text": "Facebook page: Ashapuri Restaurants (https://www.facebook.com/ashapuri.restaurants)",
+      "value": 60,
+      "scraped_at": "2026-10-26T08:09:23.811988"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Héctor - restaurante peña",
+      "url": "https://www.facebook.com/chifacantones",
+      "text": "Facebook page: Héctor - restaurante peña (https://www.facebook.com/chifacantones)",
+      "value": 60,
+      "scraped_at": "2026-10-26T08:09:23.811988"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Parampara Restaurants",
+      "url": "https://www.facebook.com/people/Parampara-Restaurants/pfbid02CLRupJskEWN2xAjRYEPNTLgKUdn527ybeQZExTJWEWVQRK37LAqSCnk2Yt6MofTul",
+      "text": "Facebook page: Parampara Restaurants (https://www.facebook.com/people/Parampara-Restaurants/pfbid02CLRupJskEWN2xAjRYEPNTLgKUdn527ybeQZExTJWEWVQRK37LAqSCnk2Yt6MofTul)",
+      "value": 60,
+      "scraped_at": "2026-10-26T08:09:23.811988"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "HOTEL RUTVIK FAMILY RESTAURANT TINGRE NAGAR PUNE",
+      "url": "https://www.facebook.com/hotelrutvikfamilyrestauranttingrenagarpune",
+      "text": "Facebook page: HOTEL RUTVIK FAMILY RESTAURANT TINGRE NAGAR PUNE (https://www.facebook.com/hotelrutvikfamilyrestauranttingrenagarpune)",
+      "value": 60,
+      "scraped_at": "2026-10-26T08:09:23.811988"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Giriraj Restaurants",
+      "url": "https://www.facebook.com/people/Giriraj-Restaurants/pfbid02dSrbTrP58ZtjKs5ohvVXbks6fB7C3Ji1yaXhi5WZgHQQqjKJMeyhsYJoonF3ccysl",
+      "text": "Facebook page: Giriraj Restaurants (https://www.facebook.com/people/Giriraj-Restaurants/pfbid02dSrbTrP58ZtjKs5ohvVXbks6fB7C3Ji1yaXhi5WZgHQQqjKJMeyhsYJoonF3ccysl)",
+      "value": 60,
+      "scraped_at": "2026-10-26T08:09:31.348154"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Restaurants Mao",
+      "url": "https://www.facebook.com/people/Restaurants-Mao/pfbid02GGgMstGiXa3i9B5W7XsM7o5WSTvmfegQZe2aTC3Fwf9tcYWTspi6sK4DB7EhkdPRl",
+      "text": "Facebook page: Restaurants Mao (https://www.facebook.com/people/Restaurants-Mao/pfbid02GGgMstGiXa3i9B5W7XsM7o5WSTvmfegQZe2aTC3Fwf9tcYWTspi6sK4DB7EhkdPRl)",
+      "value": 60,
+      "scraped_at": "2026-10-26T08:09:31.348154"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Subdhar Restaurants",
+      "url": "https://www.facebook.com/people/Subdhar-Restaurants/pfbid0FPtzudaaRmmC3Dn2GMbx44U1ZVAK53brGJMAovw2dDFajvqkht4mBnr4bET5QjGcl",
+      "text": "Facebook page: Subdhar Restaurants (https://www.facebook.com/people/Subdhar-Restaurants/pfbid0FPtzudaaRmmC3Dn2GMbx44U1ZVAK53brGJMAovw2dDFajvqkht4mBnr4bET5QjGcl)",
+      "value": 60,
+      "scraped_at": "2026-10-26T08:09:31.348154"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Restaurants Aaisaheb",
+      "url": "https://www.facebook.com/people/Restaurants-Aaisaheb/61595329348216",
+      "text": "Facebook page: Restaurants Aaisaheb (https://www.facebook.com/people/Restaurants-Aaisaheb/61595329348216)",
+      "value": 60,
+      "scraped_at": "2026-10-26T08:09:31.348154"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Restaurants Job",
+      "url": "https://www.facebook.com/people/Restaurants-Job/pfbid0C5oAZ911Rdv3qXPtBKwQqM3BLLtRZJy1hDiG1SmWr5peYSNQJTCkB369aXBX86b4l",
+      "text": "Facebook page: Restaurants Job (https://www.facebook.com/people/Restaurants-Job/pfbid0C5oAZ911Rdv3qXPtBKwQqM3BLLtRZJy1hDiG1SmWr5peYSNQJTCkB369aXBX86b4l)",
+      "value": 60,
+      "scraped_at": "2026-10-26T08:09:31.348154"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Namak Restaurants",
+      "url": "https://www.facebook.com/people/Namak-Restaurants/pfbid02U9o5NiecY6X5jikzBUYms7iYocD5mUHFTeYaopFJaBqJkhycbCAopV6ePtqME7tol",
+      "text": "Facebook page: Namak Restaurants (https://www.facebook.com/people/Namak-Restaurants/pfbid02U9o5NiecY6X5jikzBUYms7iYocD5mUHFTeYaopFJaBqJkhycbCAopV6ePtqME7tol)",
+      "value": 60,
+      "scraped_at": "2026-10-26T08:09:31.348154"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Benny Restaurants",
+      "url": "https://www.facebook.com/people/Benny-Restaurants/pfbid02UDWSPcJx6qDoGKpQFYumF1DZtxG4ya8fmVJM5TKsNgwohh79zE8ahHekiH9CVJEcl",
+      "text": "Facebook page: Benny Restaurants (https://www.facebook.com/people/Benny-Restaurants/pfbid02UDWSPcJx6qDoGKpQFYumF1DZtxG4ya8fmVJM5TKsNgwohh79zE8ahHekiH9CVJEcl)",
+      "value": 60,
+      "scraped_at": "2026-10-26T08:09:38.335006"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Bunna Restaurants Cafetería",
+      "url": "https://www.facebook.com/BUNNA.RESTAURANTE",
+      "text": "Facebook page: Bunna Restaurants Cafetería (https://www.facebook.com/BUNNA.RESTAURANTE)",
+      "value": 60,
+      "scraped_at": "2026-10-26T08:09:38.335006"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "pune Fast Food Chinese services",
+      "url": "https://www.facebook.com/pune.fast.food.chinese.services",
+      "text": "Facebook page: pune Fast Food Chinese services (https://www.facebook.com/pune.fast.food.chinese.services)",
+      "value": 60,
+      "scraped_at": "2026-10-26T08:09:45.864794"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Disha Foods Pune",
+      "url": "https://www.facebook.com/disha.foods.2025",
+      "text": "Facebook page: Disha Foods Pune (https://www.facebook.com/disha.foods.2025)",
+      "value": 60,
+      "scraped_at": "2026-10-26T08:09:45.864794"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Taste Foods Pune Maharashtra",
+      "url": "https://www.facebook.com/people/Taste-Foods-Pune-Maharashtra/pfbid02zBNKXRmVQkVSHX2uCU9vb4rEgj9LfHwdGDLaPLMszMoPjiXfoSfiDdg4P3ezzDpPl",
+      "text": "Facebook page: Taste Foods Pune Maharashtra (https://www.facebook.com/people/Taste-Foods-Pune-Maharashtra/pfbid02zBNKXRmVQkVSHX2uCU9vb4rEgj9LfHwdGDLaPLMszMoPjiXfoSfiDdg4P3ezzDpPl)",
+      "value": 60,
+      "scraped_at": "2026-10-26T08:09:45.864794"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Satvik Foods",
+      "url": "https://www.facebook.com/people/Satvik-Foods/pfbid0324FWBVEnzYJvCbVddmb84YSMzXkLj3XYbSpoXCwotdmFHp7qH3hZ72QnGMgfbTLHl",
+      "text": "Facebook page: Satvik Foods (https://www.facebook.com/people/Satvik-Foods/pfbid0324FWBVEnzYJvCbVddmb84YSMzXkLj3XYbSpoXCwotdmFHp7qH3hZ72QnGMgfbTLHl)",
+      "value": 60,
+      "scraped_at": "2026-10-26T08:09:45.864794"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Joshi Foods",
+      "url": "https://www.facebook.com/people/Joshi-Foods/pfbid02h7pHNHkhHnMS6rPNAMU5aDNBsgiTvvqrAqYx9HqDVuNRhjPDPZDr47mocBpgfW6Ml",
+      "text": "Facebook page: Joshi Foods (https://www.facebook.com/people/Joshi-Foods/pfbid02h7pHNHkhHnMS6rPNAMU5aDNBsgiTvvqrAqYx9HqDVuNRhjPDPZDr47mocBpgfW6Ml)",
+      "value": 60,
+      "scraped_at": "2026-10-26T08:09:45.864794"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "EatNrich Foods",
+      "url": "https://www.facebook.com/people/EatNrich-Foods/pfbid02py19TmrEu2YRMqcSd2B4ye1CKN9tv6t5cffibU3gsiiFyg2ZMymyiLYvEkuXXSDjl",
+      "text": "Facebook page: EatNrich Foods (https://www.facebook.com/people/EatNrich-Foods/pfbid02py19TmrEu2YRMqcSd2B4ye1CKN9tv6t5cffibU3gsiiFyg2ZMymyiLYvEkuXXSDjl)",
+      "value": 60,
+      "scraped_at": "2026-10-26T08:09:45.865797"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Pune Viman Nagar Offer Food And Drinks",
+      "url": "https://www.facebook.com/punevimannagarofferfoodanddrinks",
+      "text": "Facebook page: Pune Viman Nagar Offer Food And Drinks (https://www.facebook.com/punevimannagarofferfoodanddrinks)",
+      "value": 60,
+      "scraped_at": "2026-10-26T08:09:45.865797"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Food Earth - pune",
+      "url": "https://www.facebook.com/foodearthpune",
+      "text": "Facebook page: Food Earth - pune (https://www.facebook.com/foodearthpune)",
+      "value": 60,
+      "scraped_at": "2026-10-26T08:09:45.865797"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Benna Guelma (Guelma Benna Food)",
+      "url": "https://www.facebook.com/people/Benna-Guelma/pfbid0BRgZPeEmG9rWtaYWe9YubFQSrww72VS9XU7xUcEwGjmNQ2WXWjv9aniuUkznGCnfl",
+      "text": "Facebook page: Benna Guelma (Guelma Benna Food) (https://www.facebook.com/people/Benna-Guelma/pfbid0BRgZPeEmG9rWtaYWe9YubFQSrww72VS9XU7xUcEwGjmNQ2WXWjv9aniuUkznGCnfl)",
+      "value": 60,
+      "scraped_at": "2026-10-26T08:09:45.865797"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Foodilinuener Pune",
+      "url": "https://www.facebook.com/manav.maheshwari.2025",
+      "text": "Facebook page: Foodilinuener Pune (https://www.facebook.com/manav.maheshwari.2025)",
+      "value": 60,
+      "scraped_at": "2026-10-26T08:09:45.865797"
+    },
+    {
+      "source": "facebook",
+      "type": "hashtag_post",
+      "hashtag": "punerestaurants",
+      "text": "Shree Upahar Gruha 4 days ago 4d · A New Beginning, A New Destination! Pimple Saudagar, तुमच्या प्रेमाची आणि आशीर्वादाची नवी सुरुवात! We’re delighted to celebrate the grand opening of Shree Uphar Gruh a place where delicious food, warm hospitality, and beautiful memories come together. Thank you to everyone who made this special day memorable! Visit us at Pimple Saudagar! Tag your friends and family and plan your next food outing with us! #PuneFoodies #PuneEats #PuneRestaurants #FoodAndCelebrations #pimplesaudagarfood (Shree Uphar Gruh Pimple Saudagar, restaurant in Pimple Saudagar, food places in Pimple Saudagar Pune, grand opening restaurant Pune, family dining in Pimple Saudagar, Pune food spots, local restaurant in Pune)",
+      "value": 55,
+      "post_age_days": 4,
+      "scraped_at": "2026-10-26T08:10:01.630338"
+    },
+    {
+      "source": "facebook",
+      "type": "hashtag_post",
+      "hashtag": "punefoodie",
+      "text": "Foodie Family · Join Flavours of India · September 26 · Idli Sandwich #punefoodie #shorts #breakfast #fb #trendingnow",
+      "value": 55,
+      "post_age_days": null,
+      "scraped_at": "2026-10-26T08:10:36.230239"
+    },
+    {
+      "source": "facebook",
+      "type": "hashtag_post",
+      "hashtag": "punefood",
+      "text": "Shivar Food a day ago 1d · उजनीच्या चिलापी माशांची चव चाखायची असेल, तर भिगवणला भेट द्याच! महाराष्ट्रात कुठे मटण-भाकरी प्रसिद्ध आहे, कुठे मिसळीचा बोलबाला आहे, तर कुठे मासे खाण्यासाठी खवय्यांची गर्दी होते. पण चिलापी माशांच्या हॉटेल्सची खास ओळख असलेल्या गावाबद्दल तुम्हाला माहिती आहे का? पुणे जिल्ह्यातील भिगवण हे असंच एक ठिकाण! उजनी धरणाचा परिसर, माशांची बाजारपेठ आणि महामार्गालगतच्या मच्छी खानावळी यांमुळे भिगवणने खाद्यप्रेमींचे आणि मत्स्यव्यवसायातील व्यापाऱ्यांचे लक्ष वेधून घेतले आहे. उजनी धरण आणि चिलापी माशांचं नातं पुणे जिल्ह्यातील इंदापूर तालुक्यात वसलेलं भिगवण हे गाव उजनी धरणाच्या परिसरात आहे. उजनीच्या विस्तीर्ण जलाशयामुळे या भागात मासेमारी आणि मासळीच्या व्यापाराला महत्त्व प्राप्त झालं आहे. या परिसरातील चिलापी माशांना स्थानिक बाजारपेठेत मागणी असून, त्यांच्याशी संबंधित व्यवसायातून अनेकांना रोजगार मिळतो. मच्छीमारांनी पकडलेले मासे बाजारात येतात. व्यापारी त्यांची खरेदी करतात आणि पुढे ते हॉटे",
+      "value": 55,
+      "post_age_days": 1,
+      "scraped_at": "2026-10-26T08:10:56.005317"
+    },
+    {
+      "source": "facebook",
+      "type": "hashtag_post",
+      "hashtag": "puneeats",
+      "text": "Our_punecity is in Pune. 3 days ago 3d · पुणेकरांच्या खवय्येगिरीत भर घालणारं एक शुद्ध शाकाहारी भोजनालय! पुण्याच्या रस्त्या.लगतच सोनपात्र भोजनालय, … साधेपणात आपलेपणा आणि रोजच्या जेवणात घरगुती चवीचा शोध घेणाऱ्यांसाठी एक लक्षवेधी ठिकाण! अशा छोट्या-मोठ्या भोजनालयांमुळेच पुण्याची खाद्यसंस्कृती अधिक खास बनते. पुणेकरांनो, तुमची मदत हवी आहे! सोनपात्र भोजनालयात जेवलेले असाल, तर इथली कोणती डिश सर्वात चांगली आहे? तुमची खरी शिफारस कमेंटमध्ये सांगा; बाकी खवय्यांनाही उपयोग होईल! #OurPuneCity #PuneFoodies #Punekar #PureVeg #PuneEats",
+      "value": 55,
+      "post_age_days": 3,
+      "scraped_at": "2026-10-26T08:12:13.621662"
+    },
+    {
+      "source": "facebook",
+      "type": "hashtag_post",
+      "hashtag": "punefoodblogger",
+      "text": "Dailyfoodbite is in Pune. July 23 · Pune’s Most Affordable Food Offer is Here! Craving delicious Pav Bhaji in Pune? Head to Vishweshwara Pav Bhaji, Wakad and grab these limited-time offers: ₹50 Pav Bhaji ₹50 Tawa Pulao ₹10 Kacchi Dabeli Offer valid only on 23rd & 24th July Don’t miss this budget-friendly food deal! Tag your foodie gang and visit before the offer ends. Vishweshwara Pav Bhaji Near Royal Mithai, Wakad, Pune. Vishweshwara Pav Bhaji Wakad, Vishweshwara Pav Bhaji Pune, Best Pav Bhaji in Wakad, Best Pav Bhaji Pune, ₹50 Pav Bhaji Pune, ₹50 Tawa Pulao Pune, ₹10 Kacchi Dabeli Pune, Wakad Food, Pune Street Food, Budget Food Pune, Affordable Food Pune, Pune Food Offers, Best Food Deals Pune, Pune Food Blogger, Food Near Hinjawadi, Wakad Restaurants, Pune Food Reels #punefoodie #punekar #punestreetfood #foodreels #punefoodblogger",
+      "value": 55,
+      "post_age_days": null,
+      "scraped_at": "2026-10-26T08:12:32.500771"
+    },
+    {
+      "source": "facebook",
+      "type": "hashtag_post",
+      "hashtag": "punefoodblogger",
+      "text": "Pune Food Blogger 2 days ago 2d · ﻿Tus Besos - Remix · Karl Wine · Comment ‘idli’ or ‘location’ for the exact address T…",
+      "value": 55,
+      "post_age_days": 2,
+      "scraped_at": "2026-10-26T08:12:32.547576"
+    },
+    {
+      "source": "facebook",
+      "type": "hashtag_post",
+      "hashtag": "bestrestaurantspune",
+      "text": "Oxford Golf Resort Pune August 20 · Some meals are remembered long after the last bite. At Oxford Golf Resort, dining is about bringing together rich flavours, thoughtful presentation and the pleasure of slowing down over a good meal. From comforting classics to carefully crafted plates, every table has a story of its own. +91 20 6792 1000 | +91 99232 04926 reservations@oxfordgolfresort.com Oxford Golf Resort Pune, dining in Pune, restaurant in Pune, luxury dining Pune, Indian cuisine Pune, golf resort dining, fine dining Pune, best restaurants Pune #OxfordGolfResort #OxfordGolfResortPune #DiningInPune #PuneRestaurants #LuxuryDining #GolfResort #PuneFoodie #FineDiningPune",
+      "value": 55,
+      "post_age_days": null,
+      "scraped_at": "2026-10-26T08:12:50.170677"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punerestaurants",
+      "text": "✨ This rooftop deserves a spot on your Pune bucket list! 🌆🍽️\n\nGolden city views, dreamy boho vibes, delicious multi-cuisine dishes, refreshing mocktails, and the famous Live Tiramisu that steals the show! 🤍✨\n\nWhether it’s a date night, birthday celebration, or a catch-up with friends, Velora is where great food meets unforgettable vibes.\n\n📍Velora, NIBM Road, Pune\n\nSave this for your next outing & tag your foodie partner! ❤️\n\nFollow @mypunediaries_ for more hidden gems in Pune.\n\nVelora Pune, Velora Rooftop, rooftop restaurants Pune, NIBM Road restaurants, best rooftop cafes Pune, romantic restaurants Pune, date night Pune, aesthetic restaurants Pune, live tiramisu Pune, best food in Pune, Pune food guide, Pune food reels.\n\n#sundowner #explorepune #trending #punerestaurants #rooftopviews",
+      "tag_description": "Watch short videos about punerestaurants from people around the world.",
+      "scraped_at": "2026-10-26T08:09:33.844779"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punerestaurants",
+      "text": "Only one in PUNE🤯💦\n\n📍Follow and comment’Water’ for Location \n\n#pune #pcmc #punerestaurants #punecafe #punefood",
+      "tag_description": "Watch short videos about punerestaurants from people around the world.",
+      "scraped_at": "2026-10-26T08:09:33.844779"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punerestaurants",
+      "text": "This fort-themed restaurant in Pune deserves a spot on your must-visit list! 👑\n\n📍Fort by Sahara, Wakad\n\n#punefoodie #punerestaurants #foodieinpune #fortbysahara #punefoodblogger \n\n(Pune restaurant, Fort by Sahara Pune, Fort Restaurant Pune, Royal Theme Restaurant Pune, Family Restaurant Pune, Veg Restaurant Pune, North Indian Food Pune, Fine Dining Pune, Best Restaurants in Pune, Pune Foodie)",
+      "tag_description": "Watch short videos about punerestaurants from people around the world.",
+      "scraped_at": "2026-10-26T08:09:33.844779"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punerestaurants",
+      "text": "20km दूरून परत आलोय फक्त या authentic taste साठी! 🤤🔥\nCreamy Tandoori Chicken पासून Chicken Biryani, Caramel Pudding & refreshing Kokam Soda — सगळंच एकदम must try! ❤️\n\n📍 Shree Sai Krupa Restaurant, Chandan Nagar\n⏰ Open till 3 AM\n\n#PuneFoodie #PuneEats #ChandanNagar #Kharadi #PuneFood PuneRestaurants Foodie ChickenLovers TandooriChicken PuneFoodBlogger MaharashtraFood FoodReels PuneReels",
+      "tag_description": "Watch short videos about punerestaurants from people around the world.",
+      "scraped_at": "2026-10-26T08:09:33.844779"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punerestaurants",
+      "text": "Experience the Luxurious Vibes of New York🗽, Now in Balewadi! ✨😍 ~ New Place Alert 🚨 \n\nTerminal 45 brings together authentic global cuisines, thoughtfully designed interiors, and a dining experience inspired by destinations across the world. 🌎✨\nEvery corner of this stunning restaurant is beautifully designed, making it the perfect spot for a luxurious dining experience on Balewadi High Street, Pune.\n🍽️ Must-Try:\n1. Sunset Getaway\n2. Teriyaki Mushroom Sushi\n3. Cookie Misu\n\n‼️One of Pune’s most premium restaurant & bar experiences!\n\nKeep Supporting: @the.foodie.yatra \n\n#punefood #punerestaurants #balewadi #punefoodblogger #puneeatouts \n\n[ Pune Restaurant, Pune Aesthetic Restaurant, Pune New Places, Balewadi High Street, Pune Lounge, Pune Night Life, Pune Party, Pune Party Places, Pune Clubs,",
+      "tag_description": "Watch short videos about punerestaurants from people around the world.",
+      "scraped_at": "2026-10-26T08:09:33.844779"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punerestaurants",
+      "text": "Caption 🍽️🔥\n\nअस्सल महाराष्ट्रीयन चव, रॉयल Ambiance आणि Comfortable Seating… सगळं काही एका ठिकाणी! 😍❤️\n\n🌶️ Masswadi Thali\n🐟 Pomfret Thali\n🦐 Prawns Thali\n\nFamily Lunch असो, Friends सोबत Dinner किंवा Special Occasion—Deewan Khana मध्ये प्रत्येक घासात मिळतो अस्सल मराठमोळा स्वाद! 👑🔥\n\n📍 Hotel Central Park, Apte Road, Shivajinagar, Pune\n\n#DeewanKhana #MaharashtrianFood #PuneFoodies #PuneRestaurants #punefoodguide",
+      "tag_description": "Watch short videos about punerestaurants from people around the world.",
+      "scraped_at": "2026-10-26T08:09:33.844779"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punerestaurants",
+      "text": "🏔️ Craving authentic Nepali food in Pune?\n\nThe Pahadi Bistro is serving some amazing Nepali flavours that you shouldn’t miss! 🤤\n\nTried their Thukpa, Chicken Jhol Momos, Veg Jhol Momos, Chicken Choila, Chicken Bhuteko and authentic Nepali Thali — every dish was packed with flavour and authenticity. ❤️\n\nSave this place for your next food outing!\n\n📍 The Pahadi Bistro\n\n#PuneFoodie #NepaliCuisine #ThePahadiBistro #PuneRestaurants",
+      "tag_description": "Watch short videos about punerestaurants from people around the world.",
+      "scraped_at": "2026-10-26T08:09:33.844779"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punerestaurants",
+      "text": "A new South Indian spot in Bavdhan that deserves your attention! 🌴✨\n\nBeautiful interiors, comforting flavours and a menu with so many South Indian favourites, this one is definitely worth adding to your Pune food list! 🤌🏻\n\n🍽️ FOOD I TRIED:\n\n• Ghee Podi Masala Dosa\n• Ghee Podi Thatte Idli\n• Thatte Idli\n• Ghee Podi Masala Rice\n• Tamarind Rice\n• Lemon Rice\n• Sambar Rice\n• Filter Coffee Softy\n• Pongal\n\n🎉 OFFER DETAILS:\n\nOrder anything from the menu and pay what you feel like! 😍\n\n📅 4th & 5th September\n👥 Valid for the first 500 customers\n\n📍 Encave Cafe, K Pune Society, Bavdhan, Pune\n\n#PuneFood #PuneFoodies #SouthIndianFood\n#punecity #punerestaurants \nAuthentic South Indian food in Pune, Bangalore-style food in Pune, South Indian restaurant Pune, Bangalore dosa Pune, Tamarind Rice , Ghee Roast Ma",
+      "tag_description": "Watch short videos about punerestaurants from people around the world.",
+      "scraped_at": "2026-10-26T08:09:33.844779"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punerestaurants",
+      "text": "Sunday Spent Well!\nComment and follow for location.\n#sundaybrunch \n#punediaries #trending \n#punerestaurants #punereels",
+      "tag_description": "Watch short videos about punerestaurants from people around the world.",
+      "scraped_at": "2026-10-26T08:09:33.844779"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punerestaurants",
+      "text": "📍 Aloraa Kitchen & Bar, Baner, Pune\n💰 ₹1099 for Unlimited Sunday Brunch\n⏰ 12PM - 4PM | Sun\n\nUnlimited food + live music + pottery + cheese pasta.\nPerfect for your next weekend plan.\n\nSave this for Sunday with your group.\nBali vibes in Pune: Worth it or overhyped? Be honest 👇\n\nFollow @traveltastestory for more such videos\n\n#PuneFood #PuneBrunch #BanerPune #BaliInPune #PuneRestaurants",
+      "tag_description": "Watch short videos about punerestaurants from people around the world.",
+      "scraped_at": "2026-10-26T08:09:33.844779"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punerestaurants",
+      "text": "If you’re in Pune, you HAVE to try @july7pune and thank me later! 🫶🏻✨\n\nI honestly wasn’t expecting to love this place this much. From the beautiful boho aesthetics and dreamy ambience to the food and service, everything was just so on point.\n\nWe tried:\n🍗 Resham Patti Chicken absolutely loved it\n🐟 Tandoori Pomfret so well done\n🍚 Crackling Pot blue pea edamame rice with chicken in chilli bean sauce, and THIS was my favourite! 🤌🏻 If you’re visiting July 7, please don’t skip this one.\n\nAnd of course, we had to end with their Orange Lava Cake 🍊✨\n\nA special shoutout to Krishna, who assisted us throughout and helped us choose what to order. He suggested almost everything we tried, and honestly, every single recommendation was a hit! ❤️\n\nThe vibe, the aesthetics, the food, the service — everything",
+      "tag_description": "Watch short videos about punerestaurants from people around the world.",
+      "scraped_at": "2026-10-26T08:09:33.844779"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punerestaurants",
+      "text": "Tag Khekda Lover 😍\n\nLocation: 📍 Hotel tuljai , velha road near Malegaon nasrapur didghar pune 412213\n\n#puneblogger #crabmasala #khekdamasala #punefoodblogger #punerestaurants",
+      "tag_description": "Watch short videos about punerestaurants from people around the world.",
+      "scraped_at": "2026-10-26T08:09:33.844779"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punerestaurants",
+      "text": "Cafe in the middle of a forest in Pune🌿\n\n#pune #punecafe #punefood #punerestaurants #puneplaces \n\n(Hidden Cafe in Pune, Forest Cafe Pune, Best Cafes in Pune, Pune Cafes, Pune Hidden Gems, Peaceful Cafe in Pune, Nature Cafe Pune, Must Visit Cafe Pune, Pune Coffee Shop, Cafe Hopping Pune, Weekend Getaway Pune, Offbeat Places in Pune, Pune Food Spots, Pune Date Spot, Places to Visit in Pune)",
+      "tag_description": "Watch short videos about punerestaurants from people around the world.",
+      "scraped_at": "2026-10-26T08:09:33.844779"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punerestaurants",
+      "text": "POV: Your dinner comes with a train journey 🚂😍\nMaharashtra’s 1st Train-Themed Restaurant, right here in Pune! ✨\nWould you visit this place? 👀\n\nFollow for more @bite_the_journey \n.\n.\n.\n#PuneFoodies #PuneRestaurants #PuneReels #MaharashtraFoodies #ViralReels",
+      "tag_description": "Watch short videos about punerestaurants from people around the world.",
+      "scraped_at": "2026-10-26T08:09:33.844779"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punerestaurants",
+      "text": "Sunday plans are officially sorted! 🥂✨\n\n​If you’re looking for the ultimate weekend reset with amazing food, chilled boozy vibes, and live acoustic music, Clove Family Restaurant & Bar is the place to be!\n​From Korean Cheese Garlic Bread and Gourmet Chaat Boards to Khowsuey, Tikka, and delicious desserts like Nutella Bomboloni — experience an unlimited grand spread without breaking the bank! 😍🔥\n\n​✨ UNLIMITED LAVISH BRUNCH STARTING @ ₹499/-\n​📅 When: Every Saturday & Sunday\n🕛 Time: 12:00 PM Onwards\n📍 Location: Bhumkar Chowk, Wakad, Pune\n\n​\n#PuneFoodie #Wakad #PuneRestaurants #PuneFoodBlogger #PuneBrunch WakadPune PuneEatables PuneLife\n​Food & Buffet Trending:\nSundayBrunch UnlimitedBuffet BoozyBrunch PuneFoodies FoodReelsIndia BuffetInPune PuneNightlife PlacesInPune",
+      "tag_description": "Watch short videos about punerestaurants from people around the world.",
+      "scraped_at": "2026-10-26T08:09:33.844779"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punerestaurants",
+      "text": "Some places don’t just serve food—they serve an experience. 🤍✨\nFrom the dreamy interiors to every bite on the table, Cherie is one of those places you’ll want to keep coming back to.\n📍Cherie, Hinjewadi, Pune\n\n#CheriePune #PuneFoodie #Hinjewadi #PuneRestaurants #FoodReels",
+      "tag_description": "Watch short videos about punerestaurants from people around the world.",
+      "scraped_at": "2026-10-26T08:09:33.844779"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punerestaurants",
+      "text": "🍽️ Craving a delicious feast? Head to Salt Restaurant, Amanora Mall, Pune!\n✨ Veg buffet सिर्फ ₹945 से और Unlimited Non-Veg सिर्फ ₹1050!\n😋 Perfect place for a hearty meal with family & friends.\n📍 Amanora Mall, Pune\n\n#SaltRestaurant #AmanoraMall #PuneFoodies #PuneRestaurants #BuffetLovers UnlimitedFood FoodieLife PuneFood",
+      "tag_description": "Watch short videos about punerestaurants from people around the world.",
+      "scraped_at": "2026-10-26T08:09:33.844779"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punerestaurants",
+      "text": "South Indian Food आवडत असेल तर कर्वे रोडवरील हे ठिकाण नक्की ट्राय करा! 😍\n\n📍 Draavida by Kahwa, Karve Road, Pune\n\nतुमचा आवडता South Indian Dish कोणता? Comment करा! 👇\n\n#OGPunekar #PuneFoodie #SouthIndianFood #HiddenGem #PuneRestaurants KarveRoad DraavidaByKavya FoodLovers",
+      "tag_description": "Watch short videos about punerestaurants from people around the world.",
+      "scraped_at": "2026-10-26T08:09:33.844779"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punerestaurants",
+      "text": "100% vegetarian!Authentically Neapolitan Unapologetically delicious 🍕🌿\n\nFrom our handcrafted sourdough to every wood-fired Margherita, every bite is made with passion.\n\n📍 Basil Pizzeria, Gangadham Chowk, Bibwewadi Pune\n\n #basilpizzeriapune🌿 #punepizzalovers #punerestaurants #punepizzalovers #woodfiredoven \n\n(Pune Cafe,Pune Food,Gangadham Chowk,Bibwewadi,100% Veg ,Neapolitan Pizza,Wood Fired Pizza,Fresh Mozzarella,In-House Sourdough,Italian Food ,Pizza Lovers)",
+      "tag_description": "Watch short videos about punerestaurants from people around the world.",
+      "scraped_at": "2026-10-26T08:09:33.844779"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punerestaurants",
+      "text": "📍 LCR Gymkhana .\n.\n.\n.\n.\n.\n.\n.\n.\n#punerestaurants #lcrgymkhana #bestpunerestaurants #aesthicrestaurants",
+      "tag_description": "Watch short videos about punerestaurants from people around the world.",
+      "scraped_at": "2026-10-26T08:09:33.844779"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punerestaurants",
+      "text": "A new dining spot in Pune! ✨🍽️\nHad a lovely evening at @saltrestaurantsin Amanora Mall — from refreshing mocktails to delicious Indian favourites and a sweet Rasmalai finish. ❤️\n\nDefinitely a spot to add to your Pune food list! 😍\nWould you try it? 👇\n\n#SALT #AmanoraMall #PuneFoodie #PuneEats #PuneRestaurants PuneFoodBloggers",
+      "tag_description": "Watch short videos about punerestaurants from people around the world.",
+      "scraped_at": "2026-10-26T08:09:33.844779"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punerestaurants",
+      "text": "✨ Where every meal feels like a celebration! 🥂\n\nLooking for a premium fine dining experience in Pune? 🍽️❤️\n**Indie Fine Dining, Aundh** is the perfect spot for family lunches, elegant dinners, birthdays, anniversaries & every special occasion. ✨\n\nExperience the legacy of **Karol Baug** with delicious food, luxurious ambience, and warm hospitality—all at a prime location in Aundh.\n\n📍 Indie Fine Dining, Aundh\n\n#pune #aundh #punefoodies #finediningpune #punerestaurants \n\nLuxuryDining FamilyDinner BirthdayCelebration AnniversaryDinner KarolBaugLegacy PuneEats FoodReels FoodBlogger PuneriMaina2",
+      "tag_description": "Watch short videos about punerestaurants from people around the world.",
+      "scraped_at": "2026-10-26T08:09:33.844779"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punerestaurants",
+      "text": "Pune, are you ready for a dining experience that feels straight out of the jungle? 🌳🔥\n\nWelcome to @bonfirepune a one-of-a-kind jungle-themed dining destination spread across 5 acres and surrounded by 5000+ trees! From private tents and your own personal bonfire to live music, DJ nights and delicious multicuisine food, this is more than just a restaurant… it’s an experience! ✨\n\nAnd here’s the best part! 🤩\nShravan Special Offer: Get Veg Manchurian, Crispy Corn & French Fries for just ₹99 each! 🍟🔥\n\n📅 Offer valid till 11-09-2026\n📍 Bonfire Restaurant, Near Life Republic, Marunji, Hinjewadi, Pune\n📞 8100919293\n\nTag your gang and plan your next jungle dining experience! 🌿🔥\n\n#BonfireRestaurant #PuneFoodies #PuneRestaurants #JungleDining #Hinjewadi \n\nMarunji PuneFood FoodReels PuneDiaries ShravanSpe",
+      "tag_description": "Watch short videos about punerestaurants from people around the world.",
+      "scraped_at": "2026-10-26T08:09:33.844779"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punerestaurants",
+      "text": "🍽️✨ Food, Luxury & Party Vibes — सगळं एकाच ठिकाणी! 😍\n\nArambh 24K मध्ये आम्ही Try केले Dim Sum, Sushi, Pink Lady Mocktail, Arambh Special, Veg Jalfrezi, Biryani आणि शेवटी Delicious Mango Cheesecake! 🤤🔥\n\nआणि Ladies, तुमच्या पुढच्या Kitty Party साठी ही Luxurious & Photogenic Place नक्कीच Save करा! 💃✨\n\n📍 Arambh 24K Multi-Cuisine Restaurant, Pune\n\n#Arambh24K #PuneRestaurants #PuneFoodies #PuneFoodBloggers #KittyPartyPune PuneFood PuneVibes MultiCuisineRestaurant PuneEats Foodie",
+      "tag_description": "Watch short videos about punerestaurants from people around the world.",
+      "scraped_at": "2026-10-26T08:09:33.844779"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punerestaurants",
+      "text": "Authentic Kolhapuri flavors have arrived in Pune! 🔥🥘 From spicy Tambda Rassa to creamy Pandhra Rassa, every bite is packed with rich taste. Don’t miss this newly opened spot!\n\n📍Shrimant \nKaspte Vasti , Wakad , Pune\n\n#KolhapuriThali #PuneFood #MuttonThali #FoodieIndia #PuneRestaurants\n\nSearch Terms: Kolhapuri Thali Pune, Best Mutton Thali Pune, New Restaurant Pune, Authentic Maharashtrian Food, Tambda Pandhra Rassa",
+      "tag_description": "Watch short videos about punerestaurants from people around the world.",
+      "scraped_at": "2026-10-26T08:09:33.844779"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punerestaurants",
+      "text": "❤️ काही ठिकाणं मनात कायमची घर करून जातात...\n\nउबदार वातावरण, आपुलकीची सेवा, आणि आपल्या माणसांसोबत घालवलेले सुंदर क्षण... ✨\n\nभन्नाट मिसळ ही फक्त खाण्याची जागा नाही, तर प्रत्येक भेट आनंदाची आठवण बनवणारा अनुभव आहे.\n\nया... निवांत बसा... गप्पा मारा... आणि प्रत्येक क्षणाचा आनंद घ्या. 🌶️\n\n📍 पत्ता:\nSai Krupa Apartments, 770, Bhandarkar Rd, Deccan Gymkhana, Pune, Maharashtra 411004\n\n✨ तुमच्या स्वागतासाठी आम्ही नेहमीच तयार आहोत!\n\n#भन्नाटमिसळ #BhannatMisal #MisalPav #PuneFood #DeccanGymkhana #PuneFoodies #AuthenticMisal #MaharashtrianFood #FoodLovers #Foodie #RestaurantVibes #PuneRestaurants #MisalLovers #SpicyFood #TasteOfMaharashtra #VisitUs #GoodFoodGoodMood #FamilyRestaurant #PuneEats #MustVisitPune",
+      "tag_description": "Watch short videos about punerestaurants from people around the world.",
+      "scraped_at": "2026-10-26T08:09:33.844779"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punerestaurants",
+      "text": "A perfect place for good food, beautiful ambience & memorable celebrations! ✨🍽️\n\nSilver Oak offers delicious food, a lovely outdoor seating area for a relaxed vibe, and a comfortable indoor seating space for family dinners, parties & celebrations. Whether you’re planning a get-together or simply craving a great meal, this place is definitely worth a visit! ❤️\n\nAddress:\nKopargaon - Shirdi - Ahilyanagar - \nPune Highway, \nnear Shell Petrol Pump, \nWagholi Pune\n\n#SilverOak #PuneRestaurants #PuneFoodies #PuneFoodBloggers #PuneEats",
+      "tag_description": "Watch short videos about punerestaurants from people around the world.",
+      "scraped_at": "2026-10-26T08:09:33.844779"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punerestaurants",
+      "text": "🍟✨ Crispy bites, cozy lights, and flavours that steal the spotlight.\n\nAt Pop Tate’s, every table comes with great food, better conversations, and the kind of good vibes that keep you coming back. ❤️‍🔥\n\nGather your favourite people, settle in, and make your next meal one to remember. 🍔🥂🎶\n\nFor reservations:\n📍 Pop Tate’s, Phoenix Avenue of Stars, Pune\n\n#PopTates #PhoenixAvenueOfStars #PuneFoodies #GoodFoodGoodVibes #FoodAndDrinks #PuneRestaurants #Foodie #DiningOut #WeekendVibes",
+      "tag_description": "Watch short videos about punerestaurants from people around the world.",
+      "scraped_at": "2026-10-26T08:09:33.844779"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punerestaurants",
+      "text": "Pune really needed a place this BIG! 😍🔥 \nThis looks like the next must-visit spot in Kalyani Nagar!\n\nCheck first pin comment for exact location !\n\n#puneeatouts #punerestaurants #punereels #punediary \n\nbiggest restaurant in Pune, new restaurant in Pune, Kalyani Nagar restaurants, best restaurants in Kalyani Nagar, new restaurant in Kalyani Nagar, Pune food places, Pune restaurant, must visit restaurants in Pune, luxury restaurants Pune, biggest dining destination Pune, foodies of Pune, Pune food blogger",
+      "tag_description": "Watch short videos about punerestaurants from people around the world.",
+      "scraped_at": "2026-10-26T08:09:33.844779"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punerestaurants",
+      "text": "comment for location 🫢\n\n#pune #punecity #punerestaurants #fyp #explorepage✨",
+      "tag_description": "Watch short videos about punerestaurants from people around the world.",
+      "scraped_at": "2026-10-26T08:09:33.844779"
+    },
+    {
+      "source": "instagram_ocr",
+      "type": "ocr_reel",
+      "hashtag": "punerestaurants",
+      "post_url": "https://www.instagram.com/reel/Daf1OU4srv3/",
+      "spot": "Get Hot Food",
+      "text": "Get Hot Food",
+      "scraped_at": "2026-10-26T08:10:21.762447"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punefoodie",
+      "text": "🍦Pune’s most VIRAL soft serve is worth the hype! 🤎\n\nThe iconic Bournvita Soft Serve at @bangalore_canteen is the perfect monsoon indulgence—creamy, chocolatey, and seriously addictive. 🌧️🍫\n\n(Pune Viral dessert, food blogging, Viral coffee softy, Bangalore canteen, Must try desserts in Pune, Chocolate, Icecream,Food, Weekend vibes, Weekend, Trending, Monsoon, Chocolate lover, Pune food, Pune foodie, Explore Pune, PuneEats, FoodReels, InstaFood, MustTryInPune)\n#foodlover #punefoodblogger #musttry #foodgasm #trendingreel \n\nHave you tried this yet?",
+      "tag_description": "Watch short videos about punefoodie from people around the world.",
+      "scraped_at": "2026-10-26T08:12:24.540670"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punefoodie",
+      "text": "A new Pune find worth adding to your list. ✨\n@chaayos.experience \n\nGood food, beautiful vibes & an experience that’s hard to miss. 🤎\n\nCHAAYOS Experience Café\n\n📍 Baner | Pashan | Punawale | Wakad | Mahalunge | Hinjewadi | Kharadi\n\nSave this for your next outing! 📌\n\n#instagram #viral #trending #instagood #instadaily \n.\n.\n.\n.\nCHAAYOS Experience Café, CHAAYOS Experience, Chaayos Pune, Pune cafes, best cafes in Pune, Pune cafe hopping, cafes to visit in Pune, trending cafes Pune, aesthetic cafes Pune, beautiful cafes Pune, Pune food, Pune foodie, Pune foodies, Pune food blogger, Pune lifestyle, Pune lifestyle influencer, Pune places to visit, things to do in Pune, weekend places Pune, weekend plans Pune, café experience, cafe vibes, aesthetic places Pune, food and lifestyle, lifestyle influence",
+      "tag_description": "Watch short videos about punefoodie from people around the world.",
+      "scraped_at": "2026-10-26T08:12:24.540670"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punefoodie",
+      "text": "Pune, are you ready for a dosa feast? 🤩🔥\n\nMumbai-style dosas have finally made their way to Pune, and @duggus_dosa is serving 125+ varieties of dosas! 😍\n\nFrom the delicious Mysore Bhaji Dosa to the unique Matka Dosa and the crazy Volcano Dosa 🌋 there’s something for every dosa lover.\n\nWhat I also loved is their focus on quality, no soda, no fermentation, traditional stone-ground chutneys, premium ingredients and dosas prepared in pure butter. ❤️\n\n📍 Duggu’s Dosa\nShop No. 15, Medical College Rd, Bharati Vidyapeeth Back Gate, Chandrabhaga Nagar, Dhankawadi, Pune\n\nWhich dosa would you try first? 👇\n\n#southindianfood #PuneFood #PuneFoodie #PuneEats #DosaLovers\n\nDuggu’s Dosa Pune, Dosa in Pune, Best Dosa in Pune, Pune Food, Pune Foodie, Pune Street Food, Pune Food Places, Pune Restaurants, Dhanka",
+      "tag_description": "Watch short videos about punefoodie from people around the world.",
+      "scraped_at": "2026-10-26T08:12:24.540670"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punefoodie",
+      "text": "Newly opened 2nd outlet of kairali cafe in dhanori 📍🌴\n\n(Kerala food in Pune, best Kerala food in Pune, best Kerala sadhya in Pune, veg pothi Choru, veg Kerala meal, banana leaf Kerala meal in Pune, Kerala cafe in lohegaon, Kerala cafe in dhanori Pune, Kerala cafe food on Porwal road, Onam Sadhya, Onam Feast, Kerala Sadhya, Traditional Food, Kerala Vegetarian Feast, Kerala Food, South Indian Food, Authentic Kerala Food, Banana Leaf, Matta Rice, Rice, Sambar, Curries, Papadam, Banana Chips, Ada Pradhaman, Rice Kheer, Payasam, Vegetarian Food, Pune Food, Pune Restaurants, Pune Foodie, Pune Food Blogger, Pune Food Guide, Food Reels, Food Review, Explore Pune)\n#food #southindian #pune #keralafood #cafe",
+      "tag_description": "Watch short videos about punefoodie from people around the world.",
+      "scraped_at": "2026-10-26T08:12:24.540670"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punefoodie",
+      "text": "Murli Bhel is one of those old- school Pune spots that’s been keeping things simple and seriously chatpata. 🌶️🥜\n\nA plate loaded with bhel, crunchy farsan, onions, chutneys and just the right amount of masala basically, that perfect sweet, spicy, tangy Pune-style mix. 🤌🏼\n\nWhat makes it even better? \nYou’ll usually find people stopping by for a quick plate, grabbing their bhel and carrying on with their day because when a street-food spot becomes a regular, you know it’s doing something right. \n\nIf you’re around Camp and craving something properly chatpata, Murli Bhel is definitely worth adding to your list. 😋\n\n📍 Murli Bhel, Camp, Pune\n\n{Murli bhel, street food, camp Pune, the Pune foodie, must try Pune, famous bhel in Pune} \n\n#murliBhel #thepunefoodie #punestreetfood #punekar  #puneeats",
+      "tag_description": "Watch short videos about punefoodie from people around the world.",
+      "scraped_at": "2026-10-26T08:12:24.540670"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punefoodie",
+      "text": "Tag your burger paglu\n@smashup06 \n#punefoodie #smashburger #kausarbaug #puneburger \n.\n.\n.\n.\n.\n[Smash Burger, Burger Lovers, Street Food, Street Food India, Burger Reels, Pune Foodie, Pune Eats, Pune Street Food ,Pune Food Reels, Burger Hunt , Food Reels, Pune Foodies, Pune SmashBurger]",
+      "tag_description": "Watch short videos about punefoodie from people around the world.",
+      "scraped_at": "2026-10-26T08:12:24.540670"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punefoodie",
+      "text": "Have you been here before?\n\n.\n\n#food #japanese #pune #punefoodie #vlog\n\nJapanese, ramen, Pune, Pune foodie, best ramen in Pune, Pune restaurants, vlog, food review",
+      "tag_description": "Watch short videos about punefoodie from people around the world.",
+      "scraped_at": "2026-10-26T08:12:24.540670"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punefoodie",
+      "text": "📍 Location Name & Address\n\n​Spot: Coffee Brewday\n\n​Address: Near EON Free Zone, Kharadi, Pune, Maharashtra\n\nLooking for the ultimate coffee fix in Kharadi without breaking the bank? ☕✨ Coffee Brewday serves rich, premium brews made with fresh Amul milk and authentic Robusta coffee starting at just ₹30! \n.\n.\n\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n\nCoffee Brewday, Best Coffee in Kharadi, Budget Cafe Pune, Coffee Brewday Kharadi, Pocket Friendly Cafe Pune, Kharadi Food Guide, ₹30 Coffee Kharadi, Best Cold Coffee Kharadi, Hot Chocolate Spot Pune, Thick Shakes Kharadi, Mojito Pune, Amul Milk Coffee, EON Free Zone Kharadi, WTC Kharadi, Evening Coffee Break, Kharadi IT Park Eats, Corporate Hangout Kharadi, Cafe Under 50 Pune, Kharadi Student Hangout, Pune Foodie, Kharadi Eats, Pune Food Blogger, Hidden Gem",
+      "tag_description": "Watch short videos about punefoodie from people around the world.",
+      "scraped_at": "2026-10-26T08:12:24.540670"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punefoodie",
+      "text": "पुण्याची Viral “पोहे दीदी” 😍🔥\n\nआणि तिच्या हातचे इतके Soft कांदे पोहे… की पहिला घास घेताच मन जिंकलं! 🤤❤️\n\nपण या चवीमागचं Secret आहे — भाऊ पोहा! ❤️\n\n११ वर्ष. एक शहर. एक चव.\n२००+ Merchants चा विश्वास.\n१००% Natural. 🌿\n\nम्हणूनच… पोहा म्हणजे भाऊ पोहा! ✅🔥\n\nतुम्हालाही Bulk मध्ये पोहा हवा असेल किंवा Business साठी Bulk Order करायचा असेल, तर भाऊ पोहाशी नक्की संपर्क करा. 📦🤝\n\n📞 +91 88895 36631\n📞 +91 93006 24334\n\n📍 श्री समर्थ स्नॅक्स, लेन नं. ४, कमिन्स कॉलेज रोड, कर्वेनगर, पुणे\n\n#BhauPohe #PuneFood #KandePohe #PuneStreetFood #Punekar\n\nBhau Pohe, Kande Pohe Pune, Best Pohe in Pune, Pune Street Food, Pune Food, Pune Foodie, Karvenagar Food, Pune Breakfast, Poha Supplier, Bulk Poha Order, Poha Business, Natural Poha, Marathi Breakfast, Pune Viral Food",
+      "tag_description": "Watch short videos about punefoodie from people around the world.",
+      "scraped_at": "2026-10-26T08:12:24.540670"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punefoodie",
+      "text": "Vada Pav Day just got better! 😍🔥\nOn 23rd August, celebrate your love for Mumbai’s favourite snack with a BUY 1 GET 1 FREE offer at Rohit Wadewale! 🌶️❤️\n\nAnd while you’re there, don’t miss their other favourites like Kothimbir Vadi, Thalipeeth, Aloo Paratha & Samosa. 🤤\n\n📍 Available at 50+ selective Rohit Wadewale outlets\n📅 23rd August | Vada Pav Day\n\nTerms & Conditions Apply.\n\n(Vada Pav Day Pune, Rohit Wadewale Pune, Vada Pav Pune, Best Vada Pav in Pune, Pune Food Offers, Pune Food Reels, Pune Street Food, Pune Foodie, Pune Reels, Food Blogger, Food Lover, Food Instagram ) \n\n#VadaPavDay #RohitWadewale #VadaPav #VadaPavPune #PuneFood PuneFoodie PuneFoodies PuneFoodBloggers PuneFoodReels PuneStreetFood PuneEats PuneFoodGuide Foodie IndianStreetFood MaharashtrianFood PuneRestaurants PuneFoodLo",
+      "tag_description": "Watch short videos about punefoodie from people around the world.",
+      "scraped_at": "2026-10-26T08:12:24.540670"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punefoodie",
+      "text": "Unlimited बासुंदी थाळी 😍\n@basari_pure_veg_and_snacs \n\nFor Contact - ‪9096772307‬\n\nUnlimited Thali only ₹250/- \n\nFollow @beinghadapsarkar for more \n\n#hadapsar #hadapsarkar #beinghadapsarkar #unlimited #shravanspecial \n\n( Hadapsar food, Hadapsar restaurants, DP Road Hadapsar, Basari Hotel, Basari Hotel Hadapsar, unlimited basundi thali, unlimited thali Hadapsar, basundi thali, thali in Hadapsar, Hadapsar foodie, Hadapsar foodies, Hadapsar food places, Pune food, Pune foodie, Pune restaurants, Pune food blogger, food in Hadapsar, Marathi food, unlimited thali Pune, best thali in Hadapsar, Being Hadapsarkar )",
+      "tag_description": "Watch short videos about punefoodie from people around the world.",
+      "scraped_at": "2026-10-26T08:12:24.540670"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punefoodie",
+      "text": "I’ve found my go-to spot for Indori food in Pune! 🥹 The food, the warmth, and the sweetest staff — everything makes you want to come back.\nAlready planning my next visit with family! 🫶🏻 T3 Café, you’re officially on my regular list! ❤️\n\n📍 T3 Cafe, Bavdhan, Pune\n\n#T3Cafe #IndoriFood #IndoriFoodInPune #PuneFoodie #explorepage \n\nT3 Cafe, T3 Cafe Pune, T3 Cafe Bavdhan, Indori food Pune, Indori food in Pune, Pune food, Pune cafes, Pune foodie, Pune eats, Indori food, baked samosa, Indori lassi, Pune food blogger, Pune food recommendations, Pune reels, food reels, cafe hopping Pune, family cafe Pune",
+      "tag_description": "Watch short videos about punefoodie from people around the world.",
+      "scraped_at": "2026-10-26T08:12:24.540670"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punefoodie",
+      "text": "दूध डब्बा 😋😍🔥. \nTIME: 1pm to 11pm\nLocation 👇🏾\nस्वामीनारायण मंदिराच्या समोर, इंजिनिअरिंग चाय शेजारी, नऱ्हे, पुणे.\n\n.\n.\n.\n\n#DudhDabba #BunMaska #MasalaDudh #PuneFood #PuneFoodie PuneFoodBlogger \n.\n.\n.\nKeywords: Dudh Dabba, दूध डब्बा, Bun Maska, बन मस्का, Masala Dudh, मसाला दूध, Pune Food, Pune Foodie, Pune Food Blogger, Pune Street Food, Maharashtra Food, Marathi Food, Street Food India, Bun Maska Lover, Dudh Lover, Chai Lover, Evening Snacks, Pune Cafe, Food Blogger, Food Lover, Foodie Life, Must Try Food, Trending Food, Viral Food, Food Reels, Instagram Reels, Pune Reels, Delicious Food, Local Food, Authentic Taste, Traditional Taste, Indian Street Food, Food Exploration, Explorer_Rj",
+      "tag_description": "Watch short videos about punefoodie from people around the world.",
+      "scraped_at": "2026-10-26T08:12:24.540670"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punefoodie",
+      "text": "📍 Pune | 5 Famous Modak Spots\n\nGanpati season in Pune means one thing — MODAK!\n\nWe tried 5 different modaks across the city, from soft and traditional to beautifully crafted and flavourful ones.\n\nBut the real question is… which one deserves the #1 spot?\n\nWatch till the end to find out our favourite!\n\nSave this Reel for your Ganpati celebrations and share it with a true Modak lover.\n\nWhat’s your favourite Modak spot in Pune? Tell us in the comments!\n\n#Modak #PuneFood #GanpatiPune #Ganeshotsav Curryosity\n\n[Pune Modak, Best Modak in Pune, Famous Modak Pune, Modak Places Pune, Modak Shops Pune, Ukadiche Modak Pune, Ganpati Modak, Ganpati Festival Pune, Ganeshotsav Pune, Pune Ganpati, Ganpati Food Pune, Traditional Modak Pune, Maharashtrian Modak, Maharashtrian Sweets, Modak Lover, Modak Season",
+      "tag_description": "Watch short videos about punefoodie from people around the world.",
+      "scraped_at": "2026-10-26T08:12:24.540670"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punefoodie",
+      "text": "@amritleelapune brings Rakhsa Bandhan Special Unlimited Banarasi Veg Thali with Unlimited Ghewar !!\n\nThe celebration of Rakshabandhan is incomplete without the juicy Ghewar and Amrit Leela at Modern Colony, Pune are serving it unlimited for this special occasion.\n\nTheir unlimited veg thali serves delicious 30 veg items including 4 sweets : all unlimited!!\n\nThey bring the true flavours of Banaras with most delicious Chaats, taking us straight down the khau gallis of Banaras.\n\nSo guys and girls, head to Amrit Leela Thali Restaurant with your loved Brother and Sister and enjoy this beautiful festival to the fullest ❤️\n\nFollow #bhukkad_yatri for more such interesting content.\n\n[Rakshabandhan, Rakhi Special, Raksha Bandhan 2026, Amrit Leela, Model Colony, Pune Food, Pune Foodie, Unlimited Thali",
+      "tag_description": "Watch short videos about punefoodie from people around the world.",
+      "scraped_at": "2026-10-26T08:12:24.540670"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punefoodie",
+      "text": "Pune मध्ये Momos lovers असाल तर हे ठिकाण save करून ठेवा! 📍🥟\n.\n.\n.\nPune Food | Pune Foodie | Pune Street Food | Sadashiv Peth Food | Sadashiv Peth | Momos in Pune | Best Momos in Pune | Chicken Momos | Peri Peri Momos | Chicken Peri Peri Momos | Creamy Momos | Momos Lover | Pune Street Food Spots | Pune Food Places | Pune Food Vlog | Foodie Pune | Must Try Food Pune | Viral Food Pune | Pune Food Reels | Maharashtra Food\n\n#PuneFood #PuneFoodie #PuneFoodBloggers #PuneStreetFood #SadashivPeth MomosInPune ChickenMomos PeriPeriMomos MomosLover FoodiePune PuneFoodVlog PuneEats PuneFoodReels StreetFoodIndia FoodReels FoodVlogger MomosLovers PuneFoodies",
+      "tag_description": "Watch short videos about punefoodie from people around the world.",
+      "scraped_at": "2026-10-26T08:12:24.540670"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punefoodie",
+      "text": "Karve Nagar’s first authentic Pan Asian café!\n@uukii.cafe is serving the kind of food that keeps you planning your next visit before you’ve even finished your meal. 🥢🔥\n\nFresh handmade Gyoza, flavour-packed Bang Bang Noodles and Japanese-style Sandos that deliver big flavours without burning a hole in your pocket.\n\nIf you’re looking for a new comfort food spot in Pune, UUKII deserves a place on your list.\n\n📍UUKII Pan Asian Cafe, Karve Nagar\n\nUUKII, UUKII Pan Asian Cafe, Karve Nagar, Karve Nagar Food, Pune Food, Pune Foodie, Pune Cafes, Cafe Hopping Pune, Pan Asian Cafe Pune, Asian Food Pune, Japanese Food Pune, Korean Food Pune, Chinese Food Pune, Bang Bang Noodles, Udon Noodles, Gyoza, Chicken Gyoza, Cottage Cheese Gyoza, Japanese Sando, Katsu Sando, Noodle Lover, Food Reels, Pune Reels, N",
+      "tag_description": "Watch short videos about punefoodie from people around the world.",
+      "scraped_at": "2026-10-26T08:12:24.540670"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punefoodie",
+      "text": "Send this to them 💌🥥\n\nNewly Opened South Indian Cafe 🌴⭐️\nSave this for next Dosa - Date 🪷\n\nFollow - @shrutixplores \n\n(South Indian cafe in Pune, South Indian food Pune, new cafe in Baner, new restaurant in Pune, Baner cafes, Baner food spots, Pune food places, Pune foodie, breakfast in Pune, South Indian breakfast, best cafes in Baner, newly opened cafe Pune, Pune food guide, cafes in Baner Pune, Pune food blogger)\n\n#viral #fyp #pune #fypppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp #trending",
+      "tag_description": "Watch short videos about punefoodie from people around the world.",
+      "scraped_at": "2026-10-26T08:12:24.540670"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punefoodie",
+      "text": "This weekend khane mein kya khaoge is not a question! \n\nJust gather the crew, head over to TC and try out our all our New Thalis. \n\n📍Baner Main Road, Opposite Mauli Garden, Next to Chitale Bandhu, Baner, Pune - 411045.\n\n☎️+91-9156033227\n☎️ +91 9156033236\n\n(Thali Circle, Where Life Comes Full Circle, Maharashtrian Food, Dine In, Pune, Foodies of Instagram, Pune Foodie)",
+      "tag_description": "Watch short videos about punefoodie from people around the world.",
+      "scraped_at": "2026-10-26T08:12:24.540670"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punefoodie",
+      "text": "Baner’s newest South Indian spot is here! 👀🥥\nSave this one for your next Dosa-date! 🌴\n\n#southindiancafe #banercafes #banerpune #punefoodie #punefoodbloggers \n\n(South Indian cafe in Pune, South Indian food Pune, new cafe in Baner, new restaurant in Pune, Baner cafes, Baner food spots, Pune food places, Pune foodie, breakfast in Pune, South Indian breakfast, best cafes in Baner, newly opened cafe Pune, Pune food guide, cafes in Baner Pune, Pune food blogger)",
+      "tag_description": "Watch short videos about punefoodie from people around the world.",
+      "scraped_at": "2026-10-26T08:12:24.540670"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punefoodie",
+      "text": "What do you think of this place ? 😍\n.\n.\n#viral #fyp #pune #foodlover #viralreels \n.\nPune Food | PCMC Food | Ravet | Ravet Food | Taste of Indore | Indori Chaat | Jalebi Rabdi | Best Chaat in Pune | Best Street Food | Punawale | Tathawade | Kiwale | Nigdi | Akurdi | Pradhikaran | Dehu Road | Pimpri | Chinchwad | Thergaon | Wakad | Food Reels | Pune Food Blogger | Pune Foodie | Hidden Food Spots | New Restaurant Alert | Must Try in PCMC | Weekend Food Hunt",
+      "tag_description": "Watch short videos about punefoodie from people around the world.",
+      "scraped_at": "2026-10-26T08:12:24.540670"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punefoodie",
+      "text": "Must try Akkha Masoor in pune🙌\n@vadhiv_akkha_masoor \n\nPune food, Pune foodies, Pune food blogger, Pune food vlog, Pune food reels, Pune restaurants, Pune restaurants to visit, Pune food places, best food in Pune, famous food in Pune, Pune foodie, foodies of Pune, Pune eats, Pune dining, Pune food recommendations, Pune food guide, Pune food spots, Pune food scene, Pune local food, Marathi food, Maharashtrian food, authentic Maharashtrian food, Maharashtrian cuisine, Akkha Masoor, Akkha Masoor Pune, Vadhiv Akkha Masoor, Vadhiv Akkha Masoor Pune, masoor usal, masoor rassa, Maharashtrian thali, Marathi thali, veg food Pune, veg food lovers, traditional Maharashtrian food, authentic food Pune, budget food Pune, affordable food Pune, must try food Pune, hidden food gems Pune, Pune food discovery",
+      "tag_description": "Watch short videos about punefoodie from people around the world.",
+      "scraped_at": "2026-10-26T08:12:24.540670"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punefoodie",
+      "text": "Pune just got a new dreamy place🤎🥂✨\n\nThe moment you step in it feels like a whole different world of earthy tones, dreamy ambience & delicious food🌟\n\nSave & share for your visit💌\n\nFollow @explore_with_pranjali for more spots🫶\n\n[ Pune cafes, Pune food, Pune restaurants, Pune foodie, Pune food blogger, Pune cafe hopping, Pune food guide, best cafes in Pune, new cafes in Pune, new restaurants in Pune, Pune hidden gems, Pune places to visit, aesthetic cafes Pune, aesthetic places Pune, dreamy cafe, earthy cafe, beautiful cafe interiors, cozy cafe, European cafe Pune, food and ambience, cafe recommendations Pune, things to do in Pune, Explore, Pune lifestyle, Fyp ]\n\n#newopening #reels #pune #explore #punerestaurants",
+      "tag_description": "Watch short videos about punefoodie from people around the world.",
+      "scraped_at": "2026-10-26T08:12:24.540670"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punefoodie",
+      "text": "🔥 Sadashiv Peth मधल्या Chicken Lovers साठी फक्त 3 दिवस!\n\n₹260 ची Chicken Kombdi-Vade Thali 🍗\nसोबत Bombil Fry Starter FREE! 🤯\n\n🐟 Bangda Thali | Surmai Thali | भरपूर Non-Veg Dishes\n\n⏳ Offer फक्त 3 दिवस - \n10/10/26 पर्यंत.❤️‍🔥\n\n📍 Hotel Sahil, Sadashiv Peth\n\nआजच ताव मारून घ्या! 🔥\n\n{Sadashiv Peth Chicken Thali, Sadashiv Peth Non Veg, Sadashiv Peth Food, Chicken Kombdi Vade, Chicken Thali Pune, Best Chicken Thali in Pune, Pune Non Veg Food, Pune Food, Pune Foodie, Pune Restaurants, Sadashiv Peth Restaurants, Bombil Fry Pune, Bangda Thali Pune, Surmai Thali Pune, Maharashtrian Non Veg Food, Chicken Lovers Pune, Hotel Sahil Sadashiv Peth, Best Non Veg Food Pune}\n\n#seafood #chickenthali #nonveg #fishthali sadashivpet",
+      "tag_description": "Watch short videos about punefoodie from people around the world.",
+      "scraped_at": "2026-10-26T08:12:24.540670"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punefoodie",
+      "text": "A century of craft. A new city to love it in. 💙\n\nFrom Cow Ghee that carries the warmth of a hundred years of pure, traditional dairy — to Kulfis that are dense, creamy, and unapologetically rich — to Shrikhand that is thick, fragrant, and made the way it has always been made.\n\nNow delivering in Pune — order on Swiggy & Zomato.\n\n[Parsi Dairy Farm, Parsi Dairy Farm Pune, Pune Food Delivery, Cow Ghee Pune, Pure Cow Ghee, Traditional Ghee, Kulfi Pune, Creamy Kulfi, Shrikhand Pune, Authentic Shrikhand, Century Old Dairy, Heritage Dairy Brand, Pure Dairy Products, No Preservatives, Swiggy Pune, Zomato Pune, Pune Foodie, Indian Dairy, Traditional Dairy, Premium Dairy India] \n\n#ParsiDairyFarm #PuneFood #NowInPune #Kulfi #Shrikhand",
+      "tag_description": "Watch short videos about punefoodie from people around the world.",
+      "scraped_at": "2026-10-26T08:12:24.540670"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punefoodie",
+      "text": "POV: You just found your new favourite cute café in Pune ☕️🎀✨\n\nGood food, pretty vibes & the kind of place you instantly want to gatekeep 🤭💗\nAdding this one to my Pune café list! 🫶🏻 @brewingpartners \n\nPune food | Pune cafes | Pune food blogger | Pune food vlog | cafe hopping | best cafes in Pune | food places in Pune | Pune foodie | cafe review | food review | aesthetic cafe | hidden gems Pune | kothurd | brewing partners",
+      "tag_description": "Watch short videos about punefoodie from people around the world.",
+      "scraped_at": "2026-10-26T08:12:24.540670"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punefoodie",
+      "text": "Parsi comfort food with a Maharashtrian twist! ✨\n\nRustom Rice on Prabhat Road is serving some seriously interesting rice bowls, snacks & drinks and it’s surprisingly easy on the pocket.\n\nWe recommend ⭐\nSoya Kheema Pattice\nAnda Dhaniya Rice / Soya Pudina Rice\nDhansak Pav Bhaji\nDrumstick Soup\nCaramel Custard (and this is eggless too 🤩)\nAparajita & Hibiscus Sharbats. 🌺\n\n📍 Rustom Rice, Lane 2, Prabhat Road, Deccan Gymkhana, Pune\n💰 Approx ₹300 for two\n🕛 12 PM – 10 PM | Closed Mondays\n🥡 Primarily takeaway + delivery\n\nSave this one for your next budget-friendly food hunt in Pune! ❤️\n\n.\n.\n\n(RustomRice, Pune Food, Pune Foodie, Pune Eats, Pune Restaurants, Parsi Food, Parsi Cuisine, Food Reels, Pune Food Bloggers, Forkcast)\n\n#fypppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp #",
+      "tag_description": "Watch short videos about punefoodie from people around the world.",
+      "scraped_at": "2026-10-26T08:12:24.540670"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punefoodie",
+      "text": "पुण्यात Chinese lovers साठी एक मस्त food spot! 🍜🔥\n\nखडक पोलीस लाईनजवळचं Mr. Chinesewala – 2nd Branch इथे आम्ही Chicken Lollipop, Fried Rice आणि Hakka Noodles ट्राय केलं. 🍗🍚🍜\n\nचव तर मस्तच आहे, पण त्यासोबत क्वालिटी आणि क्वांटिटी दोन्ही भरपूर मिळते, त्यामुळे friends किंवा family सोबत Chinese खाण्यासाठी हा spot नक्कीच try करू शकता. 😋\n\nदुपारी 12 ते रात्री 11 वाजेपर्यंत सुरू असतं.\n\n📍 Khadak Police Line, Pune\n\nFollow @pune.metro.city for more ❤️\n\n#pune #punekar #punecity #chinese #chinesefood \n\n( Mr Chinesewala, Chinese Food Pune, Khadak Police Line, Pune Food, Pune Foodie, Chinese Lovers, Chicken Lollipop, Fried Rice, Hakka Noodles, Best Chinese Food, Chinese Restaurant Pune, Pune Food Spots, Foodie Pune, Pune Metro City, Khadak Pune, Chinese Street Food, Pune Eats, Must Try Food in Pune )",
+      "tag_description": "Watch short videos about punefoodie from people around the world.",
+      "scraped_at": "2026-10-26T08:12:24.540670"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punefoodie",
+      "text": "Craving authentic Maharashtrian food? 🤍 Hotel InduNath on FC Road is easily one of my favourite places whenever I’m in the mood for comforting, homestyle flavours. If you haven’t been here yet, it’s definitely worth a visit!\n\n📍Hotel InduNath, FC Road, Pune\n\n(Maharashtrian food, Pune food, FC Road, FC Road restaurants, Pune restaurants, authentic Maharashtrian cuisine, thali in Pune, best food in Pune, Pune food blogger, Pune foodie, must visit Pune, traditional food, local food Pune)\n#foodie #nonveg #foodlover #explorepage #foodstagram",
+      "tag_description": "Watch short videos about punefoodie from people around the world.",
+      "scraped_at": "2026-10-26T08:12:24.540670"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punefoodie",
+      "text": "Pure veg, but make it a whole vibe! ✨💚\n.\nIf you’re looking for a pure veg restaurant in Karvenagar with an absolutely beautiful ambience and food that actually lives up to the hype, add this one to your list! 😍\n.\nFrom Paneer Maharaja, Aalu Wadi, Dal Makhni & Cheese Balls to cheesy Pizza is there’s something for every craving. 🍕🤤\n.\nAnd the desserts? Mastani = 100/10! 🤌🏻🔥\nFollowed by Double Chocolate Pastry & Tiramisu — the perfect sweet ending! 🍫🍰\n.\n📍 Veg Kitchen, Karvenagar, Pune\n.\n[Pure Veg Restaurant] [Pune Foodie] [Karvenagar Food] [Pune Restaurants] [Foodie Finds]\n.\n#PuneFoodie #PuneRestaurants #Karvenagar #PureVegRestaurant #PuneFoodBloggers",
+      "tag_description": "Watch short videos about punefoodie from people around the world.",
+      "scraped_at": "2026-10-26T08:12:24.540670"
+    },
+    {
+      "source": "instagram_ocr_llm",
+      "type": "ocr_reel",
+      "hashtag": "punefoodie",
+      "post_url": "https://www.instagram.com/reel/DdJh8eBt24k/",
+      "spot": "Dhoos Dhoos",
+      "text": "Dhoos Dhoos",
+      "scraped_at": "2026-10-26T08:13:18.503300"
+    },
+    {
+      "source": "instagram_ocr_llm",
+      "type": "ocr_reel",
+      "hashtag": "punefoodie",
+      "post_url": "https://www.instagram.com/reel/Dd5m_-btuJZ/",
+      "spot": "kairili cafe",
+      "text": "kairili cafe",
+      "scraped_at": "2026-10-26T08:13:27.334341"
+    },
+    {
+      "source": "instagram_ocr_llm",
+      "type": "ocr_reel",
+      "hashtag": "punefoodie",
+      "post_url": "https://www.instagram.com/reel/Dc0N0GCOPcy/",
+      "spot": "Thika Meetha Veil",
+      "text": "Thika Meetha Veil",
+      "scraped_at": "2026-10-26T08:13:35.401656"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "puneeats",
+      "text": "🍔 Have you tried Camp Burger King Pune’s newly launched Papa Shaps Burger yet? 👀\n\nPriced at just ₹160, this burger comes with crispy fried chicken, jalapeños 🌶️🍗, less mayo and more chicken compared to their famous burger!\n\nBut the real question is… Is it worth ₹160? 🤔\n\nHave you tried it? What would you rate it out of 5? ⭐\n\n📍 Camp Burger King, Pune\n\n#PuneFood #PuneFoodies #BurgerLovers #CampPune #PuneEats",
+      "tag_description": "Watch short videos about puneeats from people around the world.",
+      "scraped_at": "2026-10-26T08:13:54.465773"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "puneeats",
+      "text": "🍕 A must-try for every sourdough pizza lover!\n\nIf you’re looking for authentic Italian-style pizza in PCMC, Cabella Pizzeria deserves a spot on your list! 🤌🏻✨\n\nWe tried their Half & Half Pizza with Pesto Mushroom + Peri Peri Paneer, which is perfect when you want to enjoy two flavours on one pizza. 🍄🌶️ Both were absolutely delicious!\n\nWhat stood out was the freshness. Their dough is freshly prepared, ingredients are fresh, and you can even watch your pizza being made from scratch in their open kitchen. 🔥🍕\n\nWe also tried their Pesto Spaghetti, and it was packed with flavour! 🍝💚\n\nSave this spot for your next pizza craving! ❤️\n\n📍Pimple Saudagar\n\n(sourdough pizza Pune, best pizza in PCMC, Italian pizza Pune, Pimple Saudagar food, PCMC food places, Cabella Pizzeria, Pune food, sourdough pizza)\n",
+      "tag_description": "Watch short videos about puneeats from people around the world.",
+      "scraped_at": "2026-10-26T08:13:54.465773"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "puneeats",
+      "text": "Pune’s Soup Counter You Need To Try! 🍲🔥\n#SoupLovers #Soup #PuneFood #PuneFoodie #PuneStreetFood WakadFood Wakad PhoenixMallWakad FoodReels StreetFoodIndia Foodie PuneEats AmbitionIQ\n\nSoup lovers, this one’s for you! 🍲🤤\nSo many options at one place… which soup would you try first? 👀🔥\n📍 Backside of Phoenix Mall Wakad, Pune\nPune soup, best soup in Pune, soup counter Pune, Wakad food, Phoenix Mall Wakad food, Pune street food, soup lovers, different types of soup, best food in Wakad, Pune food blogger, Ambition IQ",
+      "tag_description": "Watch short videos about puneeats from people around the world.",
+      "scraped_at": "2026-10-26T08:13:54.465773"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "puneeats",
+      "text": "✨ One More Delicious Order Completed by Desi Zaika! ❤️🍽️\nThank you for trusting us with your special food orders. Fresh, homemade & full of authentic flavours! 😋\n\n📩 DM us to place your order today!\n\n#DesiZaika #DesiZaikaByBijal #OrderCompleted #HomemadeFood #HomeChef CloudKitchen PuneFoodies PuneEats FoodLovers Foodie IndianFood FreshFood MadeWithLove FoodOrders TrendingReels ViralReels InstaFood Foodstagram YummyFood SupportSmallBusiness",
+      "tag_description": "Watch short videos about puneeats from people around the world.",
+      "scraped_at": "2026-10-26T08:13:54.465773"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "puneeats",
+      "text": "Pune, are you ready for a dosa feast? 🤩🔥\n\nMumbai-style dosas have finally made their way to Pune, and @duggus_dosa is serving 125+ varieties of dosas! 😍\n\nFrom the delicious Mysore Bhaji Dosa to the unique Matka Dosa and the crazy Volcano Dosa 🌋 there’s something for every dosa lover.\n\nWhat I also loved is their focus on quality, no soda, no fermentation, traditional stone-ground chutneys, premium ingredients and dosas prepared in pure butter. ❤️\n\n📍 Duggu’s Dosa\nShop No. 15, Medical College Rd, Bharati Vidyapeeth Back Gate, Chandrabhaga Nagar, Dhankawadi, Pune\n\nWhich dosa would you try first? 👇\n\n#southindianfood #PuneFood #PuneFoodie #PuneEats #DosaLovers\n\nDuggu’s Dosa Pune, Dosa in Pune, Best Dosa in Pune, Pune Food, Pune Foodie, Pune Street Food, Pune Food Places, Pune Restaurants, Dhanka",
+      "tag_description": "Watch short videos about puneeats from people around the world.",
+      "scraped_at": "2026-10-26T08:13:54.465773"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "puneeats",
+      "text": "🍗🔥 पार्टी असो, कार्यक्रम असो किंवा मोठं फंक्शन… बिर्याणीची चिंता आता Khasbag वर सोडा! 😋\n\nKhasbag मध्ये Bulk Order Biryani उपलब्ध आहे! ❤️\nचवदार, भरपूर आणि प्रत्येक घासात अस्सल बिर्याणीची मजा! 🤤\n\nमोठ्या ऑर्डरसाठी आजच Khasbag ला संपर्क करा! 📞\n\n#kothrud #khasbag #biryani #bulkorder biryanilovers PuneFoodies PuneFood PuneEats Foodie PuneRestaurants BiryaniInPune MaharashtraFoodies PartyFood Catering BulkFoodOrder",
+      "tag_description": "Watch short videos about puneeats from people around the world.",
+      "scraped_at": "2026-10-26T08:13:54.465773"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "puneeats",
+      "text": "🤯 फक्त 1 Giant Roti चे पैसे… आणि Roti Unlimited! 🔥\n\nहोय! ❤️ Vadhiv Akha Masoor मध्ये सुरू आहे Shravan Special Offer! 😍\n\n🍛 Masoor Half किंवा Full\n🫓 1 Roti चेच पैसे\n🔥 बाकीच्या Roti Unlimited — Per Person!\n\nयासोबत ट्राय करा Lasoon Masoor, Tej Masoor, Khuska Rice & Special Veg Padhra Rassa! 🤤\n\n⏳ Offer फक्त 15 August पर्यंत!\n\n📍 City Pride Chowk, Pune-Satara Road\n📍 Karvenagar\n📍 Bharati Vidyapeeth\n\nMasoor Lovers, आजच Visit करा! ❤️🔥\n\n#VadhivAkhaMasoor #PuneFood #PuneFoodie #Punekar #PuneEats ShravanSpecial UnlimitedRoti AkhaMasoor PuneRestaurants PuneFoodBloggers FoodiePune PuneReels",
+      "tag_description": "Watch short videos about puneeats from people around the world.",
+      "scraped_at": "2026-10-26T08:13:54.465773"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "puneeats",
+      "text": "POV: You found a café that makes working actually feel good. 💻☕✨\n\nGood food, great coffee & the kind of ambience you could spend hours in.\n\nWould you work from here? 👀\nSaving this one for my next café work session! \n\n📍Sai Heritage A, 3, Aundh - Baner Link Rd, Shambhu Vihar Society, Aundh, Pune\n\n(work from cafe Pune, best cafes in Pune for work, laptop friendly cafes Pune, aesthetic cafes Pune, cafes in Pune, Pune cafe recommendations)\n\n#PuneCafes #PuneCafe #PuneFoodie #PuneFoodBloggers #PuneEats PuneFood CafeHopping CafeHoppingPune WorkFromCafe WorkFriendlyCafe AestheticCafes Pune",
+      "tag_description": "Watch short videos about puneeats from people around the world.",
+      "scraped_at": "2026-10-26T08:13:54.465773"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "puneeats",
+      "text": "K-drama lovers, this one’s for you! 🇰🇷❤️\nAuthentic Korean food + Korean outfits + cute photo booth = a complete K-experience! ✨\n.\n📍 Gangnam Kitchen\nShop No.2, Chondhe Patil Sports Zone, next to Prism Society, Rohan Nilay, Balewadi pune\n\n#GangnamKitchen #KoreanFood #KDramaLovers #KoreanCafe #PuneFoodie PuneEats Aundh PuneFoodBloggers KoreanExperience Pune",
+      "tag_description": "Watch short videos about puneeats from people around the world.",
+      "scraped_at": "2026-10-26T08:13:54.465773"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "puneeats",
+      "text": "Weekend plan sorted! 👀🔥\n\nGuess where? — Prathamesh Khekda Special!\n\nIf you’re looking for a delicious weekend food escape near Pune, this place is a MUST-visit! 🤤 Their khekda fry is absolutely lip-smacking, and they also serve a great variety of fish, chicken & mutton.\n\nEverything is made with their freshly ground Kala Masala 🌶️✨, giving the food that authentic, rustic Maharashtrian flavour!\n\nSo, planning a weekend drive towards Panshet? 🚗💨\nMake sure Prathamesh Khekda Special is on your list! 😍\n\nTag your foodie partner and make that weekend plan! 🦀❤️\n#crabfry #punefood #puneeats #placestovisit #maharashtrianfood khekda fry",
+      "tag_description": "Watch short videos about puneeats from people around the world.",
+      "scraped_at": "2026-10-26T08:13:54.465773"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "puneeats",
+      "text": "✨ Where every bite feels like comfort! 🍽️💛\n\nHad an amazing experience at The Loma Café & Kitchen, Pune. From delicious food and a beautiful ambience to their warm hospitality, everything was absolutely on point. 🌿✨\n\nWhat made it even more special? They are Jain-friendly, serving thoughtfully prepared dishes without compromising on taste. ❤️\n\nIf you’re looking for a place to enjoy great food, peaceful vibes, and exceptional service, this place deserves a spot on your list!\n\n📍The Loma Café & Kitchen\nKanchanganga Society, Market Yard, Gultekadi, Pune, Maharashtra 411037\nSave this place for your next brunch, coffee date, or family outing! ☕🍝✨\n\n#TheLomaCafe #PuneEats #PuneFoodies #CafeInPune #JainFriendly FoodLovers PuneCafes GoodFoodGoodMood HospitalityMatters BrunchGoals MustVisitPune",
+      "tag_description": "Watch short videos about puneeats from people around the world.",
+      "scraped_at": "2026-10-26T08:13:54.465773"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "puneeats",
+      "text": "✨ If you’re someone who loves authentic Pure Veg Thalis, this place deserves a spot on your foodie list! 🍽️❤️\n\nRecently visited Ram Bhavan and absolutely loved the peaceful, Ramayana-inspired ambience, the delicious unlimited Pure Veg Thali, and the highlight of the visit – the Unlimited Rabdi Festival! 🤩\n\nWhether you’re planning a family lunch, a get-together with friends, or celebrating a special occasion, this place offers great food, a divine atmosphere, and a separate party hall too. 🙏✨\n\nDon’t miss this hidden gem!\n\n📍 Ram Bhavan, Karve Nagar, Pune\n\nTag your family and friends who would love to visit this place! ❤️👇\n\n#RamBhavan #KarveNagar #PuneFood #PuneFoodie #PuneEats PureVeg UnlimitedThali VegThali UnlimitedRabdi RabdiFestival FoodReels InstaFood FoodLover FoodBlogger PuneBlogger E",
+      "tag_description": "Watch short videos about puneeats from people around the world.",
+      "scraped_at": "2026-10-26T08:13:54.465773"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "puneeats",
+      "text": "Fish lovers, this one’s for you! 🐟🔥\n\nIn the latest episode of “Aaj Kay Special?”, I visited Saishwar Fish, New Nana Peth to try some of their seafood.\n\nFrom Prawns Fry, Basa and Paplet to Surmai, Bangda, Fish Fingers and grilled options, there’s plenty to choose from!\n\nI tried the Grilled Prawns and they were juicy, medium spicy and absolutely mouth-watering! 🤌🏻\n\nThe Grilled Paplet was soft, juicy, nicely spicy and the size was impressive!\n\nAnd the Basa Fish Fingers were crispy, tasty and perfect for a quick bite.\n\nIf you love fish and want to try something different, definitely check this place out! ❤️\n\nFollow “@puneeats_” for more new food spots!\n.\n.\n.\n#AajKaySpecial #PuneFood #PuneEats #SeafoodPune #PuneFoodBlogger",
+      "tag_description": "Watch short videos about puneeats from people around the world.",
+      "scraped_at": "2026-10-26T08:13:54.465773"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "puneeats",
+      "text": "Comment “LOCATION” and I’ll send the restaurant location with you🍽️📍\n\nIf you’re looking for a good food spot in Pune, this one is definitely worth checking out! 😋✨\n\n(food in Pune, Pune restaurants, Pune food, foodies in Pune, restaurant in Pune, Pune foodies, best food spots, Pune dining, food recommendations, Pune eats, foodie life, restaurant recommendations, places to eat in Pune, Pune food guide, food lovers, weekend dining)\n\n#PuneFoodies #PuneEats #PuneRestaurants #FoodieLife #FoodInPune",
+      "tag_description": "Watch short videos about puneeats from people around the world.",
+      "scraped_at": "2026-10-26T08:13:54.465773"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "puneeats",
+      "text": "Bhaiya ne bola khud bana lo :p @eerapanipuricafe Experience India’s first DIY Pani Puri and customize every bite just the way you like. \n📍Eera Pani Puri Cafe, NIBM road, Pune\n.\n.\n.\n.\n#punefood #puneeats #punefoodie #foodblogger #punecafe",
+      "tag_description": "Watch short videos about puneeats from people around the world.",
+      "scraped_at": "2026-10-26T08:13:54.465773"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "puneeats",
+      "text": "Comment “Biryani” for the exact location 📍\n\nA taste of authentic Bangalore, right here in Pune.\n\nThe highlight is their Donne Biryani — prepared with traditional Jeerga Samba rice, aromatic spices and tender chicken, giving it a distinctive flavour profile that stands apart from the usual biryani.\n\nWe also tried the Chicken Kebab, Chicken Lollipop and, unexpectedly, Dosa with Chicken Curry — a combination I had never tried before, but one that genuinely stood out.\n\nWhat makes the experience even better is the attention to the food itself — no added colour, no MSG, no artificial flavours, and an open kitchen where you can see the preparation.\n\nIf you’re looking beyond the usual Pune food spots and want to discover something genuinely different, this one deserves a place on your list.\n\n#pune",
+      "tag_description": "Watch short videos about puneeats from people around the world.",
+      "scraped_at": "2026-10-26T08:13:54.465773"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "puneeats",
+      "text": "Famous Dancing Pohewala 😍\n\n📍 Lane no 1, Near Cummins College, Karvenagar.\n\n#PuneFoodie #ViralPoha #StreetFoodPune #PuneEats #FoodReelsIndia\n\n[ viral food Pune reel, Dancing Pohewala Pune, Viral poha Pune, Karvenagar street food, Cummins college food spots, best poha in Pune, Pune breakfast spots ]",
+      "tag_description": "Watch short videos about puneeats from people around the world.",
+      "scraped_at": "2026-10-26T08:13:54.465773"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "puneeats",
+      "text": "This is a breakfast walk with @western_routes that I totally recommend, for the vibe and the tribe 🙌🏻 apart from delicious food and the history behind the legends! \n\n1. Prabha Vishranti Gruha\n2. Athavale Dairy Products\n3. Modakghar by Medhi's\n4. Bedekar Tea Stall\n5. Amhi Pohekar\n6. Shanti Stores\n7. Aamboo\n\n#breakfastwalk #PuneFoodies #thewesternroutes #narayanpeth #PuneEats",
+      "tag_description": "Watch short videos about puneeats from people around the world.",
+      "scraped_at": "2026-10-26T08:13:54.465773"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "puneeats",
+      "text": "A slice of Italy in Pune, done right✨🤌🏻\n\nfound a place serving the most authentic Pizzas🍕 \nFrom a beautifully balanced Neapolitan-style pizza to what is easily the best tiramisu I’ve had in the city.\n\nIf you enjoy discovering spots like this, save and share this reel.\n\n#punefoodies #neapolitanpizza #puneeats #honestfoodreviews #pizzaria \n\n(Italian pizza, Wood fire pizza, Italian flavours, Pune Neapolitan Pizza spot, Neapolitan pizza, Authentic pizza, Pune eats, Pune food, Hidden gem in Pune, Pune food blogger, Insta food, Insta good, Fyp, Things to do in Pune, Pune food guide, Viral spots)",
+      "tag_description": "Watch short videos about puneeats from people around the world.",
+      "scraped_at": "2026-10-26T08:13:54.465773"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "puneeats",
+      "text": "वाघोलिचाप्रसिद्ध ‘दिल्ली सोया चाप’ आता वडगाव शेरीमध्ये!\n\n📍द्वारका गार्डन, वड़गांवशेरी, पुणे \n\nDo follow @attractive_pune for more such amazing content 🌸\n\nShare with your friends and family if you like it 🫶🏻\n#Punekars #Explorepage #Soyachaap #WadgaonSheri #Punestreets \n\n[DwarkaGarden NewInWadgaonSheri NewOutletAlert GrandOpeningPune WadgaonSheriFood PuneFood PuneFoodies PuneEats PuneFoodBloggers PuneRestaurants PuneFoodGuide SoyaChaapLovers TandooriChaap MalaiChaap NorthIndianFood]",
+      "tag_description": "Watch short videos about puneeats from people around the world.",
+      "scraped_at": "2026-10-26T08:13:54.465773"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "puneeats",
+      "text": "New Place Alert At Wakad ‼️ \n Gully Samosa Launch Caption\n\nWakad, your new samosa obsession is here! 🔥🥟\\\n Samosas from every Indian state + 3 global flavours, sandwiches, sides & more! 🌍❤️\n\n And the launch deal? **First 50 get 50% OFF for all 3 days!** 🎉\\\n After that, enjoy **25% OFF**.\n\n **Khao Aaj, Do Baad Mein!** 😉\\\n 📍 Gully Samosa, Near MH12, Wakad\n\n Be the first name in the Khata! ✍️\n\n #GullySamosa #WakadFoodies #PuneFoodies #SamosaLovers #PuneEats",
+      "tag_description": "Watch short videos about puneeats from people around the world.",
+      "scraped_at": "2026-10-26T08:13:54.465773"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "puneeats",
+      "text": "#banerfoodies #banerrestaurants #punereels #puneeats \n\n📍House of Churros, Baner \n\nAuthentic Spanish churros in Baner, Best churros in Pune, Spanish dessert in Pune, Dessert cafe in Baner, authentic Spanish churros, Baner Pune, best churros Pune, dessert cafe Baner, Spanish dessert, crispy churros, hot chocolate, chocolate dip, Pune food, Baner food, dessert lovers, sweet cravings, Pune cafes, food in Baner, must visit Pune",
+      "tag_description": "Watch short videos about puneeats from people around the world.",
+      "scraped_at": "2026-10-26T08:13:54.465773"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "puneeats",
+      "text": "🥤✨ Pune, get ready for your next drink obsession!\n\nFrom refreshing Fruit Teas 🍓 to creamy Milk Teas 🧋, rich Dirty Matchas 🍵, Cream Cheese Drinks 🤍, and irresistible Boba Tea — Happitea is bringing a whole new beverage experience to the city.\n\nOne sip and you’ll understand the hype. 👀\n\n📍 viman nagar \nTag your boba buddy and get ready to explore the menu! ✨\n\n#Happitea #HappiteaPune #PuneFoodie #PuneCafe #PuneEats BobaTea BubbleTea MilkTea MatchaLover PuneLaunch ComingSoon FoodiesOfPune",
+      "tag_description": "Watch short videos about puneeats from people around the world.",
+      "scraped_at": "2026-10-26T08:13:54.465773"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "puneeats",
+      "text": "पुण्याची Viral पोहे दीदी 😍🔥\nतिच्या हातचे Soft & गरमागरम कांदे पोहे खाल्ले का? 🤤❤️\n\nपण या भन्नाट चवीमागे आहे भाऊ पोहा! 👑\n\n✨ ११ वर्षांचा अनुभव\n✨ एक शहर, एक चव\n✨ २००+ Merchants चा विश्वास\n✨ १००% Natural\n\nम्हणूनच एकच नाव — पोहा म्हणजे भाऊ पोहा! ✅\n\nतुम्हाला Bulk मध्ये पोहा हवा असेल किंवा Business साठी Bulk Order करायचा असेल, तर आजच भाऊ पोहाशी संपर्क करा. 📦🤝\n\n📞 +91 88895 36631\n\n📍 श्री समर्थ स्नॅक्स, लेन नं. ४, कमिन्स कॉलेज रोड, कर्वेनगर, पुणे\n\n#PuneEats #PuneFoodie #PohaLovers #PuneViral #FoodiePune\n\nBhau Poha, Bhau Pohe Pune, Kande Pohe Pune, Soft Kande Pohe, Best Poha Pune, Pune Viral Food, Pune Breakfast, Pune Street Food, Karvenagar Food, Poha Supplier Pune, Bulk Poha Order, Poha Wholesale, Natural Poha, Business Bulk Order, Marathi Breakfast",
+      "tag_description": "Watch short videos about puneeats from people around the world.",
+      "scraped_at": "2026-10-26T08:13:54.465773"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "puneeats",
+      "text": "Mumbai’s legendary Miya Kebabs has finally arrived in Pune! 🔥😍\n\nWe visited their Balewadi outlet and tried some of their most-loved dishes — the delicious Zaatar Naan & Hummus, juicy Mutton Seekh Kebab, flavour-packed Changezi Chicken Tikka, and the famous Afghani Chicken Shawarma. While the shawarma was decent, the rest of the dishes definitely stole the show! 🤤✨\n\nFrom smoky kebabs to rich Mughlai flavours, every bite reminds you why this brand has such a loyal fan following in Mumbai.\n\nIs it worth the hype? Absolutely! ✅\nIf you’re a kebab lover, this spot deserves a place on your Pune food bucket list.\n\n📍 Miya Kebabs, Balewadi\nTag your foodie gang and plan a visit! ❤️👇\n\n#PuneFoodies #MiyaKebabs #Balewadi #PuneEats #kebablovers",
+      "tag_description": "Watch short videos about puneeats from people around the world.",
+      "scraped_at": "2026-10-26T08:13:54.465773"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "puneeats",
+      "text": "Pune’s street food love ❤️🔥\nA bowl full of flavour, crunch & authentic Maharashtrian vibes 😋✨\n\n🥣 Famous Matki Bhel — spicy, tangy and loaded with deliciousness!\nA must-try for every street food lover in Pune 🌶️💛\n\n#MatkiBhel #PuneFoodie #PuneStreetFood #MaharashtraFood #FoodBlogger IndianStreetFood PuneEats",
+      "tag_description": "Watch short videos about puneeats from people around the world.",
+      "scraped_at": "2026-10-26T08:13:54.465773"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "puneeats",
+      "text": "Nepal-style Pahadi Tandoor Momos in Hinjawadi 🔥\n🌿 Fresh green coating + smoky tandoor flavour 🤤\n⭐ Taste: 9.5/10\n\nMust try: Veg Pahadi Tandoori Momos 🥟✨\n\n📍Comment “momos” for the exact location 📌\n\n#viral #hinjawadi #treding #explore fyp \n.\n.\n.\n[PuneFood,PuneFoodies,HinjewadiPune,PuneEats MomosLovers,FoodReels, Hinjawadi, Trending, momos, phase3 Hinjawadi, Green momos,pune food, pune momos, pahadi momos pune, tandoor momos pune, pahadi tandoor momos, hinjawadi food, hinjawadi food spots, hinjawadi street food, hinjawadi momos, best momos in pune, best momos in hinjawadi, pune street food, pune food blogger, pune food reels, pune food vlog, nepali momos pune, authentic momos pune, spicy momos pune, budget food pune, must try food pune, hidden food spots pune, hinjawadi market food, pune food ",
+      "tag_description": "Watch short videos about puneeats from people around the world.",
+      "scraped_at": "2026-10-26T08:13:54.465773"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "puneeats",
+      "text": "Pune’s Mutton Biryani Hunt Led Us Here! 🍖🔥\n\nThis time, Shot in Pune visited Hamid’s Biryani, Kalyani Nagar and tried their Mutton Biryani and Mutton Dalcha. 🤌\n\nThe biryani was rich, aromatic and packed with that proper mutton flavour, while the dalcha had its own comforting, hearty taste.\n\nNo fancy words — sometimes a good plate of biryani is all you need. ❤️\n\n📍 Hamid’s Biryani, Kalyani Nagar, Pune\n🎥 Shot in Pune\n\nPunekars, where does Hamid’s rank in your biryani list? 👀👇\n\n#ShotInPune #PuneFood #PuneFoodie #MuttonBiryani #puneeats",
+      "tag_description": "Watch short videos about puneeats from people around the world.",
+      "scraped_at": "2026-10-26T08:13:54.465773"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "puneeats",
+      "text": "[nonvegfood, nonveglover, nonveglovers, chickenlover, muttonlover, seafoodlover, foodiepune, punefoodie, punefoodblogger, puneeats, bestnonveg, nonvegrestaurant, biryanilover, kebablovers, tandoorichicken, chickenbiryani, seafoodplatter, maharashtrianfood, foodreelsindia, streetfoodindia]",
+      "tag_description": "Watch short videos about puneeats from people around the world.",
+      "scraped_at": "2026-10-26T08:13:54.465773"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "puneeats",
+      "text": "A new dining spot in Pune! ✨🍽️\nHad a lovely evening at @saltrestaurantsin Amanora Mall — from refreshing mocktails to delicious Indian favourites and a sweet Rasmalai finish. ❤️\n\nDefinitely a spot to add to your Pune food list! 😍\nWould you try it? 👇\n\n#SALT #AmanoraMall #PuneFoodie #PuneEats #PuneRestaurants PuneFoodBloggers",
+      "tag_description": "Watch short videos about puneeats from people around the world.",
+      "scraped_at": "2026-10-26T08:13:54.465773"
+    },
+    {
+      "source": "instagram_ocr_llm",
+      "type": "ocr_reel",
+      "hashtag": "puneeats",
+      "post_url": "https://www.instagram.com/reel/DbzTA2XI5iI/",
+      "spot": "Anyaasha Spoodle",
+      "text": "Anyaasha Spoodle",
+      "scraped_at": "2026-10-26T08:14:13.667271"
+    },
+    {
+      "source": "instagram_ocr_llm",
+      "type": "ocr_reel",
+      "hashtag": "puneeats",
+      "post_url": "https://www.instagram.com/reel/DcnbyT8hRhH/",
+      "spot": "Sarado",
+      "text": "Sarado",
+      "scraped_at": "2026-10-26T08:14:26.030004"
+    },
+    {
+      "source": "instagram_ocr",
+      "type": "ocr_reel",
+      "hashtag": "puneeats",
+      "post_url": "https://www.instagram.com/reel/DcZGN3QN7oe/",
+      "spot": "Mhumi Jai Ka Cloud Kitchen",
+      "text": "Mhumi Jai Ka Cloud Kitchen",
+      "scraped_at": "2026-10-26T08:16:48.910292"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punefood",
+      "text": "पुण्यातला हा वाढीव South Indian Spot तुम्ही ट्राय केलाय का? 😋🔥\n\nSouth Indian Food, South Indian Food Pune, Best South Indian Food Pune, Pune South Indian, Pune Food, Pune Foodie, Pune Food Reels, Pune Street Food, Pune Restaurants, Pune Food Places, Pune Local Food, Pune Famous Food, Karve Nagar, Karve Nagar Pune, Karve Nagar Food, Karve Nagar Restaurants, Karve Nagar South Indian, Dosa Pune, Idli Pune, Uttapam Pune, Masala Dosa Pune, Filter Coffee Pune, Pune Breakfast, Breakfast Places Pune, Pune Marathi, Marathi Food, Marathi Food Reels, Marathi Food Blogger, Marathi Reels, Punekar, Puneri Food, Maharashtra Food, पुणे, पुणेकर, कर्वेनगर, पुण्यातील खाद्यपदार्थ, पुण्यातील साऊथ इंडियन, डोसा, इडली, उत्तप्पा\n\n#Pune #PuneFood #SouthIndianFood #KarveNagar #Punekar MarathiFood",
+      "tag_description": "Watch short videos about punefood from people around the world.",
+      "scraped_at": "2026-10-26T08:18:29.631942"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punefood",
+      "text": "Marrakesh, FC Road Pune.\n.\n.\n..\n.\n.\n.\n.\n.\n.\n.\n.\n\n[ Pune food, food in Pune, burger in Pune, foodies in Pune, food places in Pune, Street Food in Pune, famous food places in Pune ] \n.\n\n.\n#punefoodies #trending #foodie #viral #punefoodexplorer #punecity #chickenrecipes #chicken #explorepage",
+      "tag_description": "Watch short videos about punefood from people around the world.",
+      "scraped_at": "2026-10-26T08:18:29.631942"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punefood",
+      "text": "Ep: 4 of exploring Pune food \n\nFinally found Bombay falooda in Pune😋😍\n\n@faloodae \n⏰1 pm- 1 am\n\nCheck highlights for menu 🍨\n\n📍Shop No G4, Royal Palace 1, V.P.street, next to Quresh Qabila Restaurant, Agarwal Colony, Pune Cantonment, Pune\n\n📍Shop 3, Sahil Manzil, Near Kausar Baugh, Kondhwa, Pune\n\n#punefood #falooda #bestfaloodainpune #food #dessert #royalfalooda #punestreetfood #kondhwa #icecream #foodies #punefoodblogger #faloodae #tastyfalooda #loadedfalooda #faloodainpune #bombayfalooda #foodblogger #punecity #collaboration #foodieofinstagram #foodinfluencer",
+      "tag_description": "Watch short videos about punefood from people around the world.",
+      "scraped_at": "2026-10-26T08:18:29.631942"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punefood",
+      "text": "पुण्यातील १०० वर्ष जुन्या वाड्यातील मस्तानी खायला असते तुफान गर्दी 😋\n\nAt @aamboo0 🥭  You will get the authentic taste of the natural fruit made ice-cream which tastes  Best Pune Food / Best Food In Pune / Best ice-cream and Mastani Place If You are in pune don’tMiss out this hidden gem 💎\n\nFollow Us For More Such Content 🤝\n\nLocation :- 649, Shashikant Gogvale Path, Bhatancha Bol, Narayan Peth, Pune, Maharashtra 411030\n\n#icecream #mastani #best #punecity #naturalfruiticecream #bestmastani #icecreamlover #freshfruiticecream #liveicecreams #pune #punefood #punefoodie #punefoodblogger #punestreetfood #punestreetfood #punefoodlovers #punefoodies #punestreetfood #streetfoodpune #mangoicecream #shitafalmastani",
+      "tag_description": "Watch short videos about punefood from people around the world.",
+      "scraped_at": "2026-10-26T08:18:29.631942"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punefood",
+      "text": "तुम्ही हा dessert कोणासोबत try कराल😋\n\n📍 FC Road Pune\n\nBE-LABAN | Dubai Dessert Pune | Dubai Dessert | Pune Food | FC Road Pune | Pune Desserts | Pune Food Places | Dubai Dessert in Pune | Pune Foodies | FC Road Food\n\n#explore #dubaidessert #punefood #fcroad #punefoodies",
+      "tag_description": "Watch short videos about punefood from people around the world.",
+      "scraped_at": "2026-10-26T08:18:29.631942"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punefood",
+      "text": "Pune Food❤️❤️#punecity  #punefood #rtwyadnesh #foodies #punefoodblogger",
+      "tag_description": "Watch short videos about punefood from people around the world.",
+      "scraped_at": "2026-10-26T08:18:29.631942"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punefood",
+      "text": "🍹 जगदंब ग्रुप – जयवर्धन ज्यूस बार\n📞 Franchise साठी संपर्क : 96377 57707\n. \nFresh Fruit Juice, Quality Juice, Natural Juice, Customer Trust, Healthy Drinks, Premium Juice, Pune Food, Marathi Business, Mix Fruit Juice, Best Juice Bar\n. \n#JagdambGroup #JayvardhanJuiceBar #QualityFirst #delulu  #FreshFruit FreshJuice NaturalJuice HealthyDrinks PuneFood MarathiBusiness MixFruitJuice JuiceLovers TrendingReels ViralReels Entrepreneur BusinessMindset Foodie RainyDay QualityWins FranchiseOpportunity",
+      "tag_description": "Watch short videos about punefood from people around the world.",
+      "scraped_at": "2026-10-26T08:18:29.631942"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punefood",
+      "text": "तांबडा - पांढऱ्याचा सुगंध, आता घराघरात! \n\n{Maharashtrian thali ,Pune Food ,Nonveg thali, Kolhapuri Mutton} \n\n#marathacanteen #thalisinpune #restaurantsinpune #tambdapandhrarassa #nonvegthalis #muttonthali",
+      "tag_description": "Watch short videos about punefood from people around the world.",
+      "scraped_at": "2026-10-26T08:18:29.631942"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punefood",
+      "text": "Pune food explore 😋📍 चला Guyzzz, खऊया, 😍\n\n#punecity #punefood #punefoodies #punefoodblogger #pune_ig",
+      "tag_description": "Watch short videos about punefood from people around the world.",
+      "scraped_at": "2026-10-26T08:18:29.631942"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punefood",
+      "text": "Milan chi chiken thali 🍗\n\n#chicken #thali #milan #nonveg #punefood \n\n(Pune food , foodie, milan khanawal, thali, chicken thali, nonveg love, nonveg lover)",
+      "tag_description": "Watch short videos about punefood from people around the world.",
+      "scraped_at": "2026-10-26T08:18:29.631942"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punefood",
+      "text": "May we all enjoy the खवय्येगिरी 😋\n\n(Rustom Rice, Foodies, Pune food) \n\n#rustomrice #trendingreels\n#fyp #punefoodies #punefood",
+      "tag_description": "Watch short videos about punefood from people around the world.",
+      "scraped_at": "2026-10-26T08:18:29.631942"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punefood",
+      "text": "Chaats are addictive!\nGo try it out today 😋😋💘\n\nVisit @thechaatcafe_official now 😋😋\n\n(Chaat love, chaat crunch, chaat cafe, Pune cafe, Pune chaat, Mumbai chaat, foodgasm, foodie, food Pune, Pune food, Pune cafe, cafe hopping, foodies, chaat cafe, chaat love, desi street food, street food, Indian bhel, bhel puri)",
+      "tag_description": "Watch short videos about punefood from people around the world.",
+      "scraped_at": "2026-10-26T08:18:29.631942"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punefood",
+      "text": "Tumhi kadhi try kelay ka Rajasthani dhaba \n\n#Rajasthanifood#punefood #foodblogger #fypppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp #pune \n\n(Pune food,rajasthani dhaba , shevbhaji, veg kolhapuri , veg food, veg restnear me , best pune food , pune foodvlog, punefoodies)",
+      "tag_description": "Watch short videos about punefood from people around the world.",
+      "scraped_at": "2026-10-26T08:18:29.631942"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punefood",
+      "text": "[Samosa Pune, Pune street food, Pune food, Pune food blogger, best samosa Pune, crispy samosa Pune, spicy samosa Pune, famous samosa Pune, foodie Pune, Pune snacks, chai and samosa Pune, samosa lovers Pune, samosa chat Pune, hot samosa Pune, evening snacks Pune, affordable food Pune, tasty snacks Pune, Pune food vlog, food reels Pune, viral food Pune, street food lovers Pune, desi snacks Pune, Indian snacks Pune, hidden gems Pune, must try food Pune, famous food Pune, food hunt Pune, Pune eateries, delicious food Pune, tea time snacks Pune, fresh samosa Pune, homemade taste Pune, crunchy samosa Pune, potato samosa Pune, Punjabi samosa Pune, snack corner Pune, local food Pune, budget food Pune, food Instagram Pune, insta food Pune, weekend food Pune, college crowd food Pune, office snacks P",
+      "tag_description": "Watch short videos about punefood from people around the world.",
+      "scraped_at": "2026-10-26T08:18:29.631942"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punefood",
+      "text": "POV: You just found your next hangout spot 🤤✨\n📍 Kaaros Café | 2 mins from Katraj Zoo\n@cafe_cyclon_pune \n.\n.\n.\n.\n(Pune Food, Cafe reel, Kaaros cafe, Foodlover, Pune Cafe, explorepage, Foryoupage)\n.\n.\n.\n#explorepage #foryoupage #lifewithvanshika #reelsindia #punefood",
+      "tag_description": "Watch short videos about punefood from people around the world.",
+      "scraped_at": "2026-10-26T08:18:29.631942"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punefood",
+      "text": "Pune people, who’s tried this spot yet? 👀👇\n Tag your dosa partner 🤌👇\n\n[Pune Food | Pune Foodie | South Indian Food | Pune Eats | Food Spots in Pune | Best Dosa in Pune | Dosa Lovers | South Indian Restaurant | Pune Food Guide | Foodie Pune | Pune Cafes | Must Try in Pune | Food Reels | Pune Reels | Hidden Gems Pune | Filter Coffee | Idli Dosa | Food Hunt Pune | Where to Eat in Pune]\n\n#punefoodies #southindian #punecafe #foryoupage #foodlover",
+      "tag_description": "Watch short videos about punefood from people around the world.",
+      "scraped_at": "2026-10-26T08:18:29.631942"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punefood",
+      "text": "Best Hangout place in Pune. \n.\n.\n.\n.\n.\n(Pune, Pune food, Pune places. hangout place in pune, things to do in pune, Japanese food, Japanese cheese cake)\n\n#punecity #puneplaces #thingstodoinpune #punefoodblogger #punefoodlovers #hangouts #japanese #japanesefood #japanesecuisine #japanesecheesecake #weekend #saturday #trendingreels #reelsinstagram",
+      "tag_description": "Watch short videos about punefood from people around the world.",
+      "scraped_at": "2026-10-26T08:18:29.631942"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punefood",
+      "text": "Must Try Mutton Thali in Pune 😋 \n\n📌 Hotel Shetkari wada Velu Phata Khedshivapur Pune \n\nNon Veg Restaurant in Khed Shivapur | Best Chicken & Mutton Thali | Pune Food | Highway Food Stop | Maharashtrian Non Veg | Khed Shivapur Food | Pune Food Blogger | Family Restaurant | Must Try in Pune\n\n#punefoodblogger #punecity #punebloggers #rootedmodern #punekars",
+      "tag_description": "Watch short videos about punefood from people around the world.",
+      "scraped_at": "2026-10-26T08:18:29.631942"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punefood",
+      "text": "Adding this one to my Pune food list 📍🍴\n\nrestaurant review, Pune restaurants, Pune food, best restaurants in Pune, food places in Pune, Pune foodies, restaurant hopping, food vlog, food blogger, restaurant recommendations, best food in Pune, aesthetic restaurants, Pune cafes, food and ambience, dining in Pune\n\n#fyp #like #explore #viralreeĺs #grow",
+      "tag_description": "Watch short videos about punefood from people around the world.",
+      "scraped_at": "2026-10-26T08:18:29.631942"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punefood",
+      "text": "झणझणीत मिसळ is सुख 😋\n📍Katakirrr Misal \n\n(Sangli food, Pune food, best misal in Sangli, best misal in Pune, Katakirrr Misal, Katakirrr misal Sangli, katakirrr misal Pune, Best Misal, zanzanit misal, food creator, Sangli food creator, Pune food blogger, Food, Sangli, Pune, trending, trending audio, trending reel, viral)\n#fyp #ᴛʀᴇɴᴅɪɴɢʀᴇᴇʟs #viralvideo #sangli #katakirrrmisal",
+      "tag_description": "Watch short videos about punefood from people around the world.",
+      "scraped_at": "2026-10-26T08:18:29.631942"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punefood",
+      "text": "Hydossa is my ultimate Dosa Spot rn 🤌🏻🥹\n.\nHyderabad food, Dosa, Uttapam, Punekars, Pune Food, Dosa in Pune, JM Road, Foodies, fyp, explore page, food reels.\n.\n#dosa #pune #hyderabad #thattinyfoodie",
+      "tag_description": "Watch short videos about punefood from people around the world.",
+      "scraped_at": "2026-10-26T08:18:29.631942"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punefood",
+      "text": "JM CORNER❤\nLOCATED NEAR : JM ROAD, SHIVAJI NAGAR PUNE\n. \n. \n. \n[ PUNE, PUNE FOOD, JM ROAD, JM ROAD PUNE, PUNE FOOD, ]\n. \n. \n. \n#pune #jmroad #punediaries #food #FoodWalks #foodiegram #punediaries #explore #reelsinstagram #viral",
+      "tag_description": "Watch short videos about punefood from people around the world.",
+      "scraped_at": "2026-10-26T08:18:29.631942"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punefood",
+      "text": "Mention your favourite place in the comments. Check Profile for List 1 Video Tuned!\n\n🎥 Follow : @pkfoodprint for more updates\n\n#whatshotpune #pcmcfoodies #pcmcfoodbloggers #punefoodies #punefoodbloggers #puneeatouts #pcmceatouts #maharashtrianfood #chickenthali #muttonthali #punefood #thingstodoinpune \n\n[Maharashtrian food, Marathi Food, chicken thali, mutton thali, desi food, Pune Food, Pune Foodie, Pune Food Blogger,]",
+      "tag_description": "Watch short videos about punefood from people around the world.",
+      "scraped_at": "2026-10-26T08:18:29.631942"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punefood",
+      "text": "This winter menu is full flavour—misal pav, kheema pav, thalipeeth, kulhad chai and doodh together!\n\n[Pune Winter, Pune Food, Pune Diaries, Pune Foodie, Pune Food Lovers, Pune Cafe, Pune Hangout, Pune Chai Spots, Chai Lovers, Misal Pav, Thalipeeth, Chai, Kulhad Chai, Kadak Chai, Winter Chai, Winter Snacks]",
+      "tag_description": "Watch short videos about punefood from people around the world.",
+      "scraped_at": "2026-10-26T08:18:29.631942"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punefood",
+      "text": "Day - 06 of pune food\n\n#explorepage #trendingnow #punecity #punefoodblogger #punefoodlovers #punefood #punefoodies #momoslover",
+      "tag_description": "Watch short videos about punefood from people around the world.",
+      "scraped_at": "2026-10-26T08:18:29.631942"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punefood",
+      "text": "We have something exciting coming super soon 🙂‍↕️😌\n.\n.\n.\n.\n.\n[Korean Food], [Korean Restaurant], [Pune Food], [Pashan], [Authentic Korean], [Korean BBQ], [Bibimbap], [Kimchi], [Korean Fried Chicken], [Ramyun], [Korean Cafe], [Asian Cuisine], [Foodie Pune], [Korean Comfort Food], [IyasKoreanKitchen]",
+      "tag_description": "Watch short videos about punefood from people around the world.",
+      "scraped_at": "2026-10-26T08:18:29.631942"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punefood",
+      "text": "Save this reel for your post festive season plans\n\n[Italian cuisine, Pune food, food blogger, pizzeria, Neapolitan pizza, Italian foodie, Pune eats, food review, restaurant review, foodie life, Italian restaurants in Pune, Pune food scene, foodie Pune, Italian food blog\nDa Nonna’s, Italian food, Italy vibes, Italian vibes, Neapolitan pizza, Pizzeria, Best pizza in town, Pune foodie, Things to do in Pune, Pune eats out, Pinterest, Must try, Recommendation, Aesthetic, Viral, Explore Pune, Fc Road]\n\n#ItalianFood #PuneFoodie #explorepage #explorepage✨ ##Pizzeria #NeapolitanPizza #PuneEatsOut #BestPizzaInTown #fyp  #PuneInstagrammers #FoodBloggerPune #fypage #danonna\n#punefoodie #thingstodoinpune\n#puneeatouts #puneinstagrammers #puneinsta #punekars #puneblogger #puneinfluencer #pizzeria #bestpi",
+      "tag_description": "Watch short videos about punefood from people around the world.",
+      "scraped_at": "2026-10-26T08:18:29.631942"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punefood",
+      "text": "Tried seeing how much I can eat in just ₹200 and honestly, Pune food never lets me down😋🤌🏻\n\n#punefood #punecity #thingstodoinpune #punecafe #punefoodie #pune #punestreetfood #kothrud #karvenagarpune #streetfoodchallenge #foodchallenge #streetfood #200rschallenge #foodpune #foodunder200",
+      "tag_description": "Watch short videos about punefood from people around the world.",
+      "scraped_at": "2026-10-26T08:18:29.631942"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punefood",
+      "text": "Chicken Tikka🍗\n\n[Hotel Baji, Chicken, Chicken Tikka, Nonveg, Nonveg Lovers, Foodie, Food Bloggers, Pune, Pune food]\n\n#trending#viral#reach#explore#pune#food#foodie#nonveg#nonveglovers#chickentikka#foodblogger#foodlover#explorepage",
+      "tag_description": "Watch short videos about punefood from people around the world.",
+      "scraped_at": "2026-10-26T08:18:29.631942"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punefood",
+      "text": "Best authentic south indian food in Pune 📍\nGuess the location 🫶🏻\n.\n.\n.\n.\n.\n.\nSouth Indian Food, Authentic South Indian Food, South Indian Cuisine, Pune Food, Pune Foodie, Pune Eats, Food in Pune, Best South Indian Food, Dosa Lover, Masala Dosa, Mysore Dosa, Idli, Vada, Medu Vada, Sambar, Chutney, Filter Coffee, Tamil Nadu Food, Karnataka Food, Kerala Food, Andhra Food, Traditional Food, Indian Food Blogger, Food Reels, Street Food Pune, Pune Restaurants, Food Exploration, Food Lover, Vegetarian Food, Pure Veg, Hidden Gems Pune, Pune Cafes, Food Photography, Food Content Creator, Local Food Pune, Breakfast Ideas, South Indian Breakfast, Authentic Flavours, Taste of South India, Foodie India, Explore Pune, Pune Diaries, Culinary Journey, Regional Indian,South Indian Food, Pune Food, Authenti",
+      "tag_description": "Watch short videos about punefood from people around the world.",
+      "scraped_at": "2026-10-26T08:18:29.631942"
+    },
+    {
+      "source": "instagram_ocr_llm",
+      "type": "ocr_reel",
+      "hashtag": "punefood",
+      "post_url": "https://www.instagram.com/reel/DJ9PElVyi0e/",
+      "spot": "Puneat",
+      "text": "Puneat",
+      "scraped_at": "2026-10-26T08:19:54.155782"
+    },
+    {
+      "source": "instagram_ocr_llm",
+      "type": "ocr_reel",
+      "hashtag": "punefood",
+      "post_url": "https://www.instagram.com/reel/DJ9PElVyi0e/",
+      "spot": "Chicken lover",
+      "text": "Chicken lover",
+      "scraped_at": "2026-10-26T08:19:54.155782"
+    },
+    {
+      "source": "instagram_ocr_llm",
+      "type": "ocr_reel",
+      "hashtag": "punefood",
+      "post_url": "https://www.instagram.com/reel/DJ9PElVyi0e/",
+      "spot": "Mitranu",
+      "text": "Mitranu",
+      "scraped_at": "2026-10-26T08:19:54.155782"
+    },
+    {
+      "source": "instagram_ocr_llm",
+      "type": "ocr_reel",
+      "hashtag": "punefood",
+      "post_url": "https://www.instagram.com/reel/DM8FPXpiP99/",
+      "spot": "Mumbayka Special Faluda",
+      "text": "Mumbayka Special Faluda",
+      "scraped_at": "2026-10-26T08:20:06.696330"
+    },
+    {
+      "source": "instagram_ocr_llm",
+      "type": "ocr_reel",
+      "hashtag": "punefood",
+      "post_url": "https://www.instagram.com/reel/DM8FPXpiP99/",
+      "spot": "Falude Shopla",
+      "text": "Falude Shopla",
+      "scraped_at": "2026-10-26T08:20:06.696330"
+    },
+    {
+      "source": "instagram_ocr_llm",
+      "type": "ocr_reel",
+      "hashtag": "punefood",
+      "post_url": "https://www.instagram.com/reel/DM8FPXpiP99/",
+      "spot": "Temting Faludas",
+      "text": "Temting Faludas",
+      "scraped_at": "2026-10-26T08:20:06.696330"
+    },
+    {
+      "source": "instagram_ocr_llm",
+      "type": "ocr_reel",
+      "hashtag": "punefood",
+      "post_url": "https://www.instagram.com/reel/DM8FPXpiP99/",
+      "spot": "Green Pista Faluda",
+      "text": "Green Pista Faluda",
+      "scraped_at": "2026-10-26T08:20:06.696330"
+    },
+    {
+      "source": "instagram_ocr_llm",
+      "type": "ocr_reel",
+      "hashtag": "punefood",
+      "post_url": "https://www.instagram.com/reel/DM8FPXpiP99/",
+      "spot": "Purn Falude Special Faluda",
+      "text": "Purn Falude Special Faluda",
+      "scraped_at": "2026-10-26T08:20:06.696330"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bestrestaurantspune",
+      "text": "Contact Uploading & Non-Users",
+      "tag_description": "",
+      "scraped_at": "2026-10-26T08:21:53.718373"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punedining",
+      "text": "Pune’s best Pure-veg unlimited lunch buffet at just ₹551++ at award winning fine dining restaurant @crazanto.dining 🥰\n\n📍Crazanto, Viman Nagar \n📆 Monday to Friday \n🕰️ 12:30-3:30 pm \n\nYou can also relish variety of pure veg and Jain options from their à la carte menu 🤌🏻😋\n\nTag your friends & family and plan your visit soon! \n\n#purevegrestaurant #viralreels #jainfriendly #unlimitedbuffet #punecity \n\n[pure veg buffet, unlimited lunch buffet, viman nagar, Pune city, viral reels, trending reels, explore page, buffet, Jain friendly, Jain food]",
+      "tag_description": "Watch short videos about punedining from people around the world.",
+      "scraped_at": "2026-10-26T08:22:12.502615"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punedining",
+      "text": "Dinner Buffet 599+ – A delightful spread of flavors paired with relaxing vibes and stylish interiors.\n\nFrom sizzling starters to mouth-watering mains and delightful desserts – all unlimited.\n. \n.\n. \n. \n📞Reserve Now – Luxury Awaits!\n📍Niramaya Veg Restaurant @ ZIP by Spree Hotels, Pandharpur\n📞 Book Now: +91 72596 27004\n\nExperience Pandharpur with Warmth & Grace.\n#DinnerBuffet #Buffet599Plus #UnlimitedFood #FoodLovers #BuffetNight LuxuryDining FoodieHeaven EatUnlimited DinnerVibes BuffetExperience TastyMoments FoodGoals DineInStyle",
+      "tag_description": "Watch short videos about punedining from people around the world.",
+      "scraped_at": "2026-10-26T08:22:12.502615"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punedining",
+      "text": "Turn your Sunday into a celebration of flavours with our grand international brunch featuring live counters, chef-crafted global delicacies, and a lavish dessert section that feels like a sweet escape — from savoury favourites to irresistible treats, every bite is designed to delight your senses and create unforgettable weekend moments in a warm, luxurious ambience.\n\nFor Reservations 0712-6653701 \n\n#nagpur #brunch #buffet #restaurant #bestfood",
+      "tag_description": "Watch short videos about punedining from people around the world.",
+      "scraped_at": "2026-10-26T08:22:12.502615"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punedining",
+      "text": "Experience the luxury of choice at Naivedhyam Buffet. A royal spread of starters, main course & desserts waiting just for you. Taste tradition served with elegance.\n\nReserve your table today & experience the grand buffet spread!\n.\n.\n.\n.\n#NaivedhyamRestaurant #BuffetLove #UnlimitedFlavors #FoodiesOfInstagram #FamilyDining BuffetTime TasteOfTradition NagpurFoodies",
+      "tag_description": "Watch short videos about punedining from people around the world.",
+      "scraped_at": "2026-10-26T08:22:12.502615"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punedining",
+      "text": "Purity Meets Brilliance!!\n\n📞 Call Now & Reserve Your Table: 7767002111 | 7767003444\n\n📍 Visit Us:\nMTDC Building, MLA Hostel Square, West High Court Road, Civil Lines, Nagpur\n\n💚 A true haven for vegetarian food lovers. Enjoy a wholesome, pure dining experience today!\n\n#PureVeg #VegetarianFood #FineDining #VegBuffet #FoodLovers NagpurEats HealthyEating Foodie VegetarianDelight PureTaste VeggieLovers DifferentFlavors Foodstagram InstaFood FoodPorn NagpurRestaurants YummyVeg BuffetLovers EatClean",
+      "tag_description": "Watch short videos about punedining from people around the world.",
+      "scraped_at": "2026-10-26T08:22:12.502615"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punedining",
+      "text": "Unlimited buffet done right @sigreeglobalgrillmumbai  veg or non-veg, endless starters, hearty mains and desserts worth saving space for❣️🤌\n\n#viral #buffet #unlimited #unlimitedfood #unlimitedbuffet #buffetlunch #buffetdinner #malad #veg #nonveg #viral #trendingvideo #dessert #mumbaifoodie #mumbaifoodbloggers #mumbaifoodlovers",
+      "tag_description": "Watch short videos about punedining from people around the world.",
+      "scraped_at": "2026-10-26T08:22:12.502615"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punedining",
+      "text": "ही Reel पाहण्याआधी काहीही खाऊ नका! ❌🍽️\n\nकारण Hadapsar मध्ये असा Food Festival Buffet आहे ना…\nजिथे 111 Food Items एकाच ठिकाणी मिळतात! 🤯🔥\n\n💰 Adults – ₹399\n🧒 Kids – ₹280\n\nMocktails 🥤 | Soups 🍲 | Tandoor 🔥 | Momos 🥟\nItalian 🍝 ते Maggi Masala Pav Bhaji 🍜\nNorth Indian 🍛 | Chinese 🥢 | South Indian 🫓\nPizza 🍕 | Salads 🥗 | Chaat 😍\n\nआणि Dessert Section तर वेगळ्याच लेव्हलचा आहे —\nJalebi 🍩 | Gulab Jamun 🍮 | Pastries 🍰 | Ice Cream 🍦\n\n₹399 मध्ये इतकी Variety + Quality आजकाल खरंच Rare आहे 💎\n\n🎉 Birthday Party\n👨‍👩‍👧‍👦 Family Events\n🥂 Kitty Party\n💼 Corporate Events\nसगळ्यांसाठी एकदम Perfect Place ✅\n\nजर तुम्हाला Tension-Free, Value-For-Money Buffet हवा असेल —\nMade Fire Nation नक्की Try करा 🔥🍽️\n\n📍 2nd Floor, Seasons Mall, Magarpatta, Hadapsar, Pune\n\n#buffet #food #pune",
+      "tag_description": "Watch short videos about punedining from people around the world.",
+      "scraped_at": "2026-10-26T08:22:12.502615"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punedining",
+      "text": "Spice up your lunch plans 🌶️✨\n\nUnlimited flavors, rich Indian curries, sizzling starters & sweet endings all in one epic buffet experience! 🍛🔥\n\nCome hungry. Leave happy. 😍\nTag your foodie squad & let’s feast!\n\n#IndianBuffet #LunchGoals #FoodieFinds #BuffetVibes #SpiceLovers",
+      "tag_description": "Watch short videos about punedining from people around the world.",
+      "scraped_at": "2026-10-26T08:22:12.502615"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punedining",
+      "text": "Pune City’s Most aesthetic pure veg & Jain restaurant is serving an unlimited on-table buffet for just ₹549/- 🤍\n\nLocation:- 📍Crazanto, Apex Business Court, Gangadham, Pune, Maharashtra \n@crazanto.dining \n\nIs buffet mein aapko total 18 items milte hain, aur menu har din change hota hai. \n‼️The main USP of this buffet is that every dish is freshly prepared and served directly at your table✨✨\nFor this Valentine Month, yeh place family dining ya couple date dono ke liye perfect spot hai 💕\n Inka à la carte menu bhi kaafi wide hai.\nMust Try:\n1. Thai Green Curry Ricd\n2. Thecha Paneer Tikka\n3. Veg Sushi\n4. Motichur Cheesecake\n\nAnd also Banquet packages starts @569Rs/-\n\n[Best Pure Veg Cafe in Pune, Best Veg Food in Pune, Jain Restaurant in Pune, Aesthetic Cafe of Pune, Aesthetic Pure Veg Restaurant",
+      "tag_description": "Watch short videos about punedining from people around the world.",
+      "scraped_at": "2026-10-26T08:22:12.502615"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punedining",
+      "text": "Pune’s most aesthetic Pure Veg & Jain spot is serving an Unlimited On-Table Buffet @ just ₹549/- 😍\n\n18 items.\nMenu changes daily.\nEverything freshly prepared 🌿\n\nPerfect for Valentine dates 💕 or family dinners 🫶🏻\n\nMust try: Thai Green Curry, Thecha Paneer Tikka, Veg Sushi & Motichoor Cheesecake 🍰\n\nBanquet packages starting @ ₹569/-\n\n📍 Crazanto, Gangadham, Pune\n#punefoodie #foryou #trending #punecity #explore",
+      "tag_description": "Watch short videos about punedining from people around the world.",
+      "scraped_at": "2026-10-26T08:22:12.502615"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punedining",
+      "text": "Thank you for trusting us and sharing your experience.\n\nUnlimited Food with a variety of menu for just ₹399\n\n📍 R Deccan Mall, JM Road, Deccan (7875676869)\n📍 Premiere Plaza Mall, Pimpri Chinchwad (8208273868)\n📍 Seasons Mall, Magarpatta Hadapsar (7798616263)\n.\n.\n.\n#MFN #MadeFireNation #Indian #MultiCuisine #Buffet UnlimitedBuffet Menu Pune PuneEatOuts PuneFoodies Deccan JMRoad Magarpatta Hadapsar Pimpri Chinchwad MultiCuisineBuffetDelights Pizza Pasta FoodieParadise IndulgeInIndianFood FoodieHeaven IndianFoodLovers UnlimitedIndianFlavors",
+      "tag_description": "Watch short videos about punedining from people around the world.",
+      "scraped_at": "2026-10-26T08:22:12.502615"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punedining",
+      "text": "BREAKING NEWS: The rumours are true! \n\nYou heard it here first—we are officially launching our Unlimited Buffet at Piquant Restaurant.\nEverything you love, all you can eat, for just ₹1100.\n\nNo more questions, please! Just grab your plate and meet us there.\n\n📞 For reservations: 072111 98892\n📍 Piquant Restaurant @ Praveg’s Grand Eulogia, Ahmedabad",
+      "tag_description": "Watch short videos about punedining from people around the world.",
+      "scraped_at": "2026-10-26T08:22:12.502615"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punedining",
+      "text": "A spread crafted to delight every palate — from comfort classics to indulgent favourites, all under one roof at The Solitaire.\n\n📍 The Solitaire Restaurant, Kohinoor Continental,\nAndheri Kurla Road, Chakala Metro Station, Andheri East, Mumbai\n📞 8976939424 | 8976939425\n✨ Reserve your table today\n\n#buffetofflavours #thesolitaire #kohinoorcontinental #mumbaibuffet #andherieast",
+      "tag_description": "Watch short videos about punedining from people around the world.",
+      "scraped_at": "2026-10-26T08:22:12.502615"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punedining",
+      "text": "Pure Veg 100+ Varieties buffet in Thane @rainbow hotel @fortuneparklakecitythane 😎🤟\n\n👉Unlimited Buffet \n👉Soup, Salads, Starters, Maincourse, Desserts, Chat counter, Sushi Dim sum, Breads varieties ,\n👉 Multi cuisine menu\n\n📍 Rainbow, Fortune park Lake City\n\n#thaneblogger #foodblogger #travelblogger #unlimitedbuffet",
+      "tag_description": "Watch short videos about punedining from people around the world.",
+      "scraped_at": "2026-10-26T08:22:12.502615"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punedining",
+      "text": "🌱 PURE TASTE | PURE VEG\n\n📞 Call Now & Reserve Your Table: 7767002111 | 7767003444\n\n📍 Visit Us:\nMTDC Building, MLA Hostel Square, West High Court Road, Civil Lines, Nagpur\n\n💚 A true haven for vegetarian food lovers. Enjoy a wholesome, pure dining experience today!\n\n#PureVeg #VegetarianFood #FineDining #VegBuffet #FoodLovers NagpurEats HealthyEating Foodie VegetarianDelight PureTaste VeggieLovers DifferentFlavors Foodstagram InstaFood FoodPorn NagpurRestaurants YummyVeg BuffetLovers EatClean",
+      "tag_description": "Watch short videos about punedining from people around the world.",
+      "scraped_at": "2026-10-26T08:22:12.502615"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punedining",
+      "text": "Thane’s most underrated premium buffet and honestly… ₹799 for 30 unlimited items still feels unreal.\n\nTo book your spot call on - +91-8828883175\n\nThis is not your usual crowded buffet setup. You’re getting a fine-dining experience where the restaurant is literally serving its best-selling dishes in an unlimited format. And here’s the crazy part, order the same dishes individually and your bill can would’ve easily crossed 5X of this price.\n\nWhat makes it different:\n• Indian, Chinese & Continental cuisine under one premium buffet\n• Not just starters, even the entire main course menu is properly executed\n• Live chaat counters adding that fresh element to the experience\n• Up to 2 drinks per person included\n• Proper 5-star style dining vibe instead of a typical buffet rush\n\nEvery dish felt well",
+      "tag_description": "Watch short videos about punedining from people around the world.",
+      "scraped_at": "2026-10-26T08:22:12.502615"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punedining",
+      "text": "✨ Unlimited On-Table Veg Buffet at just ₹549/- ✨\n\nPune ka Most aesthetic pure veg & Jain restaurant is serving an unlimited on-table buffet for just ₹549/- with 18 items & new menu everyday😍\n\nBanquet packages starts at just ₹569/-\n\n📍Crazanto\nShop No.8, Lower Ground Floor, Haveli, Apex Business Court, CT Sr No 3217, Road, Gaganvihar, Phase 1, Bibwewadi, Pune\n\nVisit them today & thank me later✅",
+      "tag_description": "Watch short videos about punedining from people around the world.",
+      "scraped_at": "2026-10-26T08:22:12.502615"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punedining",
+      "text": "Serving love this Valentine’s Day.\nHappy Valentine Day ❤️\n\n100% Pure Veg | 111+ Dishes @ Just Rs 399\n📍45 Baner Street, Opp D Mart Baner 📞96 73 33 34 35\n.\n.\n.\n\n#DeDanaDan #Indian #IndianCuisine #Buffet #45BannerStreet UnlimitedBuffet Menu Pune PuneEatOuts PuneFoodies IndianBuffetDelights TasteOfIndia AuthenticIndianCuisine FoodieParadise IndulgeInIndianFood BuffetBonanza FoodieHeaven IndianFoodLovers UnlimitedIndianFlavors Menu Pune PuneEatOuts PuneFoodies PureVeg Unlimited Baner PuneBloggers",
+      "tag_description": "Watch short videos about punedining from people around the world.",
+      "scraped_at": "2026-10-26T08:22:12.502615"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punedining",
+      "text": "Yes, you heard it right. 👀🔥\n\nThe Prime Buffet is here at unbelievable prices!\n\n🍽️ Veg – ₹399 + Taxes\n🍗 Non-Veg – ₹499 + Taxes\n⏰ Lunch Special\n🍢 40+ Items in The Prime Buffet\n\nUnlimited buffet, curries, desserts & more — all at a price that feels too good to be true!\n\n📍 Nagpur | Chinchwad\n📞 Reservations: +91 7207997097\n\n#absolutebarbecues #chinchwad #foodie #buffet #nagpur",
+      "tag_description": "Watch short videos about punedining from people around the world.",
+      "scraped_at": "2026-10-26T08:22:12.502615"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punedining",
+      "text": "A buffet spread that brings every craving together.\nFlavours crafted to please every palate, served fresh and indulgent.\nBecause great food deserves a great spread.\n\n📞 +91 9902000064\n\n#PinxxBuffet #BangaloreFoodies #BuffetLove #FoodReels #DiningExperience\n\n[Pinxx, Royal Orchard Central Bangalore, buffet dining, multi cuisine buffet, weekend buffet, hotel restaurant, Bangalore dining]",
+      "tag_description": "Watch short videos about punedining from people around the world.",
+      "scraped_at": "2026-10-26T08:22:12.502615"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punedining",
+      "text": "Thane’s favorite spread has finally returned to its home. 🥘✨\n\nWhether it’s a long, leisurely lunch or a soulful dinner with the family, we’ve laid out the perfect spread to make you feel right at home.\n\nEverything you love, all in one place. 🏠✨\n\nThe doors are open. We look forward to serving you.\n\n📍 Mumbai Fast, Thane 📞 +91-882-888-3175\n\n[ Thane's Favorite Buffet, Mumbai Fast Thane, Buffet is Back, Unlimited Buffet Thane, Family Dining, Lunch Buffet Thane, Dinner Buffet, Thane Food Scene, Thane Weekend Plans, Vihang's Palm Club ]\n\n#mumbaifast #thanefoodies #buffet #buffetdinner #buffetlunch",
+      "tag_description": "Watch short videos about punedining from people around the world.",
+      "scraped_at": "2026-10-26T08:22:12.502615"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punedining",
+      "text": "Come hungry. Leave happy.\n\nUnlimited welcome drinks. Unlimited starters. Unlimited mains. Unlimited desserts.\nPure veg indulgence, served without counting plates.\n\nA complete veg buffet at just ₹449 per person.\n\nMasala Street | Ice n Spice | Terrace Court | Bageecha | Royale Banquet\n\n🏨 Vaibhav Hotel, Dhumewadi, Saswad, Tal. Purandar, Pune\n📞 9175 49 7575\n\n(family restaurant in Pune, best hotel in Saswad, authentic Indian flavours, multi-cuisine dining Pune, Vaibhav Hotel Saswad)\n\n#VaibhavHotel #TasteOfHome #PuneEats",
+      "tag_description": "Watch short videos about punedining from people around the world.",
+      "scraped_at": "2026-10-26T08:22:12.502615"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punedining",
+      "text": "We’re officially launching our Unlimited Buffet at just ₹449 per person — because one plate is never enough.\n\nFresh variety. Unlimited servings. Pure indulgence.\nCome hungry. Leave victorious.\n\n🕛 Available for limited hours\n📍 Limited seating only\n\nThis isn’t a meal. It’s a challenge.\nBook your slot now before it’s fully packed.\n#UnlimitedBuffet #BuffetLaunch #FoodieAlert #VegBuffet #FoodLovers",
+      "tag_description": "Watch short videos about punedining from people around the world.",
+      "scraped_at": "2026-10-26T08:22:12.502615"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punedining",
+      "text": "A grand spread, thoughtfully curated.\n\nEndless flavours and elevated indulgence define a buffet experience designed to elevate every plate - only at Firki Udaipur.\n\nFor Reservation call: +91-92516 91611\n\n[Firki] [FirkiRestaurant] [BuffetExperience] [PureVegRestaurant] [ExperienceFirki] [PremiumDining]",
+      "tag_description": "Watch short videos about punedining from people around the world.",
+      "scraped_at": "2026-10-26T08:22:12.502615"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punedining",
+      "text": "Unlimited buffet offer valid till 31st march",
+      "tag_description": "Watch short videos about punedining from people around the world.",
+      "scraped_at": "2026-10-26T08:22:12.502615"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punedining",
+      "text": "So much to choose from! Offer your friends and family a feast for the eyes and stomach #shangrilarestaurant #punerestaurants #punecaterers",
+      "tag_description": "Watch short videos about punedining from people around the world.",
+      "scraped_at": "2026-10-26T08:22:12.502615"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punedining",
+      "text": "Watch short videos about punedining from people around the world.",
+      "tag_description": "Watch short videos about punedining from people around the world.",
+      "scraped_at": "2026-10-26T08:22:12.502615"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punedining",
+      "text": "Sorry, we're having trouble playing this video. Learn more puneri_aparna_07 Verified views 77.2K Pune fam, yeh deal miss mat karna! 🤍✨\n\n₹549 mein unlimited on-table buffet at Crazzanto, Viman Nagar 😍\n\n🥗 Total 18 items\n🔄 Menu har din change hota hai\n🔥 Har dish fresh banayi jaati hai\n💚 Pure Veg & Jain options available\n\n❤️ Valentine Week ke liye perfect spot \n\n👍 Chahe family dinner ho ya cute couple date 💕✨\n\n🙏🏻 À la carte menu bhi kaafi wide hai!\n\n👉 Tag your foodie partner & plan your visit 🍽️💫\n\n#puneeats #vimannagar #unlimitedbuffet #pureveg #jainfood",
+      "tag_description": "Watch short videos about punedining from people around the world.",
+      "scraped_at": "2026-10-26T08:22:12.502615"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punedining",
+      "text": "foodie.soulmates Verified views 42.3K Pune’s best Pure-veg unlimited lunch buffet at just ₹551++ at award winning fine dining restaurant @crazanto.dining 🥰\n\n📍Crazanto, Viman Nagar \n📆 Monday to Friday \n🕰️ 12:30-3:30 pm \n\nYou can also relish variety of pure veg and Jain options from their à la carte menu 🤌🏻😋\n\nTag your friends & family and plan your visit soon! \n\n#purevegrestaurant #viralreels #jainfriendly #unlimitedbuffet #punecity \n\n[pure veg buffet, unlimited lunch buffet, viman nagar, Pune city, viral reels, trending reels, explore page, buffet, Jain friendly, Jain food]",
+      "tag_description": "Watch short videos about punedining from people around the world.",
+      "scraped_at": "2026-10-26T08:22:12.502615"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "punedining",
+      "text": "zipbyspreepan... views 468 Dinner Buffet 599+ – A delightful spread of flavors paired with relaxing vibes and stylish interiors.\n\nFrom sizzling starters to mouth-watering mains and delightful desserts – all unlimited.\n. \n.\n. \n. \n📞Reserve Now – Luxury Awaits!\n📍Niramaya Veg Restaurant @ ZIP by Spree Hotels, Pandharpur\n📞 Book Now: +91 72596 27004\n\nExperience Pandharpur with Warmth & Grace.\n#DinnerBuffet #Buffet599Plus #UnlimitedFood #FoodLovers #BuffetNight LuxuryDining FoodieHeaven EatUnlimited DinnerVibes BuffetExperience TastyMoments FoodGoals DineInStyle",
+      "tag_description": "Watch short videos about punedining from people around the world.",
+      "scraped_at": "2026-10-26T08:22:12.502615"
+    },
+    {
+      "source": "instagram_ocr",
+      "type": "ocr_reel",
+      "hashtag": "punedining",
+      "post_url": "https://www.instagram.com/reel/DUrz69nCPtC/",
+      "spot": "Bhi Perfect Spot",
+      "text": "Bhi Perfect Spot",
+      "scraped_at": "2026-10-26T08:22:27.595076"
+    },
+    {
+      "source": "instagram_ocr_llm",
+      "type": "ocr_reel",
+      "hashtag": "punedining",
+      "post_url": "https://www.instagram.com/reel/DUrz69nCPtC/",
+      "spot": "Krizanto Piman Nagar Pune",
+      "text": "Krizanto Piman Nagar Pune",
+      "scraped_at": "2026-10-26T08:22:27.595076"
+    },
+    {
+      "source": "instagram_ocr_llm",
+      "type": "ocr_reel",
+      "hashtag": "punedining",
+      "post_url": "https://www.instagram.com/reel/DUrz69nCPtC/",
+      "spot": "Orihaa",
+      "text": "Orihaa",
+      "scraped_at": "2026-10-26T08:22:27.595076"
+    },
+    {
+      "source": "instagram_ocr",
+      "type": "ocr_reel",
+      "hashtag": "punedining",
+      "post_url": "https://www.instagram.com/reel/DUaBWV7id_Q/",
+      "spot": "Vaman Nagar",
+      "text": "Vaman Nagar",
+      "scraped_at": "2026-10-26T08:22:43.617482"
+    },
+    {
+      "source": "instagram_ocr_llm",
+      "type": "ocr_reel",
+      "hashtag": "punedining",
+      "post_url": "https://www.instagram.com/reel/DUaBWV7id_Q/",
+      "spot": "Sir 551",
+      "text": "Sir 551",
+      "scraped_at": "2026-10-26T08:22:43.617482"
+    },
+    {
+      "source": "instagram_ocr_llm",
+      "type": "ocr_reel",
+      "hashtag": "punedining",
+      "post_url": "https://www.instagram.com/reel/DUaBWV7id_Q/",
+      "spot": "Aapkumir Raayi",
+      "text": "Aapkumir Raayi",
+      "scraped_at": "2026-10-26T08:22:43.617482"
+    }
+  ]
+}

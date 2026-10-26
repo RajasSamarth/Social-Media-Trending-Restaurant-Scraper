@@ -1,0 +1,668 @@
+{
+  "category": "restaurants",
+  "location": "Chennai",
+  "sources": [
+    "instagram",
+    "facebook",
+    "reddit",
+    "google_maps",
+    "google"
+  ],
+  "scraped_at": "2026-10-26T07:44:29.337476",
+  "total_spots": 50,
+  "spots": [
+    {
+      "rank": 1,
+      "spot": "Heaven’s Park Arabian Multi Cuisine Restaurant",
+      "category": "restaurants",
+      "location": "Chennai",
+      "mention_count": 1,
+      "trend_score": 86,
+      "sources": [
+        "google_maps"
+      ],
+      "sample_context": "Google Maps place: Heaven’s Park Arabian Multi Cuisine Restaurant Chennai - 140, 34, Greams Rd, Thousand Lights West, Thousand Lights, Chennai, Tamil Nadu 600006 | 4.6 | 4655 (https://www.google.com/maps/place/Heaven%E2%80%99s+Park+Arabian+Multi+Cuisine+Restaurant+Chennai/data=!4m7!3m6!1s0x3a52672a3fdb6419:0xf0943ac6b6fbf98b!8m2!3d13.0563005!4d80.255157!16s%2Fg%2F11hzh87f3h!19sChIJGWTbPypnUjoRi_n7tsY6lPA?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "extracted_at": "2026-10-26T07:44:29.273237"
+    },
+    {
+      "rank": 2,
+      "spot": "Thenmanam Restaurant | Anna Nagar",
+      "category": "restaurants",
+      "location": "Chennai",
+      "mention_count": 2,
+      "trend_score": 82,
+      "sources": [
+        "google_maps",
+        "instagram"
+      ],
+      "sample_context": "Google Maps place: Thenmanam Restaurant | Anna Nagar - Plot 88, 5th Ave, V Block, Anna Nagar, Chennai, Tamil Nadu 600040 | 4.5 | 11278 (https://www.google.com/maps/place/Thenmanam+Restaurant+%7C+Anna+Nagar/data=!4m7!3m6!1s0x3a5265e033b6c37f:0x7c0d03afc0caabc5!8m2!3d13.0898126!4d80.2104993!16s%2Fg%2F11vbkjs3lw!19sChIJf8O2M-BlUjoRxavKwK8DDXw?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "extracted_at": "2026-10-26T07:44:29.273237"
+    },
+    {
+      "rank": 3,
+      "spot": "Copper Kitchen Vadapalani",
+      "category": "restaurants",
+      "location": "Chennai",
+      "mention_count": 1,
+      "trend_score": 82,
+      "sources": [
+        "google_maps"
+      ],
+      "sample_context": "Google Maps place: Copper Kitchen Vadapalani - 5, Arunachalam Rd, Rajendra Colony, Vadapalani, Chennai, Tamil Nadu 600093 | 4.6 | 10554 (https://www.google.com/maps/place/Copper+Kitchen+Vadapalani/data=!4m7!3m6!1s0x3a5266c404fb05f5:0xb02136d23b0aa64f!8m2!3d13.0505801!4d80.2036927!16s%2Fg%2F1q646s85y!19sChIJ9QX7BMRmUjoRT6YKO9I2IbA?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "extracted_at": "2026-10-26T07:44:29.273237"
+    },
+    {
+      "rank": 4,
+      "spot": "Broken Bridge Cafe Indian Restaurant",
+      "category": "restaurants",
+      "location": "Chennai",
+      "mention_count": 2,
+      "trend_score": 81,
+      "sources": [
+        "google_maps",
+        "reddit"
+      ],
+      "sample_context": "Google Maps place: Broken Bridge Cafe Indian Restaurant - Somerset Greenways, 94, Sathyadev Ave, MRC Nagar, Raja Annamalaipuram, Chennai, Tamil Nadu 600028 | 4.6 | 2786 (https://www.google.com/maps/place/Broken+Bridge+Cafe+Indian+Restaurant/data=!4m7!3m6!1s0x3a5267de9d09770b:0x1c378a4d5192bbbf!8m2!3d13.0172504!4d80.2706339!16s%2Fg%2F11g02b82_0!19sChIJC3cJnd5nUjoRv7uSUU2KNxw?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "extracted_at": "2026-10-26T07:44:29.273237"
+    },
+    {
+      "rank": 5,
+      "spot": "Pandan Club",
+      "category": "restaurants",
+      "location": "Chennai",
+      "mention_count": 1,
+      "trend_score": 80,
+      "sources": [
+        "google_maps"
+      ],
+      "sample_context": "Google Maps place: Pandan Club - Star City Hotel, 39, Bazullah Rd, Parthasarathi Puram, T. Nagar, Chennai, Tamil Nadu 600017 | 4.6 | 2086 (https://www.google.com/maps/place/Pandan+Club/@13.0469766,80.2349079,17z/data=!3m1!4b1!4m6!3m5!1s0x3a5267e3aa5d2bd5:0xaeb469107234bbba!8m2!3d13.0469766!4d80.2349079!16s%2Fg%2F11tdxjldc3?authuser=0&hl=en&entry=ttu&g_ep=EgoyMDI2MTAyMC4wIKXMDSoASAFQAw%3D%3D)",
+      "extracted_at": "2026-10-26T07:44:29.273237"
+    },
+    {
+      "rank": 6,
+      "spot": "Heights Rooftop Restaurant",
+      "category": "restaurants",
+      "location": "Chennai",
+      "mention_count": 1,
+      "trend_score": 80,
+      "sources": [
+        "google_maps"
+      ],
+      "sample_context": "Google Maps place: Heights Rooftop Restaurant - No.86, Block No.5, Manickam Lane, Anna Salai, Guindy, Chennai, Tamil Nadu 600032 | 4.5 | 2110 (https://www.google.com/maps/place/Heights+Rooftop+Restaurant/data=!4m7!3m6!1s0x3a5267e43580b473:0xfa8c8f832031b54d!8m2!3d13.0107993!4d80.2150801!16s%2Fg%2F11t889jlt8!19sChIJc7SANeRnUjoRTbUxIIOPjPo?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "extracted_at": "2026-10-26T07:44:29.273237"
+    },
+    {
+      "rank": 7,
+      "spot": "Olive Greenz Multicuisine Restaurant",
+      "category": "restaurants",
+      "location": "Chennai",
+      "mention_count": 1,
+      "trend_score": 80,
+      "sources": [
+        "google_maps"
+      ],
+      "sample_context": "Google Maps place: Olive Greenz Multicuisine Restaurant - 37/8, Thanikachalam Rd, T. Nagar, Chennai, Tamil Nadu 600017 | 4.6 | 1021 (https://www.google.com/maps/place/Olive+Greenz+Multicuisine+Restaurant/data=!4m7!3m6!1s0x3a52675d56579035:0x2c42df089cd75165!8m2!3d13.0386958!4d80.2395312!16s%2Fg%2F11why61v_9!19sChIJNZBXVl1nUjoRZVHXnAjfQiw?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "extracted_at": "2026-10-26T07:44:29.273237"
+    },
+    {
+      "rank": 8,
+      "spot": "The Waterfall Restaurant",
+      "category": "restaurants",
+      "location": "Chennai",
+      "mention_count": 1,
+      "trend_score": 80,
+      "sources": [
+        "google_maps"
+      ],
+      "sample_context": "Google Maps place: The Waterfall Restaurant - 18, LV Prasad Rd, Thangal karai, Dhanalakshmi Colony, Vadapalani, Chennai, Tamil Nadu 600026 | 4.1 | 10625 (https://www.google.com/maps/place/The+Waterfall+Restaurant/data=!4m7!3m6!1s0x3a5266c0da61728d:0x22bb23767cd899d6!8m2!3d13.0546957!4d80.2056768!16s%2Fg%2F11c2l1w2dw!19sChIJjXJh2sBmUjoR1pnYfHYjuyI?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "extracted_at": "2026-10-26T07:44:29.273237"
+    },
+    {
+      "rank": 9,
+      "spot": "Igloos Rooftop Restaurant",
+      "category": "restaurants",
+      "location": "Chennai",
+      "mention_count": 1,
+      "trend_score": 80,
+      "sources": [
+        "google_maps"
+      ],
+      "sample_context": "Google Maps place: Igloos rooftop restaurant - A, Unit of Hotel Jaya, Pushpam Pvt. Ltd, 1131, Jawaharlal Nehru Salai, Jai Nagar, Koyambedu, Chennai, Tamil Nadu 600107 | 4.4 | 2615 (https://www.google.com/maps/place/Igloos+rooftop+restaurant/data=!4m7!3m6!1s0x3a5267d42d1f11e1:0x71b2976c09da1d16!8m2!3d13.071056!4d80.204564!16s%2Fg%2F11s61b_t3c!19sChIJ4REfLdRnUjoRFh3aCWyXsnE?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "extracted_at": "2026-10-26T07:44:29.273237"
+    },
+    {
+      "rank": 10,
+      "spot": "SKY - Curated Asian Dining",
+      "category": "restaurants",
+      "location": "Chennai",
+      "mention_count": 1,
+      "trend_score": 79,
+      "sources": [
+        "google_maps"
+      ],
+      "sample_context": "Google Maps place: SKY - Curated Asian Dining - The Residency Towers, 115, Sir Thyagaraya Rd, T. Nagar, Chennai, Tamil Nadu 600017 | 4.5 | 803 (https://www.google.com/maps/place/SKY+-+Curated+Asian+Dining/data=!4m7!3m6!1s0x3a5267db92d4aae7:0xf2f8112fc3bb0875!8m2!3d13.0404583!4d80.2436779!16s%2Fg%2F11tt6hhj1t!19sChIJ56rUkttnUjoRdQi7wy8R-PI?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "extracted_at": "2026-10-26T07:44:29.273237"
+    },
+    {
+      "rank": 11,
+      "spot": "Sangeetha Veg Restaurants",
+      "category": "restaurants",
+      "location": "Chennai",
+      "mention_count": 3,
+      "trend_score": 53,
+      "sources": [
+        "facebook",
+        "instagram"
+      ],
+      "sample_context": "Facebook page: Sangeetha Veg Restaurants (https://www.facebook.com/sangeethaveg.restaurants.3)",
+      "extracted_at": "2026-10-26T07:44:29.273237"
+    },
+    {
+      "rank": 12,
+      "spot": "Hotel Pandia'S",
+      "category": "restaurants",
+      "location": "Chennai",
+      "mention_count": 6,
+      "trend_score": 53,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "Tag That Friend on Puratasi maasam!.\n\nVisit us now and taste the tradition!\n🛵 Available on Swiggy & Zomato\n🍽️ Take Away...",
+      "extracted_at": "2026-10-26T07:44:29.273237"
+    },
+    {
+      "rank": 13,
+      "spot": "Mantras Pure Veg Restaurant",
+      "category": "restaurants",
+      "location": "Chennai",
+      "mention_count": 3,
+      "trend_score": 53,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "This Mother’s Day, let’s celebrate the true chef behind every comfort meal — because nothing beats the love and magic of...",
+      "extracted_at": "2026-10-26T07:44:29.273237"
+    },
+    {
+      "rank": 14,
+      "spot": "Erode Amman Mess",
+      "category": "restaurants",
+      "location": "Chennai",
+      "mention_count": 4,
+      "trend_score": 50,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "Japaan Chicken was made for Japanese traders in Erode who couldn’t handle the heat and now it’s the dish everyone lines...",
+      "extracted_at": "2026-10-26T07:44:29.273237"
+    },
+    {
+      "rank": 15,
+      "spot": "Cit Colony",
+      "category": "restaurants",
+      "location": "Chennai",
+      "mention_count": 3,
+      "trend_score": 48,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "No city does breakfast like Chennai! You can fight me on this 😤\n\nLocation- Kaylir Canteen: 9, 1st Main Rd, CIT Colony, M...",
+      "extracted_at": "2026-10-26T07:44:29.273237"
+    },
+    {
+      "rank": 16,
+      "spot": "Hamsa Adyar",
+      "category": "restaurants",
+      "location": "Chennai",
+      "mention_count": 2,
+      "trend_score": 47,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "Hamsa Adyar for vegetarian fine dining, Indian Cuisine.",
+      "extracted_at": "2026-10-26T07:44:29.273237"
+    },
+    {
+      "rank": 17,
+      "spot": "Somerset Greenways",
+      "category": "restaurants",
+      "location": "Chennai",
+      "mention_count": 2,
+      "trend_score": 47,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "Southern Spice in Taj Coromandel Avartana at ITC (which others have said) Six 'O' One at Anna salai Broken Bridge Cafe Indian Restaurant in Somerset Greenways hotel",
+      "extracted_at": "2026-10-26T07:44:29.273237"
+    },
+    {
+      "rank": 18,
+      "spot": "Writer's Cafe",
+      "category": "restaurants",
+      "location": "Chennai",
+      "mention_count": 2,
+      "trend_score": 47,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "Chamiers, Les Amis(opp to Chamiers), Writer's Cafe at GopalaPuram, The Brew Room, Cafe de Paris...All these were pretty much comes under your budget(except brew room bit costly) check on swiggy dine in for current price range because I have been there around 8 months before.",
+      "extracted_at": "2026-10-26T07:44:29.273237"
+    },
+    {
+      "rank": 19,
+      "spot": "China Restaurants",
+      "category": "restaurants",
+      "location": "Chennai",
+      "mention_count": 2,
+      "trend_score": 47,
+      "sources": [
+        "facebook"
+      ],
+      "sample_context": "Facebook page: China Restaurants (https://www.facebook.com/people/China-Restaurants/pfbid0T6xzd4AJsHfT23pxVzUZ1SnYSXFg8jUg2B7LjnrVvEZMgY13Gm6YPSdoDxZSSjNFl)",
+      "extracted_at": "2026-10-26T07:44:29.273237"
+    },
+    {
+      "rank": 20,
+      "spot": "The Ciclo Cafe",
+      "category": "restaurants",
+      "location": "Chennai",
+      "mention_count": 2,
+      "trend_score": 47,
+      "sources": [
+        "facebook"
+      ],
+      "sample_context": "Siddhartha Siddhu is at Firo. September 28 at 7:48 PM · Chennai · A Chennai restaurant that may redeem the food scene he...",
+      "extracted_at": "2026-10-26T07:44:29.273237"
+    },
+    {
+      "rank": 21,
+      "spot": "Filter Coffee",
+      "category": "restaurants",
+      "location": "Chennai",
+      "mention_count": 2,
+      "trend_score": 47,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "Looking for yummy Benne Dosa in Chennai? 🍛 The newly opened Sangeetha in Porur features a full menu of Bangalore favorit...",
+      "extracted_at": "2026-10-26T07:44:29.273237"
+    },
+    {
+      "rank": 22,
+      "spot": "The Mediterranean Restaurant",
+      "category": "restaurants",
+      "location": "Chennai",
+      "mention_count": 2,
+      "trend_score": 47,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "Bayroot Chennai | Green Ambience • Thoughtful Dining • Mediterranean-Inspired Experience 🌿✨\n\nWhere good food meets calm...",
+      "extracted_at": "2026-10-26T07:44:29.273237"
+    },
+    {
+      "rank": 23,
+      "spot": "Celebrity Cafe",
+      "category": "restaurants",
+      "location": "Chennai",
+      "mention_count": 2,
+      "trend_score": 47,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "@brokenbridgecafebyradioroom , Ra Puram \n\n#fyp #explorepage #aestheticcafe #chennai #cafesofindia \n\n(Chennai Cafe, Chenn...",
+      "extracted_at": "2026-10-26T07:44:29.273237"
+    },
+    {
+      "rank": 24,
+      "spot": "Srm Hotel",
+      "category": "restaurants",
+      "location": "Chennai",
+      "mention_count": 2,
+      "trend_score": 47,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "You probably know SRM for its university... but did you know they have a hotel too? \n\nFrom a cozy ambience to a buffet f...",
+      "extracted_at": "2026-10-26T07:44:29.273237"
+    },
+    {
+      "rank": 25,
+      "spot": "Hotel Pandia",
+      "category": "restaurants",
+      "location": "Chennai",
+      "mention_count": 2,
+      "trend_score": 47,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "Tag That Friend on Puratasi maasam!.\n\nVisit us now and taste the tradition!\n🛵 Available on Swiggy & Zomato\n🍽️ Take Away...",
+      "extracted_at": "2026-10-26T07:44:29.273237"
+    },
+    {
+      "rank": 26,
+      "spot": "Dessert Spot",
+      "category": "restaurants",
+      "location": "Chennai",
+      "mention_count": 2,
+      "trend_score": 47,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "And he really did 😭😂 We love these silly little moments with our team because at Madras Kneads, it’s always a mix of goo...",
+      "extracted_at": "2026-10-26T07:44:29.273237"
+    },
+    {
+      "rank": 27,
+      "spot": "Thousand Lights West",
+      "category": "restaurants",
+      "location": "Chennai",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "Hi! I will be staying in Chennai for six days this week. First time in this city! I know it's not the best time here - literally saw the skies go from mellow overcast to torrential rains to sun in the last twenty minutes. But rains got charm too. I will be staying in the Thousand Lights West area. Please do recommend me lunch and dinner places. Local cuisine, not very expensive on the pocket (500-700 per meal for one person). I have read the recommendations in this sub and want to see if there be more! Send in your favs please.",
+      "extracted_at": "2026-10-26T07:44:29.273237"
+    },
+    {
+      "rank": 28,
+      "spot": "Every Sunday",
+      "category": "restaurants",
+      "location": "Chennai",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "Hello Chennai, Every Sunday morning after church me and my husband would like to have non-veg breakfast anywhere near OMR, Velachery or Guindy. We've been looking for places for nearly 2 months but haven't found any. Looking for someplace with appam/idiappam/parota/dosa with Chicken/mutton/beef/prawns. Please do help us! 🤧",
+      "extracted_at": "2026-10-26T07:44:29.273237"
+    },
+    {
+      "rank": 29,
+      "spot": "Most PG",
+      "category": "restaurants",
+      "location": "Chennai",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "Hi guys, My sister is visiting Chennai for a 3 day training program. I am looking for a safe PG / Hostel with food included for 3 days. Most PG in Anna Nagar ask for a 1 month minimum stay when called. Preferred location: Anna Nagar East, Thirumangalam, or anywhere close to the Green Line Metro stations so commuting will be easy. Does anyone know of any women's PG, stays that allow 3-day stays with food? Budget friendly options would be really helpful. Thanks in advance !",
+      "extracted_at": "2026-10-26T07:44:29.273237"
+    },
+    {
+      "rank": 30,
+      "spot": "Townhall",
+      "category": "restaurants",
+      "location": "Chennai",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "Ginger hotel chain, townhall etc are good. Townhall is budget friendly. Staff doesn't poke their nose in your biz. The food is good too. You can order while waiting.",
+      "extracted_at": "2026-10-26T07:44:29.273237"
+    },
+    {
+      "rank": 31,
+      "spot": "Ginger",
+      "category": "restaurants",
+      "location": "Chennai",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "Ginger hotel chain, townhall etc are good. Townhall is budget friendly. Staff doesn't poke their nose in your biz. The food is good too. You can order while waiting.",
+      "extracted_at": "2026-10-26T07:44:29.273237"
+    },
+    {
+      "rank": 32,
+      "spot": "Treebo",
+      "category": "restaurants",
+      "location": "Chennai",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "Treebo is actually the best. Reasonable and good rooms too with complimentary food",
+      "extracted_at": "2026-10-26T07:44:29.273237"
+    },
+    {
+      "rank": 33,
+      "spot": "Use Brevistay",
+      "category": "restaurants",
+      "location": "Chennai",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "Use Brevistay app and book 3*+ hotel for 3/6hrs(~3.5k)",
+      "extracted_at": "2026-10-26T07:44:29.273237"
+    },
+    {
+      "rank": 34,
+      "spot": "Since OP",
+      "category": "restaurants",
+      "location": "Chennai",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "Since OP mentioned that both are 24 and one of them is a students, I think this is solid advice. Blowing 4-8k on a hotel room a week or 20k-40k per month is completely reasonable advice.",
+      "extracted_at": "2026-10-26T07:44:29.273237"
+    },
+    {
+      "rank": 35,
+      "spot": "Koox",
+      "category": "restaurants",
+      "location": "Chennai",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "Koox is extremely pathetic right now. Service is absent and you got to literally beg to place an order. Food is also okay at best. The only thing the team did on time was to let us know when they'll be closing.",
+      "extracted_at": "2026-10-26T07:44:29.273237"
+    },
+    {
+      "rank": 36,
+      "spot": "Service",
+      "category": "restaurants",
+      "location": "Chennai",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "Koox is extremely pathetic right now. Service is absent and you got to literally beg to place an order. Food is also okay at best. The only thing the team did on time was to let us know when they'll be closing.",
+      "extracted_at": "2026-10-26T07:44:29.273237"
+    },
+    {
+      "rank": 37,
+      "spot": "China XO",
+      "category": "restaurants",
+      "location": "Chennai",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "Avartana, ITC - if you are looking for fusion fine dining set course meal China XO, Leela - chill ambience and good Asian cuisine J hind, Grt - North Indian food Vishesham and Southern spice, Taj - South Indian food Ottimo Cucina Italiana, ITC - Italian food If you like Italian, Ottimo Cucina Italiana in ITC is a wonderful option. They have amazing set menu - you can easily spend 2hrs there (great wine collection, if you are into it). If you prefer Asian, China XO in Leela Palace has great food (usually less crowded compared to ITC's Asian restaurant). Since you are visiting Chennai, I would l",
+      "extracted_at": "2026-10-26T07:44:29.273237"
+    },
+    {
+      "rank": 38,
+      "spot": "Ottimo Cucina Italiana",
+      "category": "restaurants",
+      "location": "Chennai",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "Avartana, ITC - if you are looking for fusion fine dining set course meal China XO, Leela - chill ambience and good Asian cuisine J hind, Grt - North Indian food Vishesham and Southern spice, Taj - South Indian food Ottimo Cucina Italiana, ITC - Italian food If you like Italian, Ottimo Cucina Italiana in ITC is a wonderful option. They have amazing set menu - you can easily spend 2hrs there (great wine collection, if you are into it). If you prefer Asian, China XO in Leela Palace has great food (usually less crowded compared to ITC's Asian restaurant). Since you are visiting Chennai, I would l",
+      "extracted_at": "2026-10-26T07:44:29.273237"
+    },
+    {
+      "rank": 39,
+      "spot": "Southern Spice",
+      "category": "restaurants",
+      "location": "Chennai",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "Southern Spice in Taj Coromandel Avartana at ITC (which others have said) Six 'O' One at Anna salai Broken Bridge Cafe Indian Restaurant in Somerset Greenways hotel",
+      "extracted_at": "2026-10-26T07:44:29.273237"
+    },
+    {
+      "rank": 40,
+      "spot": "Taj Coromandel Avartana",
+      "category": "restaurants",
+      "location": "Chennai",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "Southern Spice in Taj Coromandel Avartana at ITC (which others have said) Six 'O' One at Anna salai Broken Bridge Cafe Indian Restaurant in Somerset Greenways hotel",
+      "extracted_at": "2026-10-26T07:44:29.273237"
+    },
+    {
+      "rank": 41,
+      "spot": "O' One",
+      "category": "restaurants",
+      "location": "Chennai",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "Southern Spice in Taj Coromandel Avartana at ITC (which others have said) Six 'O' One at Anna salai Broken Bridge Cafe Indian Restaurant in Somerset Greenways hotel",
+      "extracted_at": "2026-10-26T07:44:29.273237"
+    },
+    {
+      "rank": 42,
+      "spot": "Leela Palace",
+      "category": "restaurants",
+      "location": "Chennai",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "If you like Italian, Ottimo Cucina Italiana in ITC is a wonderful option. They have amazing set menu - you can easily spend 2hrs there (great wine collection, if you are into it). If you prefer Asian, China XO in Leela Palace has great food (usually less crowded compared to ITC's Asian restaurant). Since you are visiting Chennai, I would like to suggest Dakshin for authentic South Indian food.",
+      "extracted_at": "2026-10-26T07:44:29.273237"
+    },
+    {
+      "rank": 43,
+      "spot": "ITC's",
+      "category": "restaurants",
+      "location": "Chennai",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "If you like Italian, Ottimo Cucina Italiana in ITC is a wonderful option. They have amazing set menu - you can easily spend 2hrs there (great wine collection, if you are into it). If you prefer Asian, China XO in Leela Palace has great food (usually less crowded compared to ITC's Asian restaurant). Since you are visiting Chennai, I would like to suggest Dakshin for authentic South Indian food.",
+      "extracted_at": "2026-10-26T07:44:29.273237"
+    },
+    {
+      "rank": 44,
+      "spot": "Vishesham",
+      "category": "restaurants",
+      "location": "Chennai",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "Vishesham is better. Been to both multiple times and food quality, ambience and service is better at Vishesham.",
+      "extracted_at": "2026-10-26T07:44:29.273237"
+    },
+    {
+      "rank": 45,
+      "spot": "Hamsa",
+      "category": "restaurants",
+      "location": "Chennai",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "Loved Hamsa restaurant in Adyar, it's quite upscale, don't know how upscale you're looking for and it's also only vegetarian",
+      "extracted_at": "2026-10-26T07:44:29.273237"
+    },
+    {
+      "rank": 46,
+      "spot": "Meraki",
+      "category": "restaurants",
+      "location": "Chennai",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "ECR beachside you can try. Asvah24 is in Neelankarai. Meraki cafe( both are my favourites). Bay 6 and Kipling cafe.. more like beachside shack/pub. But the weather will be horrible I guess. Or Taj fishermen's cove, Kovalam. You can have ac dining and then go to beach as well.",
+      "extracted_at": "2026-10-26T07:44:29.273237"
+    },
+    {
+      "rank": 47,
+      "spot": "Kipling",
+      "category": "restaurants",
+      "location": "Chennai",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "ECR beachside you can try. Asvah24 is in Neelankarai. Meraki cafe( both are my favourites). Bay 6 and Kipling cafe.. more like beachside shack/pub. But the weather will be horrible I guess. Or Taj fishermen's cove, Kovalam. You can have ac dining and then go to beach as well.",
+      "extracted_at": "2026-10-26T07:44:29.273237"
+    },
+    {
+      "rank": 48,
+      "spot": "Visesham Restaurant Chamiers Rd",
+      "category": "restaurants",
+      "location": "Chennai",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "Visesham Restaurant Chamiers Rd, Nandhanam , Chennai",
+      "extracted_at": "2026-10-26T07:44:29.273237"
+    },
+    {
+      "rank": 49,
+      "spot": "Idly Manchurian",
+      "category": "restaurants",
+      "location": "Chennai",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "Idly Manchurian, chocolate dosa , thayirsadam fritters",
+      "extracted_at": "2026-10-26T07:44:29.273237"
+    },
+    {
+      "rank": 50,
+      "spot": "Les Amis",
+      "category": "restaurants",
+      "location": "Chennai",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "Chamiers, Les Amis(opp to Chamiers), Writer's Cafe at GopalaPuram, The Brew Room, Cafe de Paris...All these were pretty much comes under your budget(except brew room bit costly) check on swiggy dine in for current price range because I have been there around 8 months before.",
+      "extracted_at": "2026-10-26T07:44:29.273237"
+    }
+  ]
+}

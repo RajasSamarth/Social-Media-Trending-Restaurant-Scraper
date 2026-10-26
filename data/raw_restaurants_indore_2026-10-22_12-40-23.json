@@ -1,0 +1,1302 @@
+{
+  "category": "restaurants",
+  "location": "indore",
+  "sources": [
+    "instagram",
+    "facebook",
+    "google_maps",
+    "google"
+  ],
+  "scraped_at": "2026-10-22_12-40-23",
+  "count": 158,
+  "records": [
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in indore",
+      "query": "best restaurants in indore",
+      "rank": 1,
+      "value": 100,
+      "scraped_at": "2026-10-22T12:24:58.983025"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in indore",
+      "query": "best restaurants in indore for dinner",
+      "rank": 2,
+      "value": 95,
+      "scraped_at": "2026-10-22T12:24:58.983025"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in indore",
+      "query": "best restaurants in indore for family with price",
+      "rank": 3,
+      "value": 90,
+      "scraped_at": "2026-10-22T12:24:58.983025"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in indore",
+      "query": "best restaurants in indore in vijay nagar",
+      "rank": 4,
+      "value": 85,
+      "scraped_at": "2026-10-22T12:24:58.983025"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in indore",
+      "query": "best restaurants in indore for non veg",
+      "rank": 5,
+      "value": 80,
+      "scraped_at": "2026-10-22T12:24:58.983025"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in indore",
+      "query": "best restaurants in indore with good ambience",
+      "rank": 6,
+      "value": 75,
+      "scraped_at": "2026-10-22T12:24:58.983025"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in indore",
+      "query": "best restaurants in indore with live music",
+      "rank": 7,
+      "value": 70,
+      "scraped_at": "2026-10-22T12:24:58.983025"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in indore",
+      "query": "best restaurants in indore pure veg",
+      "rank": 8,
+      "value": 65,
+      "scraped_at": "2026-10-22T12:24:58.983025"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in indore",
+      "query": "best restaurants in indore for lunch",
+      "rank": 9,
+      "value": 60,
+      "scraped_at": "2026-10-22T12:24:58.983025"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in indore",
+      "query": "best restaurants in indore for breakfast",
+      "rank": 10,
+      "value": 55,
+      "scraped_at": "2026-10-22T12:24:58.983804"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in indore",
+      "query": "famous restaurants in indore",
+      "rank": 1,
+      "value": 100,
+      "scraped_at": "2026-10-22T12:24:59.500222"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in indore",
+      "query": "famous restaurants in indore veg",
+      "rank": 2,
+      "value": 95,
+      "scraped_at": "2026-10-22T12:24:59.500222"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in indore",
+      "query": "famous restaurants in indore for dinner",
+      "rank": 3,
+      "value": 90,
+      "scraped_at": "2026-10-22T12:24:59.500222"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in indore",
+      "query": "famous restaurants in indore for lunch",
+      "rank": 4,
+      "value": 85,
+      "scraped_at": "2026-10-22T12:24:59.500222"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in indore",
+      "query": "famous restaurants in indore near me",
+      "rank": 5,
+      "value": 80,
+      "scraped_at": "2026-10-22T12:24:59.500222"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in indore",
+      "query": "best restaurants in indore",
+      "rank": 6,
+      "value": 75,
+      "scraped_at": "2026-10-22T12:24:59.500222"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in indore",
+      "query": "top restaurants in indore",
+      "rank": 7,
+      "value": 70,
+      "scraped_at": "2026-10-22T12:24:59.500222"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in indore",
+      "query": "best restaurants in indore for dinner",
+      "rank": 8,
+      "value": 65,
+      "scraped_at": "2026-10-22T12:24:59.500222"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in indore",
+      "query": "best restaurants in indore for family",
+      "rank": 9,
+      "value": 60,
+      "scraped_at": "2026-10-22T12:24:59.500222"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in indore",
+      "query": "best restaurants in indore for family dinner",
+      "rank": 10,
+      "value": 55,
+      "scraped_at": "2026-10-22T12:24:59.500222"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in indore",
+      "query": "top restaurants in indore",
+      "rank": 1,
+      "value": 100,
+      "scraped_at": "2026-10-22T12:25:00.020344"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in indore",
+      "query": "top restaurants in indore for dinner",
+      "rank": 2,
+      "value": 95,
+      "scraped_at": "2026-10-22T12:25:00.020344"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in indore",
+      "query": "top restaurants in indore for dinner with family",
+      "rank": 3,
+      "value": 90,
+      "scraped_at": "2026-10-22T12:25:00.020344"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in indore",
+      "query": "top restaurants in indore for lunch",
+      "rank": 4,
+      "value": 85,
+      "scraped_at": "2026-10-22T12:25:00.020344"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in indore",
+      "query": "top restaurants in indore pure veg",
+      "rank": 5,
+      "value": 80,
+      "scraped_at": "2026-10-22T12:25:00.020344"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in indore",
+      "query": "top restaurants in indore for dinner with price",
+      "rank": 6,
+      "value": 75,
+      "scraped_at": "2026-10-22T12:25:00.020344"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in indore",
+      "query": "top restaurants in indore for dinner near me",
+      "rank": 7,
+      "value": 70,
+      "scraped_at": "2026-10-22T12:25:00.020344"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in indore",
+      "query": "best restaurants in indore",
+      "rank": 8,
+      "value": 65,
+      "scraped_at": "2026-10-22T12:25:00.020344"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in indore",
+      "query": "good restaurants in indore",
+      "rank": 9,
+      "value": 60,
+      "scraped_at": "2026-10-22T12:25:00.020344"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in indore",
+      "query": "best restaurants in indore for family",
+      "rank": 10,
+      "value": 55,
+      "scraped_at": "2026-10-22T12:25:00.020344"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "must visit restaurants in indore",
+      "query": "must visit restaurants in indore",
+      "rank": 1,
+      "value": 100,
+      "scraped_at": "2026-10-22T12:25:00.695075"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in indore",
+      "query": "popular restaurants in indore",
+      "rank": 1,
+      "value": 100,
+      "scraped_at": "2026-10-22T12:25:01.285762"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in indore",
+      "query": "best restaurants in indore",
+      "rank": 2,
+      "value": 95,
+      "scraped_at": "2026-10-22T12:25:01.285762"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in indore",
+      "query": "top restaurants in indore",
+      "rank": 3,
+      "value": 90,
+      "scraped_at": "2026-10-22T12:25:01.285762"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in indore",
+      "query": "best restaurants in indore for dinner",
+      "rank": 4,
+      "value": 85,
+      "scraped_at": "2026-10-22T12:25:01.285762"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in indore",
+      "query": "famous restaurants in indore",
+      "rank": 5,
+      "value": 80,
+      "scraped_at": "2026-10-22T12:25:01.286778"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in indore",
+      "query": "best restaurants in indore for family",
+      "rank": 6,
+      "value": 75,
+      "scraped_at": "2026-10-22T12:25:01.286778"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in indore",
+      "query": "best restaurants in indore for family dinner",
+      "rank": 7,
+      "value": 70,
+      "scraped_at": "2026-10-22T12:25:01.286778"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in indore",
+      "query": "best restaurants in indore for couples",
+      "rank": 8,
+      "value": 65,
+      "scraped_at": "2026-10-22T12:25:01.286778"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in indore",
+      "query": "best restaurants in indore for lunch",
+      "rank": 9,
+      "value": 60,
+      "scraped_at": "2026-10-22T12:25:01.286778"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in indore",
+      "query": "best restaurants in indore bypass",
+      "rank": 10,
+      "value": 55,
+      "scraped_at": "2026-10-22T12:25:01.286778"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "trending restaurants in indore",
+      "query": "trending restaurants in indore",
+      "rank": 1,
+      "value": 100,
+      "scraped_at": "2026-10-22T12:25:01.846851"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "trending restaurants in indore",
+      "query": "popular restaurants in indore",
+      "rank": 2,
+      "value": 95,
+      "scraped_at": "2026-10-22T12:25:01.846851"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "trending restaurants in indore",
+      "query": "most popular restaurants in indore",
+      "rank": 3,
+      "value": 90,
+      "scraped_at": "2026-10-22T12:25:01.846851"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous restaurants in indore",
+      "text": "Dining in Indore , Indore District: See 9,542 Tripadvisor traveller reviews of 1,150 Indore restaurants and search by cuisine, price, location, and more.",
+      "scraped_at": "2026-10-22T12:25:03.346868"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous restaurants in indore",
+      "text": "Best Dining in Indore , Indore District: See 9,542 Tripadvisor traveler reviews of 1,150 Indore restaurants and search by cuisine, price, location, and more.",
+      "scraped_at": "2026-10-22T12:25:03.346868"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous restaurants in indore",
+      "text": "Best Dining in Indore District, Madhya Pradesh: See 9,814 Tripadvisor traveler reviews of 1,194 Indore District restaurants and search by cuisine, price, location, and more.",
+      "scraped_at": "2026-10-22T12:25:03.346868"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous restaurants in indore",
+      "text": "Best Fine Dining Restaurants in Indore , Indore District: Find Tripadvisor traveler reviews of THE BEST Indore Fine Dining Restaurants and search by price, location, and more.",
+      "scraped_at": "2026-10-22T12:25:03.346868"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous restaurants in indore",
+      "text": "Find best places to eat and drink at in Indore and nearby. View menus and photo, read users' reviews and choose a restaurant near you.",
+      "scraped_at": "2026-10-22T12:25:03.346868"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous restaurants in indore",
+      "text": "Experience upscale dining in Indore — from contemporary Indian cuisine to international fine dining. Ambiance, menus, prices, and special occasions.",
+      "scraped_at": "2026-10-22T12:25:03.346868"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous restaurants in indore",
+      "text": "Discover the best dining out options in Indore . Check menus, photos, ratings, reviews, and book a table on Zomato for great deals.",
+      "scraped_at": "2026-10-22T12:25:03.346868"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous restaurants in indore",
+      "text": "Indore is known as the food capital of Madhya Pradesh, offering everything from street food to luxury fine dining restaurants . Whether you're looking for best veg restaurants in Indore , rooftop cafes, buffet restaurants , or non-veg dining places, this guide covers the top 10 restaurants in Indore with address, phone number, and complete details.",
+      "scraped_at": "2026-10-22T12:25:03.346868"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous restaurants in indore",
+      "text": "I move beyond the famous Sarafa Bazaar to explore the best places to eat in Indore , uncovering hidden gems alongside classic favourites.",
+      "scraped_at": "2026-10-22T12:25:03.346868"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous restaurants in indore",
+      "text": "Best Dining in Indore , Indore District: See 9,537 Tripadvisor traveler reviews of 1,150 Indore restaurants and search by cuisine, price, location, and more.",
+      "scraped_at": "2026-10-22T12:25:03.346868"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous restaurants in indore",
+      "text": "www.tripadvisor.in/Restaurants-g494941-Indore_Indore_District_Madhya_Pradesh.html",
+      "scraped_at": "2026-10-22T12:25:03.346868"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous restaurants in indore",
+      "text": "www.tripadvisor.com/Restaurants-g494941-Indore_Indore_District_Madhya_Pradesh.html",
+      "scraped_at": "2026-10-22T12:25:03.346868"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous restaurants in indore",
+      "text": "www.tripadvisor.com/Restaurants-g12389637-Indore_District_Madhya_Pradesh.html",
+      "scraped_at": "2026-10-22T12:25:03.346868"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous restaurants in indore",
+      "text": "www.tripadvisor.in/Restaurants-g494941-zfp10954-Indore_Indore_District_Madhya_Pradesh.html",
+      "scraped_at": "2026-10-22T12:25:03.346868"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous restaurants in indore",
+      "text": "restaurant-guru.in/Indore",
+      "scraped_at": "2026-10-22T12:25:03.346868"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous restaurants in indore",
+      "text": "www.dinecard.in/discover/top-10-fine-dining-restaurants-in-indore",
+      "scraped_at": "2026-10-22T12:25:03.346868"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous restaurants in indore",
+      "text": "www.zomato.com/indore/restaurants",
+      "scraped_at": "2026-10-22T12:25:03.346868"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous restaurants in indore",
+      "text": "desichorirashoi.com/which-are-the-best-restaurants-in-indore/",
+      "scraped_at": "2026-10-22T12:25:03.346868"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous restaurants in indore",
+      "text": "www.travelandleisureasia.com/in/dining/food/the-best-places-to-eat-in-indore-sarafa-bazaar/",
+      "scraped_at": "2026-10-22T12:25:03.346868"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous restaurants in indore",
+      "text": "www.tripadvisor.com.ph/Restaurants-g494941-Indore_Indore_District_Madhya_Pradesh.html",
+      "scraped_at": "2026-10-22T12:25:03.346868"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "indorerestaurants",
+      "text": "Some places feel special the moment you walk in — Patang is one of them. ✨\nFrom the warm staff to the delicious food to the breathtaking rooftop ambience… every detail is made to make you feel welcomed.\nPerfect for dates, parties, and those evenings when you just want good vibes with good people.\nExperience comfort, flavour, and hospitality — all in one place. 🌤️🍽️💛\n\n{Patang rooftop indore, Best ambience indore, Rooftop restaurant indore, Good food indore, Best staff indore, Family dining indore, Dinner spot indore, Indore restaurants, Party place indore, Food and ambience indore}\n\n#patangrooftop #indorefoodie #rooftoprestaurant #bestambienceindore #indoreeats #indorerestaurants #goodvibesonly #foodwithaview #hospitalitymatters #patangindore",
+      "tag_description": "Watch short videos about indorerestaurants from people around the world.",
+      "scraped_at": "2026-10-22T12:25:21.136031"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "indorerestaurants",
+      "text": "patang_rooftop_restaurant's profile picture",
+      "tag_description": "Watch short videos about indorerestaurants from people around the world.",
+      "scraped_at": "2026-10-22T12:25:21.136031"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "indorerestaurants",
+      "text": "Save this list for your next dinner plans! 😍\n\nVideo Courtesy 🎥 @indorefoodexplorer\n.\n.\nUse #whatsupindoremp & Tag @whatsupindoremp to get featured\n.\n.\nWe are open to collaborative posts ✨\nFeel free to send us a collaborative request 👈\n\n[ Indore Restaurants, Indore Dinner Places, Indore Night Outs ] \n.\n.\n.\n#indorerestaurant #indorerestaurants #indorefoodguide #indorenightlife",
+      "tag_description": "Watch short videos about indorerestaurants from people around the world.",
+      "scraped_at": "2026-10-22T12:25:21.136031"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "indorerestaurants",
+      "text": "whatsupindoremp's profile picture",
+      "tag_description": "Watch short videos about indorerestaurants from people around the world.",
+      "scraped_at": "2026-10-22T12:25:21.136031"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "indorerestaurants",
+      "text": "Royal vibes, curated plates & unforgettable taste ✨🍽️👸\n\n#indore #luxurylifestyle #food #dinner #trendingreels\n\n.\n.\n.\n.\n.\n.\n.\n\n{luxurydining, finediningindia, luxurydiningindore, indorefinedining, premiumrestaurantsindia, indorerestaurants, indorefoodscene, indorefoodblogger, eliteeats, gourmetexperience, luxuryfoodindia, upscalevibes, dineinstyle, indoreelite, indoreluxury, highendrestaurants, elegantdining, opulentdining, indulgentdining, aestheticining, candlelightdinnerindia, datenightvibes, richvibesonly, luxuryexperience, instagrammableplacesindia, aestheticplacesindia, luxuryreels, premiumvibesonly, exploreindore, indorediaries, indorevibes, dineindore, indorenightlife, foodconnoisseur, sophisticateddining, culinaryartindia, gastronomicexperience, chefstableindia, tastingmenuindia, p",
+      "tag_description": "Watch short videos about indorerestaurants from people around the world.",
+      "scraped_at": "2026-10-22T12:25:21.136031"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "indorerestaurants",
+      "text": "56tosarafa's profile picture",
+      "tag_description": "Watch short videos about indorerestaurants from people around the world.",
+      "scraped_at": "2026-10-22T12:25:21.136031"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "indorerestaurants",
+      "text": "𝐘𝐨𝐮𝐫 𝐡𝐮𝐧𝐠𝐞𝐫 𝐡𝐚𝐬 𝐚 𝐧𝐞𝐰 𝐝𝐞𝐬𝐭𝐢𝐧𝐚𝐭𝐢𝐨𝐧: 𝐓𝐡𝐞 𝐆.𝐓. 𝐑𝐨𝐚𝐝! \n\n𝐖𝐞'𝐯𝐞 𝐦𝐚𝐩𝐩𝐞𝐝 𝐨𝐮𝐭 the best of their cuisine for you at the 𝐏𝐡𝐨𝐞𝐧𝐢𝐱 𝐅𝐨𝐨𝐝 𝐅𝐞𝐬𝐭, 𝐩𝐚𝐫𝐭𝐧𝐞𝐫𝐞𝐝 𝐰𝐢𝐭𝐡 𝐒𝐰𝐢𝐠𝐠𝐲 𝐃𝐢𝐧𝐞𝐨𝐮𝐭! Get ready to load up your plate with amazing food and enjoy it all at a sweet 𝐮𝐩𝐭𝐨 𝟓𝟎% 𝐨𝐟𝐟.\n\n📅 𝐒𝐞𝐩𝐭 – 𝐎𝐜𝐭 𝟐𝟎𝟐𝟓 | 📍 𝐏𝐡𝐨𝐞𝐧𝐢𝐱 𝐂𝐢𝐭𝐚𝐝𝐞𝐥\n🎟️ Click the 𝐥𝐢𝐧𝐤 𝐢𝐧 𝐛𝐢𝐨 to book your tables now.\n\n𝐈𝐭'𝐬 𝐭𝐢𝐦𝐞 𝐭𝐨 𝐟𝐮𝐞𝐥 𝐮𝐩!\n\n[ Phoenix Food Fest, Swiggy Dineout, Indore foodies, Food festival India, Indore restaurants, Food lovers India, Culinary celebration, Food deals Indore, Weekend food plans, Foodie adventure Indore ]",
+      "tag_description": "Watch short videos about indorerestaurants from people around the world.",
+      "scraped_at": "2026-10-22T12:25:21.136031"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "indorerestaurants",
+      "text": "phoenix.prideofindia's profile picture",
+      "tag_description": "Watch short videos about indorerestaurants from people around the world.",
+      "scraped_at": "2026-10-22T12:25:21.136031"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "indorerestaurants",
+      "text": "As the sun dips and the lights begin to glow, Eurasian transforms into more than just a destination—it becomes an experience.\n\nA space where every corner is thoughtfully designed, every detail invites you to slow down, and every moment feels elevated.\n\nFrom the warmth of the ambience to the promise of unforgettable flavours, this is where evenings turn into memories.\n\nRESERVE YOUR TABLE AT EURASIAN TODAY 🌟\n\nFOR RESERVATIONS and LAWN BOOKINGS AT EURASIAN — Contact Us +91 90390 37760, +91 90390 37761 📞\n\n📍Indore Bypass Road, Between Sheraton Hotel and Indian Oil Petrol Pump📍\n\n#indorerestaurants #indoreparty #indorefood #indore #indorecity",
+      "tag_description": "Watch short videos about indorerestaurants from people around the world.",
+      "scraped_at": "2026-10-22T12:25:21.136031"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "indorerestaurants",
+      "text": "eurasian_indore's profile picture",
+      "tag_description": "Watch short videos about indorerestaurants from people around the world.",
+      "scraped_at": "2026-10-22T12:25:21.136031"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "indorerestaurants",
+      "text": "Most authentic and unique fast food item at @indianburgerhouseofficial \n\n📍Ali colony khajrana Indore \n\nAvailable on Zomato and swiggy\n\nSpecial turkish pizza\nChicken twister\nChicken club sandwich \nVeg cheese corn\nOnion rings \nSmileys\nChicken Momos\n\n#khajrana #indorefoodexplorer #indorerestaurants #indorecafe #bombaybazar #indorecity #khajrana #palasia #ujjain #food #naharshahwalidargah \n\nKya aap ayein yaha ?",
+      "tag_description": "Watch short videos about indorerestaurants from people around the world.",
+      "scraped_at": "2026-10-22T12:25:21.136031"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "indorerestaurants",
+      "text": "rizwanshahvlogs's profile picture",
+      "tag_description": "Watch short videos about indorerestaurants from people around the world.",
+      "scraped_at": "2026-10-22T12:25:21.136031"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "indorerestaurants",
+      "text": "Indore, we are Kaner Baag ✨\nA place where every moment feels special and every visit becomes a memory.\n\n📍 NH52, Agra–Mumbai Highway, Near Toll Naka, Near Maharana Pratap Bridge, Indore\n📞 +91 91117 44451 | +91 91117 44452\n\n#KanerBaag #WeAreKaner #Indore #IndoreEats #IndoreFoodies IndoreLife LuxuryDining CourtyardCafe IndoreRestaurants ExperienceKaner CityOfFood IndoreDiaries",
+      "tag_description": "Watch short videos about indorerestaurants from people around the world.",
+      "scraped_at": "2026-10-22T12:25:21.136031"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "indorerestaurants",
+      "text": "thekanerbaag's profile picture",
+      "tag_description": "Watch short videos about indorerestaurants from people around the world.",
+      "scraped_at": "2026-10-22T12:25:21.136031"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "indorerestaurants",
+      "text": "To every father who works silently for his family…\n\nTonight, sit with them. Eat with them. Smile with them.\nBecause memories are made at the dining table ❤️\n\n4–7 PM | Flat 50% OFF\n\n📍 Ranjeet Kitchen, Manorama Ganj, Palasia Square, Indore\n\n#shriranjeetskitchen #indorefoodies #indoreeats #comingsoon #ranjeetskitchen \n\n[indore restaurants, indore cafe, best food in indore, indore best restaurants]",
+      "tag_description": "Watch short videos about indorerestaurants from people around the world.",
+      "scraped_at": "2026-10-22T12:25:21.136031"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "indorerestaurants",
+      "text": "shriranjeetskitchen's profile picture",
+      "tag_description": "Watch short videos about indorerestaurants from people around the world.",
+      "scraped_at": "2026-10-22T12:25:21.136031"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "indorerestaurants",
+      "text": "Bringing all our favourite combos together. Which one are you picking? \n🤤✨\n\n#indore #indorefood #virałpost #foodforfoodies #indorefoodies #ᴛʀᴇɴᴅɪɴɢʀᴇᴇʟs #indorediaries #viralvídeo #foryourpage❤️ \n\n[Noodles & Manchurian, Must Try Combos, Indore Restaurants, Tasty Bites, Dal makhani, Paneer tikka masala, rajma rice, soya chaap masala, butter naan, tandoori roti]",
+      "tag_description": "Watch short videos about indorerestaurants from people around the world.",
+      "scraped_at": "2026-10-22T12:25:21.136031"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "indorerestaurants",
+      "text": "food.fantasyy's profile picture",
+      "tag_description": "Watch short videos about indorerestaurants from people around the world.",
+      "scraped_at": "2026-10-22T12:25:21.136031"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "indorerestaurants",
+      "text": "Cheapest Non-Veg Restaurants in Indore \n\nKeep following @bhookasaand \n\nLocation : Pishori Family Restaurant & Bar\nIndore-Icchapur Road, Khatiwala Tank Chouraha, Manik Bagh Rd, Navlakha, Indore, Madhya Pradesh\n\nTags: #nonveg #nonvegfood #nonvegfoodie #nonvegfoodlovers #nonvegfoods #cheepfood #indore #indorecity #indorefood #indorefoodexplorer #indorefoodies  #foodcoma #nomnom #delhi #delhigram #foodlove #foodlovers #foodies #foodphoto #tastyfood #instafood #soulfood #foodbloggers #streetfood  #FacebookReels #foodisfuel #reelitfeelit #reelkarofeelkaro #reelsininstagram #bhookasaand",
+      "tag_description": "Watch short videos about indorerestaurants from people around the world.",
+      "scraped_at": "2026-10-22T12:25:21.136031"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "indorerestaurants",
+      "text": "bhookasaand's profile picture",
+      "tag_description": "Watch short videos about indorerestaurants from people around the world.",
+      "scraped_at": "2026-10-22T12:25:21.136031"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "indorerestaurants",
+      "text": "Finally, The American Food Concept is in Indore 🤩\n\n📌Location: Scheme 78, in front of 7 course mart\n.\n.\n#indorefood #indorecafe #indorefoodies #indorefoodexplorer #indorerestaurants",
+      "tag_description": "Watch short videos about indorerestaurants from people around the world.",
+      "scraped_at": "2026-10-22T12:25:21.136031"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "indorerestaurants",
+      "text": "ajaysenvlogs's profile picture",
+      "tag_description": "Watch short videos about indorerestaurants from people around the world.",
+      "scraped_at": "2026-10-22T12:25:21.136031"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "indorerestaurants",
+      "text": "✨ Make Every Occasion Memorable at Freshserve! ✨\n\nCelebrate with your loved ones at our picturesque Rooftop or choose from our exclusive spaces: Lounge, Mezzanine, Ground Floor, and Banquet – perfect for groups of 10 to 100 members! 🥳\n\n🌿 Pure Veg Delights 🍽️ | 🎶 Vibrant Vibes | 🌟 Unforgettable Memories\n\n📞 Book your spot today:\nCall Now: +91 9826612344 / +91 9926412344\n\n📍 Address: Plot 183, Scheme 78, Part 2, Vijay Nagar, near Kanak Hospital, Indore\n\nFreshserve – Indore's favorite destination for dining and celebrations! 🌆🎉\n\n#FreshserveIndore #CelebrateWithFreshserve #BestPartySpaceIndore #PureVegIndore #IndoreRestaurants #IndoreFoodies #IndoreCafes #IndoreDining #BestPartyDestination #IndoreEvents #VegetarianDelights #IndoreCelebrations #IndoriFood #IndoreHangout #FreshserveExperience\n\n[Fr",
+      "tag_description": "Watch short videos about indorerestaurants from people around the world.",
+      "scraped_at": "2026-10-22T12:25:21.136031"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "indorerestaurants",
+      "text": "freshserve_restaurant's profile picture",
+      "tag_description": "Watch short videos about indorerestaurants from people around the world.",
+      "scraped_at": "2026-10-22T12:25:21.136031"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "indorerestaurants",
+      "text": "One of the best dining experiences I’ve had in Indore. If you’re in the city and want authentic Asian food with a pretty ambience, Zoku is the place to be! And hats off to all the staff members for making @sonapahadiya_ and my night so memorable. They all engaged us in conversation and warmth the whole time. Cheers to the Zoku team! Also, the hamper was lovely <3 thank you for that! \n\n[ Indore Cafés, Indore Restaurants, Asian Food, Asian Restaurants, Japanese Food, Korean Food, Zoku Indore ]\n.\n.\n.\n.\n.\n.\n.\n#zokuindore #zoku #indorecafe #indorerestaurants #indorefood #indorefoodies #indorefoodexplorer #cafevlog #minivlog #minivlogs #vloglife #indorecity #aestheticcafe #aestheticvlog",
+      "tag_description": "Watch short videos about indorerestaurants from people around the world.",
+      "scraped_at": "2026-10-22T12:25:21.136031"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "indorerestaurants",
+      "text": "growupanushka's profile picture",
+      "tag_description": "Watch short videos about indorerestaurants from people around the world.",
+      "scraped_at": "2026-10-22T12:25:21.136031"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "indorerestaurants",
+      "text": "Craving a luxurious dining experience in Indore? Head over to Tiffany Blues at Pride Hotel & Convention Centre! 🍽️ From mouthwatering food to a cozy, elegant ambiance, every moment here is pure bliss. Perfect for food lovers looking to indulge in the best of Indore restaurants. 🌟\n\n📍Pride Hotel and Convention Centre, Indore \nMumbai - Agra National Hwy, Pragati Vihar, Madhya Pradesh 452016\n\n📞- 0731 675 5555\n\n#PrideHotelIndore  #IndoreDiariesy #TravelWithMe #ExploreIndore #TiffanyBlues #IndoreRestaurants #LuxuryDining #IndoreEats #FoodieHeaven #BestRestaurantsInIndore #IndoreFoodie #MadhyaPradesh #incredibleindia",
+      "tag_description": "Watch short videos about indorerestaurants from people around the world.",
+      "scraped_at": "2026-10-22T12:25:21.136031"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "indorerestaurants",
+      "text": "miss.bhowmik_'s profile picture",
+      "tag_description": "Watch short videos about indorerestaurants from people around the world.",
+      "scraped_at": "2026-10-22T12:25:21.136031"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "indorerestaurants",
+      "text": "New menu, new reasons to linger a little longer.\n\nConsider this your invitation to slow down, explore what’s new, and savour every bite.\n\nThe main course menu has officially arrived ✨\nCome discover your favourite.\n\nVisit us today at:\n📍14, Patrakar Colony, Madhya Pradesh, Indore\n📍Plot No. 9, Karuna Marg, Scheme 78, Vijay Nagar, Indore\n📍10 No, E-4/90 Link Road Number 3, Market, Arera Colony, Bhopal\n\nTo order:\nBhopal: 9109916611\nIndore: 8349992920\n\n[New menu, new launches, Main course, Italian food, pasta in indore, best pasta in Bhopal, Bhopal cafe, Indore cafe, BBC, Best bakery indore, Bhopal Bakehouse, Bhopal restaurants, Indore restaurants, best cafe in Bhopal, best cafe in Indore, Bhopal chef, Indore chef, live cooking Bhopal, live cooking Indore, food theatre, fine dining Bhopal, food p",
+      "tag_description": "Watch short videos about indorerestaurants from people around the world.",
+      "scraped_at": "2026-10-22T12:25:21.136031"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "indorerestaurants",
+      "text": "bhopalbakehouseandcafe's profile picture",
+      "tag_description": "Watch short videos about indorerestaurants from people around the world.",
+      "scraped_at": "2026-10-22T12:25:21.136031"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "indorefoodie",
+      "text": "😱😍 Indore walon,\nMaatr ₹60 mein itna delicious Faluda aapko kahin aur nahi milega! 😍\n\nAur is taste ka mazaa lene ke liye aapko aana hoga Shivansh Ice Creams.\nYahaan Faluda ki 10+ varieties available hain – woh bhi sirf ₹60 mein! 🥳\n\n✅ Offer is Valid till - 10th October 2025\n\nAur bas Faluda hi nahi, yahaan aapko milenge\n🥤 Kaju Shake\n🥛 Badam Shake\n🍫 Cocoa Drinks\n🍦 Aur Ice Cream ki kaafi varieties bhi!\n\nLocation 📍\nSindhi Colony Main Road, near Tower Sq, Indore\n\nToh Indore, ab der kis baat ki?\nFaluda lovers ke liye ekdum perfect spot – Shivansh Ice Creams\n\n#faluda #faludaicecream #badamshake #indore #explorer #reels #explorepage #trending #indorecity #india #instagood #viral #indoreblogger #trendingreels #foryou #fyp #foodporn #foodie #surat #indorecīty #new",
+      "tag_description": "Watch short videos about indorefoodie from people around the world.",
+      "scraped_at": "2026-10-22T12:29:58.514135"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "indorefoodie",
+      "text": "food_vlogs_and_recipes's profile picture",
+      "tag_description": "Watch short videos about indorefoodie from people around the world.",
+      "scraped_at": "2026-10-22T12:29:58.514135"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "indorefoodie",
+      "text": "Indore’s most famous & 75 years old Kachori Spot - Maharaja Kachori Corner \n~ since 1950 \nFamous for it’s 7 types of kachori \nIs Now also available on Swiggy \n\n.\nThis Wednesday- 24th Sept\nMoong kachori, Aloo kachori & Samosa\nAt just \nRs.1 for new users\nRs.9 for regular users \n\n.\nOrder from Swiggy \n\n.\n\n.\n\nMost famous & oldest shop of Indore | Swiggy crazy deals | Rs.1 deal | amazing offer in the city | famous Indore street food | viral street food \n#indore #indori #indorefood #indorecity #streetfood #famous #foodie #swiggy #swiggyindia",
+      "tag_description": "Watch short videos about indorefoodie from people around the world.",
+      "scraped_at": "2026-10-22T12:29:58.514135"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "indorefoodie",
+      "text": "tasty_grips's profile picture",
+      "tag_description": "Watch short videos about indorefoodie from people around the world.",
+      "scraped_at": "2026-10-22T12:29:58.514135"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "indorefoodie",
+      "text": "Authentic Bangalore-Style South Indian Food in Indore\n\nUppam – A South Indian Kitchen brings authentic Bangalore-style South Indian flavours to Indore in a cozy and peaceful setting.\n\nMust Try:\n• Coconut Ghee Podi Idli (served in a coconut shell)\n• Benne Dosa\n• Open Benne Dosa\n• Cheese Chutney Dosa\n• Authentic Filter Coffee\n\nIf you love South Indian food, this place deserves a spot on your list.\n\n📍Uppam – Scheme No. 78, near Mr. beans Gourmet Store, Satya Sai Square, Indore. @uppamindore \nMobile - 91119-00979\n\nFollow @madeinindore_ for more food discoveries.\n\n#madeinindore #indorefoodie #southindianfoodindore #indorecafe #uppam \n\n(Indore South Indian food, Bangalore style food in Indore, Uppam Indore, Benne dosa Indore, South Indian cafe Indore, authentic South Indian Indore, filter coffee",
+      "tag_description": "Watch short videos about indorefoodie from people around the world.",
+      "scraped_at": "2026-10-22T12:29:58.514135"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "indorefoodie",
+      "text": "madeinindore_'s profile picture",
+      "tag_description": "Watch short videos about indorefoodie from people around the world.",
+      "scraped_at": "2026-10-22T12:29:58.514135"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "indorefoodie",
+      "text": "Indore waalo don’t miss the “Nagpuri Saoji Nonveg” by @sauji_kitchen_04 \n➖➖➖➖➖➖➖➖➖➖\nAddress:- 108 sai shradha place colony near by Radisson blue hotel, Indore\n➖➖➖➖➖➖➖➖➖➖\nNo Repost without Permission 🚫\n➖➖➖➖➖➖➖➖➖➖\nFollow for more\n@indori_foodie_biker \n@indianfoodexplorerr \n➖➖➖➖➖➖➖➖➖➖\n#indore #nonvegthali #muttoncurry🍖 #indorewale nonveglover \n\n( indorefood, kadaknath, desi chicken, Saoji Mutton, Saoji Chicken, best restaurant in indore, indore_city, indorefood, indorefoodie, loveuindore, indorifoodiebiker, Mutton Curry, Mutton Ghee Waala, Nonveg Thali, Best Nonveg Food Blogger of Indore, famousfood)",
+      "tag_description": "Watch short videos about indorefoodie from people around the world.",
+      "scraped_at": "2026-10-22T12:29:58.514135"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "indorefoodie",
+      "text": "indori_foodie_biker's profile picture",
+      "tag_description": "Watch short videos about indorefoodie from people around the world.",
+      "scraped_at": "2026-10-22T12:29:58.514135"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "indorefoodie",
+      "text": "Must try newly opened place in Indore !! 😍\n\nFollow @chirayu_2.0_ for more !! ♥️\n\nAddress:- nini’s kitchen , the hub fourth floor at scheme no 78 , Vijay Nagar Indore 📍\n\n#newlyopened #newplace #newplacealert #rooftop #resturants #northindian #foodie #indore #indorecity #indorefood #explore #trending #explorepage #viral #indorediaries #indoreunseen #indoregram",
+      "tag_description": "Watch short videos about indorefoodie from people around the world.",
+      "scraped_at": "2026-10-22T12:29:58.514135"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "indorefoodie",
+      "text": "chirayu_2.0_'s profile picture",
+      "tag_description": "Watch short videos about indorefoodie from people around the world.",
+      "scraped_at": "2026-10-22T12:29:58.514135"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "indorefoodie",
+      "text": "Late-night cravings 🤝 a dhaba that feels like home at 4 AM ✨\n\nRajput Dhaba surprised us in the best way — rich paneer, cosy winter vibes, and that **haldi ki sabzi** was pure comfort food.\nSo next time someone says *“Indore doesn’t have good dhabas”*… just send them this reel 😌\n\n**Must try:**\n🌽 Corn Turkish\n🧀 Paneer Makhmali\n🔥 Paneer Tikka Sev Dudh\n🍛 Red Gravy Paneer Lababdar\n🌿 Methi Matar Malai with a full roti basket\n\nLate nights. Warm food. Indore doing what it does best. 🤍🍽️\n..\n..\n📍Rajput Dhaba\n🌏Agra Bombay Road, Near Toll Naka, near Maharana Pratap bridge, Indore\n..\n..\n[Indore food] [Indore dhaba] [late night food Indore] [best dhaba Indore] [Taste Budds] [food review India] [street food Indore] [Indore bloggers]\n\n#indorefoodie #tastebudds #indorecity #indorefoodblogger #streetfoodind",
+      "tag_description": "Watch short videos about indorefoodie from people around the world.",
+      "scraped_at": "2026-10-22T12:29:58.514135"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "indorefoodie",
+      "text": "indorinagrii's profile picture",
+      "tag_description": "Watch short videos about indorefoodie from people around the world.",
+      "scraped_at": "2026-10-22T12:29:58.514135"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "indorefoodie",
+      "text": "Indore, waffle lovers assemble! Pocket Waffle pe Waffle Week is ON – sirf ₹40 mein happiness 🤤🧇\n.\n.\n.\n.\n.\n#PocketWaffle #WaffleWeek #IndoreFood #IndoreEats #indorefoodie",
+      "tag_description": "Watch short videos about indorefoodie from people around the world.",
+      "scraped_at": "2026-10-22T12:29:58.514135"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "indorefoodie",
+      "text": "khushiedave's profile picture",
+      "tag_description": "Watch short videos about indorefoodie from people around the world.",
+      "scraped_at": "2026-10-22T12:29:58.514135"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "indorefoodie",
+      "text": "‼️A must Try Momos In Indore‼️\n‼️Nepali Momos Now In Indore‼️\n\n📍The Himmis Chandralok square, near blanco cafe, Shree Nagar Ext, Shree Nagar, Indore, Madhya Pradesh 452010\n\n#trending #indore #instagood #instagram #foodie",
+      "tag_description": "Watch short videos about indorefoodie from people around the world.",
+      "scraped_at": "2026-10-22T12:29:58.514135"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "indorefoodie",
+      "text": "taste_and_trends's profile picture",
+      "tag_description": "Watch short videos about indorefoodie from people around the world.",
+      "scraped_at": "2026-10-22T12:29:58.514135"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "indorefoodie",
+      "text": "Food lover must visit this place, Sarafa Bazar, Indore📍\n.\n.\n#foodie #indore #explorer #nightlife #shivanimohokar #viral",
+      "tag_description": "Watch short videos about indorefoodie from people around the world.",
+      "scraped_at": "2026-10-22T12:29:58.514135"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "indorefoodie",
+      "text": "miss_s.h.i.v.a.n.i_'s profile picture",
+      "tag_description": "Watch short videos about indorefoodie from people around the world.",
+      "scraped_at": "2026-10-22T12:29:58.514135"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "indorefoodie",
+      "text": "Comment for Location and tag your Chinese lover friend ! 🍜📍😤\n\n[ best noodles in indore, indore street food, indore chinese food, noodles indore, indore foodie, indore food reel, street style noodles indore, best chinese in indore, indore food blogger, noodles lover india, street food india, food reels india, indore diaries, noodles of instagram, indian street food ]\n\n#indorefood #indorestreetfood #noodles🍜 #indorefoodies #indorediaries",
+      "tag_description": "Watch short videos about indorefoodie from people around the world.",
+      "scraped_at": "2026-10-22T12:29:58.514135"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "indorefoodie",
+      "text": "umesh.nair's profile picture",
+      "tag_description": "Watch short videos about indorefoodie from people around the world.",
+      "scraped_at": "2026-10-22T12:29:58.514135"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "indorefoodie",
+      "text": "Eurasia — Indore just got a whole lot cooler! European & Asian flavours, dreamy open-air vibes, and the perfect spot to party it up. This place is a total vibe check — don’t miss it!\n\n📍 @eurasia_indore \nindore\n\n(Indore, Places to visit in indore, indore places, Indore cafe, Indore food, Indore gateway, Organic, Organic food, Indore foodie, Instagrammable cafes, indore city, Cafes in indore, Green places in indore, weekend places in indore, Saturday Brunch, Sunday brunch,\nIndore city )\n\n#eurasiaindore #NewInTown #IndoreNights #GoaFeels #PanAsianHeaven #WeekendPlans #PartyVibes #CityHotspot #indorefoodbloggers #asianrestaurant",
+      "tag_description": "Watch short videos about indorefoodie from people around the world.",
+      "scraped_at": "2026-10-22T12:29:58.514135"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "indorefoodie",
+      "text": "riddhiesphere's profile picture",
+      "tag_description": "Watch short videos about indorefoodie from people around the world.",
+      "scraped_at": "2026-10-22T12:29:58.514135"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "indorefoodie",
+      "text": "@rectangopizza78 is here with amazing offer\nGrab any pizza at just 99/- \n📍scheme no. 78, opp  vrindavan restaurant, The hu. \n#indore #indorefoodie #indorefoodies #indoreoffers",
+      "tag_description": "Watch short videos about indorefoodie from people around the world.",
+      "scraped_at": "2026-10-22T12:29:58.514135"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "indorefoodie",
+      "text": "maihoon_wani's profile picture",
+      "tag_description": "Watch short videos about indorefoodie from people around the world.",
+      "scraped_at": "2026-10-22T12:29:58.514135"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "indorefoodie",
+      "text": "Indore walon 😍 Ab unlimited khaane ka asli mazaa milega C21 Mall ke saamne! 🍽️🔥\nSirf ₹120 mein Dal Bafle Unlimited 😋 + Chole Bhature Unlimited 🤤 — haan, sahi suna tumne! 💛\n\nTaste itna zabardast, ghee wali baafle ka swaad + spicy chole bhature ka mazaa… ek baar try karoge toh baar-baar yaha aane ka mann karega! 🤩\nPocket-friendly price, unlimited quantity, aur C21 ke saamne ka perfect foodie spot 😍\nIndore ke foodies ke liye yeh deal ekdum dhamaka hai! 🥳\n\n📍 Location: In front of C21 Mall, Indore\n💰 Price: Just ₹120 per person\n😋 Taste + Quantity + Budget = Perfect Combo!\n.\n.\n.\n.\n.\n[dal bafle unlimited Indore, chole bhature unlimited, best food under 150 Indore, unlimited thali Indore, C21 Mall Indore food, ghee wali bafle, spicy chole bhature, Indore foodie spots, viral food Indore, muskaan dea",
+      "tag_description": "Watch short videos about indorefoodie from people around the world.",
+      "scraped_at": "2026-10-22T12:29:58.514135"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "indorefoodie",
+      "text": "explore_with_muskaannn's profile picture",
+      "tag_description": "Watch short videos about indorefoodie from people around the world.",
+      "scraped_at": "2026-10-22T12:29:58.514135"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "indorefoodie",
+      "text": "🔥 Cloud Kitchen by Altaf Bhai 🍴\n\nOpen from 9 PM till Late Night 🌙\n\nServing delicious food straight from the kitchen to your cravings! 😋 @khajrana_sandwich_point_ \n\n📞 7000581832 | DM to order!\n✨ Taste that hits different every time!\n\n#food #cloudkitchen #fastfood #latenightcravings #foodie #yummy #tasty #reels #trending #foryou #khajrana #indore #relatable #explore #foodblogger #reelinstagram",
+      "tag_description": "Watch short videos about indorefoodie from people around the world.",
+      "scraped_at": "2026-10-22T12:29:58.514135"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "indorefoodie",
+      "text": "falaknaaz_.23's profile picture",
+      "tag_description": "Watch short videos about indorefoodie from people around the world.",
+      "scraped_at": "2026-10-22T12:29:58.514135"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "indorefoodie",
+      "text": "New place alert in indore 📍\n.\n.\n.\n.\nAddress: Shop no 4&5, Veda High Street, Manik Bagh Rd, Palsikar Colony, Indore\n.\n.\n.\n.\n.\n#reelitfeelit #indore #reelkarofeelkaro #raasdiaries #food #indorecity #foodie #instagram #foodblogger #foodreel #southindian #idlisambhar #dosa #dosalover",
+      "tag_description": "Watch short videos about indorefoodie from people around the world.",
+      "scraped_at": "2026-10-22T12:29:58.514135"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "indorefoodie",
+      "text": "raas_diaries's profile picture",
+      "tag_description": "Watch short videos about indorefoodie from people around the world.",
+      "scraped_at": "2026-10-22T12:29:58.514135"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "indoreeats",
+      "text": "Contact Uploading & Non-Users",
+      "tag_description": "",
+      "scraped_at": "2026-10-22T12:35:12.700251"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "indorefood",
+      "text": "🔥 INDORE MEIN PEhli BAAR BIHARI STYLE MEET BHAAT! 🍖🍚\n\n29 August ko Palash Meet House ki grand opening! ❤️‍🔥\nAur opening day par mil raha hai Mutton Rice sirf ₹159/- 😱🔥\n\n2 pieces mutton + unlimited fryums & salad!\n\nAur Chicken Rice sirf ₹99/-! 🤯🔥\n\n2 pieces chicken leg + unlimited fryums & salad!\n\nSabse unique — Bihari style Meet Bhaat, Palash ke patton par! 🌿🍖\n\nExtra rice chahiye? ₹40/- extra.\n➖➖➖➖➖➖➖➖➖➖\n📅 29 August | 11:30 AM – 10 PM\n\n📍 Palash Meet House (@palash_meet_house_in_indore )\nAB Road wale Lotus se Robot Square ki taraf, MR9 par thoda aage left-hand side.\n\n📞 9244288528 | 6261799679\n➖➖➖➖➖➖➖➖➖➖\nFollow bhi karlo\n@indori_foodie_biker \n@indianfoodexplorerr \n➖➖➖➖➖➖➖➖➖➖\n👇 29 August ko kiski plate try karoge — Mutton ₹159 ya Chicken ₹99?\n➖➖➖➖➖➖➖➖➖➖\n\nPalash Meet House Indore, Bihari Food I",
+      "tag_description": "Watch short videos about indorefood from people around the world.",
+      "scraped_at": "2026-10-22T12:35:33.516075"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "indorefood",
+      "text": "indori_foodie_biker's profile picture",
+      "tag_description": "Watch short videos about indorefood from people around the world.",
+      "scraped_at": "2026-10-22T12:35:33.516075"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "indorefood",
+      "text": "📍 Address: Pakiza Main Road, Petrol Pump के सामने, Khajrana, Indore\n\n🔥 ₹1200 की Chicken Thali अब सिर्फ ₹499 में! 😍\n\nइस Special Thali में मिलेगा👇\n🍗 Chicken Kadai\n🍛 Chicken Korma\n🍢 Chicken Rumali Roti\n🫓 Tandoori Roti\n🍚 Chicken Biryani\n🍮 4 Gulab Jamun\n🥤 Cold Drink\n💧 Water Bottle\n\n⏳ Limited Time Offer!\n\nतो अपने परिवार और दोस्तों के साथ इस delicious Chicken Thali का मज़ा लेने ज़रूर आएं! ❤️\n\n📞 Contact: 9111680287\n\n#Indore #Khajrana #ChickenThali #IndoreFood",
+      "tag_description": "Watch short videos about indorefood from people around the world.",
+      "scraped_at": "2026-10-22T12:35:33.516075"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "indorefood",
+      "text": "promotion_with_aliya_'s profile picture",
+      "tag_description": "Watch short videos about indorefood from people around the world.",
+      "scraped_at": "2026-10-22T12:35:33.516075"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "indorefood",
+      "text": "Everything I Ate In Indore Part-1\n\n📍Chhappan Dukan Indore\n\n1. Johny Hot Dog - ₹35 (08/10)\n2. Khopra Patties - ₹25 (10/10)\n3. Veg Noodles - ₹100 (06/10)\n4. Coconut Crush - ₹100 (02/10)\n\n#indorefood #chhappandukan #reels #food #foodie \nIndoreviralfood | Indore | Viralfood | chhappandukan | Johnyhotdog | Indorefood | Foodrecommendations | Foodexplorer | Streetfood | Indorestreetfood | indorefoodies | Foodreview |",
+      "tag_description": "Watch short videos about indorefood from people around the world.",
+      "scraped_at": "2026-10-22T12:35:33.516075"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "indorefood",
+      "text": "miniyummz's profile picture",
+      "tag_description": "Watch short videos about indorefood from people around the world.",
+      "scraped_at": "2026-10-22T12:35:33.516075"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "indorefood",
+      "text": "4 Friends in Indore Started India’s first Makkhan Pav Bhaji Brand 😍\n\nTue - Sun \n3-11 PM\n📍Opp. Peter England Showroom, Ranjeet Hanuman Road \n\n.\nBest Pav bhaji in indore | indore street food | must Try places in indore | makkhan pav bhaji \n#indore #pavbhaji #streetfood #indorefood #makkhanpavbhaji",
+      "tag_description": "Watch short videos about indorefood from people around the world.",
+      "scraped_at": "2026-10-22T12:35:33.516075"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "indorefood",
+      "text": "flavourfactoryco_'s profile picture",
+      "tag_description": "Watch short videos about indorefood from people around the world.",
+      "scraped_at": "2026-10-22T12:35:33.516075"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "indorefood",
+      "text": "Tribal food restaurant\nVijay Nagar Indore (Sheetal nagar) \nContact no 7067723447\n\n#explore #indorecity #indorefoodexplorer #indorefood #indoredesi",
+      "tag_description": "Watch short videos about indorefood from people around the world.",
+      "scraped_at": "2026-10-22T12:35:33.516075"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "indorefood",
+      "text": "dipu_bhinde2's profile picture",
+      "tag_description": "Watch short videos about indorefood from people around the world.",
+      "scraped_at": "2026-10-22T12:35:33.516075"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "indorefood",
+      "text": "🍽️ Indore, your next lunch plan is sorted! 😍🔥\n\nA place where you can enjoy a proper buffet, try something new with every plate, and still have room for your favourite desserts. 🤤✨\n\nLoved the overall experience at Barbeque Nation — from the food to the ambience, it’s the kind of place that makes a simple lunch feel like a little celebration. ❤️\n\nPerfect for a family lunch, a friends’ catch-up, or just when you’re in the mood to eat a lot and enjoy every bite! 😌🍴\n\n📍 Barbeque Nation, TI Mall, Indore\n\nSave this reel for your next lunch plan! 🫶\n\n[Barbeque Nation Indore, buffet lunch Indore, best buffet in Indore, TI Mall Indore, family lunch Indore, food places Indore, Indore foodies, lunch date Indore, explore Indore]\n.\n.\n.\n.\n.\n#BarbequeNation #IndoreFoodies #BuffetIndore #IndoreFood #ExploreI",
+      "tag_description": "Watch short videos about indorefood from people around the world.",
+      "scraped_at": "2026-10-22T12:35:33.516075"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "indorefood",
+      "text": "explore_with_muskaannn's profile picture",
+      "tag_description": "Watch short videos about indorefood from people around the world.",
+      "scraped_at": "2026-10-22T12:35:33.516075"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "indorefood",
+      "text": "Hyderabad ka asli swaad, ab Indore mein! ❤️✨\nAuthentic Hyderabadi flavours, delicious bakery items, Zafrani Chai, Osmania Biscuits aur festive gifting ke liye beautiful hampers — sab ek hi place par! 😍🎁\n\n📍 Pista House, Scheme No. 54, Princess Business Skypark, Indore\n\n#PistaHouse #PistaHouseIndore #HyderabadiFood #AuthenticHyderabadiFlavours #IndoreFoodies IndoreFood FoodInIndore IndoreEats ZafraniChai OsmaniaBiscuits FestiveHampers IndoreRestaurants FoodieLife",
+      "tag_description": "Watch short videos about indorefood from people around the world.",
+      "scraped_at": "2026-10-22T12:35:33.516075"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "indorefood",
+      "text": "itz_keerti_sharma143's profile picture",
+      "tag_description": "Watch short videos about indorefood from people around the world.",
+      "scraped_at": "2026-10-22T12:35:33.516075"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "indorefood",
+      "text": "🙏 Langar ka matlab hai Seva, sirf vyapar nahi. ❤️\n\nIsi seva ki bhavna ke saath hum lekar aaye hain ₹29 Sev Tamatar Combo – taaki har kisi tak 100% Shuddh Satvik Bhojan pahunch sake.\n\n🥘 ₹29 Combo Includes:\n✨ Sev Tamatar Sabzi\n🫓 4 Tawa Chapatis\n🥣 Fresh Rayta\n\n💚 No Profit. Only Seva.\nYe combo sirf food cost par available hai, kyunki hamara uddeshya har vyakti tak shuddh aur swadisht bhojan pahunchana hai.\n\n🛵 Available on Swiggy\n📍 Nanaksar Ka Langar, Sudama Nagar, Indore\n⏰ 11:45 AM – 3:00 AM\n\n📲 Abhi Swiggy par “Nanaksar Ka Langar” search kijiye aur sirf ₹29 mein Sev Tamatar Combo order kijiye.\n\n🙏 Shuddh Bhojan • Seva ke Saath • Sabke Liye\n\n#NanaksarLangar #29Combo #SevTamatar #SwiggyIndore #IndoreFood SatvikFood PureVeg FoodCost Seva AffordableMeals SudamaNagar IndoreEats",
+      "tag_description": "Watch short videos about indorefood from people around the world.",
+      "scraped_at": "2026-10-22T12:35:33.516075"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "indorefood",
+      "text": "nanaksarkalangar's profile picture",
+      "tag_description": "Watch short videos about indorefood from people around the world.",
+      "scraped_at": "2026-10-22T12:35:33.516075"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "indorefood",
+      "text": "First Time in Indore - This Cute family is serving insanely delicious Indo-korean food 🍜🧋\n\nFeaturing: @gachii_cafe \n📍The Hub, Scheme No.78\n\nMust Try :- Korean Cheese Ramen\nTandoori Corn Dragon\nTandoori Boom Boom Saucy Momos \nTaro Bliss\nHong Kong Fusion\n\nFollow @tasty_grips for more such content 😌 \n\n.\n\n.\nMust try places in indore | best ramen in Indore | mewly opened cafes in indore | korean food in indore \n#indore #indori #indorefood #indorecity #famous",
+      "tag_description": "Watch short videos about indorefood from people around the world.",
+      "scraped_at": "2026-10-22T12:35:33.516075"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "indorefood",
+      "text": "tasty_grips's profile picture",
+      "tag_description": "Watch short videos about indorefood from people around the world.",
+      "scraped_at": "2026-10-22T12:35:33.516075"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "indorefood",
+      "text": "Woodfired pizza lovers, Indore has a new spot for you! 🔥🍕\nFresh dough, Type 00 flour (not regular maida) woodfired crust & some seriously delicious cheese options like  fresh mozzarella and burrata🧀✨\n\nWe tried their Pesto Burrata Pizza and the combination was 🤌🏻😍\n\nAnd the best part? Woodfired + Neapolitan-style pizza at pocket-friendly prices!❤️\n\n📍 Indore\n📲 Also available on Zomato\n\nSave this spot for your next pizza craving! 🍕🔥\n#woodfiredpizza #indorefood #foodblogger #explore #reels \n\n(woodfiredpizza PizzaLovers IndoreFoodies IndoreFoodBloggers IndoreEats PizzaInIndore NeapolitanPizza PestoPizza BurrataPizza IndoreRestaurants Foodie FoodReels IndoreFoodScene)",
+      "tag_description": "Watch short videos about indorefood from people around the world.",
+      "scraped_at": "2026-10-22T12:35:33.516075"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "indorefood",
+      "text": "two_foodie_explorers's profile picture",
+      "tag_description": "Watch short videos about indorefood from people around the world.",
+      "scraped_at": "2026-10-22T12:35:33.516075"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "indorefood",
+      "text": "क्या आपको पता है इस सवाल का जवाब?\n\nनहीं भी पता हो तो कोई बात नहीं 😄 आप तो चले आइए इस महीने की 14,15 और 16 तारीख़ को मध्य प्रदेश फूड फेस्टिवल में और आनंद लीजिए MP के 50 से भी ज्यादा पकवानों का. \nसाथ ही MP का Folks म्यूजिक और कला को दिल से जीने का यह एक शानदार अवसर है, अपनी पूरी family के साथ आइए और मध्य प्रदेश को जी कर देखिये @phoenix.prideofindia Indore में. \n\nMadhy Pradesh Food Festival Spiced Up By @dave_premium_spices ❤️\n\n#indore #indorefood #indorefoodexplorer #madhyapradesh #Peopleofindore |Rj Navneet \nFood Festival of Madhya Pradesh | Indore street Food | The Navneet Show ✔️",
+      "tag_description": "Watch short videos about indorefood from people around the world.",
+      "scraped_at": "2026-10-22T12:35:33.516075"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "indorefood",
+      "text": "rj_navneet's profile picture",
+      "tag_description": "Watch short videos about indorefood from people around the world.",
+      "scraped_at": "2026-10-22T12:35:33.516075"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "indorefood",
+      "text": "Unlimited ₹99 Dal Bafla \n\n_patidar_dal_bafla_indore2013 \n\n🔥😋 SHIVSAGAR PATIDAR DAL BAFLA 😋🔥\nइंदौर का देसी स्वाद ❤️\nगरमा-गरम दाल बाफला, भरपूर घी और लाजवाब स्वाद! 🤤\n📍 पता: 16, Ambika Sweet, Bengali Square, Indore\n📞 ऑर्डर/बुकिंग: 9827722681\n❤️ एक बार खाओगे, बार-बार आओगे! \n\n#unlimitedalbafla #dalbafla #indorefood #indorecity #indore",
+      "tag_description": "Watch short videos about indorefood from people around the world.",
+      "scraped_at": "2026-10-22T12:35:33.516075"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "indorefood",
+      "text": "dubeyjishorts's profile picture",
+      "tag_description": "Watch short videos about indorefood from people around the world.",
+      "scraped_at": "2026-10-22T12:35:33.516075"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "indorefood",
+      "text": "Indore ke famous Loaded Baked Samosa Spot 😍\n\n📍Baba Ever Fresh @babaeverfresh \n\n#foodreel #indorefoodexplorer #indorefood #bakesamosa #trending",
+      "tag_description": "Watch short videos about indorefood from people around the world.",
+      "scraped_at": "2026-10-22T12:35:33.516075"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "indorefood",
+      "text": "foodiebaniya13's profile picture",
+      "tag_description": "Watch short videos about indorefood from people around the world.",
+      "scraped_at": "2026-10-22T12:35:33.516075"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "indorefood",
+      "text": "इंदौरियों, पोहा-जलेबी तो बहुत खाया, अब रामभाजी ट्राई करना तो बनता है! 🤤🔥\nस्वाद ऐसा कि दिल बोल उठे— भिया, एक प्लेट और लगाना! 🍽️😋\nटैग करो अपने उस दोस्त को, जिसे हर वक्त बस भंडारे का खाना ढूंढना रहता है! 🍛🏃‍♂️\n\n(IndoreFood,IndoreFoodie ,BhandaraLovers ,IndoreStreetFood ,TrendingReelsIndore ,FoodMemes,ChappanDukan\nIndoreFood,Rambhaji ,IndoriSwad ,SarafaBazaar )\n#indorefood #indorefoodies #foodies #indore #exploremore",
+      "tag_description": "Watch short videos about indorefood from people around the world.",
+      "scraped_at": "2026-10-22T12:35:33.516075"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "indorefood",
+      "text": "explore_with_teena's profile picture",
+      "tag_description": "Watch short videos about indorefood from people around the world.",
+      "scraped_at": "2026-10-22T12:35:33.516075"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "indorefood",
+      "text": "Authentic Nimadi swad, unlimited desi ghee aur har bite mein pure comfort! 🤤❤️\n\nKanch Mandir ke paas Mr. Nimadi ki famous Dal Baati try ki, aur ab samajh aaya ki inki recipe MasterChef tak kyun pahunchi. Crispy baati, flavourful dal aur asli Nimadi taste… definitely worth trying!\n\n📍Mr. Nimadi, Near Kanch Mandir, Indore\n\nHave you tried it yet? Tell me your favourite Dal Baati spot in Indore! 👇\n\n#IndoreFood #IndoreFoodie #DalBaati #NimadiFood #indore",
+      "tag_description": "Watch short videos about indorefood from people around the world.",
+      "scraped_at": "2026-10-22T12:35:33.516075"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "indorefood",
+      "text": "56tosarafa's profile picture",
+      "tag_description": "Watch short videos about indorefood from people around the world.",
+      "scraped_at": "2026-10-22T12:35:33.516075"
+    },
+    {
+      "source": "instagram_ocr",
+      "type": "ocr_reel",
+      "hashtag": "indorefood",
+      "post_url": "https://www.instagram.com/reel/DcfrRkxsiue/?utm_source=popular_topic_grid",
+      "text": "Anil Nagar",
+      "scraped_at": "2026-10-22T12:37:58.036673"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bestrestaurantsindore",
+      "text": "Contact Uploading & Non-Users",
+      "tag_description": "",
+      "scraped_at": "2026-10-22T12:40:02.670381"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "indoredining",
+      "text": "Contact Uploading & Non-Users",
+      "tag_description": "",
+      "scraped_at": "2026-10-22T12:40:22.272879"
+    }
+  ]
+}

@@ -1,0 +1,671 @@
+{
+  "category": "restaurants",
+  "location": "Hyderabad",
+  "sources": [
+    "instagram",
+    "facebook",
+    "reddit",
+    "google_maps",
+    "google"
+  ],
+  "scraped_at": "2026-10-26T07:58:50.109039",
+  "total_spots": 50,
+  "spots": [
+    {
+      "rank": 1,
+      "spot": "Hotel Shadab",
+      "category": "restaurants",
+      "location": "Hyderabad",
+      "mention_count": 1,
+      "trend_score": 83,
+      "sources": [
+        "web_trends",
+        "google_maps"
+      ],
+      "sample_context": "Google Maps place: Hotel Shadab - Madina Circle, 21-1-140-144, High Court Rd, near High Court, Charminar, Ghansi Bazaar, Hyderabad, Telangana 500002 | 4.0 | 91003 (https://www.google.com/maps/place/Hotel+Shadab/data=!4m7!3m6!1s0x3bcb978822462c2b:0x6d4d9d21010f8f3d!8m2!3d17.368888!4d78.4755104!16s%2Fg%2F1v_vrcb6!19sChIJKyxGIoiXyzsRPY8PASGdTW0?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "extracted_at": "2026-10-26T07:58:50.077400"
+    },
+    {
+      "rank": 2,
+      "spot": "Exotica Hitech City- North Indian Rooftop Restaurant",
+      "category": "restaurants",
+      "location": "Hyderabad",
+      "mention_count": 2,
+      "trend_score": 83,
+      "sources": [
+        "google_maps"
+      ],
+      "sample_context": "Google Maps place: Exotica Hitech City- North Indian Rooftop Restaurant - 4.3 | 6249 (https://www.google.com/maps/place/Exotica+Hitech+City-+North+Indian+Rooftop+Restaurant/data=!4m7!3m6!1s0x3bcb9336745780ff:0x365a8f19b9500014!8m2!3d17.4562967!4d78.3765763!16s%2Fg%2F11j8f_jd06!19sChIJ_4BXdDaTyzsRFABQuRmPWjY?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "extracted_at": "2026-10-26T07:58:50.077400"
+    },
+    {
+      "rank": 3,
+      "spot": "Ishtaa - Vegetarian Cuisine | Basheerbagh",
+      "category": "restaurants",
+      "location": "Hyderabad",
+      "mention_count": 1,
+      "trend_score": 82,
+      "sources": [
+        "google_maps"
+      ],
+      "sample_context": "Google Maps place: Ishtaa - Vegetarian Cuisine | Basheerbagh - 5-10-173, VASANTHA CHAMBERS, Fateh Maidan Lane, Band Colony, Basheer Bagh, Hyderabad, Telangana 500004 | 4.6 | 12211 (https://www.google.com/maps/place/Ishtaa+-+Vegetarian+Cuisine+%7C+Basheerbagh/data=!4m7!3m6!1s0x3bcb97fb06ff7b99:0x9771a1dd7b964f8f!8m2!3d17.4013571!4d78.4722292!16s%2Fg%2F11v3cznbsg!19sChIJmXv_BvuXyzsRj0-We92hcZc?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "extracted_at": "2026-10-26T07:58:50.077400"
+    },
+    {
+      "rank": 4,
+      "spot": "Illu The Restaurant",
+      "category": "restaurants",
+      "location": "Hyderabad",
+      "mention_count": 1,
+      "trend_score": 82,
+      "sources": [
+        "google_maps"
+      ],
+      "sample_context": "Google Maps place: Illu The Restaurant - 775D, Masthan Nagar, CBI Colony, Jubilee Hills, Hyderabad, Telangana 500033 | 4.8 | 5226 (https://www.google.com/maps/place/Illu+The+Restaurant/@17.432174,78.3988215,17z/data=!3m1!4b1!4m6!3m5!1s0x3bcb916b2d393439:0x1b42cf3b58cdf68a!8m2!3d17.432174!4d78.3988215!16s%2Fg%2F11m5kc0t8l?authuser=0&hl=en&entry=ttu&g_ep=EgoyMDI2MTAyMC4wIKXMDSoASAFQAw%3D%3D)",
+      "extracted_at": "2026-10-26T07:58:50.077400"
+    },
+    {
+      "rank": 5,
+      "spot": "The Globe Grub | Buffet Restaurant",
+      "category": "restaurants",
+      "location": "Hyderabad",
+      "mention_count": 1,
+      "trend_score": 82,
+      "sources": [
+        "google_maps"
+      ],
+      "sample_context": "Google Maps place: The Globe Grub | Buffet Restaurant - SECOND FLOOR, Apurupa Towers, H.NO. 8-2-293/82/A/245, Road No. 36, behind jathara restaurant, Jawahar Colony, Jubilee Hills, Hyderabad, Telangana 500033 | 4.7 | 5960 (https://www.google.com/maps/place/The+Globe+Grub+%7C+Buffet+Restaurant/@17.4303089,78.4115469,17z/data=!3m1!4b1!4m6!3m5!1s0x3bcb915be447c537:0x393130013c616756!8m2!3d17.4303089!4d78.4115469!16s%2Fg%2F11l5hc7ctb?authuser=0&hl=en&entry=ttu&g_ep=EgoyMDI2MTAyMC4wIKXMDSoASAFQAw%3D%3D)",
+      "extracted_at": "2026-10-26T07:58:50.077400"
+    },
+    {
+      "rank": 6,
+      "spot": "Cafe Bahar",
+      "category": "restaurants",
+      "location": "Hyderabad",
+      "mention_count": 1,
+      "trend_score": 82,
+      "sources": [
+        "google_maps"
+      ],
+      "sample_context": "Google Maps place: Cafe Bahar - 3-5, 815/A, Old MLA Quarters Rd, Avanti Nagar, Himayatnagar, Hyderabad, Telangana 500029 | 4.2 | 50921 (https://www.google.com/maps/place/Cafe+Bahar/data=!4m7!3m6!1s0x3bcb99dedd100a5f:0x11db7ba676dd7b7!8m2!3d17.3997904!4d78.4785849!16s%2Fm%2F0h3m8qm!19sChIJXwoQ3d6ZyzsRt9dtZ7q3HQE?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "extracted_at": "2026-10-26T07:58:50.077400"
+    },
+    {
+      "rank": 7,
+      "spot": "Blue Sea Restaurant",
+      "category": "restaurants",
+      "location": "Hyderabad",
+      "mention_count": 3,
+      "trend_score": 81,
+      "sources": [
+        "google_maps",
+        "instagram"
+      ],
+      "sample_context": "Google Maps place: Blue Sea Restaurant - 4.4 | 9780 (https://www.google.com/maps/place/Blue+Sea+Restaurant/data=!4m7!3m6!1s0x3bcb99909642e9a5:0x7cff0e5a9a7a3477!8m2!3d17.3950912!4d78.4752221!16s%2Fg%2F11khnkyzv1!19sChIJpelClpCZyzsRdzR6mloO_3w?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "extracted_at": "2026-10-26T07:58:50.077400"
+    },
+    {
+      "rank": 8,
+      "spot": "Jewel Of Nizam- The Golkonda Hotel Banjara Hills",
+      "category": "restaurants",
+      "location": "Hyderabad",
+      "mention_count": 2,
+      "trend_score": 81,
+      "sources": [
+        "google_maps",
+        "reddit"
+      ],
+      "sample_context": "Google Maps place: Jewel Of Nizam- The Golkonda Hotel Banjara Hills - D No. 10/1/124, The Golkonda Hotel, Saifabad Rd, Masab Tank, Hyderabad, Telangana 500004 | 4.1 | 3553 (https://www.google.com/maps/place/Jewel+Of+Nizam-+The+Golkonda+Hotel+Banjara+Hills/data=!4m7!3m6!1s0x3bcb97406a8572c3:0xafb924168c4c7def!8m2!3d17.4043674!4d78.4537669!16s%2Fg%2F1vp6yn6j!19sChIJw3KFakCXyzsR731MjBYkua8?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "extracted_at": "2026-10-26T07:58:50.077400"
+    },
+    {
+      "rank": 9,
+      "spot": "Ming's Court",
+      "category": "restaurants",
+      "location": "Hyderabad",
+      "mention_count": 1,
+      "trend_score": 81,
+      "sources": [
+        "google_maps"
+      ],
+      "sample_context": "Google Maps place: Ming's Court - 4.7 | 3762 (https://www.google.com/maps/place/Ming%27s+Court/data=!4m7!3m6!1s0x3bcb99e0095b378b:0x46e2e306427d2141!8m2!3d17.4049294!4d78.476417!16s%2Fg%2F1tfwhv3y!19sChIJizdbCeCZyzsRQSF9Qgbj4kY?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "extracted_at": "2026-10-26T07:58:50.077400"
+    },
+    {
+      "rank": 10,
+      "spot": "MANDI @ 36 Arabian Kitchen",
+      "category": "restaurants",
+      "location": "Hyderabad",
+      "mention_count": 1,
+      "trend_score": 81,
+      "sources": [
+        "google_maps"
+      ],
+      "sample_context": "Google Maps place: MANDI @ 36 Arabian kitchen - 1125 1st Floor, Sami Complex, Road No. 36, above Cream Stone, Jubilee Hills, Hyderabad, Telangana 500033 | 4.1 | 28383 (https://www.google.com/maps/place/MANDI+@+36+Arabian+kitchen/data=!4m7!3m6!1s0x3bcb913616165c29:0xa00e7da1b47ff6ae!8m2!3d17.4306368!4d78.4079057!16s%2Fg%2F11dymdqdzl!19sChIJKVwWFjaRyzsRrvZ_tKF9DqA?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "extracted_at": "2026-10-26T07:58:50.077400"
+    },
+    {
+      "rank": 11,
+      "spot": "Mana Voori Kaaram The Authentic Telangana Spice Kitchen",
+      "category": "restaurants",
+      "location": "Hyderabad",
+      "mention_count": 2,
+      "trend_score": 80,
+      "sources": [
+        "google_maps",
+        "reddit"
+      ],
+      "sample_context": "Google Maps place: Mana Voori Kaaram The Authentic Telangana Spice Kitchen - 1st Floor, Manorama House, KMD, opposite Pantaloons, above Reliance Trends, Bandlaguda Jagir, Hyderabad, Telangana 500091 | 4.6 | 760 (https://www.google.com/maps/place/Mana+Voori+Kaaram+The+Authentic+Telangana+Spice+Kitchen/@17.3592384,78.3870165,17z/data=!3m1!4b1!4m6!3m5!1s0x3bcb977f72f5ed5f:0x521f0625c18da37b!8m2!3d17.3592384!4d78.3870165!16s%2Fg%2F11yv436d19?authuser=0&hl=en&entry=ttu&g_ep=EgoyMDI2MTAyMC4wIKXMDSoASAFQAw%3D%3D)",
+      "extracted_at": "2026-10-26T07:58:50.077400"
+    },
+    {
+      "rank": 12,
+      "spot": "Aish - The Park",
+      "category": "restaurants",
+      "location": "Hyderabad",
+      "mention_count": 1,
+      "trend_score": 80,
+      "sources": [
+        "google_maps"
+      ],
+      "sample_context": "Google Maps place: Aish - The Park - The Park Hyderabad, 22, Raj Bhavan Rd, Somajiguda, Hyderabad, Telangana 500082 | 4.6 | 1050 (https://www.google.com/maps/place/Aish+-+The+Park/data=!4m7!3m6!1s0x3bcb97500d5c6c97:0x1a515d0c413a46af!8m2!3d17.4234823!4d78.4623153!16s%2Fg%2F11t75g4dcw!19sChIJl2xcDVCXyzsRr0Y6QQxdURo?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "extracted_at": "2026-10-26T07:58:50.077400"
+    },
+    {
+      "rank": 13,
+      "spot": "Gufaa Ohri’s Cuisine Court",
+      "category": "restaurants",
+      "location": "Hyderabad",
+      "mention_count": 1,
+      "trend_score": 80,
+      "sources": [
+        "google_maps"
+      ],
+      "sample_context": "Google Maps place: Gufaa Ohri’s Cuisine Court - 5-9-30/16-20, opposite Old Gandhi Medical College, New MLA Quarters, Basheer Bagh, Hyderabad, Telangana 500004 | 4.1 | 8949 (https://www.google.com/maps/place/Gufaa+Ohri%E2%80%99s+Cuisine+Court/data=!4m7!3m6!1s0x3bcb99e012e4d393:0x33ced656a5fd4fd8!8m2!3d17.4048636!4d78.4764442!16s%2Fg%2F1tdl952t!19sChIJk9PkEuCZyzsR2E_9pVbWzjM?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "extracted_at": "2026-10-26T07:58:50.077400"
+    },
+    {
+      "rank": 14,
+      "spot": "Jewel Of Nizam = The Minar",
+      "category": "restaurants",
+      "location": "Hyderabad",
+      "mention_count": 1,
+      "trend_score": 80,
+      "sources": [
+        "google_maps"
+      ],
+      "sample_context": "Google Maps place: Jewel of Nizam = The Minar - The Golkonda Resort, Gandipet, Hyderabad, Telangana 500075 | 4.2 | 5188 (https://www.google.com/maps/place/Jewel+of+Nizam+%3D+The+Minar/data=!4m7!3m6!1s0x3bcb94e9ffbff083:0xdf7c427ebf766509!8m2!3d17.3886119!4d78.3162067!16s%2Fg%2F11bttd43g4!19sChIJg_C__-mUyzsRCWV2v35CfN8?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "extracted_at": "2026-10-26T07:58:50.077400"
+    },
+    {
+      "rank": 15,
+      "spot": "Verandah - The Park",
+      "category": "restaurants",
+      "location": "Hyderabad",
+      "mention_count": 1,
+      "trend_score": 79,
+      "sources": [
+        "google_maps"
+      ],
+      "sample_context": "Google Maps place: Verandah - The Park - Wing, Lobby, The Park Hyderabad, North, 22, Raj Bhavan Rd, Somajiguda, Hyderabad, Telangana 500082 | 4.2 | 1828 (https://www.google.com/maps/place/Verandah+-+The+Park/data=!4m7!3m6!1s0x3bcb974c155555a1:0x2921d1e5c6659d40!8m2!3d17.4235493!4d78.4622996!16s%2Fg%2F1vxctwbk!19sChIJoVVVFUyXyzsRQJ1lxuXRISk?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "extracted_at": "2026-10-26T07:58:50.077400"
+    },
+    {
+      "rank": 16,
+      "spot": "Bidri",
+      "category": "restaurants",
+      "location": "Hyderabad",
+      "mention_count": 1,
+      "trend_score": 79,
+      "sources": [
+        "google_maps"
+      ],
+      "sample_context": "Google Maps place: Bidri - Hyderabad Marriott Hotel & Convention Centre, Lake, Ground, Tank Bund Rd, Hussain Sagar, Secunderabad, Telangana 500080 | 4.4 | 935 (https://www.google.com/maps/place/Bidri/data=!4m7!3m6!1s0x3bcb99f76f05c795:0x261fdcd495370389!8m2!3d17.42411!4d78.48694!16s%2Fg%2F1260gw6wl!19sChIJlccFb_eZyzsRiQM3ldTcHyY?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "extracted_at": "2026-10-26T07:58:50.077400"
+    },
+    {
+      "rank": 17,
+      "spot": "Swacch Nannayya Taaza Kitchen",
+      "category": "restaurants",
+      "location": "Hyderabad",
+      "mention_count": 2,
+      "trend_score": 69,
+      "sources": [
+        "google_maps",
+        "reddit"
+      ],
+      "sample_context": "I got a few options , but a bit away from kondapur BreakFast:- Swacch Nannayya Taaza Kitchen Panchakattu Buffet:- Ohri's Jiva Veg Vyanjan Sattvam",
+      "extracted_at": "2026-10-26T07:58:50.077400"
+    },
+    {
+      "rank": 18,
+      "spot": "The Apple Restaurants Food Court",
+      "category": "restaurants",
+      "location": "Hyderabad",
+      "mention_count": 2,
+      "trend_score": 52,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "🎉 Hyderabad Foodies, this one’s MASSIVE! 🍔🔥\n\nYour next meal could literally win you an iPhone 17 📱, a Hero X Pulse Bike...",
+      "extracted_at": "2026-10-26T07:58:50.077400"
+    },
+    {
+      "rank": 19,
+      "spot": "Hidra Muslim Wedding Food",
+      "category": "restaurants",
+      "location": "Hyderabad",
+      "mention_count": 2,
+      "trend_score": 51,
+      "sources": [
+        "instagram_ocr_llm",
+        "instagram_ocr"
+      ],
+      "sample_context": "Hidra Muslim Wedding Food",
+      "extracted_at": "2026-10-26T07:58:50.077400"
+    },
+    {
+      "rank": 20,
+      "spot": "Tolichowki Restaurants Best Restaurant",
+      "category": "restaurants",
+      "location": "Hyderabad",
+      "mention_count": 4,
+      "trend_score": 50,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "Tahzeeb Rooftop Cafe At Tolichowki Hyderabad \n.\n.\n#tolichowki #hyderabadfoodblogger #hyderabadis #hyderabadifood #roofto...",
+      "extracted_at": "2026-10-26T07:58:50.077400"
+    },
+    {
+      "rank": 21,
+      "spot": "The Nawaab’S Restaurant",
+      "category": "restaurants",
+      "location": "Hyderabad",
+      "mention_count": 1,
+      "trend_score": 50,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "Had a lovely evening at The Nawaab’s Restaurant in Banjara Hills. ✨\n\nWarm lights, Soft music, and Cozy corners at,\nThe N...",
+      "extracted_at": "2026-10-26T07:58:50.077400"
+    },
+    {
+      "rank": 22,
+      "spot": "Mughal Darbar",
+      "category": "restaurants",
+      "location": "Hyderabad",
+      "mention_count": 1,
+      "trend_score": 50,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "Good food, dreamy Mughal-garden ambience & thoughtful little extras! 🌿✨\n\nFrom juicy Kalmi Kebabs and Tandoori Prawns to...",
+      "extracted_at": "2026-10-26T07:58:50.077400"
+    },
+    {
+      "rank": 23,
+      "spot": "Al-Hamdulillah Hotel",
+      "category": "restaurants",
+      "location": "Hyderabad",
+      "mention_count": 3,
+      "trend_score": 48,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "Al-Hamdulillah Hotel - A legacy of authentic taste and traditional flavours since 1990! ❤️✨ \n\nFor over three decades, we...",
+      "extracted_at": "2026-10-26T07:58:50.077400"
+    },
+    {
+      "rank": 24,
+      "spot": "Chiranjeevi Dhaba",
+      "category": "restaurants",
+      "location": "Hyderabad",
+      "mention_count": 3,
+      "trend_score": 48,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "🔥 Peremo Megastar... place emo Disaster? 😳\nChiranjeevi Dhaba ani hype tho vellanu...\nCrowd chusi expectations inka perig...",
+      "extracted_at": "2026-10-26T07:58:50.077400"
+    },
+    {
+      "rank": 25,
+      "spot": "Maks Kitchen",
+      "category": "restaurants",
+      "location": "Hyderabad",
+      "mention_count": 2,
+      "trend_score": 47,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "Maks Kitchen, Tolichowki. Heavenly biryani🤌🏻 The place also has pretty good ambience and hygiene. Apart from that, there's Biryani Souq. A small place in Film Nagar, but by far one of the best biryanis you could have in Hyderabad. 💯",
+      "extracted_at": "2026-10-26T07:58:50.077400"
+    },
+    {
+      "rank": 26,
+      "spot": "Lucky Bhasker Restaurant",
+      "category": "restaurants",
+      "location": "Hyderabad",
+      "mention_count": 2,
+      "trend_score": 47,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "Secunderabad chuttu pakka lo manchi food + super ambience kavali ante Lucky Bhasker Restaurant ki vellalsindhe! 🔥🍽️\n\n🍗 L...",
+      "extracted_at": "2026-10-26T07:58:50.077400"
+    },
+    {
+      "rank": 27,
+      "spot": "Missamma Family Restaurant",
+      "category": "restaurants",
+      "location": "Hyderabad",
+      "mention_count": 2,
+      "trend_score": 47,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "🙏✨ Celebrate Ganesh Chaturthi with the blessings of tradition and the taste of purity! ✨🙏\n\nThis Ganesh Chaturthi, bring...",
+      "extracted_at": "2026-10-26T07:58:50.077400"
+    },
+    {
+      "rank": 28,
+      "spot": "Darbar The Air Lounge",
+      "category": "restaurants",
+      "location": "Hyderabad",
+      "mention_count": 2,
+      "trend_score": 47,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "🍔🔥 Darbar The Air Lounge – A SOLID Hangout Cafe!\n\nCrazy cafe, crazier food combos! 😍\n\n💥 ₹399 Combo: 1 Rice Bowl + 1 Cran...",
+      "extracted_at": "2026-10-26T07:58:50.077400"
+    },
+    {
+      "rank": 29,
+      "spot": "Aesthetic Lune Cafe",
+      "category": "restaurants",
+      "location": "Hyderabad",
+      "mention_count": 2,
+      "trend_score": 47,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "Aesthetic Lune Cafe ✨🤍 @lunecafe.in\nA little dreamy, a little cozy, and totally worth the visit. ☕🌙\n\n📍 Lune Cafe, Malakp...",
+      "extracted_at": "2026-10-26T07:58:50.077400"
+    },
+    {
+      "rank": 30,
+      "spot": "Anthe Kitchen",
+      "category": "restaurants",
+      "location": "Hyderabad",
+      "mention_count": 2,
+      "trend_score": 47,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "Traditional recipes, rich spices, and flavours that tell a story.\n\nExperience authentic Telangana delicacies at Anthe Ki...",
+      "extracted_at": "2026-10-26T07:58:50.077400"
+    },
+    {
+      "rank": 31,
+      "spot": "Cafe Hopping",
+      "category": "restaurants",
+      "location": "Hyderabad",
+      "mention_count": 2,
+      "trend_score": 47,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "Your Hyderabad food bucket list starts here \n\n#hyderabadfood #hyderabadmusteats #explore #fyp #food\n\n[Hyderabad, Hyderab...",
+      "extracted_at": "2026-10-26T07:58:50.077400"
+    },
+    {
+      "rank": 32,
+      "spot": "Niagara Hotel",
+      "category": "restaurants",
+      "location": "Hyderabad",
+      "mention_count": 2,
+      "trend_score": 47,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "Hyderabad Street Food Diaries – **Episode Five** 🍗🔥\n\nMalakpet lo legendary food spot ni explore chesam! 🤩\n\nNiagara Hotel...",
+      "extracted_at": "2026-10-26T07:58:50.077400"
+    },
+    {
+      "rank": 33,
+      "spot": "Tahzeeb Rooftop Cafe At Tolichowki",
+      "category": "restaurants",
+      "location": "Hyderabad",
+      "mention_count": 2,
+      "trend_score": 47,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "Tahzeeb Rooftop Cafe At Tolichowki Hyderabad \n.\n.\n#tolichowki #hyderabadfoodblogger #hyderabadis #hyderabadifood #roofto...",
+      "extracted_at": "2026-10-26T07:58:50.077400"
+    },
+    {
+      "rank": 34,
+      "spot": "Consistency Speed",
+      "category": "restaurants",
+      "location": "Hyderabad",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "I'm considering opening a small, focused chicken burger joint rather than a huge menu restaurant. Think: •Proper crispy chicken burgers •Freshly made, good-quality ingredients •A few signature burgers rather than 20+ options Fries/sides + drinks •Roughly ₹350–₹500 for a burger/meal depending on the item •Primarily takeaway/delivery, with a small seating area Before I put serious money into it, I want to understand what people living here actually think. **For people who eat chicken burgers, I'd love honest answers:** **Where do you currently go for a really good chicken burger?** What do you like about it? **What do you think is missing from the current burger scene here?** Taste, quality, portion size, price, consistency, variety, ambience, etc. **What would make you try a new local chicken burger place instead of ordering from your usual place?** **What price feels reasonable to you fo",
+      "extracted_at": "2026-10-26T07:58:50.077400"
+    },
+    {
+      "rank": 35,
+      "spot": "Pista House",
+      "category": "restaurants",
+      "location": "Hyderabad",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "Mehfil - chicken & mutton biryani Pista House - Zafrani chicken biriyani♥️",
+      "extracted_at": "2026-10-26T07:58:50.077400"
+    },
+    {
+      "rank": 36,
+      "spot": "Marag",
+      "category": "restaurants",
+      "location": "Hyderabad",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "Their mutton biryani was pretty good, the shikampuri mutton kebab. Marag was decent too.",
+      "extracted_at": "2026-10-26T07:58:50.077400"
+    },
+    {
+      "rank": 37,
+      "spot": "Silver Salt",
+      "category": "restaurants",
+      "location": "Hyderabad",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "Silver Salt (Banjara Hills) — Mutton Rann Biryani Pakwaan (Manikonda) — Mutton Biryani Shah Ghouse (Shalibanda) — Chicken Biryani Tower of Nizam (Gandipet) — Zafrani Mutton Biryani Cafe Bahar (Hyderguda) — Double Mutton Biryani Amogh (Kachiguda) — Mutton Biryani",
+      "extracted_at": "2026-10-26T07:58:50.077400"
+    },
+    {
+      "rank": 38,
+      "spot": "Nawaabs",
+      "category": "restaurants",
+      "location": "Hyderabad",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "Nawaabs is good as per my frnds who eat mutton",
+      "extracted_at": "2026-10-26T07:58:50.077400"
+    },
+    {
+      "rank": 39,
+      "spot": "Palamuru",
+      "category": "restaurants",
+      "location": "Hyderabad",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "Palamuru grill Order live biryani and curry",
+      "extracted_at": "2026-10-26T07:58:50.077400"
+    },
+    {
+      "rank": 40,
+      "spot": "Jain",
+      "category": "restaurants",
+      "location": "Hyderabad",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "Jain restaurant in Kukatpally,rajthali restaurant Jubilee hills for buffet , Gayathri home meals brahmana bhojanam -andhra pure veg meals(no onion garlic) Kukatpally Jain restaurant in Kondapur",
+      "extracted_at": "2026-10-26T07:58:50.077400"
+    },
+    {
+      "rank": 41,
+      "spot": "Sri Kakatiya",
+      "category": "restaurants",
+      "location": "Hyderabad",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "Veg hotels Go 1. Illu in Jubilee hills 2. Spice garden in secunderabad 3. The spicy venue in Jubilee hills 4. Ouvra in madhapur 5. Ahoo in Gachibowli 6. Flavours of Taj Mahal in Abids, Secunderabad 7. Ishtaa in Gachibowli, basheerbagh. 8. Itihaas in Kukatpally. Best ambience 9. Sri Kakatiya deluxe mess in ameerpet 10.Harsha Delux Mess in ameerpet 11. Hotel sweekar in Kachiguda. Everything is excellent here. 12. Ala liberty 13.Kamat hotel besides Rbi Bank",
+      "extracted_at": "2026-10-26T07:58:50.077400"
+    },
+    {
+      "rank": 42,
+      "spot": "Harsha Delux Mess",
+      "category": "restaurants",
+      "location": "Hyderabad",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "Veg hotels Go 1. Illu in Jubilee hills 2. Spice garden in secunderabad 3. The spicy venue in Jubilee hills 4. Ouvra in madhapur 5. Ahoo in Gachibowli 6. Flavours of Taj Mahal in Abids, Secunderabad 7. Ishtaa in Gachibowli, basheerbagh. 8. Itihaas in Kukatpally. Best ambience 9. Sri Kakatiya deluxe mess in ameerpet 10.Harsha Delux Mess in ameerpet 11. Hotel sweekar in Kachiguda. Everything is excellent here. 12. Ala liberty 13.Kamat hotel besides Rbi Bank",
+      "extracted_at": "2026-10-26T07:58:50.077400"
+    },
+    {
+      "rank": 43,
+      "spot": "Rbi Bank",
+      "category": "restaurants",
+      "location": "Hyderabad",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "Veg hotels Go 1. Illu in Jubilee hills 2. Spice garden in secunderabad 3. The spicy venue in Jubilee hills 4. Ouvra in madhapur 5. Ahoo in Gachibowli 6. Flavours of Taj Mahal in Abids, Secunderabad 7. Ishtaa in Gachibowli, basheerbagh. 8. Itihaas in Kukatpally. Best ambience 9. Sri Kakatiya deluxe mess in ameerpet 10.Harsha Delux Mess in ameerpet 11. Hotel sweekar in Kachiguda. Everything is excellent here. 12. Ala liberty 13.Kamat hotel besides Rbi Bank",
+      "extracted_at": "2026-10-26T07:58:50.077400"
+    },
+    {
+      "rank": 44,
+      "spot": "Kamat",
+      "category": "restaurants",
+      "location": "Hyderabad",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "Veg hotels Go 1. Illu in Jubilee hills 2. Spice garden in secunderabad 3. The spicy venue in Jubilee hills 4. Ouvra in madhapur 5. Ahoo in Gachibowli 6. Flavours of Taj Mahal in Abids, Secunderabad 7. Ishtaa in Gachibowli, basheerbagh. 8. Itihaas in Kukatpally. Best ambience 9. Sri Kakatiya deluxe mess in ameerpet 10.Harsha Delux Mess in ameerpet 11. Hotel sweekar in Kachiguda. Everything is excellent here. 12. Ala liberty 13.Kamat hotel besides Rbi Bank Many options are there Kamat hotel, Kanchi cafe, ishtaa, and most telugu hotels have decent veg options.",
+      "extracted_at": "2026-10-26T07:58:50.077400"
+    },
+    {
+      "rank": 45,
+      "spot": "Savla's",
+      "category": "restaurants",
+      "location": "Hyderabad",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "Google - Savla's home food.",
+      "extracted_at": "2026-10-26T07:58:50.077400"
+    },
+    {
+      "rank": 46,
+      "spot": "Santosh Dhaba",
+      "category": "restaurants",
+      "location": "Hyderabad",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "I believe Hyderabad's beloved vegetarian good food option has been Santosh Dhaba. Their food hits the right spot, and you must try it!",
+      "extracted_at": "2026-10-26T07:58:50.077400"
+    },
+    {
+      "rank": 47,
+      "spot": "Kanchi",
+      "category": "restaurants",
+      "location": "Hyderabad",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "Many options are there Kamat hotel, Kanchi cafe, ishtaa, and most telugu hotels have decent veg options.",
+      "extracted_at": "2026-10-26T07:58:50.077400"
+    },
+    {
+      "rank": 48,
+      "spot": "Ohri's",
+      "category": "restaurants",
+      "location": "Hyderabad",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "I got a few options , but a bit away from kondapur BreakFast:- Swacch Nannayya Taaza Kitchen Panchakattu Buffet:- Ohri's Jiva Veg Vyanjan Sattvam",
+      "extracted_at": "2026-10-26T07:58:50.077400"
+    },
+    {
+      "rank": 49,
+      "spot": "Yellow Dhaba",
+      "category": "restaurants",
+      "location": "Hyderabad",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "Yellow Dhaba, Moinabad",
+      "extracted_at": "2026-10-26T07:58:50.077400"
+    },
+    {
+      "rank": 50,
+      "spot": "Restaurants Kodi Chilli S",
+      "category": "restaurants",
+      "location": "Hyderabad",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "facebook"
+      ],
+      "sample_context": "Facebook page: Restaurants Kodi Chilli S (https://www.facebook.com/people/Restaurants-Kodi-Chilli-S/pfbid0Zf8GjJkggVcmq3mUcjrKJsCLfPDh68yQwVLZp3XYQyt1VyZPffG8HrwH1nehY3PLl)",
+      "extracted_at": "2026-10-26T07:58:50.077400"
+    }
+  ]
+}

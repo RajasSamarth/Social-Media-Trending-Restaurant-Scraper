@@ -1,0 +1,11 @@
+{
+  "category": "restaurants",
+  "location": "Nagpur",
+  "sources": [
+    "reddit",
+    "google"
+  ],
+  "scraped_at": "2026-10-24T12:39:44.329374",
+  "total_spots": 0,
+  "spots": []
+}

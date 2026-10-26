@@ -1,0 +1,667 @@
+{
+  "category": "restaurants",
+  "location": "Kolkata",
+  "sources": [
+    "instagram",
+    "facebook",
+    "reddit",
+    "google_maps",
+    "google"
+  ],
+  "scraped_at": "2026-10-26T08:07:55.957696",
+  "total_spots": 50,
+  "spots": [
+    {
+      "rank": 1,
+      "spot": "Barbeque Nation- Park Street",
+      "category": "restaurants",
+      "location": "Kolkata",
+      "mention_count": 1,
+      "trend_score": 82,
+      "sources": [
+        "google_maps"
+      ],
+      "sample_context": "Google Maps place: Barbeque Nation- Park Street, Kolkata - Park Center Garmin (Khadi), 1st Floor,, 24, Park St, Kolkata, West Bengal 700016 | 4.5 | 23048 (https://www.google.com/maps/place/Barbeque+Nation-+Park+Street,+Kolkata/data=!4m7!3m6!1s0x3a02771ab9c1dd6f:0xc3badd8c0672dca9!8m2!3d22.5510199!4d88.353816!16s%2Fg%2F11bt_kphz2!19sChIJb93BuRp3AjoRqdxyBozdusM?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "extracted_at": "2026-10-26T08:07:55.894453"
+    },
+    {
+      "rank": 2,
+      "spot": "Balwant Singh Dhaba",
+      "category": "restaurants",
+      "location": "Kolkata",
+      "mention_count": 1,
+      "trend_score": 81,
+      "sources": [
+        "google_maps"
+      ],
+      "sample_context": "Google Maps place: Balwant Singh Dhaba - 10b, Harish Mukherjee Rd, Bhowanipore, Kolkata, West Bengal 700025 | 4.1 | 33056 (https://www.google.com/maps/place/Balwant+Singh+Dhaba/@22.5377945,88.3441213,17z/data=!3m1!4b1!4m6!3m5!1s0x3a0277389e2c5e9d:0x5f90624834186cc0!8m2!3d22.5377945!4d88.3441213!16s%2Fg%2F1tddw5f_?authuser=0&hl=en&entry=ttu&g_ep=EgoyMDI2MTAyMC4wIKXMDSoASAFQAw%3D%3D)",
+      "extracted_at": "2026-10-26T08:07:55.894453"
+    },
+    {
+      "rank": 3,
+      "spot": "Golden Joy Restaurant",
+      "category": "restaurants",
+      "location": "Kolkata",
+      "mention_count": 1,
+      "trend_score": 81,
+      "sources": [
+        "google_maps"
+      ],
+      "sample_context": "Google Maps place: Golden Joy Restaurant - 50, Matheswartala Road, Topsia, Kolkata, West Bengal 700046 | 4.3 | 13572 (https://www.google.com/maps/place/Golden+Joy+Restaurant/data=!4m7!3m6!1s0x3a0276bb95555555:0xfef88caa132c972f!8m2!3d22.5457247!4d88.3875263!16s%2Fg%2F1tgn_6ht!19sChIJVVVVlbt2AjoRL5csE6qM-P4?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "extracted_at": "2026-10-26T08:07:55.894453"
+    },
+    {
+      "rank": 4,
+      "spot": "Tung Fong Restaurant",
+      "category": "restaurants",
+      "location": "Kolkata",
+      "mention_count": 1,
+      "trend_score": 81,
+      "sources": [
+        "google_maps"
+      ],
+      "sample_context": "Google Maps place: Tung Fong Restaurant - Karnani Mansion, 25-B, Free School St, Taltala, Kolkata, West Bengal 700016 | 4.4 | 8221 (https://www.google.com/maps/place/Tung+Fong+Restaurant/data=!4m7!3m6!1s0x3a02770ff8441587:0xb94f46e5a5137940!8m2!3d22.5534237!4d88.3531988!16s%2Fg%2F11c5rl5js1!19sChIJhxVE-A93AjoRQHkTpeVGT7k?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "extracted_at": "2026-10-26T08:07:55.894453"
+    },
+    {
+      "rank": 5,
+      "spot": "Tandoor Park",
+      "category": "restaurants",
+      "location": "Kolkata",
+      "mention_count": 1,
+      "trend_score": 81,
+      "sources": [
+        "google_maps"
+      ],
+      "sample_context": "Google Maps place: Tandoor Park - Office 28, 4, Gariahat Rd S, opposite Jodhpur Park Post, Dhakuria, Selimpur, Kolkata, West Bengal 700031 | 4.4 | 7678 (https://www.google.com/maps/place/Tandoor+Park/data=!4m7!3m6!1s0x3a027128ce75d133:0x3c3f83439dbd451a!8m2!3d22.5065385!4d88.3673279!16s%2Fg%2F1thx2g2g!19sChIJM9F1zihxAjoRGkW9nUODPzw?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "extracted_at": "2026-10-26T08:07:55.894453"
+    },
+    {
+      "rank": 6,
+      "spot": "Zam Zam Restaurant Pvt. Ltd.",
+      "category": "restaurants",
+      "location": "Kolkata",
+      "mention_count": 1,
+      "trend_score": 80,
+      "sources": [
+        "google_maps"
+      ],
+      "sample_context": "Google Maps place: Zam Zam Restaurant Pvt. Ltd. - 9/1, Noor Ali Ln, behind Frank Anthony Public School, Beniapukur, Kolkata, West Bengal 700014 | 4.3 | 7285 (https://www.google.com/maps/place/Zam+Zam+Restaurant+Pvt.+Ltd./@22.5527636,88.3673276,17z/data=!3m1!4b1!4m6!3m5!1s0x3a0276fcb848e691:0xd4f76283da34cd8a!8m2!3d22.5527636!4d88.3673276!16s%2Fg%2F1w3450rk?authuser=0&hl=en&entry=ttu&g_ep=EgoyMDI2MTAyMC4wIKXMDSoASAFQAw%3D%3D)",
+      "extracted_at": "2026-10-26T08:07:55.894453"
+    },
+    {
+      "rank": 7,
+      "spot": "Shiraz Golden Restaurant",
+      "category": "restaurants",
+      "location": "Kolkata",
+      "mention_count": 1,
+      "trend_score": 80,
+      "sources": [
+        "google_maps"
+      ],
+      "sample_context": "Google Maps place: Shiraz Golden Restaurant - 135, Park St, Mullick Bazar, Park Street area, Kolkata, West Bengal 700017 | 4.1 | 8950 (https://www.google.com/maps/place/Shiraz+Golden+Restaurant/data=!4m7!3m6!1s0x3a02771de61ead21:0xa3d356e5d7b95b46!8m2!3d22.5467154!4d88.3618794!16s%2Fg%2F11jskvvdzd!19sChIJIa0e5h13AjoRRlu51-VW06M?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "extracted_at": "2026-10-26T08:07:55.894453"
+    },
+    {
+      "rank": 8,
+      "spot": "Halwa, India Restaurant",
+      "category": "restaurants",
+      "location": "Kolkata",
+      "mention_count": 3,
+      "trend_score": 68,
+      "sources": [
+        "google_maps",
+        "instagram"
+      ],
+      "sample_context": "No thoughts, just Gajar ka halwa✨🤍\n\n[Dessert love, Gajar ka Halwa, India Restaurant, Mughlai flavours, Kolkata food, Khi...",
+      "extracted_at": "2026-10-26T08:07:55.894453"
+    },
+    {
+      "rank": 9,
+      "spot": "Northin Hotel’S Durga Puja Thali",
+      "category": "restaurants",
+      "location": "Kolkata",
+      "mention_count": 4,
+      "trend_score": 55,
+      "sources": [
+        "instagram",
+        "reddit"
+      ],
+      "sample_context": "Bangalir kache pujo manei khawa dawa❤️🍽️\n\nThis Durga Puja, indulge in a traditional Bengali feast at Northin Hotel’s Dur...",
+      "extracted_at": "2026-10-26T08:07:55.894453"
+    },
+    {
+      "rank": 10,
+      "spot": "Picnic Garden Rd",
+      "category": "restaurants",
+      "location": "Kolkata",
+      "mention_count": 4,
+      "trend_score": 50,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "If you’re craving something delicious… you already know where to go 😉\nDesi Brew is serving flavours you won’t forget!\n\n1...",
+      "extracted_at": "2026-10-26T08:07:55.894453"
+    },
+    {
+      "rank": 11,
+      "spot": "La Artisan Bistro",
+      "category": "restaurants",
+      "location": "Kolkata",
+      "mention_count": 4,
+      "trend_score": 50,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "Poured straight from the clouds, brewed for the monsoon. ☁️☕\nTry our Lemon Basil Spritzer—La Artisan’s dreamy take on yo...",
+      "extracted_at": "2026-10-26T08:07:55.894453"
+    },
+    {
+      "rank": 12,
+      "spot": "Tasty Treat Restaurant",
+      "category": "restaurants",
+      "location": "Kolkata",
+      "mention_count": 3,
+      "trend_score": 48,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "📍 Tasty Treat Restaurant, Kolkata\n\n🍽️ Multi-Cuisine Restaurant\n🎡 Special Spin Wheel Offer Available\n🔥 Spend ₹999 & Get a...",
+      "extracted_at": "2026-10-26T08:07:55.894453"
+    },
+    {
+      "rank": 13,
+      "spot": "Cafe Hopping",
+      "category": "restaurants",
+      "location": "Kolkata",
+      "mention_count": 3,
+      "trend_score": 48,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "I went to MBA Chaiwala, Bhawanipur exclusively for their BYOB experience, but ended up having SO much more! 😂❤️ From dif...",
+      "extracted_at": "2026-10-26T08:07:55.894453"
+    },
+    {
+      "rank": 14,
+      "spot": "King's Restaurants Café",
+      "category": "restaurants",
+      "location": "Kolkata",
+      "mention_count": 2,
+      "trend_score": 47,
+      "sources": [
+        "facebook"
+      ],
+      "sample_context": "Facebook page: King's Restaurants Café (https://www.facebook.com/people/Kings-Restaurants-Caf%C3%A9/pfbid02EJt7ZUCTKqav7viC5NgMQoYKkfTPrBzySHSybe71o26KBuWZWj6RFJFGPGg2NKxWl)",
+      "extracted_at": "2026-10-26T08:07:55.894453"
+    },
+    {
+      "rank": 15,
+      "spot": "Saanvi’S Kitchen",
+      "category": "restaurants",
+      "location": "Kolkata",
+      "mention_count": 2,
+      "trend_score": 47,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "Looking for the best multicuisine restaurant in Behala? 🍽️✨ From authentic Bangladeshi flavours to delicious North India...",
+      "extracted_at": "2026-10-26T08:07:55.894453"
+    },
+    {
+      "rank": 16,
+      "spot": "Behala Restaurant",
+      "category": "restaurants",
+      "location": "Kolkata",
+      "mention_count": 2,
+      "trend_score": 47,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "Looking for the best multicuisine restaurant in Behala? 🍽️✨ From authentic Bangladeshi flavours to delicious North India...",
+      "extracted_at": "2026-10-26T08:07:55.894453"
+    },
+    {
+      "rank": 17,
+      "spot": "Multicuisine Restaurant",
+      "category": "restaurants",
+      "location": "Kolkata",
+      "mention_count": 2,
+      "trend_score": 47,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "Looking for the best multicuisine restaurant in Behala? 🍽️✨ From authentic Bangladeshi flavours to delicious North India...",
+      "extracted_at": "2026-10-26T08:07:55.894453"
+    },
+    {
+      "rank": 18,
+      "spot": "Kenilworth Hotel",
+      "category": "restaurants",
+      "location": "Kolkata",
+      "mention_count": 2,
+      "trend_score": 47,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "জামাইষষ্ঠীর দিনে ডায়েট যাবে ছুটি,\nশাশুড়ির আদরে বাড়বে খাওয়ার খুঁটি! 😄\n\n“আর খাব না”—বলে জামাই যতই থামে,\nমাছ, মাংস, মিষ...",
+      "extracted_at": "2026-10-26T08:07:55.894453"
+    },
+    {
+      "rank": 19,
+      "spot": "Cafe Vibes",
+      "category": "restaurants",
+      "location": "Kolkata",
+      "mention_count": 2,
+      "trend_score": 47,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "I went to MBA Chaiwala, Bhawanipur exclusively for their BYOB experience, but ended up having SO much more! 😂❤️ From dif...",
+      "extracted_at": "2026-10-26T08:07:55.894453"
+    },
+    {
+      "rank": 20,
+      "spot": "Eco Space Cafe",
+      "category": "restaurants",
+      "location": "Kolkata",
+      "mention_count": 2,
+      "trend_score": 47,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "Eco Space-এর Business Park-এর পাশে এই hidden open air cafe -টা হয়তো অনেকেরই এখনও অজানা!\n\nOpen-air + indoor seating, aest...",
+      "extracted_at": "2026-10-26T08:07:55.894453"
+    },
+    {
+      "rank": 21,
+      "spot": "Aesthetic Cafe",
+      "category": "restaurants",
+      "location": "Kolkata",
+      "mention_count": 2,
+      "trend_score": 47,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "Eco Space-এর Business Park-এর পাশে এই hidden open air cafe -টা হয়তো অনেকেরই এখনও অজানা!\n\nOpen-air + indoor seating, aest...",
+      "extracted_at": "2026-10-26T08:07:55.894453"
+    },
+    {
+      "rank": 22,
+      "spot": "First Pure Vegetarian Cafe",
+      "category": "restaurants",
+      "location": "Kolkata",
+      "mention_count": 2,
+      "trend_score": 47,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "📍Get three dishes absolutely Free!!🥳🥳😍at @thesaltycornerkolkata : First Pure Vegetarian Cafe in Behala .\nAlso , here com...",
+      "extracted_at": "2026-10-26T08:07:55.894453"
+    },
+    {
+      "rank": 23,
+      "spot": "Science City",
+      "category": "restaurants",
+      "location": "Kolkata",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "Hey everyone! I'm currently at Science City, Kolkata. Can anyone suggest some good, affordable restaurants nearby with tasty food, nice ambience, and decent service? Looking for something budget-friendly but worth visiting. Any recommendations?",
+      "extracted_at": "2026-10-26T08:07:55.894453"
+    },
+    {
+      "rank": 24,
+      "spot": "BURDWAN SARAITIKAR GRAMPANCHYAT MIRZAPUR",
+      "category": "restaurants",
+      "location": "Kolkata",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "I have an exam on 4th October. This is the location ION DIGITAL ZONE IDZ BURDWAN SARAITIKAR GRAMPANCHYAT MIRZAPUR - DEWANDIGHI KATWA ROAD DISTRICT PURBA BARDHAMAN BURDWAN WEST BENGAL 713102. I want to stay one night in good hotel in burdwan. Pls someone help me.",
+      "extracted_at": "2026-10-26T08:07:55.894453"
+    },
+    {
+      "rank": 25,
+      "spot": "PURBA BARDHAMAN BURDWAN WEST",
+      "category": "restaurants",
+      "location": "Kolkata",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "I have an exam on 4th October. This is the location ION DIGITAL ZONE IDZ BURDWAN SARAITIKAR GRAMPANCHYAT MIRZAPUR - DEWANDIGHI KATWA ROAD DISTRICT PURBA BARDHAMAN BURDWAN WEST BENGAL 713102. I want to stay one night in good hotel in burdwan. Pls someone help me.",
+      "extracted_at": "2026-10-26T08:07:55.894453"
+    },
+    {
+      "rank": 26,
+      "spot": "Konodin Restaurant",
+      "category": "restaurants",
+      "location": "Kolkata",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "Konodin Restaurant khulle bolben....khete jaabo...osombhob bhalo laagche serving gulo dekhte...kheteo nishchoi bhaloi hobe...🌸",
+      "extracted_at": "2026-10-26T08:07:55.894453"
+    },
+    {
+      "rank": 27,
+      "spot": "Olive",
+      "category": "restaurants",
+      "location": "Kolkata",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "Olive cafe and bar le k jaao phir agr 4K budget hai. Lovely ambiance, aesthetic plus food is also good. Do try their pizza",
+      "extracted_at": "2026-10-26T08:07:55.894453"
+    },
+    {
+      "rank": 28,
+      "spot": "Cocoa",
+      "category": "restaurants",
+      "location": "Kolkata",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "Cocoa bakery has some amazing food , but their service varies with the location. Top quality cafe food",
+      "extracted_at": "2026-10-26T08:07:55.894453"
+    },
+    {
+      "rank": 29,
+      "spot": "Tikka Dekhyam",
+      "category": "restaurants",
+      "location": "Kolkata",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "instagram_ocr_llm"
+      ],
+      "sample_context": "Tikka Dekhyam",
+      "extracted_at": "2026-10-26T08:07:55.894453"
+    },
+    {
+      "rank": 30,
+      "spot": "Cream City Natural Ice Cream",
+      "category": "restaurants",
+      "location": "Kolkata",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "instagram_ocr_llm"
+      ],
+      "sample_context": "Cream City Natural Ice Cream",
+      "extracted_at": "2026-10-26T08:07:55.894453"
+    },
+    {
+      "rank": 31,
+      "spot": "Restaurants Vacanci",
+      "category": "restaurants",
+      "location": "Kolkata",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "facebook"
+      ],
+      "sample_context": "Facebook page: Restaurants Vacanci (https://www.facebook.com/people/Restaurants-Vacanci/pfbid031te7vtTj8rxSWaFyYcwjydBSHZzsfAArCBEkNjMujzVpcTxHBWf4EWVsL1YxBxdul)",
+      "extracted_at": "2026-10-26T08:07:55.894453"
+    },
+    {
+      "rank": 32,
+      "spot": "Bite Restaurants",
+      "category": "restaurants",
+      "location": "Kolkata",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "facebook"
+      ],
+      "sample_context": "Facebook page: Bite Kolkata Restaurants (https://www.facebook.com/people/Bite-Kolkata-Restaurants/pfbid0SEwwJEVXg8Z2E2iKnEqETS1CSDmnBxgKeotkMspU6Q7eekrtXS91m3qcWtWfpFaNl)",
+      "extracted_at": "2026-10-26T08:07:55.894453"
+    },
+    {
+      "rank": 33,
+      "spot": "Shivam Lodge Restaurants (Shivam)",
+      "category": "restaurants",
+      "location": "Kolkata",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "facebook"
+      ],
+      "sample_context": "Facebook page: Shivam Lodge Restaurants (Shivam) (https://www.facebook.com/people/Shivam-Lodge-Restaurants/pfbid02Mvxu9sN9N9F2EzZe9QmJACzGTSb4G9BKgc45DeJiLJHbmYPrjMwjz5qF17hCLacsl)",
+      "extracted_at": "2026-10-26T08:07:55.894453"
+    },
+    {
+      "rank": 34,
+      "spot": "Parijat Restaurants",
+      "category": "restaurants",
+      "location": "Kolkata",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "facebook"
+      ],
+      "sample_context": "Facebook page: Parijat Restaurants (https://www.facebook.com/parijat.restaurants)",
+      "extracted_at": "2026-10-26T08:07:55.894453"
+    },
+    {
+      "rank": 35,
+      "spot": "Spicecity Restaurants",
+      "category": "restaurants",
+      "location": "Kolkata",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "facebook"
+      ],
+      "sample_context": "Facebook page: Spicecity Restaurants (https://www.facebook.com/spicecity.restaurants)",
+      "extracted_at": "2026-10-26T08:07:55.894453"
+    },
+    {
+      "rank": 36,
+      "spot": "Alamgir Restaurants",
+      "category": "restaurants",
+      "location": "Kolkata",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "facebook"
+      ],
+      "sample_context": "Facebook page: Alamgir Restaurants (https://www.facebook.com/alamgir.restaurants)",
+      "extracted_at": "2026-10-26T08:07:55.894453"
+    },
+    {
+      "rank": 37,
+      "spot": "Savita Restaurants Swapan",
+      "category": "restaurants",
+      "location": "Kolkata",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "facebook"
+      ],
+      "sample_context": "Facebook page: Savita Restaurants Swapan (https://www.facebook.com/savita.restaurants.swapan)",
+      "extracted_at": "2026-10-26T08:07:55.894453"
+    },
+    {
+      "rank": 38,
+      "spot": "Arhan Restaurants Caterer",
+      "category": "restaurants",
+      "location": "Kolkata",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "facebook"
+      ],
+      "sample_context": "Facebook page: Arhan Restaurants Caterer (https://www.facebook.com/people/Arhan-Restaurants-Caterer/pfbid028taMHRiBKHuhbpZCjokAJ2wFQqCc3UTwKCvJbNhXsw8JFbm1cofXdGfjUqfn8G21l)",
+      "extracted_at": "2026-10-26T08:07:55.894453"
+    },
+    {
+      "rank": 39,
+      "spot": "New Anam Restaurants",
+      "category": "restaurants",
+      "location": "Kolkata",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "facebook"
+      ],
+      "sample_context": "Facebook page: New Anam Restaurants (https://www.facebook.com/people/New-Anam-Restaurants/pfbid02hN84WqdAudowu4wUKj8DVpmjEXujt5TdzDs6a5vtX9ayv9qgmhGTyCKQmmF7Eh4Jl)",
+      "extracted_at": "2026-10-26T08:07:55.894453"
+    },
+    {
+      "rank": 40,
+      "spot": "Mezban Restaurants",
+      "category": "restaurants",
+      "location": "Kolkata",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "facebook"
+      ],
+      "sample_context": "Facebook page: Mezban Restaurants (https://www.facebook.com/people/Mezban-Restaurants/pfbid034vaUC9hYuCtU1kZFoSwmDJPT6ATVyKEqq8MviExj61KDdBHDqidxkhkuQTfMW53jl)",
+      "extracted_at": "2026-10-26T08:07:55.894453"
+    },
+    {
+      "rank": 41,
+      "spot": "Alibaba Restaurants",
+      "category": "restaurants",
+      "location": "Kolkata",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "facebook"
+      ],
+      "sample_context": "Facebook page: Alibaba Restaurants (https://www.facebook.com/sk.khalilali)",
+      "extracted_at": "2026-10-26T08:07:55.894453"
+    },
+    {
+      "rank": 42,
+      "spot": "Nizams Restaurants",
+      "category": "restaurants",
+      "location": "Kolkata",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "facebook"
+      ],
+      "sample_context": "Facebook page: Nizams Restaurants (https://www.facebook.com/people/Nizams-Restaurants/pfbid023gPf4eMnX65RJGvigWHdGyQFw6nszaz3Pi8z46YUJqu4AiuBMM1fDxPgGhZzvsSHl)",
+      "extracted_at": "2026-10-26T08:07:55.894453"
+    },
+    {
+      "rank": 43,
+      "spot": "Zeppy Zeppy (Soya Pops Food Products)",
+      "category": "restaurants",
+      "location": "Kolkata",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "facebook"
+      ],
+      "sample_context": "Facebook page: Zeppy Zeppy (Soya pops food products) (https://www.facebook.com/people/Zeppy-Zeppy/pfbid0yvWxNKfQRSCCqpRu3TdM69uGkGJZn4fEAanuCKSCKmAEx37Gn5RvhcjMjf6nWdNXl)",
+      "extracted_at": "2026-10-26T08:07:55.894453"
+    },
+    {
+      "rank": 44,
+      "spot": "Sahil X Comment Pro (Vip Food)",
+      "category": "restaurants",
+      "location": "Kolkata",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "facebook"
+      ],
+      "sample_context": "Facebook page: Sahil X Comment Pro (Vip food) (https://www.facebook.com/people/Sahil-X-Comment-Pro/pfbid0WnUL1GfhqG4DVrmWdg7aPSjDqPbbzKqWQCXUmg5okNNPTWJqus7H3g9bmBsfRo1al)",
+      "extracted_at": "2026-10-26T08:07:55.894453"
+    },
+    {
+      "rank": 45,
+      "spot": "Visha Fast Food Now In Rajkot",
+      "category": "restaurants",
+      "location": "Kolkata",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "facebook"
+      ],
+      "sample_context": "Facebook page: Visha Kolkata Fast Food now in rajkot (https://www.facebook.com/visha.kolkata.fast.food)",
+      "extracted_at": "2026-10-26T08:07:55.894453"
+    },
+    {
+      "rank": 46,
+      "spot": "Regallo Foods",
+      "category": "restaurants",
+      "location": "Kolkata",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "facebook"
+      ],
+      "sample_context": "Facebook page: Regallo Foods (https://www.facebook.com/people/Regallo-Foods/pfbid02y8KWY8sUTAXgook2qb2XLNZLnWd3UT41ZGbUGqJnCP3n38pnHfe7n7vW9CbCUu8rl)",
+      "extracted_at": "2026-10-26T08:07:55.894453"
+    },
+    {
+      "rank": 47,
+      "spot": "Maahi Foods (M F Products)",
+      "category": "restaurants",
+      "location": "Kolkata",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "facebook"
+      ],
+      "sample_context": "Facebook page: Maahi Foods (M F Products) (https://www.facebook.com/maahi.foods.9)",
+      "extracted_at": "2026-10-26T08:07:55.894453"
+    },
+    {
+      "rank": 48,
+      "spot": "Gold Masala Kgm (Food Items)",
+      "category": "restaurants",
+      "location": "Kolkata",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "facebook"
+      ],
+      "sample_context": "Facebook page: Kolkata Gold Masala Kgm (Food items) (https://www.facebook.com/people/Kolkata-Gold-Masala-Kgm/pfbid022AoccsRS8L2QaqfAWckYe1HDEL5dNg7FJr5cT3CpmHQomecXHvDdH7xfPizJheVzl)",
+      "extracted_at": "2026-10-26T08:07:55.894453"
+    },
+    {
+      "rank": 49,
+      "spot": "Asian Restaurant",
+      "category": "restaurants",
+      "location": "Kolkata",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "New Asian Restaurant with food from 14 countries 🌏\nJamai Shoshti & Father’s Day Double Dhamaka 🥳\n\nClick, Tag, Avail 10%...",
+      "extracted_at": "2026-10-26T08:07:55.894453"
+    },
+    {
+      "rank": 50,
+      "spot": "Salt Lake",
+      "category": "restaurants",
+      "location": "Kolkata",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "New Asian Restaurant with food from 14 countries 🌏\nJamai Shoshti & Father’s Day Double Dhamaka 🥳\n\nClick, Tag, Avail 10%...",
+      "extracted_at": "2026-10-26T08:07:55.894453"
+    }
+  ]
+}

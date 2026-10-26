@@ -1,0 +1,209 @@
+{
+  "category": "restaurants",
+  "location": "Mumbai",
+  "sources": [
+    "instagram",
+    "facebook",
+    "google_maps",
+    "venues"
+  ],
+  "scraped_at": "2026-10-22T05:07:01.476976",
+  "total_spots": 15,
+  "spots": [
+    {
+      "rank": 1,
+      "spot": "Cafe Coffee Day Express",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 4,
+      "trend_score": 96,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Cafe Coffee Day Express (Cafe) located in Mumbai",
+      "extracted_at": "2026-10-22T05:07:01.462184"
+    },
+    {
+      "rank": 2,
+      "spot": "Hotel Shraddha",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Hotel shraddha (Restaurant) located in Mumbai",
+      "extracted_at": "2026-10-22T05:07:01.462184"
+    },
+    {
+      "rank": 3,
+      "spot": "Pondichery Cafe, Sofitel Hotel",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Pondichery Cafe, Sofitel Hotel (Cafe) located in Mumbai",
+      "extracted_at": "2026-10-22T05:07:01.462184"
+    },
+    {
+      "rank": 4,
+      "spot": "Cafe Instaa",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Cafe Instaa (Cafe) located in Mumbai",
+      "extracted_at": "2026-10-22T05:07:01.462184"
+    },
+    {
+      "rank": 5,
+      "spot": "Cafe Terrace At Night",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Cafe Terrace at Night (Cafe) located in Mumbai",
+      "extracted_at": "2026-10-22T05:07:01.462184"
+    },
+    {
+      "rank": 6,
+      "spot": "Mani'S Cafe",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Mani's Cafe (Cafe) located in Mumbai",
+      "extracted_at": "2026-10-22T05:07:01.462184"
+    },
+    {
+      "rank": 7,
+      "spot": "The Bawa Kitchen",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 3,
+      "trend_score": 69,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "Wohi Punjabi swaad, full-on dhol, pagdi swag… te hun BAR 🍺 vi hai ji! 🍺🥁 Chakala wala naya adda! 😍🔥\n.\nBut the CRAZY part...",
+      "extracted_at": "2026-10-22T05:07:01.462184"
+    },
+    {
+      "rank": 8,
+      "spot": "Barbeque Nation",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 3,
+      "trend_score": 69,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "Do follow @chefanishdeshmukh200  for more ✅\n\nChef Michael brings authentic Indian flavours into the modern era! 🔥🇮🇳\n\nHad...",
+      "extracted_at": "2026-10-22T05:07:01.462184"
+    },
+    {
+      "rank": 9,
+      "spot": "Kuai Kitchen",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 2,
+      "trend_score": 66,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "Unlimited Asian feast for just ₹995! 🥢\n\nAt Kuai Kitchen, enjoy unlimited dimsums, sushi & noodles for ₹995 Or, you can a...",
+      "extracted_at": "2026-10-22T05:07:01.462184"
+    },
+    {
+      "rank": 10,
+      "spot": "Island Waves Dhaba",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 2,
+      "trend_score": 66,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "🍗 Chicken Small Platter @ ₹4,444! 🔥\n\nAaj humne visit kiya Island Waves Dhaba 🌴✨ aur try kiya inka Chicken Small Platter...",
+      "extracted_at": "2026-10-22T05:07:01.462184"
+    },
+    {
+      "rank": 11,
+      "spot": "Malabar Hill",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 1,
+      "trend_score": 63,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "Top 5 newly opened Pure Vegetarian Restaurants & Cafés in Mumbai you MUST visit! 😍🍴\n\nCalling all veg foodies! 💚 From com...",
+      "extracted_at": "2026-10-22T05:07:01.462184"
+    },
+    {
+      "rank": 12,
+      "spot": "Park Paradise",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 1,
+      "trend_score": 63,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "🔥 Mumbai’s New Obsession for Chicken Cheesy Malai Kebabs is HERE! 🧀🍢🔥\n\nIf you’re craving juicy chicken kebabs loaded wit...",
+      "extracted_at": "2026-10-22T05:07:01.462184"
+    },
+    {
+      "rank": 13,
+      "spot": "Istanbul Darbar Shop No",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 1,
+      "trend_score": 63,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "Turkish food in Mumbai  @istanbuldarbar 🤍🤌\n\nI tried:- \nIstanbuli Tikka\nCihan Kebab\nNizami tikka \nArabian champage \nChick...",
+      "extracted_at": "2026-10-22T05:07:01.462184"
+    },
+    {
+      "rank": 14,
+      "spot": "Food Truck Park",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 1,
+      "trend_score": 63,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "🍔🌮 One stop. Every craving. One epic day out! 🛍️✨\n\nWelcome to the ultimate food + shopping hangout at Outlet Mall of Ind...",
+      "extracted_at": "2026-10-22T05:07:01.462184"
+    },
+    {
+      "rank": 15,
+      "spot": "Butterscotch Choco Barks",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 1,
+      "trend_score": 63,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "HERE’S EVERYTHING I ATE AT MY MOST FAVORITE PLACE IN MUMBAI !!! \n@bombaysweetshop \n\nFoods Mentioned- Palak Patta Chaat//...",
+      "extracted_at": "2026-10-22T05:07:01.462184"
+    }
+  ]
+}

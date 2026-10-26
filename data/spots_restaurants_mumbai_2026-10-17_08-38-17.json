@@ -1,0 +1,519 @@
+{
+  "category": "restaurants",
+  "location": "Mumbai",
+  "sources": [
+    "google"
+  ],
+  "scraped_at": "2026-10-17T08:38:17.181937",
+  "total_spots": 39,
+  "spots": [
+    {
+      "rank": 1,
+      "spot": "For Dinner",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 5,
+      "trend_score": 90,
+      "sources": [
+        "google_trends"
+      ],
+      "sample_context": "best restaurants in mumbai for dinner",
+      "extracted_at": "2026-10-17T08:38:17.178575"
+    },
+    {
+      "rank": 2,
+      "spot": "India",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 2,
+      "trend_score": 88,
+      "sources": [
+        "web_trends",
+        "google_trends"
+      ],
+      "sample_context": "top restaurants in mumbai india",
+      "extracted_at": "2026-10-17T08:38:17.178575"
+    },
+    {
+      "rank": 3,
+      "spot": "For Lunch",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 3,
+      "trend_score": 82,
+      "sources": [
+        "google_trends"
+      ],
+      "sample_context": "best restaurants in mumbai for lunch",
+      "extracted_at": "2026-10-17T08:38:17.178575"
+    },
+    {
+      "rank": 4,
+      "spot": "For Family Dinner",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 2,
+      "trend_score": 78,
+      "sources": [
+        "google_trends"
+      ],
+      "sample_context": "best restaurants in mumbai for family dinner",
+      "extracted_at": "2026-10-17T08:38:17.178575"
+    },
+    {
+      "rank": 5,
+      "spot": "Where Celebrities Go",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 2,
+      "trend_score": 78,
+      "sources": [
+        "google_trends"
+      ],
+      "sample_context": "famous restaurants in mumbai where celebrities go",
+      "extracted_at": "2026-10-17T08:38:17.178575"
+    },
+    {
+      "rank": 6,
+      "spot": "For Couples",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 2,
+      "trend_score": 78,
+      "sources": [
+        "google_trends"
+      ],
+      "sample_context": "best restaurants in mumbai for couples",
+      "extracted_at": "2026-10-17T08:38:17.178575"
+    },
+    {
+      "rank": 7,
+      "spot": "Bandra",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 2,
+      "trend_score": 78,
+      "sources": [
+        "google_trends"
+      ],
+      "sample_context": "famous restaurants in mumbai bandra",
+      "extracted_at": "2026-10-17T08:38:17.178575"
+    },
+    {
+      "rank": 8,
+      "spot": "Trending",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 2,
+      "trend_score": 78,
+      "sources": [
+        "google_trends"
+      ],
+      "sample_context": "new trending restaurants in mumbai",
+      "extracted_at": "2026-10-17T08:38:17.178575"
+    },
+    {
+      "rank": 9,
+      "spot": "Veg",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 2,
+      "trend_score": 78,
+      "sources": [
+        "google_trends"
+      ],
+      "sample_context": "famous restaurants in mumbai veg",
+      "extracted_at": "2026-10-17T08:38:17.178575"
+    },
+    {
+      "rank": 10,
+      "spot": "Navi",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 2,
+      "trend_score": 78,
+      "sources": [
+        "google_trends"
+      ],
+      "sample_context": "must visit restaurants in navi mumbai",
+      "extracted_at": "2026-10-17T08:38:17.178575"
+    },
+    {
+      "rank": 11,
+      "spot": "For Family",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 2,
+      "trend_score": 78,
+      "sources": [
+        "google_trends"
+      ],
+      "sample_context": "best restaurants in mumbai for family",
+      "extracted_at": "2026-10-17T08:38:17.178575"
+    },
+    {
+      "rank": 12,
+      "spot": "Maharashtra: See",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 2,
+      "trend_score": 78,
+      "sources": [
+        "web_trends"
+      ],
+      "sample_context": "Dining in Mumbai , Maharashtra: See 2,06,064 Tripadvisor traveller reviews of 10,106 Mumbai restaurants and search by cu...",
+      "extracted_at": "2026-10-17T08:38:17.178575"
+    },
+    {
+      "rank": 13,
+      "spot": "Dining",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 2,
+      "trend_score": 78,
+      "sources": [
+        "web_trends"
+      ],
+      "sample_context": "Dining in Mumbai , Maharashtra: See 2,06,064 Tripadvisor traveller reviews of 10,106 Mumbai restaurants and search by cu...",
+      "extracted_at": "2026-10-17T08:38:17.178575"
+    },
+    {
+      "rank": 14,
+      "spot": "Nast Traveller",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 2,
+      "trend_score": 78,
+      "sources": [
+        "web_trends"
+      ],
+      "sample_context": "At the Condé Nast Traveller x District Top Restaurant Awards 2025, Mumbai once again claimed the crown with 13 restauran...",
+      "extracted_at": "2026-10-17T08:38:17.178575"
+    },
+    {
+      "rank": 15,
+      "spot": "Must Eat",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 1,
+      "trend_score": 74,
+      "sources": [
+        "google_trends"
+      ],
+      "sample_context": "must eat restaurants in mumbai",
+      "extracted_at": "2026-10-17T08:38:17.178575"
+    },
+    {
+      "rank": 16,
+      "spot": "Eateries",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 1,
+      "trend_score": 74,
+      "sources": [
+        "google_trends"
+      ],
+      "sample_context": "must visit eateries in mumbai",
+      "extracted_at": "2026-10-17T08:38:17.178575"
+    },
+    {
+      "rank": 17,
+      "spot": "Places To Eat",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 1,
+      "trend_score": 74,
+      "sources": [
+        "google_trends"
+      ],
+      "sample_context": "trending places to eat in mumbai",
+      "extracted_at": "2026-10-17T08:38:17.178575"
+    },
+    {
+      "rank": 18,
+      "spot": "Most Trending",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 1,
+      "trend_score": 74,
+      "sources": [
+        "google_trends"
+      ],
+      "sample_context": "most trending restaurants in mumbai",
+      "extracted_at": "2026-10-17T08:38:17.178575"
+    },
+    {
+      "rank": 19,
+      "spot": "To Celebrate Birthday",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 1,
+      "trend_score": 74,
+      "sources": [
+        "google_trends"
+      ],
+      "sample_context": "best restaurants in mumbai to celebrate birthday",
+      "extracted_at": "2026-10-17T08:38:17.178575"
+    },
+    {
+      "rank": 20,
+      "spot": "Bkc",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 1,
+      "trend_score": 74,
+      "sources": [
+        "google_trends"
+      ],
+      "sample_context": "top restaurants in mumbai bkc",
+      "extracted_at": "2026-10-17T08:38:17.178575"
+    },
+    {
+      "rank": 21,
+      "spot": "Juhu",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 1,
+      "trend_score": 74,
+      "sources": [
+        "google_trends"
+      ],
+      "sample_context": "top restaurants in mumbai juhu",
+      "extracted_at": "2026-10-17T08:38:17.178575"
+    },
+    {
+      "rank": 22,
+      "spot": "Must Visit",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 1,
+      "trend_score": 74,
+      "sources": [
+        "google_trends"
+      ],
+      "sample_context": "best must visit restaurants in mumbai",
+      "extracted_at": "2026-10-17T08:38:17.178575"
+    },
+    {
+      "rank": 23,
+      "spot": "For Birthday Dinner",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 1,
+      "trend_score": 74,
+      "sources": [
+        "google_trends"
+      ],
+      "sample_context": "best restaurants in mumbai for birthday dinner",
+      "extracted_at": "2026-10-17T08:38:17.178575"
+    },
+    {
+      "rank": 24,
+      "spot": "Cafes And",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 1,
+      "trend_score": 74,
+      "sources": [
+        "google_trends"
+      ],
+      "sample_context": "must visit cafes and restaurants in mumbai",
+      "extracted_at": "2026-10-17T08:38:17.178575"
+    },
+    {
+      "rank": 25,
+      "spot": "10 Trending",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 1,
+      "trend_score": 74,
+      "sources": [
+        "google_trends"
+      ],
+      "sample_context": "top 10 trending restaurants in mumbai",
+      "extracted_at": "2026-10-17T08:38:17.178575"
+    },
+    {
+      "rank": 26,
+      "spot": "The Condé Nast Traveller",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 1,
+      "trend_score": 74,
+      "sources": [
+        "web_trends"
+      ],
+      "sample_context": "At the Condé Nast Traveller x District Top Restaurant Awards 2025, Mumbai once again claimed the crown with 13 restauran...",
+      "extracted_at": "2026-10-17T08:38:17.178575"
+    },
+    {
+      "rank": 27,
+      "spot": "Table",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 1,
+      "trend_score": 74,
+      "sources": [
+        "web_trends"
+      ],
+      "sample_context": "At the Condé Nast Traveller x District Top Restaurant Awards 2025, Mumbai once again claimed the crown with 13 restauran...",
+      "extracted_at": "2026-10-17T08:38:17.178575"
+    },
+    {
+      "rank": 28,
+      "spot": "Masque",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 1,
+      "trend_score": 74,
+      "sources": [
+        "web_trends"
+      ],
+      "sample_context": "At the Condé Nast Traveller x District Top Restaurant Awards 2025, Mumbai once again claimed the crown with 13 restauran...",
+      "extracted_at": "2026-10-17T08:38:17.178575"
+    },
+    {
+      "rank": 29,
+      "spot": "Papa",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 1,
+      "trend_score": 74,
+      "sources": [
+        "web_trends"
+      ],
+      "sample_context": "At the Condé Nast Traveller x District Top Restaurant Awards 2025, Mumbai once again claimed the crown with 13 restauran...",
+      "extracted_at": "2026-10-17T08:38:17.178575"
+    },
+    {
+      "rank": 30,
+      "spot": "District Top Restaurant Awards",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 1,
+      "trend_score": 74,
+      "sources": [
+        "web_trends"
+      ],
+      "sample_context": "At the Condé Nast Traveller x District Top Restaurant Awards 2025, Mumbai once again claimed the crown with 13 restauran...",
+      "extracted_at": "2026-10-17T08:38:17.178575"
+    },
+    {
+      "rank": 31,
+      "spot": "The Table",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 1,
+      "trend_score": 74,
+      "sources": [
+        "web_trends"
+      ],
+      "sample_context": "At the Condé Nast Traveller x District Top Restaurant Awards 2025, Mumbai once again claimed the crown with 13 restauran...",
+      "extracted_at": "2026-10-17T08:38:17.178575"
+    },
+    {
+      "rank": 32,
+      "spot": "Discover",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 1,
+      "trend_score": 74,
+      "sources": [
+        "web_trends"
+      ],
+      "sample_context": "Discover Mumbai's top restaurants that you shouldn't miss. From iconic eateries to hidden gems, enjoy a range of excepti...",
+      "extracted_at": "2026-10-17T08:38:17.178575"
+    },
+    {
+      "rank": 33,
+      "spot": "Neuma",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 1,
+      "trend_score": 74,
+      "sources": [
+        "web_trends"
+      ],
+      "sample_context": "From Neuma to Bastian, the best restaurants in Mumbai serve up a delectable combination of style and tasty food, making...",
+      "extracted_at": "2026-10-17T08:38:17.178575"
+    },
+    {
+      "rank": 34,
+      "spot": "From Neuma",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 1,
+      "trend_score": 74,
+      "sources": [
+        "web_trends"
+      ],
+      "sample_context": "From Neuma to Bastian, the best restaurants in Mumbai serve up a delectable combination of style and tasty food, making...",
+      "extracted_at": "2026-10-17T08:38:17.178575"
+    },
+    {
+      "rank": 35,
+      "spot": "Bombay",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 1,
+      "trend_score": 74,
+      "sources": [
+        "web_trends"
+      ],
+      "sample_context": "The best food in Mumbai (Bombay), including Maharashtrian cuisine, Irani chai cafes, vegetarian thalis, street food clas...",
+      "extracted_at": "2026-10-17T08:38:17.178575"
+    },
+    {
+      "rank": 36,
+      "spot": "The Condé Nast Traveller'S",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 1,
+      "trend_score": 74,
+      "sources": [
+        "web_trends"
+      ],
+      "sample_context": "Want a meal to remember? Come to Mumbai ! With as many as 12 restaurants in the top 50, Mumbai beat all other cities at...",
+      "extracted_at": "2026-10-17T08:38:17.178575"
+    },
+    {
+      "rank": 37,
+      "spot": "Restaurant Awards 2023",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 1,
+      "trend_score": 74,
+      "sources": [
+        "web_trends"
+      ],
+      "sample_context": "Want a meal to remember? Come to Mumbai ! With as many as 12 restaurants in the top 50, Mumbai beat all other cities at...",
+      "extracted_at": "2026-10-17T08:38:17.178575"
+    },
+    {
+      "rank": 38,
+      "spot": "Restaurant Awards",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 1,
+      "trend_score": 74,
+      "sources": [
+        "web_trends"
+      ],
+      "sample_context": "Want a meal to remember? Come to Mumbai ! With as many as 12 restaurants in the top 50, Mumbai beat all other cities at...",
+      "extracted_at": "2026-10-17T08:38:17.178575"
+    },
+    {
+      "rank": 39,
+      "spot": "Roadbook.Com//City-Guide/Best---India",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 1,
+      "trend_score": 74,
+      "sources": [
+        "web_trends"
+      ],
+      "sample_context": "roadbook.com/mumbai/city-guide/best-restaurants-mumbai-india/...",
+      "extracted_at": "2026-10-17T08:38:17.178575"
+    }
+  ]
+}

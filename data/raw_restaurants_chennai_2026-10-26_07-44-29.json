@@ -1,0 +1,2841 @@
+{
+  "category": "restaurants",
+  "location": "Chennai",
+  "sources": [
+    "instagram",
+    "facebook",
+    "reddit",
+    "google_maps",
+    "google"
+  ],
+  "scraped_at": "2026-10-26_07-44-29",
+  "count": 298,
+  "records": [
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Chennai",
+      "query": "best restaurants in chennai",
+      "rank": 1,
+      "value": 100,
+      "scraped_at": "2026-10-26T07:29:55.203612"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Chennai",
+      "query": "best restaurants in chennai near marina beach",
+      "rank": 2,
+      "value": 95,
+      "scraped_at": "2026-10-26T07:29:55.203612"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Chennai",
+      "query": "best restaurants in chennai for non veg",
+      "rank": 3,
+      "value": 90,
+      "scraped_at": "2026-10-26T07:29:55.203612"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Chennai",
+      "query": "best restaurants in chennai near airport",
+      "rank": 4,
+      "value": 85,
+      "scraped_at": "2026-10-26T07:29:55.203612"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Chennai",
+      "query": "best restaurants in chennai for breakfast",
+      "rank": 5,
+      "value": 80,
+      "scraped_at": "2026-10-26T07:29:55.203612"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Chennai",
+      "query": "best restaurants in chennai for lunch with family non veg",
+      "rank": 6,
+      "value": 75,
+      "scraped_at": "2026-10-26T07:29:55.203612"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Chennai",
+      "query": "best restaurants in chennai for lunch",
+      "rank": 7,
+      "value": 70,
+      "scraped_at": "2026-10-26T07:29:55.203612"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Chennai",
+      "query": "best restaurants in chennai bangalore highway",
+      "rank": 8,
+      "value": 65,
+      "scraped_at": "2026-10-26T07:29:55.203612"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Chennai",
+      "query": "best restaurants in chennai budget friendly",
+      "rank": 9,
+      "value": 60,
+      "scraped_at": "2026-10-26T07:29:55.203612"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Chennai",
+      "query": "best restaurants in chennai for dinner with family",
+      "rank": 10,
+      "value": 55,
+      "scraped_at": "2026-10-26T07:29:55.203612"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Chennai",
+      "query": "famous restaurants in chennai",
+      "rank": 1,
+      "value": 100,
+      "scraped_at": "2026-10-26T07:29:55.562445"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Chennai",
+      "query": "famous restaurants in chennai for lunch",
+      "rank": 2,
+      "value": 95,
+      "scraped_at": "2026-10-26T07:29:55.562445"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Chennai",
+      "query": "famous restaurants in chennai central",
+      "rank": 3,
+      "value": 90,
+      "scraped_at": "2026-10-26T07:29:55.562445"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Chennai",
+      "query": "famous restaurants in chennai for dinner",
+      "rank": 4,
+      "value": 85,
+      "scraped_at": "2026-10-26T07:29:55.562445"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Chennai",
+      "query": "famous restaurants in chennai veg",
+      "rank": 5,
+      "value": 80,
+      "scraped_at": "2026-10-26T07:29:55.562445"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Chennai",
+      "query": "famous restaurants in chennai near me",
+      "rank": 6,
+      "value": 75,
+      "scraped_at": "2026-10-26T07:29:55.562445"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Chennai",
+      "query": "famous restaurants in chennai near airport",
+      "rank": 7,
+      "value": 70,
+      "scraped_at": "2026-10-26T07:29:55.562445"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Chennai",
+      "query": "best restaurants in chennai",
+      "rank": 8,
+      "value": 65,
+      "scraped_at": "2026-10-26T07:29:55.562445"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Chennai",
+      "query": "top restaurants in chennai",
+      "rank": 9,
+      "value": 60,
+      "scraped_at": "2026-10-26T07:29:55.562445"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Chennai",
+      "query": "top restaurants in chennai for lunch",
+      "rank": 10,
+      "value": 55,
+      "scraped_at": "2026-10-26T07:29:55.562445"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Chennai",
+      "query": "top restaurants in chennai",
+      "rank": 1,
+      "value": 100,
+      "scraped_at": "2026-10-26T07:29:55.940699"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Chennai",
+      "query": "top restaurants in chennai for dinner",
+      "rank": 2,
+      "value": 95,
+      "scraped_at": "2026-10-26T07:29:55.940699"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Chennai",
+      "query": "top restaurants in chennai for lunch",
+      "rank": 3,
+      "value": 90,
+      "scraped_at": "2026-10-26T07:29:55.940699"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Chennai",
+      "query": "top restaurants in chennai for lunch with price",
+      "rank": 4,
+      "value": 85,
+      "scraped_at": "2026-10-26T07:29:55.940699"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Chennai",
+      "query": "top restaurants in chennai for lunch with family",
+      "rank": 5,
+      "value": 80,
+      "scraped_at": "2026-10-26T07:29:55.940699"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Chennai",
+      "query": "top restaurants in chennai for lunch near me",
+      "rank": 6,
+      "value": 75,
+      "scraped_at": "2026-10-26T07:29:55.940699"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Chennai",
+      "query": "top restaurants in chennai veg",
+      "rank": 7,
+      "value": 70,
+      "scraped_at": "2026-10-26T07:29:55.940699"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Chennai",
+      "query": "top restaurants in chennai anna nagar",
+      "rank": 8,
+      "value": 65,
+      "scraped_at": "2026-10-26T07:29:55.940699"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Chennai",
+      "query": "top restaurants in chennai near me",
+      "rank": 9,
+      "value": 60,
+      "scraped_at": "2026-10-26T07:29:55.940699"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Chennai",
+      "query": "top restaurants in chennai ecr",
+      "rank": 10,
+      "value": 55,
+      "scraped_at": "2026-10-26T07:29:55.940699"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "must visit restaurants in Chennai",
+      "query": "must visit restaurants in chennai",
+      "rank": 1,
+      "value": 100,
+      "scraped_at": "2026-10-26T07:29:56.313774"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "must visit restaurants in Chennai",
+      "query": "must visit restaurants in.chennai reddit",
+      "rank": 2,
+      "value": 95,
+      "scraped_at": "2026-10-26T07:29:56.313774"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "must visit restaurants in Chennai",
+      "query": "must try restaurants in chennai",
+      "rank": 3,
+      "value": 90,
+      "scraped_at": "2026-10-26T07:29:56.313774"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "must visit restaurants in Chennai",
+      "query": "must eat restaurants in chennai",
+      "rank": 4,
+      "value": 85,
+      "scraped_at": "2026-10-26T07:29:56.313774"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "must visit restaurants in Chennai",
+      "query": "must try restaurants in chennai for lunch",
+      "rank": 5,
+      "value": 80,
+      "scraped_at": "2026-10-26T07:29:56.313774"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "must visit restaurants in Chennai",
+      "query": "must visit veg restaurants in chennai",
+      "rank": 6,
+      "value": 75,
+      "scraped_at": "2026-10-26T07:29:56.313774"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "must visit restaurants in Chennai",
+      "query": "must visit non veg restaurants in chennai",
+      "rank": 7,
+      "value": 70,
+      "scraped_at": "2026-10-26T07:29:56.313774"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "must visit restaurants in Chennai",
+      "query": "best must try restaurants in chennai",
+      "rank": 8,
+      "value": 65,
+      "scraped_at": "2026-10-26T07:29:56.313774"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "must visit restaurants in Chennai",
+      "query": "must try south indian restaurants in chennai",
+      "rank": 9,
+      "value": 60,
+      "scraped_at": "2026-10-26T07:29:56.313774"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "must visit restaurants in Chennai",
+      "query": "what is famous in chennai to eat",
+      "rank": 10,
+      "value": 55,
+      "scraped_at": "2026-10-26T07:29:56.313774"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Chennai",
+      "query": "popular restaurants in chennai",
+      "rank": 1,
+      "value": 100,
+      "scraped_at": "2026-10-26T07:29:56.705663"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Chennai",
+      "query": "best restaurants in chennai",
+      "rank": 2,
+      "value": 95,
+      "scraped_at": "2026-10-26T07:29:56.705663"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Chennai",
+      "query": "top restaurants in chennai",
+      "rank": 3,
+      "value": 90,
+      "scraped_at": "2026-10-26T07:29:56.705663"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Chennai",
+      "query": "famous restaurants in chennai",
+      "rank": 4,
+      "value": 85,
+      "scraped_at": "2026-10-26T07:29:56.705663"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Chennai",
+      "query": "top restaurants in chennai for lunch",
+      "rank": 5,
+      "value": 80,
+      "scraped_at": "2026-10-26T07:29:56.705663"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Chennai",
+      "query": "best restaurants in chennai for dinner with family",
+      "rank": 6,
+      "value": 75,
+      "scraped_at": "2026-10-26T07:29:56.705663"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Chennai",
+      "query": "best restaurants in chennai for dinner",
+      "rank": 7,
+      "value": 70,
+      "scraped_at": "2026-10-26T07:29:56.705663"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Chennai",
+      "query": "best restaurants in chennai for lunch with family",
+      "rank": 8,
+      "value": 65,
+      "scraped_at": "2026-10-26T07:29:56.705663"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Chennai",
+      "query": "best restaurants in chennai for couples",
+      "rank": 9,
+      "value": 60,
+      "scraped_at": "2026-10-26T07:29:56.705663"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Chennai",
+      "query": "best restaurants in chennai near me",
+      "rank": 10,
+      "value": 55,
+      "scraped_at": "2026-10-26T07:29:56.705663"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "trending restaurants in Chennai",
+      "query": "trending restaurants in chennai",
+      "rank": 1,
+      "value": 100,
+      "scraped_at": "2026-10-26T07:29:57.100717"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "trending restaurants in Chennai",
+      "query": "trendy restaurants in chennai",
+      "rank": 2,
+      "value": 95,
+      "scraped_at": "2026-10-26T07:29:57.100717"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "trending restaurants in Chennai",
+      "query": "popular restaurants in chennai",
+      "rank": 3,
+      "value": 90,
+      "scraped_at": "2026-10-26T07:29:57.100717"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "trending restaurants in Chennai",
+      "query": "cool restaurants in chennai",
+      "rank": 4,
+      "value": 85,
+      "scraped_at": "2026-10-26T07:29:57.100717"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "trending restaurants in Chennai",
+      "query": "coolest restaurants in chennai",
+      "rank": 5,
+      "value": 80,
+      "scraped_at": "2026-10-26T07:29:57.100717"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "trending restaurants in Chennai",
+      "query": "trending veg restaurants in chennai",
+      "rank": 6,
+      "value": 75,
+      "scraped_at": "2026-10-26T07:29:57.100717"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "trending restaurants in Chennai",
+      "query": "new trending restaurants in chennai",
+      "rank": 7,
+      "value": 70,
+      "scraped_at": "2026-10-26T07:29:57.100717"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "trending restaurants in Chennai",
+      "query": "top trending restaurants in chennai",
+      "rank": 8,
+      "value": 65,
+      "scraped_at": "2026-10-26T07:29:57.100717"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "trending restaurants in Chennai",
+      "query": "popular veg restaurants in chennai",
+      "rank": 9,
+      "value": 60,
+      "scraped_at": "2026-10-26T07:29:57.100717"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "trending restaurants in Chennai",
+      "query": "most popular restaurants in chennai",
+      "rank": 10,
+      "value": 55,
+      "scraped_at": "2026-10-26T07:29:57.100717"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous restaurants in Chennai",
+      "text": "Dining in Chennai (Madras), Chennai District: See 79,270 Tripadvisor traveller reviews of 6,025 Chennai (Madras) restaurants and search by cuisine, price, location, and more.",
+      "scraped_at": "2026-10-26T07:29:58.709289"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous restaurants in Chennai",
+      "text": "Best Dining in Chennai (Madras), Chennai District: See 79,270 Tripadvisor traveler reviews of 6,025 Chennai (Madras) restaurants and search by cuisine, price, location, and more.",
+      "scraped_at": "2026-10-26T07:29:58.709289"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous restaurants in Chennai",
+      "text": "Best Dining in Chennai (Madras), Chennai District: See 79,245 Tripadvisor traveller reviews of 6,025 Chennai (Madras) restaurants and search by cuisine, price, location, and more.",
+      "scraped_at": "2026-10-26T07:29:58.709289"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous restaurants in Chennai",
+      "text": "Best places to eat Chennai are undoubtedly some of the best places to eat in India especially if you're looking for the best historical places in India, thanks to its iconic local restaurants that have been serving exceptional food for decades. Whether you're in the mood for a casual dining experience or a fine dining affair, the top places to eat in Chennai have got you covered.",
+      "scraped_at": "2026-10-26T07:29:58.709289"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous restaurants in Chennai",
+      "text": "Five restaurants from Chennai and around just made it to the top 50 at Condé Nast Traveller's Top Restaurant Awards. The best restaurants in Chennai showcase the city's growing range and ambition. Avartana at ITC Grand Chola, ranked at # 8, leads the way with its groundbreaking South Indian tasting menus, while Kappa Chakka Kandhari stays deeply rooted in Kerala's toddy shop and temple ...",
+      "scraped_at": "2026-10-26T07:29:58.709289"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous restaurants in Chennai",
+      "text": "Discover the best restaurants near me. Get up to 50% off at restaurants near me. Find the menus, photos, ratings, price for two, and reviews on EazyDiner.",
+      "scraped_at": "2026-10-26T07:29:58.709289"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous restaurants in Chennai",
+      "text": "Best Fine Dining Restaurants in Chennai (Madras), Chennai District: Find Tripadvisor traveler reviews of THE BEST Chennai (Madras) Fine Dining Restaurants and search by price, location, and more.",
+      "scraped_at": "2026-10-26T07:29:58.709289"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous restaurants in Chennai",
+      "text": "Looking for a great place to head to for an amazing meal in Chennai ? Check out LBB's list of the best restaurants in Chennai for great food, ambience, drinks & more.",
+      "scraped_at": "2026-10-26T07:29:58.709289"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous restaurants in Chennai",
+      "text": "30 Fine Dining restaurants in Chennai , with the atmosphere, the prices and what to order at each one.",
+      "scraped_at": "2026-10-26T07:29:58.709289"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous restaurants in Chennai",
+      "text": "Madras Pavilion, located in the ITC Grand Chola, is a top buffet restaurant in Chennai . It offers a diverse menu featuring South and North Indian, Mediterranean, Asian, and international cuisines.",
+      "scraped_at": "2026-10-26T07:29:58.709289"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous restaurants in Chennai",
+      "text": "www.tripadvisor.in/Restaurants-g304556-Chennai_Madras_Chennai_District_Tamil_Nadu.html",
+      "scraped_at": "2026-10-26T07:29:58.710283"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous restaurants in Chennai",
+      "text": "www.tripadvisor.com/Restaurants-g304556-Chennai_Madras_Chennai_District_Tamil_Nadu.html",
+      "scraped_at": "2026-10-26T07:29:58.710283"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous restaurants in Chennai",
+      "text": "en.tripadvisor.com.hk/Restaurants-g304556-Chennai_Madras_Chennai_District_Tamil_Nadu.html",
+      "scraped_at": "2026-10-26T07:29:58.710283"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous restaurants in Chennai",
+      "text": "wanderon.in/blogs/best-places-to-eat-in-chennai",
+      "scraped_at": "2026-10-26T07:29:58.710283"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous restaurants in Chennai",
+      "text": "www.cntraveller.in/story/the-best-restaurants-in-chennai-2025-top-restaurant-awards/",
+      "scraped_at": "2026-10-26T07:29:58.710283"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous restaurants in Chennai",
+      "text": "www.eazydiner.com/restaurants?location=chennai",
+      "scraped_at": "2026-10-26T07:29:58.710283"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous restaurants in Chennai",
+      "text": "www.tripadvisor.in/Restaurants-g304556-zfp10954-Chennai_Madras_Chennai_District_Tamil_Nadu.html",
+      "scraped_at": "2026-10-26T07:29:58.710283"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous restaurants in Chennai",
+      "text": "lbb.in/chennai/best-restaurants-chennai/",
+      "scraped_at": "2026-10-26T07:29:58.710283"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous restaurants in Chennai",
+      "text": "jetlygo.com/India/Chennai/restaurants/fine-dining",
+      "scraped_at": "2026-10-26T07:29:58.710283"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous restaurants in Chennai",
+      "text": "wanderlog.com/list/geoCategory/36512/most-famous-restaurants-in-chennai-madras",
+      "scraped_at": "2026-10-26T07:29:58.710283"
+    },
+    {
+      "source": "reddit",
+      "text": "Hi! I will be staying in Chennai for six days this week. First time in this city! I know it's not the best time here - literally saw the skies go from mellow overcast to torrential rains to sun in the last twenty minutes. But rains got charm too. I will be staying in the Thousand Lights West area. Please do recommend me lunch and dinner places. Local cuisine, not very expensive on the pocket (500-700 per meal for one person). I have read the recommendations in this sub and want to see if there be more! Send in your favs please.",
+      "context": "In Chennai for six days! Hit me with your fav food reccs that I should not miss",
+      "permalink": "https://www.reddit.com/r/Chennai/comments/1ofp9i9/in_chennai_for_six_days_hit_me_with_your_fav_food/",
+      "subreddit": "Chennai",
+      "upvotes": 3,
+      "num_comments": 8,
+      "sentiment": 0.1,
+      "reddit_post_id": "1ofp9i9",
+      "spot": "Thousand Lights West",
+      "value": 55
+    },
+    {
+      "source": "reddit",
+      "text": "Hello Chennai, Every Sunday morning after church me and my husband would like to have non-veg breakfast anywhere near OMR, Velachery or Guindy. We've been looking for places for nearly 2 months but haven't found any. Looking for someplace with appam/idiappam/parota/dosa with Chicken/mutton/beef/prawns. Please do help us! 🤧",
+      "context": "Non-Veg Breakfast shop in Chennai?",
+      "permalink": "https://www.reddit.com/r/Chennai/comments/1wp9y6b/nonveg_breakfast_shop_in_chennai/",
+      "subreddit": "Chennai",
+      "upvotes": 4,
+      "num_comments": 5,
+      "sentiment": -0.18867924528301885,
+      "reddit_post_id": "1wp9y6b",
+      "spot": "Every Sunday",
+      "value": 55
+    },
+    {
+      "source": "reddit",
+      "text": "Hi guys, My sister is visiting Chennai for a 3 day training program. I am looking for a safe PG / Hostel with food included for 3 days. Most PG in Anna Nagar ask for a 1 month minimum stay when called. Preferred location: Anna Nagar East, Thirumangalam, or anywhere close to the Green Line Metro stations so commuting will be easy. Does anyone know of any women's PG, stays that allow 3-day stays with food? Budget friendly options would be really helpful. Thanks in advance !",
+      "context": "Need Short Term Stay (3 Days) with Food for my Sister around Anna Nagar or Green Line Metro Station",
+      "permalink": "https://www.reddit.com/r/Chennai/comments/1xf030n/need_short_term_stay_3_days_with_food_for_my/",
+      "subreddit": "Chennai",
+      "upvotes": 1,
+      "num_comments": 1,
+      "sentiment": 0.2439024390243902,
+      "reddit_post_id": "1xf030n",
+      "spot": "Most PG",
+      "value": 55
+    },
+    {
+      "source": "reddit",
+      "text": "Hi guys, My sister is visiting Chennai for a 3 day training program. I am looking for a safe PG / Hostel with food included for 3 days. Most PG in Anna Nagar ask for a 1 month minimum stay when called. Preferred location: Anna Nagar East, Thirumangalam, or anywhere close to the Green Line Metro stations so commuting will be easy. Does anyone know of any women's PG, stays that allow 3-day stays with food? Budget friendly options would be really helpful. Thanks in advance !",
+      "context": "Need Short Term Stay (3 Days) with Food for my Sister around Anna Nagar or Green Line Metro Station",
+      "permalink": "https://www.reddit.com/r/Chennai/comments/1xf030n/need_short_term_stay_3_days_with_food_for_my/",
+      "subreddit": "Chennai",
+      "upvotes": 1,
+      "num_comments": 1,
+      "sentiment": 0.2439024390243902,
+      "reddit_post_id": "1xf030n",
+      "spot": "Green Line Metro",
+      "value": 55
+    },
+    {
+      "spot": "As OP",
+      "source": "reddit",
+      "text": "The actual intention of this post is to get know few hotel's name? As OP is expecting!! Try any OYO buddy, atleast a room tariff of above 2 or 3k",
+      "context": "Is it okay if me and my girlfriend stay in a hotel for a few hours in Chennai?",
+      "permalink": "https://www.reddit.com/r/Chennai/comments/1og9bp5/is_it_okay_if_me_and_my_girlfriend_stay_in_a/nm033bn/",
+      "subreddit": "Chennai",
+      "upvotes": 236,
+      "num_comments": 112,
+      "value": 55,
+      "sentiment": 0.0,
+      "reddit_post_id": "1og9bp5",
+      "mention_count": 1
+    },
+    {
+      "spot": "Townhall",
+      "source": "reddit",
+      "text": "Ginger hotel chain, townhall etc are good. Townhall is budget friendly. Staff doesn't poke their nose in your biz. The food is good too. You can order while waiting.",
+      "context": "Is it okay if me and my girlfriend stay in a hotel for a few hours in Chennai?",
+      "permalink": "https://www.reddit.com/r/Chennai/comments/1og9bp5/is_it_okay_if_me_and_my_girlfriend_stay_in_a/nll0hll/",
+      "subreddit": "Chennai",
+      "upvotes": 236,
+      "num_comments": 112,
+      "value": 55,
+      "sentiment": 0.689655172413793,
+      "reddit_post_id": "1og9bp5",
+      "mention_count": 1
+    },
+    {
+      "spot": "Ginger",
+      "source": "reddit",
+      "text": "Ginger hotel chain, townhall etc are good. Townhall is budget friendly. Staff doesn't poke their nose in your biz. The food is good too. You can order while waiting.",
+      "context": "Is it okay if me and my girlfriend stay in a hotel for a few hours in Chennai?",
+      "permalink": "https://www.reddit.com/r/Chennai/comments/1og9bp5/is_it_okay_if_me_and_my_girlfriend_stay_in_a/nll0hll/",
+      "subreddit": "Chennai",
+      "upvotes": 236,
+      "num_comments": 112,
+      "value": 55,
+      "sentiment": 0.689655172413793,
+      "reddit_post_id": "1og9bp5",
+      "mention_count": 1
+    },
+    {
+      "spot": "Treebo",
+      "source": "reddit",
+      "text": "Treebo is actually the best. Reasonable and good rooms too with complimentary food",
+      "context": "Is it okay if me and my girlfriend stay in a hotel for a few hours in Chennai?",
+      "permalink": "https://www.reddit.com/r/Chennai/comments/1og9bp5/is_it_okay_if_me_and_my_girlfriend_stay_in_a/nlftzwc/",
+      "subreddit": "Chennai",
+      "upvotes": 236,
+      "num_comments": 112,
+      "value": 55,
+      "sentiment": 0.7692307692307692,
+      "reddit_post_id": "1og9bp5",
+      "mention_count": 1
+    },
+    {
+      "spot": "Use Brevistay",
+      "source": "reddit",
+      "text": "Use Brevistay app and book 3*+ hotel for 3/6hrs(~3.5k)",
+      "context": "Is it okay if me and my girlfriend stay in a hotel for a few hours in Chennai?",
+      "permalink": "https://www.reddit.com/r/Chennai/comments/1og9bp5/is_it_okay_if_me_and_my_girlfriend_stay_in_a/nlfjran/",
+      "subreddit": "Chennai",
+      "upvotes": 236,
+      "num_comments": 112,
+      "value": 55,
+      "sentiment": 0.0,
+      "reddit_post_id": "1og9bp5",
+      "mention_count": 1
+    },
+    {
+      "spot": "Since OP",
+      "source": "reddit",
+      "text": "Since OP mentioned that both are 24 and one of them is a students, I think this is solid advice. Blowing 4-8k on a hotel room a week or 20k-40k per month is completely reasonable advice.",
+      "context": "Is it okay if me and my girlfriend stay in a hotel for a few hours in Chennai?",
+      "permalink": "https://www.reddit.com/r/Chennai/comments/1og9bp5/is_it_okay_if_me_and_my_girlfriend_stay_in_a/nlfhqbh/",
+      "subreddit": "Chennai",
+      "upvotes": 236,
+      "num_comments": 112,
+      "value": 55,
+      "sentiment": 0.0,
+      "reddit_post_id": "1og9bp5",
+      "mention_count": 1
+    },
+    {
+      "spot": "Hamsa Adyar",
+      "source": "reddit",
+      "text": "Hamsa Adyar for vegetarian fine dining, Indian Cuisine.",
+      "context": "Romantic upscale dinner suggestions for a 40YO couple",
+      "permalink": "https://www.reddit.com/r/Chennai/comments/1sylv7v/romantic_upscale_dinner_suggestions_for_a_40yo/oj1opw4/",
+      "subreddit": "Chennai",
+      "upvotes": 38,
+      "num_comments": 35,
+      "value": 55,
+      "sentiment": 0.0,
+      "reddit_post_id": "1sylv7v",
+      "mention_count": 1
+    },
+    {
+      "spot": "Koox",
+      "source": "reddit",
+      "text": "Koox is extremely pathetic right now. Service is absent and you got to literally beg to place an order. Food is also okay at best. The only thing the team did on time was to let us know when they'll be closing.",
+      "context": "Romantic upscale dinner suggestions for a 40YO couple",
+      "permalink": "https://www.reddit.com/r/Chennai/comments/1sylv7v/romantic_upscale_dinner_suggestions_for_a_40yo/oixakic/",
+      "subreddit": "Chennai",
+      "upvotes": 38,
+      "num_comments": 35,
+      "value": 55,
+      "sentiment": 0.23809523809523808,
+      "reddit_post_id": "1sylv7v",
+      "mention_count": 1
+    },
+    {
+      "spot": "Service",
+      "source": "reddit",
+      "text": "Koox is extremely pathetic right now. Service is absent and you got to literally beg to place an order. Food is also okay at best. The only thing the team did on time was to let us know when they'll be closing.",
+      "context": "Romantic upscale dinner suggestions for a 40YO couple",
+      "permalink": "https://www.reddit.com/r/Chennai/comments/1sylv7v/romantic_upscale_dinner_suggestions_for_a_40yo/oixakic/",
+      "subreddit": "Chennai",
+      "upvotes": 38,
+      "num_comments": 35,
+      "value": 55,
+      "sentiment": 0.23809523809523808,
+      "reddit_post_id": "1sylv7v",
+      "mention_count": 1
+    },
+    {
+      "spot": "China XO",
+      "source": "reddit",
+      "text": "Avartana, ITC - if you are looking for fusion fine dining set course meal China XO, Leela - chill ambience and good Asian cuisine J hind, Grt - North Indian food Vishesham and Southern spice, Taj - South Indian food Ottimo Cucina Italiana, ITC - Italian food If you like Italian, Ottimo Cucina Italiana in ITC is a wonderful option. They have amazing set menu - you can easily spend 2hrs there (great wine collection, if you are into it). If you prefer Asian, China XO in Leela Palace has great food (usually less crowded compared to ITC's Asian restaurant). Since you are visiting Chennai, I would l",
+      "context": "Romantic upscale dinner suggestions for a 40YO couple",
+      "permalink": "https://www.reddit.com/r/Chennai/comments/1sylv7v/romantic_upscale_dinner_suggestions_for_a_40yo/oiw9x4i/",
+      "subreddit": "Chennai",
+      "upvotes": 38,
+      "num_comments": 35,
+      "value": 60,
+      "sentiment": 0.2941176470588235,
+      "reddit_post_id": "1sylv7v",
+      "mention_count": 2
+    },
+    {
+      "spot": "Ottimo Cucina Italiana",
+      "source": "reddit",
+      "text": "Avartana, ITC - if you are looking for fusion fine dining set course meal China XO, Leela - chill ambience and good Asian cuisine J hind, Grt - North Indian food Vishesham and Southern spice, Taj - South Indian food Ottimo Cucina Italiana, ITC - Italian food If you like Italian, Ottimo Cucina Italiana in ITC is a wonderful option. They have amazing set menu - you can easily spend 2hrs there (great wine collection, if you are into it). If you prefer Asian, China XO in Leela Palace has great food (usually less crowded compared to ITC's Asian restaurant). Since you are visiting Chennai, I would l",
+      "context": "Romantic upscale dinner suggestions for a 40YO couple",
+      "permalink": "https://www.reddit.com/r/Chennai/comments/1sylv7v/romantic_upscale_dinner_suggestions_for_a_40yo/oiw9x4i/",
+      "subreddit": "Chennai",
+      "upvotes": 38,
+      "num_comments": 35,
+      "value": 60,
+      "sentiment": 0.2941176470588235,
+      "reddit_post_id": "1sylv7v",
+      "mention_count": 2
+    },
+    {
+      "spot": "Southern Spice",
+      "source": "reddit",
+      "text": "Southern Spice in Taj Coromandel Avartana at ITC (which others have said) Six 'O' One at Anna salai Broken Bridge Cafe Indian Restaurant in Somerset Greenways hotel",
+      "context": "Romantic upscale dinner suggestions for a 40YO couple",
+      "permalink": "https://www.reddit.com/r/Chennai/comments/1sylv7v/romantic_upscale_dinner_suggestions_for_a_40yo/oiw8ogk/",
+      "subreddit": "Chennai",
+      "upvotes": 38,
+      "num_comments": 35,
+      "value": 55,
+      "sentiment": 0.0,
+      "reddit_post_id": "1sylv7v",
+      "mention_count": 1
+    },
+    {
+      "spot": "Taj Coromandel Avartana",
+      "source": "reddit",
+      "text": "Southern Spice in Taj Coromandel Avartana at ITC (which others have said) Six 'O' One at Anna salai Broken Bridge Cafe Indian Restaurant in Somerset Greenways hotel",
+      "context": "Romantic upscale dinner suggestions for a 40YO couple",
+      "permalink": "https://www.reddit.com/r/Chennai/comments/1sylv7v/romantic_upscale_dinner_suggestions_for_a_40yo/oiw8ogk/",
+      "subreddit": "Chennai",
+      "upvotes": 38,
+      "num_comments": 35,
+      "value": 55,
+      "sentiment": 0.0,
+      "reddit_post_id": "1sylv7v",
+      "mention_count": 1
+    },
+    {
+      "spot": "O' One",
+      "source": "reddit",
+      "text": "Southern Spice in Taj Coromandel Avartana at ITC (which others have said) Six 'O' One at Anna salai Broken Bridge Cafe Indian Restaurant in Somerset Greenways hotel",
+      "context": "Romantic upscale dinner suggestions for a 40YO couple",
+      "permalink": "https://www.reddit.com/r/Chennai/comments/1sylv7v/romantic_upscale_dinner_suggestions_for_a_40yo/oiw8ogk/",
+      "subreddit": "Chennai",
+      "upvotes": 38,
+      "num_comments": 35,
+      "value": 55,
+      "sentiment": 0.0,
+      "reddit_post_id": "1sylv7v",
+      "mention_count": 1
+    },
+    {
+      "spot": "Broken Bridge Cafe",
+      "source": "reddit",
+      "text": "Southern Spice in Taj Coromandel Avartana at ITC (which others have said) Six 'O' One at Anna salai Broken Bridge Cafe Indian Restaurant in Somerset Greenways hotel",
+      "context": "Romantic upscale dinner suggestions for a 40YO couple",
+      "permalink": "https://www.reddit.com/r/Chennai/comments/1sylv7v/romantic_upscale_dinner_suggestions_for_a_40yo/oiw8ogk/",
+      "subreddit": "Chennai",
+      "upvotes": 38,
+      "num_comments": 35,
+      "value": 55,
+      "sentiment": 0.0,
+      "reddit_post_id": "1sylv7v",
+      "mention_count": 1
+    },
+    {
+      "spot": "Somerset Greenways",
+      "source": "reddit",
+      "text": "Southern Spice in Taj Coromandel Avartana at ITC (which others have said) Six 'O' One at Anna salai Broken Bridge Cafe Indian Restaurant in Somerset Greenways hotel",
+      "context": "Romantic upscale dinner suggestions for a 40YO couple",
+      "permalink": "https://www.reddit.com/r/Chennai/comments/1sylv7v/romantic_upscale_dinner_suggestions_for_a_40yo/oiw8ogk/",
+      "subreddit": "Chennai",
+      "upvotes": 38,
+      "num_comments": 35,
+      "value": 55,
+      "sentiment": 0.0,
+      "reddit_post_id": "1sylv7v",
+      "mention_count": 1
+    },
+    {
+      "spot": "Greenways",
+      "source": "reddit",
+      "text": "Southern Spice in Taj Coromandel Avartana at ITC (which others have said) Six 'O' One at Anna salai Broken Bridge Cafe Indian Restaurant in Somerset Greenways hotel",
+      "context": "Romantic upscale dinner suggestions for a 40YO couple",
+      "permalink": "https://www.reddit.com/r/Chennai/comments/1sylv7v/romantic_upscale_dinner_suggestions_for_a_40yo/oiw8ogk/",
+      "subreddit": "Chennai",
+      "upvotes": 38,
+      "num_comments": 35,
+      "value": 55,
+      "sentiment": 0.0,
+      "reddit_post_id": "1sylv7v",
+      "mention_count": 1
+    },
+    {
+      "spot": "Leela Palace",
+      "source": "reddit",
+      "text": "If you like Italian, Ottimo Cucina Italiana in ITC is a wonderful option. They have amazing set menu - you can easily spend 2hrs there (great wine collection, if you are into it). If you prefer Asian, China XO in Leela Palace has great food (usually less crowded compared to ITC's Asian restaurant). Since you are visiting Chennai, I would like to suggest Dakshin for authentic South Indian food.",
+      "context": "Romantic upscale dinner suggestions for a 40YO couple",
+      "permalink": "https://www.reddit.com/r/Chennai/comments/1sylv7v/romantic_upscale_dinner_suggestions_for_a_40yo/oiw6rpv/",
+      "subreddit": "Chennai",
+      "upvotes": 38,
+      "num_comments": 35,
+      "value": 55,
+      "sentiment": 0.588235294117647,
+      "reddit_post_id": "1sylv7v",
+      "mention_count": 1
+    },
+    {
+      "spot": "ITC's",
+      "source": "reddit",
+      "text": "If you like Italian, Ottimo Cucina Italiana in ITC is a wonderful option. They have amazing set menu - you can easily spend 2hrs there (great wine collection, if you are into it). If you prefer Asian, China XO in Leela Palace has great food (usually less crowded compared to ITC's Asian restaurant). Since you are visiting Chennai, I would like to suggest Dakshin for authentic South Indian food.",
+      "context": "Romantic upscale dinner suggestions for a 40YO couple",
+      "permalink": "https://www.reddit.com/r/Chennai/comments/1sylv7v/romantic_upscale_dinner_suggestions_for_a_40yo/oiw6rpv/",
+      "subreddit": "Chennai",
+      "upvotes": 38,
+      "num_comments": 35,
+      "value": 55,
+      "sentiment": 0.588235294117647,
+      "reddit_post_id": "1sylv7v",
+      "mention_count": 1
+    },
+    {
+      "spot": "Vishesham",
+      "source": "reddit",
+      "text": "Vishesham is better. Been to both multiple times and food quality, ambience and service is better at Vishesham.",
+      "context": "Romantic upscale dinner suggestions for a 40YO couple",
+      "permalink": "https://www.reddit.com/r/Chennai/comments/1sylv7v/romantic_upscale_dinner_suggestions_for_a_40yo/oiw5s5v/",
+      "subreddit": "Chennai",
+      "upvotes": 38,
+      "num_comments": 35,
+      "value": 55,
+      "sentiment": 0.0,
+      "reddit_post_id": "1sylv7v",
+      "mention_count": 1
+    },
+    {
+      "spot": "Loved Hamsa",
+      "source": "reddit",
+      "text": "Loved Hamsa restaurant in Adyar, it's quite upscale, don't know how upscale you're looking for and it's also only vegetarian",
+      "context": "Romantic upscale dinner suggestions for a 40YO couple",
+      "permalink": "https://www.reddit.com/r/Chennai/comments/1sylv7v/romantic_upscale_dinner_suggestions_for_a_40yo/oiw46kh/",
+      "subreddit": "Chennai",
+      "upvotes": 38,
+      "num_comments": 35,
+      "value": 55,
+      "sentiment": 0.0,
+      "reddit_post_id": "1sylv7v",
+      "mention_count": 1
+    },
+    {
+      "spot": "Hamsa",
+      "source": "reddit",
+      "text": "Loved Hamsa restaurant in Adyar, it's quite upscale, don't know how upscale you're looking for and it's also only vegetarian",
+      "context": "Romantic upscale dinner suggestions for a 40YO couple",
+      "permalink": "https://www.reddit.com/r/Chennai/comments/1sylv7v/romantic_upscale_dinner_suggestions_for_a_40yo/oiw46kh/",
+      "subreddit": "Chennai",
+      "upvotes": 38,
+      "num_comments": 35,
+      "value": 55,
+      "sentiment": 0.0,
+      "reddit_post_id": "1sylv7v",
+      "mention_count": 1
+    },
+    {
+      "spot": "Meraki",
+      "source": "reddit",
+      "text": "ECR beachside you can try. Asvah24 is in Neelankarai. Meraki cafe( both are my favourites). Bay 6 and Kipling cafe.. more like beachside shack/pub. But the weather will be horrible I guess. Or Taj fishermen's cove, Kovalam. You can have ac dining and then go to beach as well.",
+      "context": "Romantic upscale dinner suggestions for a 40YO couple",
+      "permalink": "https://www.reddit.com/r/Chennai/comments/1sylv7v/romantic_upscale_dinner_suggestions_for_a_40yo/oivsfj4/",
+      "subreddit": "Chennai",
+      "upvotes": 38,
+      "num_comments": 35,
+      "value": 55,
+      "sentiment": -0.2040816326530612,
+      "reddit_post_id": "1sylv7v",
+      "mention_count": 1
+    },
+    {
+      "spot": "Kipling",
+      "source": "reddit",
+      "text": "ECR beachside you can try. Asvah24 is in Neelankarai. Meraki cafe( both are my favourites). Bay 6 and Kipling cafe.. more like beachside shack/pub. But the weather will be horrible I guess. Or Taj fishermen's cove, Kovalam. You can have ac dining and then go to beach as well.",
+      "context": "Romantic upscale dinner suggestions for a 40YO couple",
+      "permalink": "https://www.reddit.com/r/Chennai/comments/1sylv7v/romantic_upscale_dinner_suggestions_for_a_40yo/oivsfj4/",
+      "subreddit": "Chennai",
+      "upvotes": 38,
+      "num_comments": 35,
+      "value": 55,
+      "sentiment": -0.2040816326530612,
+      "reddit_post_id": "1sylv7v",
+      "mention_count": 1
+    },
+    {
+      "spot": "Visesham Restaurant Chamiers Rd",
+      "source": "reddit",
+      "text": "Visesham Restaurant Chamiers Rd, Nandhanam , Chennai",
+      "context": "Romantic upscale dinner suggestions for a 40YO couple",
+      "permalink": "https://www.reddit.com/r/Chennai/comments/1sylv7v/romantic_upscale_dinner_suggestions_for_a_40yo/oivadj6/",
+      "subreddit": "Chennai",
+      "upvotes": 38,
+      "num_comments": 35,
+      "value": 55,
+      "sentiment": 0.0,
+      "reddit_post_id": "1sylv7v",
+      "mention_count": 1
+    },
+    {
+      "spot": "Residency Towers",
+      "source": "reddit",
+      "text": "SKY (Rooftop restaurant in Residency Towers)",
+      "context": "Romantic upscale dinner suggestions for a 40YO couple",
+      "permalink": "https://www.reddit.com/r/Chennai/comments/1sylv7v/romantic_upscale_dinner_suggestions_for_a_40yo/oiva17v/",
+      "subreddit": "Chennai",
+      "upvotes": 38,
+      "num_comments": 35,
+      "value": 55,
+      "sentiment": 0.0,
+      "reddit_post_id": "1sylv7v",
+      "mention_count": 1
+    },
+    {
+      "spot": "Idly Manchurian",
+      "source": "reddit",
+      "text": "Idly Manchurian, chocolate dosa , thayirsadam fritters",
+      "context": "Any weird food in chennai? Need suggestionss",
+      "permalink": "https://www.reddit.com/r/Chennai/comments/1wqfhfd/any_weird_food_in_chennai_need_suggestionss/pc3toou/",
+      "subreddit": "Chennai",
+      "upvotes": 11,
+      "num_comments": 30,
+      "value": 55,
+      "sentiment": 0.0,
+      "reddit_post_id": "1wqfhfd",
+      "mention_count": 1
+    },
+    {
+      "spot": "Les Amis",
+      "source": "reddit",
+      "text": "Chamiers, Les Amis(opp to Chamiers), Writer's Cafe at GopalaPuram, The Brew Room, Cafe de Paris...All these were pretty much comes under your budget(except brew room bit costly) check on swiggy dine in for current price range because I have been there around 8 months before.",
+      "context": "What are your top french restaurant in chennai?",
+      "permalink": "https://www.reddit.com/r/Chennai/comments/1ofl9xf/what_are_your_top_french_restaurant_in_chennai/nla2h6e/",
+      "subreddit": "Chennai",
+      "upvotes": 13,
+      "num_comments": 12,
+      "value": 55,
+      "sentiment": 0.2127659574468085,
+      "reddit_post_id": "1ofl9xf",
+      "mention_count": 1
+    },
+    {
+      "spot": "Writer's Cafe",
+      "source": "reddit",
+      "text": "Chamiers, Les Amis(opp to Chamiers), Writer's Cafe at GopalaPuram, The Brew Room, Cafe de Paris...All these were pretty much comes under your budget(except brew room bit costly) check on swiggy dine in for current price range because I have been there around 8 months before.",
+      "context": "What are your top french restaurant in chennai?",
+      "permalink": "https://www.reddit.com/r/Chennai/comments/1ofl9xf/what_are_your_top_french_restaurant_in_chennai/nla2h6e/",
+      "subreddit": "Chennai",
+      "upvotes": 13,
+      "num_comments": 12,
+      "value": 55,
+      "sentiment": 0.2127659574468085,
+      "reddit_post_id": "1ofl9xf",
+      "mention_count": 1
+    },
+    {
+      "spot": "Writer's",
+      "source": "reddit",
+      "text": "Chamiers, Les Amis(opp to Chamiers), Writer's Cafe at GopalaPuram, The Brew Room, Cafe de Paris...All these were pretty much comes under your budget(except brew room bit costly) check on swiggy dine in for current price range because I have been there around 8 months before.",
+      "context": "What are your top french restaurant in chennai?",
+      "permalink": "https://www.reddit.com/r/Chennai/comments/1ofl9xf/what_are_your_top_french_restaurant_in_chennai/nla2h6e/",
+      "subreddit": "Chennai",
+      "upvotes": 13,
+      "num_comments": 12,
+      "value": 55,
+      "sentiment": 0.2127659574468085,
+      "reddit_post_id": "1ofl9xf",
+      "mention_count": 1
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "The Waterfall Restaurant",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: The Waterfall Restaurant - 18, LV Prasad Rd, Thangal karai, Dhanalakshmi Colony, Vadapalani, Chennai, Tamil Nadu 600026 | 4.1 | 10625 (https://www.google.com/maps/place/The+Waterfall+Restaurant/data=!4m7!3m6!1s0x3a5266c0da61728d:0x22bb23767cd899d6!8m2!3d13.0546957!4d80.2056768!16s%2Fg%2F11c2l1w2dw!19sChIJjXJh2sBmUjoR1pnYfHYjuyI?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 87,
+      "scraped_at": "2026-10-26T07:31:05.052791+00:00",
+      "address": "18, LV Prasad Rd, Thangal karai, Dhanalakshmi Colony, Vadapalani, Chennai, Tamil Nadu 600026",
+      "rating": "4.1",
+      "reviews": "10625",
+      "place_url": "https://www.google.com/maps/place/The+Waterfall+Restaurant/data=!4m7!3m6!1s0x3a5266c0da61728d:0x22bb23767cd899d6!8m2!3d13.0546957!4d80.2056768!16s%2Fg%2F11c2l1w2dw!19sChIJjXJh2sBmUjoR1pnYfHYjuyI?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "044 2362 4488",
+      "website": "http://www.thewaterfallrestaurant.com/",
+      "hours": "",
+      "category": "Family restaurant",
+      "latitude": 13.0546957,
+      "longitude": 80.2056768
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "Heaven’s Park Arabian Multi Cuisine Restaurant Chennai",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: Heaven’s Park Arabian Multi Cuisine Restaurant Chennai - 140, 34, Greams Rd, Thousand Lights West, Thousand Lights, Chennai, Tamil Nadu 600006 | 4.6 | 4655 (https://www.google.com/maps/place/Heaven%E2%80%99s+Park+Arabian+Multi+Cuisine+Restaurant+Chennai/data=!4m7!3m6!1s0x3a52672a3fdb6419:0xf0943ac6b6fbf98b!8m2!3d13.0563005!4d80.255157!16s%2Fg%2F11hzh87f3h!19sChIJGWTbPypnUjoRi_n7tsY6lPA?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 91,
+      "scraped_at": "2026-10-26T07:31:05.054814+00:00",
+      "address": "140, 34, Greams Rd, Thousand Lights West, Thousand Lights, Chennai, Tamil Nadu 600006",
+      "rating": "4.6",
+      "reviews": "4655",
+      "place_url": "https://www.google.com/maps/place/Heaven%E2%80%99s+Park+Arabian+Multi+Cuisine+Restaurant+Chennai/data=!4m7!3m6!1s0x3a52672a3fdb6419:0xf0943ac6b6fbf98b!8m2!3d13.0563005!4d80.255157!16s%2Fg%2F11hzh87f3h!19sChIJGWTbPypnUjoRi_n7tsY6lPA?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "088705 88707",
+      "website": "http://www.heavenspark.co.in/",
+      "hours": "",
+      "category": "Arab restaurant",
+      "latitude": 13.0563005,
+      "longitude": 80.255157
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "Dakshin Chennai",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: Dakshin Chennai - no 135, Old, TTK Rd, Austin Nagar, Alwarpet, Chennai, Tamil Nadu 600018 | 4.6 | 2388 (https://www.google.com/maps/place/Dakshin+Chennai/data=!4m7!3m6!1s0x3a5266344710aafd:0xfac47ae98436416b!8m2!3d13.0302965!4d80.2507272!16s%2Fg%2F1tf6f2fz!19sChIJ_aoQRzRmUjoRa0E2hOl6xPo?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 91,
+      "scraped_at": "2026-10-26T07:31:05.054814+00:00",
+      "address": "no 135, Old, TTK Rd, Austin Nagar, Alwarpet, Chennai, Tamil Nadu 600018",
+      "rating": "4.6",
+      "reviews": "2388",
+      "place_url": "https://www.google.com/maps/place/Dakshin+Chennai/data=!4m7!3m6!1s0x3a5266344710aafd:0xfac47ae98436416b!8m2!3d13.0302965!4d80.2507272!16s%2Fg%2F1tf6f2fz!19sChIJ_aoQRzRmUjoRa0E2hOl6xPo?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "097901 34343",
+      "website": "https://www.instagram.com/dakshin.chennai/",
+      "hours": "",
+      "category": "South Indian restaurant",
+      "latitude": 13.0302965,
+      "longitude": 80.2507272
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "Olive Greenz Multicuisine Restaurant",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: Olive Greenz Multicuisine Restaurant - 37/8, Thanikachalam Rd, T. Nagar, Chennai, Tamil Nadu 600017 | 4.6 | 1021 (https://www.google.com/maps/place/Olive+Greenz+Multicuisine+Restaurant/data=!4m7!3m6!1s0x3a52675d56579035:0x2c42df089cd75165!8m2!3d13.0386958!4d80.2395312!16s%2Fg%2F11why61v_9!19sChIJNZBXVl1nUjoRZVHXnAjfQiw?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 91,
+      "scraped_at": "2026-10-26T07:31:05.054814+00:00",
+      "address": "37/8, Thanikachalam Rd, T. Nagar, Chennai, Tamil Nadu 600017",
+      "rating": "4.6",
+      "reviews": "1021",
+      "place_url": "https://www.google.com/maps/place/Olive+Greenz+Multicuisine+Restaurant/data=!4m7!3m6!1s0x3a52675d56579035:0x2c42df089cd75165!8m2!3d13.0386958!4d80.2395312!16s%2Fg%2F11why61v_9!19sChIJNZBXVl1nUjoRZVHXnAjfQiw?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "078717 11452",
+      "website": "https://olivegreenz.com/",
+      "hours": "",
+      "category": "Eclectic restaurant",
+      "latitude": 13.0386958,
+      "longitude": 80.2395312
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "Six 'O' One",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: Six 'O' One - 601, Anna Salai, near US Embassy, Gangai Karai Puram, T. Nagar, Chennai, Tamil Nadu 600006 | 4.8 | 2167 (https://www.google.com/maps/place/Six+%27O%27+One/data=!4m7!3m6!1s0x3a5266414d3a5f97:0x54b1edcfd5657352!8m2!3d13.0529021!4d80.2496841!16s%2Fg%2F11hcyznq1h!19sChIJl186TUFmUjoRUnNl1c_tsVQ?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 93,
+      "scraped_at": "2026-10-26T07:31:05.054814+00:00",
+      "address": "601, Anna Salai, near US Embassy, Gangai Karai Puram, T. Nagar, Chennai, Tamil Nadu 600006",
+      "rating": "4.8",
+      "reviews": "2167",
+      "place_url": "https://www.google.com/maps/place/Six+%27O%27+One/data=!4m7!3m6!1s0x3a5266414d3a5f97:0x54b1edcfd5657352!8m2!3d13.0529021!4d80.2496841!16s%2Fg%2F11hcyznq1h!19sChIJl186TUFmUjoRUnNl1c_tsVQ?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "044 4267 6000",
+      "website": "http://www.theparkhotels.com/",
+      "hours": "",
+      "category": "Eclectic restaurant",
+      "latitude": 13.0529021,
+      "longitude": 80.2496841
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "Thenmanam Restaurant | Anna Nagar",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: Thenmanam Restaurant | Anna Nagar - Plot 88, 5th Ave, V Block, Anna Nagar, Chennai, Tamil Nadu 600040 | 4.5 | 11278 (https://www.google.com/maps/place/Thenmanam+Restaurant+%7C+Anna+Nagar/data=!4m7!3m6!1s0x3a5265e033b6c37f:0x7c0d03afc0caabc5!8m2!3d13.0898126!4d80.2104993!16s%2Fg%2F11vbkjs3lw!19sChIJf8O2M-BlUjoRxavKwK8DDXw?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 90,
+      "scraped_at": "2026-10-26T07:31:05.054814+00:00",
+      "address": "Plot 88, 5th Ave, V Block, Anna Nagar, Chennai, Tamil Nadu 600040",
+      "rating": "4.5",
+      "reviews": "11278",
+      "place_url": "https://www.google.com/maps/place/Thenmanam+Restaurant+%7C+Anna+Nagar/data=!4m7!3m6!1s0x3a5265e033b6c37f:0x7c0d03afc0caabc5!8m2!3d13.0898126!4d80.2104993!16s%2Fg%2F11vbkjs3lw!19sChIJf8O2M-BlUjoRxavKwK8DDXw?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "098887 93337",
+      "website": "",
+      "hours": "",
+      "category": "South Indian restaurant",
+      "latitude": 13.0898126,
+      "longitude": 80.2104993
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "Igloos rooftop restaurant",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: Igloos rooftop restaurant - A, Unit of Hotel Jaya, Pushpam Pvt. Ltd, 1131, Jawaharlal Nehru Salai, Jai Nagar, Koyambedu, Chennai, Tamil Nadu 600107 | 4.4 | 2615 (https://www.google.com/maps/place/Igloos+rooftop+restaurant/data=!4m7!3m6!1s0x3a5267d42d1f11e1:0x71b2976c09da1d16!8m2!3d13.071056!4d80.204564!16s%2Fg%2F11s61b_t3c!19sChIJ4REfLdRnUjoRFh3aCWyXsnE?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 89,
+      "scraped_at": "2026-10-26T07:31:05.054814+00:00",
+      "address": "A, Unit of Hotel Jaya, Pushpam Pvt. Ltd, 1131, Jawaharlal Nehru Salai, Jai Nagar, Koyambedu, Chennai, Tamil Nadu 600107",
+      "rating": "4.4",
+      "reviews": "2615",
+      "place_url": "https://www.google.com/maps/place/Igloos+rooftop+restaurant/data=!4m7!3m6!1s0x3a5267d42d1f11e1:0x71b2976c09da1d16!8m2!3d13.071056!4d80.204564!16s%2Fg%2F11s61b_t3c!19sChIJ4REfLdRnUjoRFh3aCWyXsnE?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "089257 55506",
+      "website": "",
+      "hours": "",
+      "category": "North Indian restaurant",
+      "latitude": 13.071056,
+      "longitude": 80.204564
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "J Hind",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: J Hind - 120, Sir Thyagaraya Rd, Drivers Colony, T. Nagar, Chennai, Tamil Nadu 600017 | 4.5 | 1309 (https://www.google.com/maps/place/J+Hind/data=!4m7!3m6!1s0x3a52664db2e2c655:0xfd4fb86aa066b51b!8m2!3d13.040132!4d80.244999!16s%2Fg%2F1tfz_hp4!19sChIJVcbisk1mUjoRG7VmoGq4T_0?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 90,
+      "scraped_at": "2026-10-26T07:31:05.054814+00:00",
+      "address": "120, Sir Thyagaraya Rd, Drivers Colony, T. Nagar, Chennai, Tamil Nadu 600017",
+      "rating": "4.5",
+      "reviews": "1309",
+      "place_url": "https://www.google.com/maps/place/J+Hind/data=!4m7!3m6!1s0x3a52664db2e2c655:0xfd4fb86aa066b51b!8m2!3d13.040132!4d80.244999!16s%2Fg%2F1tfz_hp4!19sChIJVcbisk1mUjoRG7VmoGq4T_0?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "044 2815 0500",
+      "website": "http://www.grthotels.com/chennai/wineanddine",
+      "hours": "",
+      "category": "North Indian restaurant",
+      "latitude": 13.040132,
+      "longitude": 80.244999
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "SKY - Curated Asian Dining",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: SKY - Curated Asian Dining - The Residency Towers, 115, Sir Thyagaraya Rd, T. Nagar, Chennai, Tamil Nadu 600017 | 4.5 | 803 (https://www.google.com/maps/place/SKY+-+Curated+Asian+Dining/data=!4m7!3m6!1s0x3a5267db92d4aae7:0xf2f8112fc3bb0875!8m2!3d13.0404583!4d80.2436779!16s%2Fg%2F11tt6hhj1t!19sChIJ56rUkttnUjoRdQi7wy8R-PI?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 90,
+      "scraped_at": "2026-10-26T07:31:05.054814+00:00",
+      "address": "The Residency Towers, 115, Sir Thyagaraya Rd, T. Nagar, Chennai, Tamil Nadu 600017",
+      "rating": "4.5",
+      "reviews": "803",
+      "place_url": "https://www.google.com/maps/place/SKY+-+Curated+Asian+Dining/data=!4m7!3m6!1s0x3a5267db92d4aae7:0xf2f8112fc3bb0875!8m2!3d13.0404583!4d80.2436779!16s%2Fg%2F11tt6hhj1t!19sChIJ56rUkttnUjoRdQi7wy8R-PI?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "070101 23000",
+      "website": "https://www.theresidency.com/towers-chennai/dining/sky.html",
+      "hours": "",
+      "category": "Asian restaurant",
+      "latitude": 13.0404583,
+      "longitude": 80.2436779
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "Pandan Club",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: Pandan Club - Star City Hotel, 39, Bazullah Rd, Parthasarathi Puram, T. Nagar, Chennai, Tamil Nadu 600017 | 4.6 | 2086 (https://www.google.com/maps/place/Pandan+Club/@13.0469766,80.2349079,17z/data=!3m1!4b1!4m6!3m5!1s0x3a5267e3aa5d2bd5:0xaeb469107234bbba!8m2!3d13.0469766!4d80.2349079!16s%2Fg%2F11tdxjldc3?authuser=0&hl=en&entry=ttu&g_ep=EgoyMDI2MTAyMC4wIKXMDSoASAFQAw%3D%3D)",
+      "value": 91,
+      "scraped_at": "2026-10-26T07:31:05.054814+00:00",
+      "address": "Star City Hotel, 39, Bazullah Rd, Parthasarathi Puram, T. Nagar, Chennai, Tamil Nadu 600017",
+      "rating": "4.6",
+      "reviews": "2086",
+      "place_url": "https://www.google.com/maps/place/Pandan+Club/@13.0469766,80.2349079,17z/data=!3m1!4b1!4m6!3m5!1s0x3a5267e3aa5d2bd5:0xaeb469107234bbba!8m2!3d13.0469766!4d80.2349079!16s%2Fg%2F11tdxjldc3?authuser=0&hl=en&entry=ttu&g_ep=EgoyMDI2MTAyMC4wIKXMDSoASAFQAw%3D%3D",
+      "phone": "078715 15515",
+      "website": "https://pandanclub.com/",
+      "hours": "",
+      "category": "Asian restaurant",
+      "latitude": 13.0469766,
+      "longitude": 80.2349079
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "Pakwan Chennai",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: Pakwan Chennai - 1st Floor, 10, Gopathy Narayana Rd, Parthasarathi Puram, T. Nagar, Chennai, Tamil Nadu 600017 | 4.3 | 8623 (https://www.google.com/maps/place/Pakwan+Chennai/@13.0450953,80.2386465,17z/data=!3m1!4b1!4m6!3m5!1s0x3a526650c14bc6b1:0x9f79f902da4a68e1!8m2!3d13.0450953!4d80.2386465!16s%2Fg%2F11by_hsb2k?authuser=0&hl=en&entry=ttu&g_ep=EgoyMDI2MTAyMC4wIKXMDSoASAFQAw%3D%3D)",
+      "value": 88,
+      "scraped_at": "2026-10-26T07:31:05.054814+00:00",
+      "address": "1st Floor, 10, Gopathy Narayana Rd, Parthasarathi Puram, T. Nagar, Chennai, Tamil Nadu 600017",
+      "rating": "4.3",
+      "reviews": "8623",
+      "place_url": "https://www.google.com/maps/place/Pakwan+Chennai/@13.0450953,80.2386465,17z/data=!3m1!4b1!4m6!3m5!1s0x3a526650c14bc6b1:0x9f79f902da4a68e1!8m2!3d13.0450953!4d80.2386465!16s%2Fg%2F11by_hsb2k?authuser=0&hl=en&entry=ttu&g_ep=EgoyMDI2MTAyMC4wIKXMDSoASAFQAw%3D%3D",
+      "phone": "044 4337 0888",
+      "website": "https://pakwangroup.com/",
+      "hours": "",
+      "category": "North Indian restaurant",
+      "latitude": 13.0450953,
+      "longitude": 80.2386465
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "Copper Kitchen Vadapalani",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: Copper Kitchen Vadapalani - 5, Arunachalam Rd, Rajendra Colony, Vadapalani, Chennai, Tamil Nadu 600093 | 4.6 | 10554 (https://www.google.com/maps/place/Copper+Kitchen+Vadapalani/data=!4m7!3m6!1s0x3a5266c404fb05f5:0xb02136d23b0aa64f!8m2!3d13.0505801!4d80.2036927!16s%2Fg%2F1q646s85y!19sChIJ9QX7BMRmUjoRT6YKO9I2IbA?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 91,
+      "scraped_at": "2026-10-26T07:31:05.054814+00:00",
+      "address": "5, Arunachalam Rd, Rajendra Colony, Vadapalani, Chennai, Tamil Nadu 600093",
+      "rating": "4.6",
+      "reviews": "10554",
+      "place_url": "https://www.google.com/maps/place/Copper+Kitchen+Vadapalani/data=!4m7!3m6!1s0x3a5266c404fb05f5:0xb02136d23b0aa64f!8m2!3d13.0505801!4d80.2036927!16s%2Fg%2F1q646s85y!19sChIJ9QX7BMRmUjoRT6YKO9I2IbA?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "090437 40200",
+      "website": "http://www.copperkitchen.in/",
+      "hours": "",
+      "category": "North Indian restaurant",
+      "latitude": 13.0505801,
+      "longitude": 80.2036927
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "Broken Bridge Cafe Indian Restaurant",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: Broken Bridge Cafe Indian Restaurant - Somerset Greenways, 94, Sathyadev Ave, MRC Nagar, Raja Annamalaipuram, Chennai, Tamil Nadu 600028 | 4.6 | 2786 (https://www.google.com/maps/place/Broken+Bridge+Cafe+Indian+Restaurant/data=!4m7!3m6!1s0x3a5267de9d09770b:0x1c378a4d5192bbbf!8m2!3d13.0172504!4d80.2706339!16s%2Fg%2F11g02b82_0!19sChIJC3cJnd5nUjoRv7uSUU2KNxw?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 91,
+      "scraped_at": "2026-10-26T07:31:05.054814+00:00",
+      "address": "Somerset Greenways, 94, Sathyadev Ave, MRC Nagar, Raja Annamalaipuram, Chennai, Tamil Nadu 600028",
+      "rating": "4.6",
+      "reviews": "2786",
+      "place_url": "https://www.google.com/maps/place/Broken+Bridge+Cafe+Indian+Restaurant/data=!4m7!3m6!1s0x3a5267de9d09770b:0x1c378a4d5192bbbf!8m2!3d13.0172504!4d80.2706339!16s%2Fg%2F11g02b82_0!19sChIJC3cJnd5nUjoRv7uSUU2KNxw?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "075500 17900",
+      "website": "https://radioroomindia.com/broken-bridge-cafe/",
+      "hours": "",
+      "category": "Indian restaurant",
+      "latitude": 13.0172504,
+      "longitude": 80.2706339
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "Heights Rooftop Restaurant",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: Heights Rooftop Restaurant - No.86, Block No.5, Manickam Lane, Anna Salai, Guindy, Chennai, Tamil Nadu 600032 | 4.5 | 2110 (https://www.google.com/maps/place/Heights+Rooftop+Restaurant/data=!4m7!3m6!1s0x3a5267e43580b473:0xfa8c8f832031b54d!8m2!3d13.0107993!4d80.2150801!16s%2Fg%2F11t889jlt8!19sChIJc7SANeRnUjoRTbUxIIOPjPo?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 90,
+      "scraped_at": "2026-10-26T07:31:05.054814+00:00",
+      "address": "No.86, Block No.5, Manickam Lane, Anna Salai, Guindy, Chennai, Tamil Nadu 600032",
+      "rating": "4.5",
+      "reviews": "2110",
+      "place_url": "https://www.google.com/maps/place/Heights+Rooftop+Restaurant/data=!4m7!3m6!1s0x3a5267e43580b473:0xfa8c8f832031b54d!8m2!3d13.0107993!4d80.2150801!16s%2Fg%2F11t889jlt8!19sChIJc7SANeRnUjoRTbUxIIOPjPo?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "089399 92112",
+      "website": "http://www.klasehotels.com/",
+      "hours": "",
+      "category": "Restaurant",
+      "latitude": 13.0107993,
+      "longitude": 80.2150801
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Zeeshan Restaurants Chennai",
+      "url": "https://www.facebook.com/people/Zeeshan-Restaurants-Chennai/pfbid0oVpZn9hJ39VvjiYSauWAtAX2nSvQgBrsDp57Fhd3SSovpmGMGJCsws2MJWMeYUxel",
+      "text": "Facebook page: Zeeshan Restaurants Chennai (https://www.facebook.com/people/Zeeshan-Restaurants-Chennai/pfbid0oVpZn9hJ39VvjiYSauWAtAX2nSvQgBrsDp57Fhd3SSovpmGMGJCsws2MJWMeYUxel)",
+      "value": 60,
+      "scraped_at": "2026-10-26T07:29:59.823330"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Shallots Restaurants Chennai",
+      "url": "https://www.facebook.com/shallotsrestaurants.chennai",
+      "text": "Facebook page: Shallots Restaurants Chennai (https://www.facebook.com/shallotsrestaurants.chennai)",
+      "value": 60,
+      "scraped_at": "2026-10-26T07:29:59.823330"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Restaurants Job Vacancy",
+      "url": "https://www.facebook.com/people/Restaurants-Job-Vacancy/pfbid0wBqP9r2sW2ngC7Br14gFnguyrGbZenn69DupCfMKvnmnXajDt5VJqeRPbpQ6LTiAl",
+      "text": "Facebook page: Restaurants Job Vacancy (https://www.facebook.com/people/Restaurants-Job-Vacancy/pfbid0wBqP9r2sW2ngC7Br14gFnguyrGbZenn69DupCfMKvnmnXajDt5VJqeRPbpQ6LTiAl)",
+      "value": 60,
+      "scraped_at": "2026-10-26T07:29:59.823330"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Restaurants Chenghai",
+      "url": "https://www.facebook.com/people/Restaurants-Chenghai/pfbid019waC6AB1QMthzo7MmPKAia155buDkQEST93Eo8Rft2WZUuyr6Sbuhp4n8rqcrQKl",
+      "text": "Facebook page: Restaurants Chenghai (https://www.facebook.com/people/Restaurants-Chenghai/pfbid019waC6AB1QMthzo7MmPKAia155buDkQEST93Eo8Rft2WZUuyr6Sbuhp4n8rqcrQKl)",
+      "value": 60,
+      "scraped_at": "2026-10-26T07:29:59.823330"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Restaurants Sheno",
+      "url": "https://www.facebook.com/people/Restaurants-Sheno/61594351797951",
+      "text": "Facebook page: Restaurants Sheno (https://www.facebook.com/people/Restaurants-Sheno/61594351797951)",
+      "value": 60,
+      "scraped_at": "2026-10-26T07:29:59.823330"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Restaurants Chenai",
+      "url": "https://www.facebook.com/people/Restaurants-Chenai/pfbid0tnhdTeVzktPnbGbJwygmrHQuUTJeukKrNMEPEKmUh9nAeTTDLb8bj3rpSpYkaoWMl",
+      "text": "Facebook page: Restaurants Chenai (https://www.facebook.com/people/Restaurants-Chenai/pfbid0tnhdTeVzktPnbGbJwygmrHQuUTJeukKrNMEPEKmUh9nAeTTDLb8bj3rpSpYkaoWMl)",
+      "value": 60,
+      "scraped_at": "2026-10-26T07:29:59.838211"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Bcube Restaurants",
+      "url": "https://www.facebook.com/BCubeRestaurant",
+      "text": "Facebook page: Bcube Restaurants (https://www.facebook.com/BCubeRestaurant)",
+      "value": 60,
+      "scraped_at": "2026-10-26T07:29:59.839294"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Sangeetha Veg Restaurants",
+      "url": "https://www.facebook.com/sangeethaveg.restaurants.3",
+      "text": "Facebook page: Sangeetha Veg Restaurants (https://www.facebook.com/sangeethaveg.restaurants.3)",
+      "value": 60,
+      "scraped_at": "2026-10-26T07:29:59.840200"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Barathan Samithurai (Barathan samithurai)",
+      "url": "https://www.facebook.com/barathan.samithurai",
+      "text": "Facebook page: Barathan Samithurai (Barathan samithurai) (https://www.facebook.com/barathan.samithurai)",
+      "value": 60,
+      "scraped_at": "2026-10-26T07:30:06.824026"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Restaurants Chinois",
+      "url": "https://www.facebook.com/people/Restaurants-Chinois/pfbid02QUck97QYMsWdJBqMG14ACJT8G2cGGGqTJvRZPqFgddwYS1GY3HAvRTmPM7eectsEl",
+      "text": "Facebook page: Restaurants Chinois (https://www.facebook.com/people/Restaurants-Chinois/pfbid02QUck97QYMsWdJBqMG14ACJT8G2cGGGqTJvRZPqFgddwYS1GY3HAvRTmPM7eectsEl)",
+      "value": 60,
+      "scraped_at": "2026-10-26T07:30:06.824026"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Sealord Restaurants",
+      "url": "https://www.facebook.com/people/Sealord-Restaurants/pfbid02ZA5LsQja9GfZ4S1jWzQYguH8HjE1EmwU88CwVPbfvtRQgmNpJMWv1t3po3cKGctal",
+      "text": "Facebook page: Sealord Restaurants (https://www.facebook.com/people/Sealord-Restaurants/pfbid02ZA5LsQja9GfZ4S1jWzQYguH8HjE1EmwU88CwVPbfvtRQgmNpJMWv1t3po3cKGctal)",
+      "value": 60,
+      "scraped_at": "2026-10-26T07:30:06.824026"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Shanna Restaurants",
+      "url": "https://www.facebook.com/people/Shanna-Restaurants/pfbid02Lprkt8yYFXBFQo4GxKx14e822qZUrq7jgYLHEf7YpQp1ri9vuRXbiNW4ueKwD9EAl",
+      "text": "Facebook page: Shanna Restaurants (https://www.facebook.com/people/Shanna-Restaurants/pfbid02Lprkt8yYFXBFQo4GxKx14e822qZUrq7jgYLHEf7YpQp1ri9vuRXbiNW4ueKwD9EAl)",
+      "value": 60,
+      "scraped_at": "2026-10-26T07:30:13.875398"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "China Restaurants",
+      "url": "https://www.facebook.com/people/China-Restaurants/pfbid0T6xzd4AJsHfT23pxVzUZ1SnYSXFg8jUg2B7LjnrVvEZMgY13Gm6YPSdoDxZSSjNFl",
+      "text": "Facebook page: China Restaurants (https://www.facebook.com/people/China-Restaurants/pfbid0T6xzd4AJsHfT23pxVzUZ1SnYSXFg8jUg2B7LjnrVvEZMgY13Gm6YPSdoDxZSSjNFl)",
+      "value": 60,
+      "scraped_at": "2026-10-26T07:30:13.875398"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Chennai Nasir (Chennai express restaurants)",
+      "url": "https://www.facebook.com/people/Chennai-Nasir/pfbid02aRnvGDBSo3bmZbWRU153SDtBJghzqCtrNvf9gnVv6Ki4GeoTrkajbk5F3eEPeGcZl",
+      "text": "Facebook page: Chennai Nasir (Chennai express restaurants) (https://www.facebook.com/people/Chennai-Nasir/pfbid02aRnvGDBSo3bmZbWRU153SDtBJghzqCtrNvf9gnVv6Ki4GeoTrkajbk5F3eEPeGcZl)",
+      "value": 60,
+      "scraped_at": "2026-10-26T07:30:13.875398"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Restaurants China",
+      "url": "https://www.facebook.com/people/Restaurants-China/pfbid0xyFrfmmSfapZ5pwx81A3NZjLXNUZG2Ggg8J7ZPf1ziwLUg6P7euTBZDWjDb8biH7l",
+      "text": "Facebook page: Restaurants China (https://www.facebook.com/people/Restaurants-China/pfbid0xyFrfmmSfapZ5pwx81A3NZjLXNUZG2Ggg8J7ZPf1ziwLUg6P7euTBZDWjDb8biH7l)",
+      "value": 60,
+      "scraped_at": "2026-10-26T07:30:13.875398"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "AL Madina Foods Sheffield",
+      "url": "https://www.facebook.com/people/AL-Madina-Foods-Sheffield/pfbid0zyTRyQoeT99zSFLAgqmSqXicUSzNrmiqcDja8aXGUKKbarCHaMyKPxsEZvCnSbcPl",
+      "text": "Facebook page: AL Madina Foods Sheffield (https://www.facebook.com/people/AL-Madina-Foods-Sheffield/pfbid0zyTRyQoeT99zSFLAgqmSqXicUSzNrmiqcDja8aXGUKKbarCHaMyKPxsEZvCnSbcPl)",
+      "value": 60,
+      "scraped_at": "2026-10-26T07:30:21.382223"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Althaffoodcourt Perumbakkam",
+      "url": "https://www.facebook.com/people/Althaffoodcourt-Perumbakkam/pfbid0ceSdEwX21ESFtCwKQngHiqdS8Yyw6FWa2nmCvp9JtTUognz88twnac2DapjGf9Rhl",
+      "text": "Facebook page: Althaffoodcourt Perumbakkam (https://www.facebook.com/people/Althaffoodcourt-Perumbakkam/pfbid0ceSdEwX21ESFtCwKQngHiqdS8Yyw6FWa2nmCvp9JtTUognz88twnac2DapjGf9Rhl)",
+      "value": 60,
+      "scraped_at": "2026-10-26T07:30:21.382223"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "CHENNAI FOOD BLOGGERS AMBILI AND SHARATH",
+      "url": "https://www.facebook.com/chennaifoodbloggersambiliandsharath",
+      "text": "Facebook page: CHENNAI FOOD BLOGGERS AMBILI AND SHARATH (https://www.facebook.com/chennaifoodbloggersambiliandsharath)",
+      "value": 60,
+      "scraped_at": "2026-10-26T07:30:21.382223"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Imran Imr (Food men in Chennai)",
+      "url": "https://www.facebook.com/people/Imran-Imr/pfbid0AusKtKCHpKnXvnqx7paDajHoTNVjJKWaigASJ54RDbT7iozFfYvNdbq6QvTHoktcl",
+      "text": "Facebook page: Imran Imr (Food men in Chennai) (https://www.facebook.com/people/Imran-Imr/pfbid0AusKtKCHpKnXvnqx7paDajHoTNVjJKWaigASJ54RDbT7iozFfYvNdbq6QvTHoktcl)",
+      "value": 60,
+      "scraped_at": "2026-10-26T07:30:21.382223"
+    },
+    {
+      "source": "facebook",
+      "type": "hashtag_post",
+      "hashtag": "chennairestaurants",
+      "text": "TasteRx a day ago 1d · This Unlimited Dosa festival is starting from October 24 to November 1st If you’re looking for some love with steam and want to get podified, head to House of Idlies in Chennai. Unlimited Dosa Festival — ₹250 per person October 24 – November 01�5:00 PM – 7:45 PM only Dosa varieties include:�• Plain Dosa�• Ghee Roast�• Butter Dosa�• Podi Dosa�• Masala Dosa�• Mysore Masala Dosa�• Poondu Chutney Dosa�• Onion Dosa�• Green Chilli Onion Dosa�• Malli Chutney Dosa�• Paneer Butter Masala Dosa�• Mushroom Masala Dosa�• Pattani Masala Dosa�• Vada Curry Dosa�• Vellam Dosa (sweet) Traditional dishes on scheduled days:�• More Kalzi�• Arasi Uppama�• Butter Onion Sevai�• Lemon Idiyappam�• Tawa Fried Podi Idly House of Idlies�T. Nagar, Chennai Save this for later and follow me for more. #tasterx #chennairestaurants #trendingreels #chennaifoodie #chennai",
+      "value": 55,
+      "post_age_days": 1,
+      "scraped_at": "2026-10-26T07:30:36.109957"
+    },
+    {
+      "source": "facebook",
+      "type": "hashtag_post",
+      "hashtag": "chennaifood",
+      "text": "Rock Maxx Smith Lee 22 hours ago 22h · சிக்கன் முழு கோழி தொக்கு பிரியாணி சாப்பிட்டு இருக்கிங்களா.. #ChennaiFood #ChennaiFoodie #TamilFoodie #FoodVlog #RaymondsVlogs",
+      "value": 55,
+      "post_age_days": 0,
+      "scraped_at": "2026-10-26T07:31:15.355846"
+    },
+    {
+      "source": "facebook",
+      "type": "hashtag_post",
+      "hashtag": "chennaieats",
+      "text": "Chef Rehman M. April 28, 2024 · Feast for the senses at Dilli Dastarkhwan at Trident, Chennai till 30th April! #FoodieParadise #chennaiEats #chefrehman #roamingchef #dillidastarkhwan #trident #chennai",
+      "value": 55,
+      "post_age_days": null,
+      "scraped_at": "2026-10-26T07:31:46.177700"
+    },
+    {
+      "source": "facebook",
+      "type": "hashtag_post",
+      "hashtag": "chennaifoodblogger",
+      "text": "Bloodyfoodie is in Chennai. 18 hours ago 18h · ﻿Hawa Hawa · Nivas K. Prasanna · #chennaifoodblogger #chennaifoodie #homefood #homefooddelivery #valasaravakkam",
+      "value": 55,
+      "post_age_days": 0,
+      "scraped_at": "2026-10-26T07:32:14.196520"
+    },
+    {
+      "source": "facebook",
+      "type": "hashtag_post",
+      "hashtag": "bestrestaurantschennai",
+      "text": "Siddhartha Siddhu is at Firo. September 28 at 7:48 PM · Chennai · A Chennai restaurant that may redeem the food scene here (other than local and home food) Chennai has been a graveyard for almost all food that is not from Tamil Nadu. While all kinds of food trends have taken over Delhi, Bombay and Bangalore, most of them have barely touched Chennai. So I was tempted, but skeptical, when my friend Ravi Shankar wrote a glowing review of Firo. I also wondered how this restaurant had been open for months and I hadn't even heard of it. A little Googling made that even more surprising. It is from the Ciclo Cafe owners, in partnership with the outgoing Executive Chef of ITC Grand Chola, with one of the chefs from #Avartana also part of the team. I thought this was either absolutely horrible PR or there was something seriously wrong with the restaurant. At the first opportunity, when a friend wa",
+      "value": 55,
+      "post_age_days": null,
+      "scraped_at": "2026-10-26T07:32:32.017638"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennairestaurants",
+      "text": "Okay not kidding, this was my second time visiting this restaurant and I have to say they have stayed very consistent with the taste, and I love that about them.\nThat chicken Ramen is easily one of the best ramens I've had 🥹🥹 I cannot complaint on even one single dish. My other fav was the bao, the filling was super flavorful🥹 Oh yessss even the nalli ka gosh, my lord it was super rich 😩\n\n📍Olive Greenz, Tnagar\n\nFollow @_shri.janani_ more such Recommendations ✨\n.\n.\n.\n.\n.\nCollab\n[ New in chennai, Chennai foodie, foodgasm food porn, Chennai food guide, Chennai restaurants, Chennai Food blogger, trending, viral ]\n#chennaifoodguide #chennaifoodblogger #chennaireels #chennaifoodspots #chennairestaurants #tnagar #multicuisinerestaurant #ramen #sushi #bao #indiancuisine #chennaifood #chennai #fyp ",
+      "tag_description": "Watch short videos about chennairestaurants from people around the world.",
+      "scraped_at": "2026-10-26T07:30:10.524556"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennairestaurants",
+      "text": "Sharing my Chennai favourite with @keentoeat_ \nNothing beats a meal at Aeseo, Chennai 😌🫶🏼\n\n#chennaifoodguide #chennairestaurants #koreanfoodchennai #koreanfood #bibimbap #chennaiinfluencer #koreanbarbecue #thingstodochennai #adayinchennai #chennaiactivities",
+      "tag_description": "Watch short videos about chennairestaurants from people around the world.",
+      "scraped_at": "2026-10-26T07:30:10.524556"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennairestaurants",
+      "text": "Looking for yummy Benne Dosa in Chennai? 🍛 The newly opened Sangeetha in Porur features a full menu of Bangalore favorites. From spicy Open Masala Dosa to authentic Mangalore Buns and Dahi Vada, the flavors are 10/10. Also serving a huge North Indian Thali, Paneer Tikka, and classic Filter Coffee. 😍👌\n\n#purevegetarian #chennaifoodspots #southindianmeals #chennai #thingstodoinchennai\n\n{ Benne Dosa in Chennai, things to do in Chennai, Chennai food spots, Chennai restaurants, Mangalore buns, Bangalore famous dishes, porur, what’s new, South Indian food, street food}",
+      "tag_description": "Watch short videos about chennairestaurants from people around the world.",
+      "scraped_at": "2026-10-26T07:30:10.524556"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennairestaurants",
+      "text": "Most happening restobar  in Chennai! ✨\nVibe Restaurant – perfect for everyone, every day.\nEnjoy great food, top artists, fun vibes and much more till 2024.\nDM us for reservations. 🍽️🎶\n\n#ChennaiFoodie #ChennaiRestaurants #VibeRestaurant #LiveMusicChennai #FoodLovers ChennaiNightlife FoodInChennai RestaurantVibes ChennaiEats ReserveNow",
+      "tag_description": "Watch short videos about chennairestaurants from people around the world.",
+      "scraped_at": "2026-10-26T07:30:10.524556"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennairestaurants",
+      "text": "This prawn dosa might just be one of my fave dosas in Chennai. I returned home thinking of making my own twist to this, because a Mangalore-style ghee roast prawn on that dosa would be 🤤\n\nThe folks here have catered to celebrities and locals alike, and they recommend their paaya the most (which we unfortunately didn't have enough space for. Sadge.) But everyone's friendly and more than willing to feed you heartily. The uncle sitting behind the billing counter saw me recording some videos and cutely smiled saying, \"Like, Share, Subscribe!\" 😂\n\nBut okay, here's a tip: parking here isn't too easy, unless you park your vehicle on the neighbouring main road. If not, an auto's the way to go 🛺\n\nSo yep, if you look past the ambience and get straight to the food, a trip here (atleast once) is so wor",
+      "tag_description": "Watch short videos about chennairestaurants from people around the world.",
+      "scraped_at": "2026-10-26T07:30:10.524556"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennairestaurants",
+      "text": "🍗Biggest Iftar menu in Chennai? Say no more. \n\nThis is 📍Hotel Paramount, Kilpauk \n\nThey’re a legendary restaurant serving some of the best non-veg delicacies like paaya, parotta, and biryani. And now it’s Iftar season with \n\n🌟100+ snack varieties and snack combos\n🌟Signature iftar boxes \n\nImagine shahi chicken wings, crispy cheesy chicken football, shami kabab, dragon chicken samosa, kunafa prawns, and sooo much more. Literally 100+ varieties. \n\nI also really liked their haleem and nombu kanji. It was overall such a nice experience :”) \n\nAs someone who is working behind the scenes with them, I have seen first-hand the effort and the care that goes into their food. I would highly recommend it. \n\nDo check it out and hit follow! 😁💛\n\n[iftar snacks, ramzan menu, iftar food chennai, iftar menu, h",
+      "tag_description": "Watch short videos about chennairestaurants from people around the world.",
+      "scraped_at": "2026-10-26T07:30:10.524556"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennairestaurants",
+      "text": "It is the Ramadan season and restaurants in Chennai are offering a wide variety of Ramadan food to break the fast from evening hours. Zaitoon Signature’s Ramadan Nights in Nungambakkam is one of the most popular spots that offers a wide range of Iftar snacks and desserts. They are selling over 40 types of snacks, both vegetarian and non vegetarian during the fasting days with prices starting at ₹30 (Dates Tempura) to ₹350 (Hyderabadi Haleem). The popular snacks I tried out were Threaded Chicken (2 pieces ₹160), Chicken Kunafa (1piece ₹80), Arabic Samosa ( 1 piece ₹50) and Mohabbat Ka Sherbet (₹90). Customers are handed trays as they arrive and can go around the various counters and choose. Some of them are really tasty while others are just ok.\n\nLocation📍 Valluvar Kottam High Rd, Nungambak",
+      "tag_description": "Watch short videos about chennairestaurants from people around the world.",
+      "scraped_at": "2026-10-26T07:30:10.524556"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennairestaurants",
+      "text": "There’s something about Cream Centre that always feels special - this time their new menu completely stole my heart!🫶 From the cozy, family-friendly ambience to the delicious food, every bite felt like comfort and joy on a plate❤️✨\n\nHere’s what we tried:\n\n- Strawberry ice cream soda\n- Wild berry mojito \n- Gun Powder Fries 💕\n- Guacamole with tortilla chips \n- Smoked crispy potato corn bao\n- Rajma chawal \n- Pav Bhaji sizzler 💕\n- Gluten-free Bajra Roti\n- Delhi baked kulcha \n- Soya chaap butter masala\n- Bada gulab jamun \n- Lotus Biscoff cheesecake 💕\n\nHonestly everything was amazing. Can't wait to go back and try everything all over again!😍\n.\n.\n#creamcentre #chennairestaurants #chennai #nammachennai #wherechennaieats #chennaifoodie #northindianfood #mocktails #annanagar #annanagarfoodie #pureve",
+      "tag_description": "Watch short videos about chennairestaurants from people around the world.",
+      "scraped_at": "2026-10-26T07:30:10.524556"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennairestaurants",
+      "text": "No city does breakfast like Chennai! You can fight me on this 😤\n\nLocation- Kaylir Canteen: 9, 1st Main Rd, CIT Colony, Mylapore, Chennai, Tamil Nadu 600004\n\n[South Indian Breakfast, Dosa, Indian Food, Chennai Restaurants, Kaylir Canteen, Chennai Foodie]\n#breakfast #southindianbreakfast #dosa #homelyfood #chennairestaurant #chennaifoodblogger #foodie #eatwithtanisha",
+      "tag_description": "Watch short videos about chennairestaurants from people around the world.",
+      "scraped_at": "2026-10-26T07:30:10.524556"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennairestaurants",
+      "text": "Stepping into Kaylir, you notice the thought put into every corner.\n\nDishes like Oorga Sandwich🥪 and Idiyappam with Sodhi have a homestyle touch.\n\nThe menu changes every day. Every visit there’s something new.\n\nEvery bite feels familiar yet surprising. If you haven’t been, this is one spot you shouldn’t miss. 🙌\n\n📍9, 1st Main Rd, CIT Colony, Mylapore, Chennai, Tamil Nadu 600004\n\n[Chennai Servd, Servd India, Servd by Swiggy, Food, Chennai Eats, Chennai Food Guide, Chennai Restaurants, Home Made, Healthy Food]",
+      "tag_description": "Watch short videos about chennairestaurants from people around the world.",
+      "scraped_at": "2026-10-26T07:30:10.524556"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennairestaurants",
+      "text": "✨A place that truly lives up to its name — Canvas 🎨\nEvery corner here is picture-perfect, and the food is just as impressive! From Appetizers to Desserts, everything is crafted with finesse 😍\nIf you’re looking for a fine dining spot in Chennai with classy vibes and great service, this one’s a must-visit! 💫\n\n#CanvasChennai #ChennaiEats #FoodOClock #FoodBloggerIndia #ChennaiRestaurants #LuxuryDining #ChennaiFoodies #FoodReview #VegFoodie #ChennaiVibes",
+      "tag_description": "Watch short videos about chennairestaurants from people around the world.",
+      "scraped_at": "2026-10-26T07:30:10.524556"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennairestaurants",
+      "text": "Purattasi is here, and so is the Saiva Kari Virundhu curated by Chef Sri Bala at Visesham, Namma Chennai 🍛 \n\nThis is not your usual thali ; it’s a full-on celebration of South Indian vegetarian food, each dish carrying its own punch!\n\nStarted with the Pachamooligai Rasam – light, herby, refreshing, and the perfect way to kick off a grand meal. The starters kept the tempo high – crunchy Medhu Pokoda, addictive Maddur Vada, tangy nutty Puli Pongal, and soft, spiced Mor Kali. Each one so different, but all packed with flavour.\n\nThe curries were honestly the highlight – the Chettinad Saiva Meen Kuzhambu came in fiery and bold, the Tirunelveli Sodhi was gentle and comforting, the Chamagadda Pulusu had that sharp Andhra tang, and the Kerala Mor Curry just cooled everything down beautifully. A pr",
+      "tag_description": "Watch short videos about chennairestaurants from people around the world.",
+      "scraped_at": "2026-10-26T07:30:10.524556"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennairestaurants",
+      "text": "the crème brûlée is still on my mind… 🤤\n\n@sucre.et.sale_chennai is a hidden gem owned by a french couple from Pondicherry. A very cute french themed restaurant, you’ll feel at home. 🇫🇷🩷\n\nI loved everything I had here. The chicken escalope platter, crunchy chicken sub and the crème brûlée, my absolute favourite. 🍮 \n\n📍Sucre Et Sale, Anna Nagar, Chennai \n\n[chennai restaurants, anna nagar, chennai food, anna nagar restaurants, chennai food blogger, solo date ideas in chennai, french restaurant in chennai]",
+      "tag_description": "Watch short videos about chennairestaurants from people around the world.",
+      "scraped_at": "2026-10-26T07:30:10.524556"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennairestaurants",
+      "text": "In our series on vintage restaurants in Chennai, we visited the 70-year old Cafe Amin opposite Royapettah Police station.  It used to be a landmark serving non-vegetarian food and was popular with those watching Hollywood films in 1960’s & 70’s at the nearby Pilot theatre now demolished. They are known for their typical Muslim non-vegetarian fare - Biriyani & Falooda. We had their popular Barbecue Chicken (₹285) and their signature Mutton Biriyani (₹300) and washed it down with popular Amins Falooda (₹165).\n\nLocation📍 Royapettah High Rd, opposite to Police Station\nhttps://maps.app.goo.gl/rZ4L5WZsbQ1SPTr1A\n\n#CafeAmin #vintageseries #vintagerestaurants #chennaieats #restaurants #deliciousdining #foodie #southfood #foodofchennai #foodlover #foodblogger #foodreels #foodstagram #foodofchennai",
+      "tag_description": "Watch short videos about chennairestaurants from people around the world.",
+      "scraped_at": "2026-10-26T07:30:10.524556"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennairestaurants",
+      "text": "Must visit gem in Chennai 🥰🤯 \n\n✨Literally, atp we’re slaves for this place ! A pure vegetarian restaurant Like Tirunelveli style, but make it vegetarian typa food❤️ mainly the Sodhi you get here in unmatchable. Only veryyyy few restaurants serve Sodhi but this one is OG ! You won’t find any other comforting food like this 🤌🏻They have this special “Sodhi saapadu” The Sodhi and rice are so heavenly, rich in coconut oil and coconut milk flavour. Plus the sambhar and rasam are to yap about. So tasty 🤯😍 Would highly recommend. \n\n✨Other than that you can try sodhi idly or Sodhi idiyappam, Paanai parotta, Bhel parotta and lots more. Proper home feels. Also finish off with their summer in Tenkasi drink and thank me later ! This place deserves are 5star ✨ \n\n📍BRIHADEE @brihadhee \nAnna Nagar \n\n[veget",
+      "tag_description": "Watch short videos about chennairestaurants from people around the world.",
+      "scraped_at": "2026-10-26T07:30:10.524556"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennairestaurants",
+      "text": "Vegetarian but make it royal 😍 Not just food, it’s an experience of Indian royalty on every plate😋\n\n📍 Royal Vega , @itcgrandchola \n\n{ Luxury Dining, Vegetarian, Royal Meal, Chennai Food Spots, Chennai Restaurants }\n.\n.\n.\n.\n.\n.\n#chennaifoodblogger #chennaifoodies #luxurydining #vegrestaurant #indiancuisine #chennaiblogger #chennaiinfluencer #chennaifoodie #foodbloggerindia #familydiningexperience #familydining #nammachennai #thingstodoinchennai #chennaifashionblogger #southindianblogger",
+      "tag_description": "Watch short videos about chennairestaurants from people around the world.",
+      "scraped_at": "2026-10-26T07:30:10.524556"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennairestaurants",
+      "text": "Tried the famous Japanese style sandwiches at Sando Society 🥪🇯🇵\n\nOpera nights 325\nNashville heat check 450\nFish n chips 345\n\n#besantnagar #JapaneseSando #ChennaiFoodie #ChennaiFoodBloggers #cafesinchennai \n\n[ trending , viral ,Chennai , Bessy , cafes , restaurants fyp ,FoodVlogChennai ,ChennaiFoodSpots ,SandwichLovers ,FoodReelsIndia ,ChennaiCafe ,HiddenSpotsChennai ,FoodieLife ,InstaFoodIndia ,ChennaiVlogger]",
+      "tag_description": "Watch short videos about chennairestaurants from people around the world.",
+      "scraped_at": "2026-10-26T07:30:10.524556"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennairestaurants",
+      "text": "New in Alwarpet — serving yummy desi goodness with good food, good vibes, and full-on soulful flavours @jollyindian.in 🥗🥘🧆\n\n📍 Jolly Indian\n4th Floor, Born Restaurants LLP, No.61/45, CP Ramaswamy Iyer Rd, Alwarpet, Chennai, Tamil Nadu 600018\n\nFollow @mitu_eats for more amazing content💯🔥\n\n[parotta, malabar prawns, kerala dish, chicken tikka, food, food lover, foodie, chennai foodie, chennai foodie, snacks, lassi, mango lassi, salmon fish, prawn, lunch, dinner, snack time, foodie spot, chennai, anna nagar, chennai influencer, food blogger, food reels, vlog, alwarpet]\n\n#chennai #foodblogger #chennaifoodie #foodie #food #foodblogfeed #foodstagram #trending #instagram #chennaifoodblogger #chennaifoodspots #chennaieats #chennaifood #foodporn #foodlover #reelsvideo #2025 #fypシ #aesthetic #viral #d",
+      "tag_description": "Watch short videos about chennairestaurants from people around the world.",
+      "scraped_at": "2026-10-26T07:30:10.524556"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennairestaurants",
+      "text": "🌙Ramadan Nights EP - 4✨ Iftar Buffet🤩\n\n📍Samco Restaurant \nNew No. 33, Old No. 21, Opp Phoenix Market City, Velachery Main Road, Chennai, Tamil Nadu 600042\n\nThis buffet available at all the samco restaurants located in chennai.\n\nBuffet price - ₹849 + Tax / person\n\nFollow: @sorum_nanum for more contents \n\n@sorum_nanum \n@sorum_nanum \n\n#ramadan #fyp #sorum_nanum #i̇ftar #chennai",
+      "tag_description": "Watch short videos about chennairestaurants from people around the world.",
+      "scraped_at": "2026-10-26T07:30:10.524556"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennairestaurants",
+      "text": "Forever a mallu simp 😋🎀\nCheck out @malabarhouse_chennai \n\nWhat I had, \nEgg Appam ₹60 \nThattukada beef curry ₹350\nChicken coconut fry ₹380\nChicken Malabar biryani ₹290\n\nFollow @soso_dump \n\n#chennai #fyp #foryou #explore #trendingreels #chennaimemes #explorepage #annanagar #cafesofinsta #bessy #bessybeach #mallu #tamil #keralafood #chennaifoodblogger #chennaifoodguide #chennaifoodcommunity #chennaifood #chennaifoodies \n[kerala, Chennai, Besant Nagar, Chennai restaurants, mallu, Kerala food, Chennai food ]",
+      "tag_description": "Watch short videos about chennairestaurants from people around the world.",
+      "scraped_at": "2026-10-26T07:30:10.524556"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennairestaurants",
+      "text": "Bayroot Chennai | Green Ambience • Thoughtful Dining • Mediterranean-Inspired Experience 🌿✨\n\nWhere good food meets calm spaces.\nFrom sunlit corners to lush greenery and plates crafted with intention, Bayroot is designed for slow meals, meaningful conversations, and moments that feel refreshing long after you leave.\n\nThis is dining that lets you breathe. 🌱\n\n📍 Bayroot – The Mediterranean Restaurant, Chennai\n\n#BayrootChennai #ChennaiRestaurants #GreenDining #CalmSpaces #ChennaiEats",
+      "tag_description": "Watch short videos about chennairestaurants from people around the world.",
+      "scraped_at": "2026-10-26T07:30:10.524556"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennairestaurants",
+      "text": "Their dosas have my heart… ♥️ \n\nMysore masala dosa and ghee podi idli is a must try! 🤤\n\n📍Eating Circles, Alwarpet, Chennai \n\n[south indian tiffin, tiffin spot in chennai, chennai restaurants, best dosa in chennai, chennai food, chennai food blogger, breakfast in chennai]",
+      "tag_description": "Watch short videos about chennairestaurants from people around the world.",
+      "scraped_at": "2026-10-26T07:30:10.524556"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennairestaurants",
+      "text": "Chowman is all Chinese vibe from the moment you enter. Linen napkins, ceramic cutlery, red upholstery, lanterns and a Mandarin shield on the wall…#tasterx #chennairestaurants #trendingreels #chennaifoodie #chinesefood 🩸Chowman, 6th avenue, S block, Annanagar.",
+      "tag_description": "Watch short videos about chennairestaurants from people around the world.",
+      "scraped_at": "2026-10-26T07:30:10.524556"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennairestaurants",
+      "text": "One of the most popular luxurious fine dining restaurants in Chennai, is Hamsa in Gandhi Nagar, Adyar. The stand-alone restaurant is known for its aesthetic ambience and quality pan Indian vegetarian dishes.\n\nRecently Hamsa introduced their Chandra Vilasa Thali. It’s a royal spread of vegetarian specialties that celebrate the taste and timeless elegance of Indian cuisine. They have both South Indian and North Indian variations, consisting of 12 dishes and no single dish is common. The Thali’s are delicious and a limited curation priced at ₹995. \n\nLocation📍 40, B Ramachandra Adithanar Rd, Gandhi Nagar, Adyar.\nhttps://maps.app.goo.gl/tn98SqCj18kvLZMQ6\n\n#hamsa #thalimeal #southindian #northindian #vegrestaurant #chennaieats #southindian #foodie #foodofchennai #foodblogger #foodreel",
+      "tag_description": "Watch short videos about chennairestaurants from people around the world.",
+      "scraped_at": "2026-10-26T07:30:10.524556"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennairestaurants",
+      "text": "3 Fine Dine South Indian Restaurants you need to try in Namma Chennai\n\n@savyarasa_india , Kotturpuram\n@anjaraipetti_finedining , Anna Nagar \n@visesham.chennai , Nandanam\n\n#yourstrulymadrasi #nammachennai #chennaifoodguide #finedining #southindianrestaurant \n\nFine Dine in Chennai, Regional Dining, South Indian Delicacy, Authentic Flavors of South, Chennai Restaurants",
+      "tag_description": "Watch short videos about chennairestaurants from people around the world.",
+      "scraped_at": "2026-10-26T07:30:10.524556"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennairestaurants",
+      "text": "Hello Chennai !!\nYummy VEG food alert..\nDo visit @italianowithatwist for some lip smacking Italian food and much more !!\nThe portions are hearty , the food delicious , warm and the ambience fun !!...\nWhat more can you ask for ..\nThe have unlimited pizza offers with IPL screening...\nVisit n enjoy with your loved ones 💕💕\n\n📍Italiano - Restaurant & Catering\nGround Floor No.55, 4th St, AC Block, Anna Nagar, Chennai, Tamil Nadu 600040\n[ Chennai restaurant , Chennai restaurants , Chennai blogger , Chennai influencer , Chennai places , Chennai veg restaurant , Chennai viral , viral reels ]\n#chennaiinfluencer #chennaiblogger #chennailifestyleblogger #chennairestaurants #chennairestaurant #chennailifestyle #chennaidiaries #instareels #viral #explorepage",
+      "tag_description": "Watch short videos about chennairestaurants from people around the world.",
+      "scraped_at": "2026-10-26T07:30:10.524556"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennairestaurants",
+      "text": "When long-shredded parotta meets noodles, biryani flavours, eggs, juicy meat, and bold spices — magic happens. \n\nThis is Kulaima, a true street-born classic, tossed fresh in the wok, Thambivilas style. \n\nHot. Hearty. Addictive.\nNow available on Swiggy & Zomato.\nSearch: Thambivilas\n\n(Chennai Foodies, Chennai Street Food, Chennai Restaurants, Tamilnadu Food Lovers, Tamil Food Culture, Parotta Kulaima, Kulaima Parotta Chennai, Egg Kulaima Chennai, Chicken Kulaima Tamilnadu, Madurai Kulaima Style, Muslim Street Food Chennai, Parotta Lovers Tamilnadu, Late Night Food Chennai, South Indian Non Veg, Thambivilas Special)",
+      "tag_description": "Watch short videos about chennairestaurants from people around the world.",
+      "scraped_at": "2026-10-26T07:30:10.524556"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennairestaurants",
+      "text": "📍Pallavas, Nungambakkam\n\nI say this from my heart, I absolutely LOVED everything I ate here. Obsessed with their food and hospitality! 💕🍛\n\nDo try their Andhra meals, mutton kola urundai, chicken gongura fry and their elaneer payasam! 🤤\n\n[chennai, chennai food, south indian food, best andhra meals in chennai, chennai food blogger, Chennai restaurants]",
+      "tag_description": "Watch short videos about chennairestaurants from people around the world.",
+      "scraped_at": "2026-10-26T07:30:10.524556"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennairestaurants",
+      "text": "If you’re curious, pull up. 👀 This is your sign to come experience the best of casual dining at Canvas. \n\nWe’re talking cozy corners, bold plates and crafted sugar-free mocktails that set the vibe for every part of the day. ✨\n\n📍 Our new address: 77 Chamiers Road, RA Puram. \nFor Reservations call +91 7824810990 or just walk right in.\n\n[ casual dining, chennai restaurants, brunch spots in chennai, date night, live music, global flavours, all day dining, restaurants in alwarpet, eco friendly interior, sustainable interior ]",
+      "tag_description": "Watch short videos about chennairestaurants from people around the world.",
+      "scraped_at": "2026-10-26T07:30:10.524556"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennairestaurants",
+      "text": "The best lobster I have ever had..pluss its shabby’s restaurant so check it out🥳\n.\n.\n📍Fisherman’s Signature | Egmore | Chennai\n.\n.\n#explorechennai #trending #teamouting #teamoutingideas #viral #viralreels #tamil #trendingreels\n#chennalinfluencer #chennaifoodie #chennaifoodguide\n#chennaicafe #restaurantinchennai #chennaidesserts\n#fishermanssignature #snacks #newtochennai #chennalicecream #chetpet #lobsterchennai #cafeinchennai\n\n[chennai restaurants, chennai food blogger, chennai foodie,\nnew restaurant in chennai cafe in chennai ] [restaurants in egmore, restaurants in egmore, 2025, fyp, reel karo feel karo, fishermans signature chennai]",
+      "tag_description": "Watch short videos about chennairestaurants from people around the world.",
+      "scraped_at": "2026-10-26T07:30:10.524556"
+    },
+    {
+      "source": "instagram_ocr_llm",
+      "type": "ocr_reel",
+      "hashtag": "chennairestaurants",
+      "post_url": "https://www.instagram.com/reel/DK30BxPyLpl/",
+      "spot": "Zafrani",
+      "text": "Zafrani",
+      "scraped_at": "2026-10-26T07:30:22.248297"
+    },
+    {
+      "source": "instagram_ocr_llm",
+      "type": "ocr_reel",
+      "hashtag": "chennairestaurants",
+      "post_url": "https://www.instagram.com/reel/DK30BxPyLpl/",
+      "spot": "Nali ka gosh",
+      "text": "Nali ka gosh",
+      "scraped_at": "2026-10-26T07:30:22.248297"
+    },
+    {
+      "source": "instagram_ocr",
+      "type": "ocr_reel",
+      "hashtag": "chennairestaurants",
+      "post_url": "https://www.instagram.com/reel/DUinhOwE2Di/",
+      "spot": "North Indian Thali",
+      "text": "North Indian Thali",
+      "scraped_at": "2026-10-26T07:30:52.724393"
+    },
+    {
+      "source": "instagram_ocr",
+      "type": "ocr_reel",
+      "hashtag": "chennairestaurants",
+      "post_url": "https://www.instagram.com/reel/DUinhOwE2Di/",
+      "spot": "Thali Dastard",
+      "text": "Thali Dastard",
+      "scraped_at": "2026-10-26T07:30:52.724393"
+    },
+    {
+      "source": "instagram_ocr",
+      "type": "ocr_reel",
+      "hashtag": "chennairestaurants",
+      "post_url": "https://www.instagram.com/reel/DUinhOwE2Di/",
+      "spot": "Dai Wada",
+      "text": "Dai Wada",
+      "scraped_at": "2026-10-26T07:30:52.724393"
+    },
+    {
+      "source": "instagram_ocr",
+      "type": "ocr_reel",
+      "hashtag": "chennairestaurants",
+      "post_url": "https://www.instagram.com/reel/DUinhOwE2Di/",
+      "spot": "Mangro Bans",
+      "text": "Mangro Bans",
+      "scraped_at": "2026-10-26T07:30:52.724393"
+    },
+    {
+      "source": "instagram_ocr_llm",
+      "type": "ocr_reel",
+      "hashtag": "chennairestaurants",
+      "post_url": "https://www.instagram.com/reel/DVgOyH1E3qZ/",
+      "spot": "The Khan",
+      "text": "The Khan",
+      "scraped_at": "2026-10-26T07:32:00.475394"
+    },
+    {
+      "source": "instagram_ocr_llm",
+      "type": "ocr_reel",
+      "hashtag": "chennairestaurants",
+      "post_url": "https://www.instagram.com/reel/DVgOyH1E3qZ/",
+      "spot": "Kingsamird",
+      "text": "Kingsamird",
+      "scraped_at": "2026-10-26T07:32:00.475394"
+    },
+    {
+      "source": "instagram_ocr",
+      "type": "ocr_reel",
+      "hashtag": "chennairestaurants",
+      "post_url": "https://www.instagram.com/reel/DQwKgEOjHNX/",
+      "spot": "Pronek Dosa",
+      "text": "Pronek Dosa",
+      "scraped_at": "2026-10-26T07:32:17.579722"
+    },
+    {
+      "source": "instagram_ocr",
+      "type": "ocr_reel",
+      "hashtag": "chennairestaurants",
+      "post_url": "https://www.instagram.com/reel/DQwKgEOjHNX/",
+      "spot": "Ganapati Military Hotel",
+      "text": "Ganapati Military Hotel",
+      "scraped_at": "2026-10-26T07:32:17.579722"
+    },
+    {
+      "source": "instagram_ocr_llm",
+      "type": "ocr_reel",
+      "hashtag": "chennairestaurants",
+      "post_url": "https://www.instagram.com/reel/DQwKgEOjHNX/",
+      "spot": "Pronto Kupet",
+      "text": "Pronto Kupet",
+      "scraped_at": "2026-10-26T07:32:17.579722"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennaifoodie",
+      "text": "A perfect spot for dessert & ice cream 🍨 🍦lovers in Anna Nagar\n\nHad the most amazing Experience at Dumont 🍦🤍\n\nDumont , Dumont Ice Cream , Dumont Experimental Ice Cream ,  Experimental Ice Cream\n, Unique Ice Cream Experience ,Must Try Ice Cream , Ice Cream Experience ,New Ice Cream Spot ,Unexpected Flavours ,Unique Flavours , Crazy Ice Cream Flavours , Worth the Hype , My Ice Cream Experience , Chennai Food , Chennai Foodie ,Chennai Food Spots , Chennai Food Finds , Chennai Food Guide , Chennai Desserts\nChennai Ice Cream , Chennai Cafes , Chennai Must Try , Things To Do In Chennai , Best Ice Cream In Chennai , Best Desserts In Chennai , Unique Desserts In Chennai , ice Cream Lovers\n, Dessert Lovers , Foodie Finds,Hidden Gems In Chennai,\nNew Food Places In Chennai,Viral Food In Chennai,Food ",
+      "tag_description": "Watch short videos about chennaifoodie from people around the world.",
+      "scraped_at": "2026-10-26T07:32:37.094418"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennaifoodie",
+      "text": "Comment for location📍\n.\n.\n.\n#chennaifood #foodblogger #hiddenspot #panipuri #explore \n[underrated spot, hidden foodspot, panipuri, Chennai, affordable, food blogger, Chennai foodie, OG spot]",
+      "tag_description": "Watch short videos about chennaifoodie from people around the world.",
+      "scraped_at": "2026-10-26T07:32:37.094418"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennaifoodie",
+      "text": "Vanakkam Purasawalkam, the wait is over! We’re open to all from tomorrow - 10th Sept 2025✨\n\nWe can’t wait to serve you🤗\n\n#geethamveg #newlaunch #chennai #purasawalkam #chennaifoodie #opening #grandlaunch #foodie \n\n(Geetham Veg, Chennai, Pure Veg, New Launch, Purasawalkam, Kilpauk, New Restaurants in Chennai, Veg Restaurant in Chennai, Geetham in Purasawalkam, Chennai Foodie)",
+      "tag_description": "Watch short videos about chennaifoodie from people around the world.",
+      "scraped_at": "2026-10-26T07:32:37.094418"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennaifoodie",
+      "text": "You showed so much love on part 1 that I had to make a part 2 as well! So many of my personal favourites in this 🤌🏼😋\n\nAlso, don’t forget to add your favourites below! ❤️\n\n[Restaurant Recommendations, Chennai Influencers, Chennai Foodie, Chennai Cafés, Budget Friendly spots, Content Creators, Food blogger]",
+      "tag_description": "Watch short videos about chennaifoodie from people around the world.",
+      "scraped_at": "2026-10-26T07:32:37.094418"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennaifoodie",
+      "text": "Definitely adding this spot to my Chennai must-try list!\n\nPorca & Vaca Chennai, Porca and Vaca Alwarpet, best burger in Chennai, chicken burger Chennai, burger places in Chennai, must try food in Chennai, Chennai food spots, Alwarpet restaurants, Alwarpet food spots, Chennai food review, Chennai restaurant review, continental food Chennai, pizza in Chennai, seafood pizza Chennai, hidden food spots Chennai, Chennai foodie, Tamil food review, Tamil food vlog\n\n#ChennaiFood #ChennaiFoodie #ChennaiBurgers #FoodReview #TamilFoodVlog",
+      "tag_description": "Watch short videos about chennaifoodie from people around the world.",
+      "scraped_at": "2026-10-26T07:32:37.094418"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennaifoodie",
+      "text": "Old flavours, elevated. ✨🌴\nAuthentic South Indian flavours with a fine-dining touch at Savya Rasa. 🤌🏼\n\n#SavyaRasa #ChennaiFoodie #SouthIndianFood #viral #ChennaiRestaurants\n\n[Savya Rasa, Chennai food, South Indian food, fine dining, Chennai foodie, authentic cuisine, South Indian cuisine, Chennai eats, food guide, Chennai restaurants, Mutton Paya, Poricha Parotta, Rajahmundry Chicken, Muttam Prawns, Egg Appam, Mango Pudding, filter coffee, food blogger, Chennai food blogger, foodie]",
+      "tag_description": "Watch short videos about chennaifoodie from people around the world.",
+      "scraped_at": "2026-10-26T07:32:37.094418"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennaifoodie",
+      "text": "Guess the location in comments🪞🪄🍯🌙🛎️💛\n•\n•\n•\n[Aastha Open Packet Restaurant, Delhi Highway, OMR, hidden spots, Chennai hidden spots, Chennai food, food spots, Chennai foodie, OMR restaurants]\n#foodlover #chennairestaurant #restaurants #chennai foodie",
+      "tag_description": "Watch short videos about chennaifoodie from people around the world.",
+      "scraped_at": "2026-10-26T07:32:37.094418"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennaifoodie",
+      "text": "Chennai’s food scene is better with these lucky draws🥢\n\nFar east in Nungambakkam is turned 4 and they have a unique anniversary menu which is amazing!! I absolutely loved the hanging chicken with that thai chilli jam and that pandan custard toast with coconut ice cream. \n\nYou have a chance of winning two tickets to Malaysia/ Thailand with this lucky draws and a few vouchers too! \n\n📍Far east, Nungambakkam \n\n#collab \n[fyp, namma chennai, chennai, platessandpalates, chennai influencer, chennai food blogger, chennai food guide, Chennai foodie, chennai food, restaurants in chennai, asian restaurant in Chennai, restaurants of chennai, restaurants in nungambakkam, asian restaurant in nungambakkam, viral reel, viral in chennai, explore page, instagram algorithm, viral]",
+      "tag_description": "Watch short videos about chennaifoodie from people around the world.",
+      "scraped_at": "2026-10-26T07:32:37.094418"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennaifoodie",
+      "text": "What if I told you ₹80 is enough for a proper tea-time treat? 👀☕\n\nThis little spot near Loyola College serves some seriously pocket-friendly tea & snacks! 🔥\n\n☕ Dum Tea – ₹20\n🍗 Chicken Cutlet – ₹25\n🧀 Cheese Bun – ₹35\n\nWhether it’s a quick evening break or a casual catch-up with friends, this place is worth adding to your food hunt list! ✨\n\n📍 Paal Tea, Nungambakkam\n\nBudget-friendly + tasty + quick = Tea break sorted! ❤️\n\nPaal Tea, Nungambakkam, Chennai, Chennai food, Nungambakkam food, Loyola College, tea shop Chennai, hidden gems in Chennai, budget eats Chennai, pocket friendly food, tea and snacks, evening snacks Chennai, affordable food Chennai, best tea spots Chennai, Chennai food spots, Chennai food blogger, Chennai foodie, street food Chennai, budget friendly eats, local food Chennai, ",
+      "tag_description": "Watch short videos about chennaifoodie from people around the world.",
+      "scraped_at": "2026-10-26T07:32:37.094418"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennaifoodie",
+      "text": "Late-night cravings have ONE destination. 🌙🍨 And its @creamstone.official \n\n[ Trisha Sivakumar, Trisha Sivakumar reels, Trisha Sivakumar Chennai, Chennai content creator, Chennai influencer, Tamil content creator, Tamil influencer, Tanglish creator, South Indian creator, Gen Z creator, Chennai lifestyle creator, Chennai food creator, Chennai foodie, Chennai food reels, Chennai food spots, Chennai hangout spots, Chennai dessert spots, Chennai ice cream spots, Chennai nightlife, Chennai late night spots, late night cravings, late night ice cream Chennai, late night food Chennai, ice cream lover, ice cream cravings, dessert lover, Creamstone, Creamstone Chennai, Creamstone ice cream, handcrafted ice cream, frozen stone ice cream, Willy Wonka Creamstone, Nuts Overload Creamstone, chocolate lov",
+      "tag_description": "Watch short videos about chennaifoodie from people around the world.",
+      "scraped_at": "2026-10-26T07:32:37.094418"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennaifoodie",
+      "text": "@brokenbridgecafebyradioroom , Ra Puram \n\n#fyp #explorepage #aestheticcafe #chennai #cafesofindia \n\n(Chennai Cafe, Chennai Cafes, Chennai People, Chennai Aesthetic, Aesthetic Cafe Chennai, Luxury Cafe Chennai, Best Cafes in Chennai, Chennai Foodie, Chennai Food Bloggers, Chennai Food Vlog, Chennai Restaurants, Chennai Nightlife, URi Cafe, Somerset Chennai, Kebabs Chennai, BBQ Chennai, Barbeque Chennai, Drinks Chennai, Broken Bridge Chennai, House of Cheese Chennai, Celebrity Cafe Chennai, Tamil Celebrities, Chennai Celebrities, Celebrity Spots Chennai, Celebrity Hangout Chennai, Chennai Luxury Dining, Chennai Food Scene, Chennai Trending Places, Chennai Instagrammable Places, Chennai Must Try Places)",
+      "tag_description": "Watch short videos about chennaifoodie from people around the world.",
+      "scraped_at": "2026-10-26T07:32:37.094418"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennaifoodie",
+      "text": "Randomly spotted Raju Momos in Anna Nagar and decided to give it a try! 🥟\n\nTried the Pan-Fried Chicken Momo & Steamed Veg Momo both were really good! 😋\n\nBut that crispy Pan-Fried Chicken Momo 😮‍💨❤️\n\n📍 Raju Momos, Anna Nagar\n\nMomo lovers, have you tried this place yet? 👇\n\n[Raju Momos, Anna Nagar, Chennai Food, Momos, Food Spot, Chennai Foodie, Pan Fried Momos, Veg Momos]\n\n#rajumomos #annanagar #momoslover #momos #chennaifoodguide",
+      "tag_description": "Watch short videos about chennaifoodie from people around the world.",
+      "scraped_at": "2026-10-26T07:32:37.094418"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennaifoodie",
+      "text": "This stall in Madipakkam Lake View Road is perfect for dessert lovers 😃 Available on weekends \n@nivas__kitchen \n.\n.\n.\n.\n#foodblogger #dessertlovers #viralreels #chocoatelover #foodies \n\n[Dessert Lover, Chennai Foodie, Chennai Finds, Blinkit Finds, Chocolate Lover, Viral Finds, Viral Foods, Indian Food, Foodies, Yummy Food, Indian Recipes, Tamil Reels, Viral Reels, Food Blogger ]",
+      "tag_description": "Watch short videos about chennaifoodie from people around the world.",
+      "scraped_at": "2026-10-26T07:32:37.094418"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennaifoodie",
+      "text": "You probably know SRM for its university... but did you know they have a hotel too? \n\nFrom a cozy ambience to a buffet featuring a different cuisine every day, this place was definitely worth the visit.\n\n📍SRM Hotel, Kattankulathur\n\nSave this reel for your next buffet plan and tag your foodie gang! \n\n{SRM Hotel, Kattankulathur, Buffet Chennai, Daily Buffet, Multi Cuisine Buffet, Family Lunch, Weekend Buffet, Chennai Foodie, Buffet Lovers, Premium Ambience, Date Lunch, Viral, Weekend plans, Hidden, Buffet, Explore Chennai, Food Spots Chennai, GST Road, Trending}\n\n#fyp #love #trendingreels #food #instagram",
+      "tag_description": "Watch short videos about chennaifoodie from people around the world.",
+      "scraped_at": "2026-10-26T07:32:37.094418"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennaifoodie",
+      "text": "When in Madurai, we’ve got to be a Madurai ponnu!\nWoke up for Meenakshi Amman, shopped some pretty Sungudi sarees✨🛍️ and had some Sugar Rush with these sweets and the long fought potlam kezhangu! I’ve been wanting to try this for such a long time after seeing so many recipes on the internet. Was sooo yummy!\nCheck it out and let me know how you liked it in the comments below!\n📍 Aadhikaalathu mittai kadai\n72/73, E Avani Moola St, Madurai Main, Madurai, Tamil Nadu 625001\n.\n#madurai #maduraponnu #bloggerlife #chennai #fyp\n.\nFood blogger, Chennai, Fyp, Blogger Life, Chennai Foodie, Vegetarian, Madurai, Potlam kezhangu, Sides",
+      "tag_description": "Watch short videos about chennaifoodie from people around the world.",
+      "scraped_at": "2026-10-26T07:32:37.094418"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennaifoodie",
+      "text": "Manis Dum Biryani 🍗🔥 | Kebab Biryani in Chennai!\nIf you’re a true biryani lover, this one deserves a spot on your Chennai food list 🤤🍚🔥 The flavourful dum biryani + juicy kebab combo is the kind of food that makes you go back for another bite!\n\nChennai biryani lovers — would you try this combo? 👀👇\n\n(Manis Dum Biryani, Mani’s Dum Biryani, Manis Biryani Chennai, dum biryani Chennai, kebab biryani Chennai, kebab biryani, best biryani in Chennai, biryani in Chennai, Chennai biryani, Chennai food, Chennai food spots, Chennai food vlog, Chennai food hunt, Chennai foodie, Chennai food lovers, best food in Chennai, must try food Chennai, non veg food Chennai, chicken biryani Chennai, dum biryani, chicken kebab, kebab Chennai, biryani lovers, biryani lover, Tamil food, Tamil Nadu food, South Indian",
+      "tag_description": "Watch short videos about chennaifoodie from people around the world.",
+      "scraped_at": "2026-10-26T07:32:37.094418"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennaifoodie",
+      "text": "Mogappair just got a little sweeter! 🤎✨\nFound another dessert spot for your sweet cravings 🍰🥹\nPart 2 of my Mogappair Finds series — save this one for later! 📍🤍\n\n#fyp #mogappair #laban #chennaifoodblogger #reelsindia \n\n[Mogappair Finds, Mogappair West, Dessert Shop, Dessert Spot, Dessert Cravings, Sweet Cravings, Mogappair Food, Chennai Food, Chennai Foodie, Chennai Desserts, Food Spots In Chennai, Newly Opened Chennai, Things To Do In Mogappair, Mogappair Eats]",
+      "tag_description": "Watch short videos about chennaifoodie from people around the world.",
+      "scraped_at": "2026-10-26T07:32:37.094418"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennaifoodie",
+      "text": "If you're looking for one of the BEST cheese puff in Chennai, you NEED to try this!\n.\nSri Radhay chat \nNo 33/I, Ritherdon Rd, near Nilgiris super market, Vepery, Chennai, Tamil Nadu\n.\nSave this spot for your next food hunt & send this to someone who NEEDS to try it!\n.\nChennai food, Chennai food vlog, Chennai food blogger, Chennai food spots, Chennai food guide, Chennai street food, Chennai eats, Chennai foodie, Chennai food reels, Chennai food review, best food in Chennai, must try food Chennai, hidden food spots Chennai, affordable food Chennai, local food Chennai, Tamil Nadu food, Chennai street eats, food places in Chennai, Chennai food recommendations, Sowcarpet food, Chennai food exploration\n.\n.\n.\n#ChennaiFood #ChennaiFoodie #ChennaiEats #ChennaiFoodVlog #ChennaiFoodBlogger",
+      "tag_description": "Watch short videos about chennaifoodie from people around the world.",
+      "scraped_at": "2026-10-26T07:32:37.094418"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennaifoodie",
+      "text": "I can go quickly from 😭 to 🥰\n\n[dessert mood, dessert cravings, dessert lover, chocolate cake, chocolate dessert, cake lover, sweet cravings, food cravings, dessert therapy, comfort food, foodie, food reels, relatable reels, trending reels, Chennai foodie, Tamil foodie, South Indian foodie, cafe desserts, bakery desserts]\n\n#reels #relatable #trending #foodie #fypシ゚",
+      "tag_description": "Watch short videos about chennaifoodie from people around the world.",
+      "scraped_at": "2026-10-26T07:32:37.094418"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennaifoodie",
+      "text": "The viral Guava Chilli Ice Cream is finally here at Havmor Havfunn, and trust me, the sweet + tangy + spicy combo hits different! 🔥🍦\n\nPlus, there’s a Buy 1 Get 1 offer on selected fruit-based ice cream scoops for a limited time at Havmor💥\n\nIf you’re a Chennai foodie looking for a new ice cream spot in Chennai, this one definitely deserves a try! 👀✨\n\n📍 Havmor Havfunn Parlour, Velachery,Chennai\n\n[Guava Chilli Ice Cream, Havmor Havfunn, Havmor Ice Cream, Chennai Ice Cream, Annanagar Ice Cream, Chennai Foodie, Chennai Food, Viral Ice Cream, Fruit Ice Cream, B1G1 Ice Cream Offer, Buy 1 Get 1 Offer, Ice cream]\n\n#havmor #guavachilli #viral #trend #velachery",
+      "tag_description": "Watch short videos about chennaifoodie from people around the world.",
+      "scraped_at": "2026-10-26T07:32:37.094418"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennaifoodie",
+      "text": "🧡 Caramel Pudding at Mount Road 🧡 \n\n(Chennai Desserts, Sweet Treats, Traditional Indian Sweets, Dessert Lover, South Indian Sweets, Sweet Tooth, Chennai Foodie, Sweet Delights, Famous street foods,Street Food, Foodie, Namma Chennai, Street Food,Chennai Street Food, Foodie, Namma Chennai, Street Food India, Food Vlogger, South Indian Food)\n\n📍 Location: Sheriff Cafeteria, Mount Road \n\n#dessert #food #caramelpudding #reels #fyp",
+      "tag_description": "Watch short videos about chennaifoodie from people around the world.",
+      "scraped_at": "2026-10-26T07:32:37.094418"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennaifoodie",
+      "text": "Tender Nalli. Slow-roasted masala. Deep southern Tamil flavours clinging to every piece.\n\nOur Kayalpattinam Nalli Roast draws inspiration from the bold, spice-forward cooking traditions of Kayalpattinam — where mutton, masala and patience come together to create something deeply satisfying.\n\nThe Nalli is cooked patiently until tender, then finished with onions, tomatoes and aromatic spices, allowing the masala to reduce and roast until it beautifully coats the meat.\n\nThe result is everything a proper Nalli Roast should be — rich, meaty, intensely spiced and packed with slow-cooked flavour.\n\nTear into a flaky parotta. Scoop up that roasted masala. Get into the tender Nalli. And don’t leave that last bit of masala behind. 🤌🔥\n\nSome dishes don’t need reinvention.\nThey need time, spice and prop",
+      "tag_description": "Watch short videos about chennaifoodie from people around the world.",
+      "scraped_at": "2026-10-26T07:32:37.094418"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennaifoodie",
+      "text": "FILE #001: 3 DOTS 🔎☕️\n\nFour items. One investigation. 👀\nBut was 3 Dots, Anna Nagar actually worth the hype?\nFrom the Triple Indulgence Brownie 🍫 to the Biscoff Affogato ☕️, Nutella Iced Delight 🍫🥤 and Strawberry Blue Iced Latte 🍓💙 — the evidence is officially in. 🕵🏻‍♀️\nAnd the verdict? CASE CLOSED. 🔎✅\n.\n.\n.\n.\nChennai Food Files, Chennai food, Chennai food blogger, Chennai food spots, Chennai cafes, Chennai cafe hopping, Chennai food recommendations, Anna Nagar cafes, Anna Nagar food, Chennai desserts, Chennai coffee, Chennai foodie, Chennai food guide, Chennai eats, best cafes in Chennai, food places in Chennai, college food spots Chennai, Chennai food hunt, Chennai cafe recommendations\n.\n.\n.\n.\n.\n\n#chennai #chennaifoodfiles #cafereels #foodreels",
+      "tag_description": "Watch short videos about chennaifoodie from people around the world.",
+      "scraped_at": "2026-10-26T07:32:37.094418"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennaifoodie",
+      "text": "Anna Nagar’s new late-night favourite! 🌙✨ Open till 2 AM and the perfect spot for your next hangout.\n\nTried the Mango Thickshake, Milo Thickshake, Biscoff Shake, Korean Cheese Bun & Triple Chocolate Brownie with Ice Cream—must try! 🤍\n\nAnna Nagar, Chennai Food, Chennai Foodie, Late Night Food, BLND Lovin, Thickshake, Biscoff Shake, Mango Thickshake, Milo Thickshake, Korean Cheese Bun, Brownie with Ice Cream, Chennai Cafes, Chennai Eats, Food Reels, Weekend Plans\n\n#fypppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp #fyp #trendingreels #explorepage #reelsinstagram",
+      "tag_description": "Watch short videos about chennaifoodie from people around the world.",
+      "scraped_at": "2026-10-26T07:32:37.094418"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennaifoodie",
+      "text": "This place really has one of the best Italian food in Chennai and I can’t wait to go back to @lazyleopard_chennai ♥️♥️ I really loved their Algio olio crema it was like the perfect version of pasta and their Foccacia with garlic butter 🫨🫨🫨\n\n{ Chennai foodie , Italian food in Chennai , pizzas , pastas , Italian , Italian cuisine, Chennai food places , explore Chennai }",
+      "tag_description": "Watch short videos about chennaifoodie from people around the world.",
+      "scraped_at": "2026-10-26T07:32:37.094418"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennaifoodie",
+      "text": "Unique meat spot la sapta polaaam? 👀🥩\n\n📍 Porca & Vaca, Alwarpet, Chennai\n\nWhat we tried:\n🍤 Prawn Garlic White Sauce\n🍔 Chicken Fried Burger\n🍕 Chicken & Pesto Pizza\n🤎 Tiramisu\n\nEverything was really good! Definitely a must try spot in Chennai if you’re a meat lover. 🥩🔥\n\nSave this reel for your next food hunt! ❤️\n\n{ Porca & Vaca, Porca Vaca Chennai, Alwarpet Food, Chennai Food, Chennai Food Spots, Chennai Restaurants, Meat Lovers Chennai, Meat Spot Chennai, Chicken Burger Chennai, Pesto Pizza Chennai, Tiramisu Chennai, Prawn Garlic White Sauce, Fine Dining Chennai, Chennai Foodie, Namma Chennai }\n\n#chennaifoodguide\n\n#chennaifoodspots\n\n#chennaidiaries\n\n#chennai\n\n#collaboration",
+      "tag_description": "Watch short videos about chennaifoodie from people around the world.",
+      "scraped_at": "2026-10-26T07:32:37.094418"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennaifoodie",
+      "text": "Follow me for more such Chennai finds 🤌🏻❤️\nYou will thank me for recommending their Lotus Biscoff Rabdi🤏😍\nSo Kailash Parbat has opened their new outlet at Anna Nagar📍and it has amazing ambiance and food to explore with your family & friends 🙈🥳\nAnd let me know by voting 🗳️ in the poll 👇🏻 below 💃\n\n#foodie #vegetarian #chennaifoodie #chennai #viral \n\n(Chennai foodie,Pure veg restaurant,Annanagar,Vegetarian,chaat,Trending,viral,explore)",
+      "tag_description": "Watch short videos about chennaifoodie from people around the world.",
+      "scraped_at": "2026-10-26T07:32:37.094418"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennaifoodie",
+      "text": "@helloo.d99 If you love trying unique food varieties, D99 is definitely worth checking out! 😍\n\nChennai food, Chennai foodie, Chennai foodies, Chennai food vlog, Chennai food blogger, Chennai eats, Chennai restaurants, Chennai food spots, Chennai food recommendations, best food in Chennai, must try food Chennai, hidden gems Chennai, food places Chennai, Chennai street food, Chennai cafe, Chennai cafe hopping, unique food Chennai, fusion food Chennai, pizza dosa, dosa lovers, pizza lovers, waffle lovers, dessert lovers, mojito, food review, food reels, food content creator, foodie reels, food discovery, food exploration, trending food, viral food, must try food, Indian food, South Indian food, Tamil food, food inspiration, food lover, foodstagram, instafood, food photography, reels India, In",
+      "tag_description": "Watch short videos about chennaifoodie from people around the world.",
+      "scraped_at": "2026-10-26T07:32:37.094418"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennaifoodie",
+      "text": "📍Comment for location 🥟\n.\n.\n.\n#chennaifood #momos #foodblogger #hiddenspot #exlpore \n[underrated spot, hidden foodspot, momos, Chennai, affordable, food blogger, Chennai foodie, dumpling, taipo]",
+      "tag_description": "Watch short videos about chennaifoodie from people around the world.",
+      "scraped_at": "2026-10-26T07:32:37.094418"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennaifoodie",
+      "text": "Dear Porur, neenga ketinga, naanga vandhurum♥️🙈\n\nWe’ve brought the feast closer to your heart, and your home!\nVaanga, Saapdalam!🤌🏻\n\nTo Order: 7397 222 111\n\n#geethamveg #chennai #chennaifoodie #nammachennai #foodie #chennaifood #porur #itpark #ramachandra #dlf #lnt #rmz #chennaifood #explorepage #viral #southindianfood #newspot #newplace #fav #familyrestaurant #chennaireels #chennairestaurant \n\n(Geetham Veg, New spot, New places to eat in Chennai, Chennai Foodie, Explore Page, Viral Spot, Restaurants in Chennai, Family restaurant, vegetarian places in Chennai, veg food Chennai, new veg spots in Chennai, near Ramachandra, dlf, rmz, Porur)",
+      "tag_description": "Watch short videos about chennaifoodie from people around the world.",
+      "scraped_at": "2026-10-26T07:32:37.094418"
+    },
+    {
+      "source": "instagram_ocr_llm",
+      "type": "ocr_reel",
+      "hashtag": "chennaifoodie",
+      "post_url": "https://www.instagram.com/reel/Dc-dRw3z3R8/",
+      "spot": "Mulberry",
+      "text": "Mulberry",
+      "scraped_at": "2026-10-26T07:35:23.255560"
+    },
+    {
+      "source": "instagram_ocr_llm",
+      "type": "ocr_reel",
+      "hashtag": "chennaifoodie",
+      "post_url": "https://www.instagram.com/reel/Dc-dRw3z3R8/",
+      "spot": "ETC Elba trading",
+      "text": "ETC Elba trading",
+      "scraped_at": "2026-10-26T07:35:23.255560"
+    },
+    {
+      "source": "instagram_ocr_llm",
+      "type": "ocr_reel",
+      "hashtag": "chennaifoodie",
+      "post_url": "https://www.instagram.com/reel/Dc-dRw3z3R8/",
+      "spot": "Thiramiswan Pathas",
+      "text": "Thiramiswan Pathas",
+      "scraped_at": "2026-10-26T07:35:23.255560"
+    },
+    {
+      "source": "instagram_ocr_llm",
+      "type": "ocr_reel",
+      "hashtag": "chennaifoodie",
+      "post_url": "https://www.instagram.com/reel/Dc-dRw3z3R8/",
+      "spot": "Yumi",
+      "text": "Yumi",
+      "scraped_at": "2026-10-26T07:35:23.255560"
+    },
+    {
+      "source": "instagram_ocr_llm",
+      "type": "ocr_reel",
+      "hashtag": "chennaifoodie",
+      "post_url": "https://www.instagram.com/reel/Dc-dRw3z3R8/",
+      "spot": "Eventide",
+      "text": "Eventide",
+      "scraped_at": "2026-10-26T07:35:23.255560"
+    },
+    {
+      "source": "instagram_ocr",
+      "type": "ocr_reel",
+      "hashtag": "chennaifoodie",
+      "post_url": "https://www.instagram.com/reel/Dd6e6OLvx12/",
+      "spot": "A Continental Food",
+      "text": "A Continental Food",
+      "scraped_at": "2026-10-26T07:35:35.007856"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennaieats",
+      "text": "𝗕𝘂𝗿𝗿𝗶𝘁𝗼𝘀 𝗗𝗼𝗻𝗲 𝗥𝗶𝗴𝗵𝘁 \n\nDive into the flavours of Mexico with burritos packed with fresh ingredients and rich, balanced taste. Every wrap is made to be wholesome, flavourful, and deeply satisfying. \n\n📍 EST \n🗓️ Entire November \n⏰ 11:00 AM – 8:00 PM \n\n📲 To Know More: 044 3085 5555 / 044 2225 5555 / +91 95000 11940 \n\n#EST #HiltonHospitality #Hilton #HiltonChennai \n\n[Mexican Flavours, Chennai Foodie, Where Chennai Eats, Hilton Chennai Dining]",
+      "tag_description": "Watch short videos about chennaieats from people around the world.",
+      "scraped_at": "2026-10-26T07:35:52.955617"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennaieats",
+      "text": "Client review- The food from RR Kitchens was absolutely delicious. Every dish was rich in flavor and tasted like home. Every dish was perfectly prepared, full of flavor, and left a lasting impression on all our guests.\n\nThat’s the RR Kitchens experience.\n📩 DM us for catering bookings!\n📞Call us at +91 98411 56665 \n\n[RR Kitchens, Event Eats, Catering Vibes, Wedding Breakfast, Chennai Eats, Wedding planner, Ceremony Planner, Food Festival, Wedding",
+      "tag_description": "Watch short videos about chennaieats from people around the world.",
+      "scraped_at": "2026-10-26T07:35:52.955617"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennaieats",
+      "text": "No money? 💸 Let’s go to Fusk-it.\nNeed a break? Let’s go to Fusk-it.\nTrip mood? 🎒 Still… let’s go to Fusk-it\n\nBecause some cravings don’t wait for reasons, they wait for #FUSKIT 😍\nVanga chellangala! ✨\n\n{FuskitSpecials, FoodieMood, Chennai Eats, FuskitVibes}",
+      "tag_description": "Watch short videos about chennaieats from people around the world.",
+      "scraped_at": "2026-10-26T07:35:52.955617"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennaieats",
+      "text": "Looking for that authentic taste? ☕️✨ From the first sip of Karuppati Coffee to the last bite of their famous coconut oil Halwa, Aaladipattiyan is a true treat! Fresh, natural, and absolutely delicious.\n\nThere's a reason we keep coming back every week! 🤤\n\n📍 Visit us in Chennai, Chengalpattu, Kanchipuram, or Tiruvallur. \n🏡 With 65+ branches, we’re always nearby! \n🛒 Shop your favorites online: https://halwakadai.com\n\n#Aaladipattiyan #KaruppatiCoffee #ChennaiFoodie #SouthIndianSweets #HalwaLove \n\n[ Natural Food, Traditional Taste, Chennai Eats, Healthy Sweets, TamilNadu Food]",
+      "tag_description": "Watch short videos about chennaieats from people around the world.",
+      "scraped_at": "2026-10-26T07:35:52.955617"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennaieats",
+      "text": "This Mother’s Day, let’s celebrate the true chef behind every comfort meal — because nothing beats the love and magic of maa ke haath ka khana.👩🏻‍🍳🍛\n\nHappy Mother’s Day to all the incredible moms out there!💖\n\nOrder home like food from Mantras Pure Veg Restaurant!\n\n[Mother’s day, Mantras Veg Restaurant, Maa Ke Haath Ka Khana, Unseen Chennai, Food talk Chennai, Chennai Eats, Kilpauk]\n\n#happymothersday #mantraskilpauk #mantraspureveg #mantras #chennaieats #unseenchennai #foodtalkchennai",
+      "tag_description": "Watch short videos about chennaieats from people around the world.",
+      "scraped_at": "2026-10-26T07:35:52.955617"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennaieats",
+      "text": "Tag That Friend on Puratasi maasam!.\n\nVisit us now and taste the tradition!\n🛵 Available on Swiggy & Zomato\n🍽️ Take Away & Dine-in options available\n\nOur branches📍: Vadapalani, Royapuram, Tondiarpet, Washermenpet, New Washermenpet, Egmore\nContact us : 9884804919,9884804915,9884804920\n\n[Puratasi Special, Puratasi Maasam, Chicken Lolipop, Hotel Pandias, Foddie Heaven, Can't stop Picking, Pandias Special, Grill Chicken,Chicken biriyani,  Chicken Grill, Hotel Pandia's, biriyani, Chicken Biriyani, Non Veg Hotel, Chettinad Special, Hotel Pandias,Authentic Flavours, Crispy juicy Magic, Foodie Find, Chennai Eats]",
+      "tag_description": "Watch short videos about chennaieats from people around the world.",
+      "scraped_at": "2026-10-26T07:35:52.955617"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennaieats",
+      "text": "The only SAMADHANAM I accept!\n\nSpecial Bangalore dosa exclusively available at Porur outlet \n⏰ Timing- 7 AM - 2 AM\n\n(Sangeetha Veg Restaurant, Best Coffee in Chennai, Coffee Lovers, Coffee Moments, Chennai Food, Chennai Eats, Indian Vegetarian Restaurant, Coffee Time, Authentic Flavours)\n\n#offers #TamilCulture #ChennaiFood #SangeethaVeg #since1985",
+      "tag_description": "Watch short videos about chennaieats from people around the world.",
+      "scraped_at": "2026-10-26T07:35:52.955617"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennaieats",
+      "text": "There’s always room for one more plate. 🍽️\nBecause the best moments are made around the table. ♥️\n\n#Parambriym #SouthIndianCuisine #FoodReels #IndianCuisine #FoodLovers \n[South Indian food pairings, Chennai fine dining, best dish combinations, traditional South Indian dishes, signature restaurant pairings, authentic South Indian cuisine, premium restaurant Chennai, Parambriym dishes, Authentic Flavours, Fine dining, Chennai Eats.]",
+      "tag_description": "Watch short videos about chennaieats from people around the world.",
+      "scraped_at": "2026-10-26T07:35:52.955617"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennaieats",
+      "text": "Lose yourself in the magic of Morocco✨\n\nStep into Ignna’s rooftop escape where every detail whispers calm, charm and a little wanderlust\n\n#Ignna #MoroccanVibes #RooftopEscape #ChennaiEats #AmbienceGoals #WeekendPlans #EscapeTheOrdinary\n\n[Ignna, Moroccan Vibes, Rooftop Escape, Chennai Eats, Ambience Goals, Weekend Plans, Escape The Ordinary]",
+      "tag_description": "Watch short videos about chennaieats from people around the world.",
+      "scraped_at": "2026-10-26T07:35:52.955617"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennaieats",
+      "text": "And he really did 😭😂 We love these silly little moments with our team because at Madras Kneads, it’s always a mix of good vibes + great food.\n\nThe rain’s already here… so why aren’t you? 🌧️🍞 Come for the laughs. Stay for the buns, babka & bomboloni 🫶\n\n📍 Madras Kneads, Nungambakkam\n\n(Madras Kneads, Korean Garlic Bun, Bomboloni, Nutella Bomboloni, Babka, Tart, Mini Desserts, Artisan Bakery Chennai, Bakery in Nungambakkam, Dessert Spot Chennai, Instagrammable Desserts, Best Bakery Chennai, Sweet and Savory, Bread and Buns, Local Bakery Chennai, Madras Kneads Desserts, Dessert Cravings, PinterestCore Food, Bakery Goals, Nungambakkam Hotspot, Chennai Foodies, Chocolate Dessert, Bakery Chennai, Madras Kneads Moments, Rainy Day Treats, Cozy Food Mood, Cafe in Nungambakkam, Chennai Eats)",
+      "tag_description": "Watch short videos about chennaieats from people around the world.",
+      "scraped_at": "2026-10-26T07:35:52.955617"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennaieats",
+      "text": "Every bite of our Vada carries the warmth of home and the love of tradition – made just the way amma did.\n\nThat’s the RR Kitchens experience. \n📩 DM us for catering bookings!\n📞Call us at +91 98411 56665 \n\n[RR Kitchens, Event Eats, Catering Vibes, Wedding Breakfast, Chennai Eats, Wedding planner, Ceremony Planner, Food Festival, Wedding celebration]",
+      "tag_description": "Watch short videos about chennaieats from people around the world.",
+      "scraped_at": "2026-10-26T07:35:52.955617"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennaieats",
+      "text": "🔥 Pandia’s in Trending! 🔥\nBecause some flavours never fade — they stay Forever in Taste, Forever in Trend.\n\nVisit us now and taste the tradition!\n🛵 Available on Swiggy & Zomato\n🍽️ Take Away & Dine-in options available\n\nOur branches📍: Vadapalani, Royapuram, Tondiarpet, Washermenpet, New Washermenpet, Egmore\nContact us : 9884804919,9884804915,9884804920\n\n[Pandias Trending, Forever Flavour, Foodie Trend, Taste That Lasts, Hotel pandias Meal, Hotel Pandias, Foddie Heaven, Can't stop Picking, Pandias Special, Grill Chicken,Chicken biriyani,  Chicken Grill, Hotel Pandia's, biriyani, Chicken Biriyani, Non Veg Hotel, Chettinad Special, Hotel Pandias,Authentic Flavours, Crispy juicy Magic, Foodie Find, Chennai Eats]",
+      "tag_description": "Watch short videos about chennaieats from people around the world.",
+      "scraped_at": "2026-10-26T07:35:52.955617"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennaieats",
+      "text": "For Episode 2 of Chennai Days, @pragathiguru takes us through a perfect Margazhi afternoon starting with a comforting lunch by @mount_battenmaniiyercatering and ending with a soulful Carnatic Sabha.\n\nHaving grown up singing through Chennai’s Margazhi seasons, Pragathi shares Margazhi the way it’s always felt to her. Because in Chennai, Margazhi isn’t just a season. It’s a feeling. 🫶\n\n[Chennai Servd, Servd India, Servd by Swiggy, Food, Chennai Eats, Chennai Food Guide, Restaurants in Chennai, Tamil breakfast, Filter Coffee, Pragathi Guru, Margazhi in Chennai, Sabha Canteen, Festivals in Chennai, Sabha Catering]",
+      "tag_description": "Watch short videos about chennaieats from people around the world.",
+      "scraped_at": "2026-10-26T07:35:52.955617"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennaieats",
+      "text": "Which South Indian dish can you never say no to? 😍👇\n\n(Sangeetha Veg Restaurant, South Indian Food, Authentic Flavours, Chennai Food, Chennai Eats, Traditional Recipes, Pure Veg Restaurant, Filter Coffee, Dosa Lovers, Idli Sambar, Tamil Nadu Cuisine)\n\n#SangeethaVegRestaurant #FlavoursOfSouthIndia #ChennaiFoodie #SouthIndianCuisine",
+      "tag_description": "Watch short videos about chennaieats from people around the world.",
+      "scraped_at": "2026-10-26T07:35:52.955617"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennaieats",
+      "text": "Feeling low? We’ve got the remedy. 💛\nGood food, great vibes, and the comfort you didn’t know you needed — only at Ignna. ✨\n\n#Ignna #ComfortVibes #ChennaiEats #IgnnaByMidnightSun #GoodVibesOnly #FoodForTheSoul #FeelGoodEats\n\n[Ignna, Comfort Vibes, Chennai Eats, Ignna by Midnight Sun, Good Vibes Only, Food for the Soul, Feel Good Eats]",
+      "tag_description": "Watch short videos about chennaieats from people around the world.",
+      "scraped_at": "2026-10-26T07:35:52.955617"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennaieats",
+      "text": "10K reasons to celebrate ✨\n\nWe’re saying thank you the only way we know with Korean buns & Chicken baos that make life better.\n\nAs part of our 10K celebration, we asked our team “What’s your favourite item on the menu?” 🍞\n\nFor a limited time only:\n➡️ Korean Bun or Chicken Bao, just ₹100* each 🤍\nOffer valid until November 15 - visit in-store or order online!\n\nFrom 0 to 10K - every like, every bite, every Bomboloni counted. 🫶 Here’s to more flavour, more family, more food love 💛\n\n📍 Madras Kneads, Nungambakkam\n\n(Madras Kneads, Madras Kneads 10K, Korean Garlic Bun, Chicken Bao, Bakery in Nungambakkam, Best Bakery Chennai, Artisan Bakery Chennai, Sweet and Savory, Bread and Buns, Local Bakery Chennai, Dessert Spot Chennai, PinterestCore Food, Bakery Goals, Nungambakkam Hotspot, Chennai Foodies,",
+      "tag_description": "Watch short videos about chennaieats from people around the world.",
+      "scraped_at": "2026-10-26T07:35:52.955617"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennaieats",
+      "text": "POV: You’re at an event, and the breakfast is actually amazing. 😍\nThe mini idlis melt in your mouth, the comforting pongal, and the soft Appam.\n\nThat’s the RR Kitchen's experience. Want in?\nFor catering bookings!\n📞Call us at +91 98411 56665 \n\n[RR Kitchen's, Event Eats, Catering Vibes, Wedding Breakfast, Chennai Eats, Wedding planner, Ceremony Planner, Food Festival, Wedding Caters, Best Caters in Chennai]",
+      "tag_description": "Watch short videos about chennaieats from people around the world.",
+      "scraped_at": "2026-10-26T07:35:52.955617"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennaieats",
+      "text": "Episode 3 of Chennai Days is a little extra personal. \n\nPragathi Guru takes us to her go-to bread omelette kiosk - the one that’s been there through long Vijay TV shoot days all the way until today. 🫶\n\n[Chennai Servd, Servd India, Servd by Swiggy, Food, Chennai Eats, Chennai Food Guide, Restaurants in Chennai, Bread omlette, Pragathi Guru, Food of Chennai, Street food in chennai, Best bread omlette in chennai, Vijay Television]",
+      "tag_description": "Watch short videos about chennaieats from people around the world.",
+      "scraped_at": "2026-10-26T07:35:52.955617"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennaieats",
+      "text": "For 40 years, he’s chosen Sangeetha for every meal, every celebration. 💛\nBecause some flavours feel like home.\nCome visit and relish the taste everyone loves.\n\n(Sangeetha Restaurants, Chennai Eats, Taste of Tradition, South Indian Food, Chennai Foodies, Family Restaurant, Authentic Flavours, Taste and Quality, Chennai Favourites)\n\n#SangeethaRestaurants #ChennaiEats #TasteOfTradition #Since1985 #SouthIndianFood #ChennaiFoodies #FamilyRestaurant #AuthenticFlavours #TasteAndQuality #ChennaiFavourites",
+      "tag_description": "Watch short videos about chennaieats from people around the world.",
+      "scraped_at": "2026-10-26T07:35:52.955617"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennaieats",
+      "text": "✨ Day or night, Ignna’s got the vibe just right. 🍸\nStep in, slow down, and soak in the aesthetic — where every corner tells a story of taste, style, and serenity. 🌿✨\n\n#Ignna #ChennaiEats #FineDiningChennai #IgnnaByMidnightSun #ChennaiRestaurants #CityVibes #DiningWithStyle #FoodieVibes\n\n[Ignna, Chennai Eats, Fine Dining Chennai, Ignna by Midnight Sun, Chennai Restaurants, City Vibes, Dining with Style, Foodie Vibes]",
+      "tag_description": "Watch short videos about chennaieats from people around the world.",
+      "scraped_at": "2026-10-26T07:35:52.955617"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennaieats",
+      "text": "Madras Kneads at the WTA 250 Tennis Championship\n\nGame. Set. Snack. 🎾✨\n\nMadras Kneads served more than just bakes at the WTA 250 Women’s Tennis Championship. we served energy, flavor and Chennai love 🧡\nFrom buttery buns to our signature Bomboloni, every bite matched the intensity on court 🍞🔥\n\nHere’s to great serves, better food and the best crowd ever.\n\n📍 Madras Kneads, Nungambakkam\n\n(Madras Kneads, WTA 250, SDAT Tennis Stadium, Women’s Tennis Championship, Tennis Chennai, Bakery Stall Chennai, Korean Garlic Bun, Bomboloni, Babka, Tart, Dessert Spot Chennai, Bakery in Nungambakkam, Sweet and Savory, Bread and Buns, Local Bakery Chennai, PinterestCore Food, Bakery Goals, Nungambakkam Hotspot, Chennai Foodies, Artisan Bakery Chennai, Madras Kneads Moments, Pop-Up Bakery Chennai, Event Stall ",
+      "tag_description": "Watch short videos about chennaieats from people around the world.",
+      "scraped_at": "2026-10-26T07:35:52.955617"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennaieats",
+      "text": "With every swirl of mehndi and the chime of valayal, a new chapter of grace and love unfolds. These moments aren’t just rituals. They’re memories wrapped in color and sound. 💚\n\nPerfect for Catering events, Family gatherings & Celebrations! \n\n📍 Book now & let us serve happiness on your plate! \n📞Call us : +91 98411 56665 \n\n[RR Kitchens, Mehndi , Man valayal, Celebration, Marriage Riyuals Event Eats, Catering Vibes, Wedding Breakfast, Chennai Eats, Wedding planner, Ceremony Planner, Food Festival, Wedding Caters, Best Caters in Chennai]",
+      "tag_description": "Watch short videos about chennaieats from people around the world.",
+      "scraped_at": "2026-10-26T07:35:52.955617"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennaieats",
+      "text": "From a lockdown experiment in a home kitchen to a cozy Kilpauk bakery- Beyond Loaf has come a long way.\n\nHere’s everything we tried:\n🧀 Korean Cream Cheese Buns\n🥮Mexican Mini\n🍩 Bombolinis\n🥯 Loaded Bagel\n🍅 Cherry Tomato Tart\n🍰 Choco Raspberry Cake\n🍫 Choco Hazelnut Cake\n🧄 Cheesy Garlic Bread\n🥙 Hummus on Toast\n🧀Cheese Platter\n\nSuch pretty looking bakes that tasted as good as they looked.  We were genuinely impressed (and very, very happy) 😄💛\n\n📍Beyond Loaf, Old no.9 New no.11 Vivekananda Road, Landmark:, opp. Patialia House, Chetpet, Chennai, Tamil Nadu 600031\n\n[Chennai Servd, Servd India, Servd by Swiggy, Food, Chennai Eats, Chennai Food Guide, Chennai Restaurants, Bakeries of Chennai, Artisanal breads, Must try in Chennai, Korean Cream Cheese Buns, Bombolinis,\n Kilpauk]",
+      "tag_description": "Watch short videos about chennaieats from people around the world.",
+      "scraped_at": "2026-10-26T07:35:52.955617"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennaieats",
+      "text": "Sweet, juicy and summer-ready 🥭🌞\n\nOur Mango & Jackfruit Summer Specials are here to cool you down and lift you up☀️🤌summer themed desserts and beverages now at IGNNA!\n\nFor reservations, call +91 90476 43786\n📍#58, Sterling Rd, Nungambakkam, CH - 34\n.\n.\n.\n.\n.\n.\n.\n#Ignna #SummerSpecials #MangoMadness #JackfruitJoy #ChennaiEats #TropicalTreats #FoodiesOfChennai\n\n[Ignna, Summer Specials, Mango Madness, Jackfruit Joy, Chennai Eats, Tropical Treats, Foodies Of Chennai]",
+      "tag_description": "Watch short videos about chennaieats from people around the world.",
+      "scraped_at": "2026-10-26T07:35:52.955617"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennaieats",
+      "text": "Japaan Chicken was made for Japanese traders in Erode who couldn’t handle the heat and now it’s the dish everyone lines up for at Erode Amman Mess. Pair it with flaky parotta and don’t leave without their iconic coconut pudding 🥥🍮Make sure you get yours before it sells out\n\nWe tried their;\n🐔Naatu Kozhi Biryani\n🍤Mangalore Prawn Roast \n🐑Mutton Kola Urundai \n🥥Coconut Pudding\n🍗Japan Chicken\n\n📍138, Habibullah Rd, Darmapuram, T. Nagar, Chennai, Tamil Nadu 600017\n\n[Chennai Servd, Servd India, Servd by Swiggy, Food, Chennai Eats, Chennai Food Guide, Chennai Restaurants, Dessert, Coconut Pudding, Erode Amman Mess, Japan Chicken, Biriyani, Kola Urundai, Prawn, Kongu Naadu, Tnagar]",
+      "tag_description": "Watch short videos about chennaieats from people around the world.",
+      "scraped_at": "2026-10-26T07:35:52.955617"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennaieats",
+      "text": "Sunshine on a plate ☀️🍮\n\nSay hello to our Mango Panna Cotta — smooth, creamy, and bursting with tropical vibes!\n\nFor reservations, call +91 90476 43786\n📍#58, Sterling Rd, Nungambakkam, CH - 34\n.\n.\n.\n.\n.\n#Ignna #SummerSpecials #MangoMagic #PannaCottaPerfection #ChennaiEats #SweetEscape #FoodReel\n\n[Ignna, Summer Specials, Mango Magic, Panna Cotta Perfection, Chennai Eats, Sweet Escape, Food Reel]",
+      "tag_description": "Watch short videos about chennaieats from people around the world.",
+      "scraped_at": "2026-10-26T07:35:52.955617"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennaieats",
+      "text": "These desserts look straight out of a Pinterest board - but they’re very real and very delicious 🍰✨ \nAt Lafayette in Nungambakkam, we tried: \n\n🥭 LA Mango Mousse \n🍫 Tiramisu Coffee Cup \n🍰 Red Velvet & Biscoff Mini Cakes \n🦐 Prawn Tempura \n🍔 Nashville Oyster Mushroom Burger \n🍗 Saucy Wings \n☕ Ocean Latte \n\n…oh and yes, we did eat the jiggly Capybara too 🐹💔 \n\nFrom desserts that look too cute to cut into, to food that hits the spot - Lafayette’s got it all!\n\n[Chennai Servd, Servd India, Servd by Swiggy, Food, Chennai Eats, Chennai Food Guide, Restaurants in Chennai, LA Fruit desserts, Entremets, best desserts in chennai, cafés in nungambakkam, Swiggy ]",
+      "tag_description": "Watch short videos about chennaieats from people around the world.",
+      "scraped_at": "2026-10-26T07:35:52.955617"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennaieats",
+      "text": "Weddings are vishesham. Guests coming home is a vishesham. And now… lunch at Vishesham is also a vishesham ♥️\n\nWe tried their Kari Virundu 🍗 - \n\nOur highlights in the meal were their \n\n🍖 Mutton Ghee Roast\n🍗 Kori Gassi\n 🥞 Appam & Mutton Stew\n\nHouse Pickles that stole  the show 😍\n 🍤 Prawn Pickle\n 🍖 Mutton Pickle\n 🐟 Fish Pickle\n 🌶️ Inji Puli\n\nAND their mocktails - \n🌾- Karumbu\n🪷- Malar Thuli \n\nEvery bite felt like it was made for a celebration. Because at Vishesham, even an ordinary afternoon turns into a vishesham.\n\n[Chennai Servd, Servd India, Servd by Swiggy, Food, Chennai Eats, Chennai Food Guide, Restaurants in Chennai, Indian Food, South indian food, South indian thali, Visesham, Restaurants in alwarpet, Non vegetarian meals]",
+      "tag_description": "Watch short videos about chennaieats from people around the world.",
+      "scraped_at": "2026-10-26T07:35:52.955617"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennaieats",
+      "text": "We found our new favourite pizzas at Za Pizza Cafe! It’s all aboutCrust Dippers here. Seriously, you don’t leave a single piece of crust behind, they are the perfect  for soaking up the flavour. We went all out dipping them into the incredible array of sauces, like 🧀Cheese Sauce, 🌿Pesto, 🌶️Chilli Crisp, 💣Chilli Oil,🫙 Ranch, 🔥Spicy Ranch, 🧄Garlic Aioli, and 🍯Fermented Hot Honey.\n\nWe also recommend:\n🧀Mozzereala Sticks\n🧄Garlic Parmesan Pillows\n🍗Chicken Tenders\n🍄‍🟫Umami Maami\n🐔Chicken Pizzaola\n🍕Triple Threat\n\nIf you love dipping your pizzas into SO MANY SAUCES, Za Pizza is a must-visit!\n\n📍No 9, Oyester Building, Khader Nawaz Khan Rd, Srirampuram, Thousand Lights West, Nungambakkam, Chennai, Poombukar Nagar, Tamil Nadu 600006\n\n[Chennai Servd, Servd India, Servd by Swiggy, Food, Chennai Eats, Ch",
+      "tag_description": "Watch short videos about chennaieats from people around the world.",
+      "scraped_at": "2026-10-26T07:35:52.955617"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennaieats",
+      "text": "Stepping into Kaylir, you notice the thought put into every corner.\n\nDishes like Oorga Sandwich🥪 and Idiyappam with Sodhi have a homestyle touch.\n\nThe menu changes every day. Every visit there’s something new.\n\nEvery bite feels familiar yet surprising. If you haven’t been, this is one spot you shouldn’t miss. 🙌\n\n📍9, 1st Main Rd, CIT Colony, Mylapore, Chennai, Tamil Nadu 600004\n\n[Chennai Servd, Servd India, Servd by Swiggy, Food, Chennai Eats, Chennai Food Guide, Chennai Restaurants, Home Made, Healthy Food]",
+      "tag_description": "Watch short videos about chennaieats from people around the world.",
+      "scraped_at": "2026-10-26T07:35:52.955617"
+    },
+    {
+      "source": "instagram_ocr_llm",
+      "type": "ocr_reel",
+      "hashtag": "chennaieats",
+      "post_url": "https://www.instagram.com/reel/DJRcFSuvnfi/",
+      "spot": "Harokichan",
+      "text": "Harokichan",
+      "scraped_at": "2026-10-26T07:36:31.383012"
+    },
+    {
+      "source": "instagram_ocr_llm",
+      "type": "ocr_reel",
+      "hashtag": "chennaieats",
+      "post_url": "https://www.instagram.com/reel/DO0tFiBj_Tk/",
+      "spot": "Fskiet",
+      "text": "Fskiet",
+      "scraped_at": "2026-10-26T07:36:58.592557"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennaifood",
+      "text": "You came to that curry shop with one problem….what to get? 👀 \n\nSimple, get more than one .🥘 \nBecause choosing one dish here is impossible.\n\n(Chennai food, adyar food, restaurant in adyar, chennai food spots)",
+      "tag_description": "Watch short videos about chennaifood from people around the world.",
+      "scraped_at": "2026-10-26T07:38:39.762089"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennaifood",
+      "text": "Chennai food \n\n#trend #trendy #trending #reels #viral #explore #fyp #reelitfeelit #explore",
+      "tag_description": "Watch short videos about chennaifood from people around the world.",
+      "scraped_at": "2026-10-26T07:38:39.762089"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennaifood",
+      "text": "Authentic Saudi Mandi in Namme Chennai \n\nMy Rating ✅10/10\n\nPre order Must \n\nIf u want more details follow nd comment Mandi I will share details \n\n@hijabi_life_in_chennai \n\n[Saudi Mandi\nAuthentic Saudi Mandi\nSaudi Mandi Chennai\nMandi Chennai\nBest Mandi Chennai\nArabic Food Chennai\nArabian Cuisine Chennai\nMutton Mandi\nChicken Mandi\nTraditional Mandi\nMiddle Eastern Food\nArabian Rice\nChennai Food\nChennai Foodie\nChennai Food Spots\nChennai Restaurants\nFood in Chennai\nFood Reels Chennai\nTamil Food Blogger\nSouth India Food\nBiryani Alternative\nMutton Lovers\nFood Review Chennai\nMust Try Chennai\nHidden Food Gems\nStreet Food Chennai\nWeekend Food Hunt\nFood Vlog India\nIndian Food Blogger\nFood Influencer]\n\n#SaudiMandi #chennaifood #chennaifoodie #mandilovers#trending",
+      "tag_description": "Watch short videos about chennaifood from people around the world.",
+      "scraped_at": "2026-10-26T07:38:39.762089"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennaifood",
+      "text": "@helloo.d99 If you love trying unique food varieties, D99 is definitely worth checking out! 😍\n\nChennai food, Chennai foodie, Chennai foodies, Chennai food vlog, Chennai food blogger, Chennai eats, Chennai restaurants, Chennai food spots, Chennai food recommendations, best food in Chennai, must try food Chennai, hidden gems Chennai, food places Chennai, Chennai street food, Chennai cafe, Chennai cafe hopping, unique food Chennai, fusion food Chennai, pizza dosa, dosa lovers, pizza lovers, waffle lovers, dessert lovers, mojito, food review, food reels, food content creator, foodie reels, food discovery, food exploration, trending food, viral food, must try food, Indian food, South Indian food, Tamil food, food inspiration, food lover, foodstagram, instafood, food photography, reels India, In",
+      "tag_description": "Watch short videos about chennaifood from people around the world.",
+      "scraped_at": "2026-10-26T07:38:39.762089"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennaifood",
+      "text": "Healthy Breakfast at your doorstep 🍉🍉\n\nPlace your order @pozhudhu_kanden\n\nMsg us at +91 7305214892\n\n#healthyfood #breakfast #chennai street food #salads #chennai food",
+      "tag_description": "Watch short videos about chennaifood from people around the world.",
+      "scraped_at": "2026-10-26T07:38:39.762089"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennaifood",
+      "text": "Chennai Food Finds 🍽️\n\nLast week, I randomly walked into 3 restaurants in Chennai and ended up finding 3 places I’d happily recommend.\n\n🍛 Kerala cuisine\n🫓 North Indian cuisine\n🥢 Asian cuisine\n\nNo rankings, no sponsored picks—just 3 restaurants I genuinely enjoyed and would visit again.\n\nWhich one are you trying first? 👀\n\n📍Save this for your next food outing in Chennai.#ChennaiFoodFinds #ChennaiFoodie #ChennaiRestaurants #FoodRecommendations #ChennaiEats FoodInChennai Chennai food finds, Chennai restaurant recommendations, best restaurants in Chennai, food spots Chennai, Chennai food guide, Chennai foodie, restaurant review Chennai, Kerala restaurant Chennai, North Indian restaurant Chennai, Asian restaurant Chennai, where to eat in Chennai, Chennai dining, Chennai food vlog, Chennai food b",
+      "tag_description": "Watch short videos about chennaifood from people around the world.",
+      "scraped_at": "2026-10-26T07:38:39.762089"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennaifood",
+      "text": "Not a promotion❌. Just my emotion 💁🏻‍♀️😁\n\n(ECR, Chennai food) 😌🍔\n\n#FoodReels #FunnyFacts #IndianFoodies",
+      "tag_description": "Watch short videos about chennaifood from people around the world.",
+      "scraped_at": "2026-10-26T07:38:39.762089"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennaifood",
+      "text": "Tag your friend & ask 😂\n-\n-\n-\nChennai food, food spots, new reel alert, food spots chennai, chennai resto bar, chennai foodie]\n\n#chennaifoodblogger #chennaiinfluencer #chennaimodels #trending #fyp",
+      "tag_description": "Watch short videos about chennaifood from people around the world.",
+      "scraped_at": "2026-10-26T07:38:39.762089"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennaifood",
+      "text": "a good spot for chaat lovers 🌽\n\n[chennai food, chennai restaurant, chennai cafes, chennai rains, chennai food blogger]",
+      "tag_description": "Watch short videos about chennaifood from people around the world.",
+      "scraped_at": "2026-10-26T07:38:39.762089"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennaifood",
+      "text": "Tag those girls 😂💯\n.\nFollow @eatsoholic for more updates ❤️\n.\n.\n.\n[chennai food, food reels Tamil, Tamil food reels, Tamil food, chennai food blogger, biryani, chennai, Tamilnadu, food memes, girl foodie memes,Chennai Food\nSpot ,Eatsoholic , Irfan Kasim ,\nLaxu Narayanan]\n.\n.\n.\n#Eatsoholic #ChennaiFoodVlogger #Viral #BiriyaniLovers #reelsinstagram",
+      "tag_description": "Watch short videos about chennaifood from people around the world.",
+      "scraped_at": "2026-10-26T07:38:39.762089"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennaifood",
+      "text": "Anna Nagar Finds 😇✨\n@thebambolonis \n📍Outside Metro Tower Exit \n.\n.\n.\n.\n.\n.\n.\n.\n#foodblogger #annanagarfoodie #viralreels #chennaifoodblogger #streetfood \n\n[Anna Nagar, Anna Nagar Foodie, Chennai Food Finds, Street Food, Chennai Street Food, Chocolate Lover, Viral Finds, Viral Foods, Indian Food, Foodies, Yummy Food, Indian Recipes, Tamil Reels, Viral Reels, Food Blogger ]",
+      "tag_description": "Watch short videos about chennaifood from people around the world.",
+      "scraped_at": "2026-10-26T07:38:39.762089"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennaifood",
+      "text": "Ghee dosa - chennai food 😍 \n.\n.\n.\nGhee Roast Dosa \nGhee dosa \nChennai food \nChennai special food \nDosa shorts \nFood reels \nDosai recipe in tamil \nMasala dosa \nFood videos \n.\n.\n.\n#foodreels😋 #dosa #chennaifood #gheedosa #viral",
+      "tag_description": "Watch short videos about chennaifood from people around the world.",
+      "scraped_at": "2026-10-26T07:38:39.762089"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennaifood",
+      "text": "Running a cafe sure has an undeniable allure on screen.\n\nYou ever walk into a café and think... ‘I could totally do this’? 👀\n\nJoin us at Alwarpet for coffee, cakes and conversation. \n\n[chennai desserts, desserts in chennai, chennai restaurants, chennai food]",
+      "tag_description": "Watch short videos about chennaifood from people around the world.",
+      "scraped_at": "2026-10-26T07:38:39.762089"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennaifood",
+      "text": "Follow us and Comment 'Shrimali' to get the exact location and contact details!!!\n.\n.\n.\n[ Chennai food, crazy food, largest sandwich, explore, trending audio, trending, viral, viral foods, affordable]",
+      "tag_description": "Watch short videos about chennaifood from people around the world.",
+      "scraped_at": "2026-10-26T07:38:39.762089"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennaifood",
+      "text": "Join us for an unforgettable evening with Maalavika Sundar at the Made of Chennai Food & Music Festival. Her enchanting voice will be the soundtrack to an evening of delicious food and vibrant music. \n\n14 & 15 September\nIsland grounds\n4 PM onwards\n\nRegister now for free entry. Link in bio.\n\n#LifeInADayOfChennai #MadeOfChennai",
+      "tag_description": "Watch short videos about chennaifood from people around the world.",
+      "scraped_at": "2026-10-26T07:38:39.762089"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennaifood",
+      "text": "Chennai Food - Dhosai curry and soup\n\n#chennai #food #curry #beef #soup",
+      "tag_description": "Watch short videos about chennaifood from people around the world.",
+      "scraped_at": "2026-10-26T07:38:39.762089"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennaifood",
+      "text": "One place that’s ALWAYS crowded… even at 11 PM! 😳🔥\n\nChennai people, can you guess why?? 👀👇\n\nComment your guess!\n\n[Chennai Food, Chennai Nightlife, Chennai Crowds, Mount Road, Sun Maska, Bilal, Chennai Restaurants, Late Night Chennai, Chennai Foodies, Tamil Creator, Chennai Reels, Foodie Chennai]\n\n#MeetJags #Chennai #ChennaiFoodies #ChennaiReels #TamilReels",
+      "tag_description": "Watch short videos about chennaifood from people around the world.",
+      "scraped_at": "2026-10-26T07:38:39.762089"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennaifood",
+      "text": "Himalayan style dishes👀❤️‍🔥\nNungabakkam 📍\n.\n.\n.\n.\n.\n(Chennai food, Chennai eats, food finds, food spots, budget eats, must try food, food review, food blogger, food hunt, street food, hidden food spots, tasty food, affordable eats, foodie, food reels, Chennai foodie, trending food, viral food, worth trying, value for money, food lovers, Tamil food blogger, Chennai food blogger, food recommendations)",
+      "tag_description": "Watch short videos about chennaifood from people around the world.",
+      "scraped_at": "2026-10-26T07:38:39.762089"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennaifood",
+      "text": "Dubai’s famous desert laban in Guduvanchery \n\n[ Dubai Laban , Desert Drink ,Guduvanchery ,Chennai Food ,Middle Eastern Drink ]\n\n#DubaiLaban #Guduvancheri #ChennaiFoodie #DesertLaban #FoodReel",
+      "tag_description": "Watch short videos about chennaifood from people around the world.",
+      "scraped_at": "2026-10-26T07:38:39.762089"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennaifood",
+      "text": "AUTHENTIC CHENNAI BIRYANI STARTING FROM JUST AED13! \n\nAFFORDABLE SPOT IF YOU LOVE CHENNAI FOOD! \n\nEven if you aren’t from Chennai you should really try their biryani it’s so flavourful! \n\nAmazing deals for just AED90 you can get - \n5kg Chicken biryani \n5 Gulab Jamun \n6  pc chicken 65 \n5 pc boiled egg\nRaita \nBaigan ka salan \n\n📍Located in Warsan 1 , International City! \n\n#drfoodiezee \n#fyp #uaefood #chennaifood #cheapeatsdubai #dubaifoodie #internationalcity #biryani #affordablefood #tamilnadu #dubaireels #uaefoodbloggers",
+      "tag_description": "Watch short videos about chennaifood from people around the world.",
+      "scraped_at": "2026-10-26T07:38:39.762089"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennaifood",
+      "text": "👌Worth ah illaya❌ Episode - 2\n\n⬇️ Drop a comment and tell us what to try next!\n\n📍Smoky Docky\nBesant Nagar\n.\n.\n\n.\n.\n\n.\n.\n\n.\n.\n\n[Comparison, Shawarma, Food Challenge, Challenge, Chennai Food]\n\n#viral #trending #trend #chennai #foodie #foodblogger #trendingnow #explorepage #explore #foodstagram #fyp #relatable #fypシ  #shawarma #icecream #exploremore #chennaifood #comparison #instagram #reels",
+      "tag_description": "Watch short videos about chennaifood from people around the world.",
+      "scraped_at": "2026-10-26T07:38:39.762089"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennaifood",
+      "text": "Need to take a nap now 😮‍💨 \n\n{ Chennai , biriyani , Chennai food , biriyani Chennai , Andhra style meals , sapaadu , sapadu, biriyani meals lover , Nandana palace } \n\n#biriyani #explorepage #fypage",
+      "tag_description": "Watch short videos about chennaifood from people around the world.",
+      "scraped_at": "2026-10-26T07:38:39.762089"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennaifood",
+      "text": "Chennai’s Grand Food & Music Festival ‼️🤯💃 follow👉🏻@chennaifoodiefactory 👈🏻\n\nEat, dance, and celebrate! 🥳🤩\nThe Made of Chennai Food & Music Festival is the perfect weekend escape✨\n\nFree Registration! Register now!\nLink in Bio checkout\n\n•September 14th & 15th (weekend) 📍Island Grounds\n•4pm onwards 🕰️\n•40+ Food stalls & many performances \n\n•Do share this Reel & Save to visit Later •\n\nFood , Foods , Lunch , Foodies , Chennai Foods , Reels , Food spots , chennai food spots , Biryani , street foods , meals , snacks , chennai foods , chicken , breakfast , exhibition , food festival , music , song\n\n#thehindu \n\n#chennaifoodiefactory #chennaiblogger #chennaifood #chennaifoodblogger #chennaifoodguide #chennaifoodspots #foodporn #chennaiblogger #reels #chennaiexhibition #reelitfeelit #reelkarofeelkar",
+      "tag_description": "Watch short videos about chennaifood from people around the world.",
+      "scraped_at": "2026-10-26T07:38:39.762089"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennaifood",
+      "text": "Homemade cafe style desserts 👌🔥\n\n📍For tasty desserts dm & Oder through @shikapi.india \n\n[ desserts, cloud kitchen, homemade, homemade desserts, homemade cafe desserts, Chennai food ]",
+      "tag_description": "Watch short videos about chennaifood from people around the world.",
+      "scraped_at": "2026-10-26T07:38:39.762089"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennaifood",
+      "text": "Must tryyy!!”😋\n@shawteay5 \n\n(food, foodie, Chennai food, Chennai foodie, Chennai eats, Chennai food spots, Chennai cafe, evening snacks, evening tea, tea time, tea lover, chai vibes, tea and snacks, fresh food, freshly made, momos, chicken momos, veg momos, momo lover, momo cravings, bun butter jam, butter jam bun, bun and butter, bakery snacks, sweet and savoury, evening cravings, snack time, comfort food, street food, local food, food discovery, hidden gem, food recommendations, food vlog, food reel, food blogger, foodie life, Chennai foodies, must try food, food cravings, cafe hopping, evening vibes, cozy vibes, good food, good mood) ☕🥟✨\n\n#fyp#relatable#instagram#foodforyoupage",
+      "tag_description": "Watch short videos about chennaifood from people around the world.",
+      "scraped_at": "2026-10-26T07:38:39.762089"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennaifood",
+      "text": "Onam Sadya @prems.graama.bhojanam 🌼\n\nLocated in Adyar, this restaurant is an amazing find if you’re looking to have a tradition Sadya!\nMy personal favourite was the Payasams made out of red rice!\n\nTheir Sadya is served on 14th & 15th of September at ₹600/- per person!\n\nThey are available on DINE IN only!\n\nFor registrations, Whatsapp 9840062772\n\n🏷️ Prems Graama Bhojanam , Chennai food, Chennai Eats, Chennai Food Blogger, Vegetarian food in Chennai, Onam Sadya, Traditional Sadhya\n\n#hariniradhakrishnan #chennaifoodie #chennaifood #wherechennaieats #chennairestaurant #chennaieats #nammachennai #madrasfoodie #premsgraamabhojanam #adyar #onamsadhya #traditionalsadhya",
+      "tag_description": "Watch short videos about chennaifood from people around the world.",
+      "scraped_at": "2026-10-26T07:38:39.762089"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennaifood",
+      "text": "Okay this was A LOT of food 😂🍕🍝\n\nSaving the desserts for Part 2 because this was getting way too long 👀🍰\n\n[Chennai food, food review, restaurant hopping, food recommendations, must try dishes, Chennai restaurants, foodie finds]\n#explore #fyp #foodlover",
+      "tag_description": "Watch short videos about chennaifood from people around the world.",
+      "scraped_at": "2026-10-26T07:38:39.762089"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennaifood",
+      "text": "Try kiya hai kabhi yeh drink 😍\n📍Jigarthanda , Murugan Idli Chennai \n\n[sinful foodie, jigarthanda, Chennai food, streetfood, street food india, indian street food, south indian food ]",
+      "tag_description": "Watch short videos about chennaifood from people around the world.",
+      "scraped_at": "2026-10-26T07:38:39.762089"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennaifood",
+      "text": "We’re open from 7 AM to 2 AM everyday!🤩\n\nWhether it’s breakfast, lunch or late-night cravings, Mantras Pure Veg is here to serve you the finest multi-cuisine pure vegetarian delights.💚\n\nMantras Pure Veg - Where Quality Meets Taste.\n\n[ Mantras, Pure veg, North Indian, South Indian, Chinese, Chennai Food, Pure Veg Restaurant, Late Night Cravings, Foodtalk Chennai, Begums Choice, Kilpauk, 7AM to 2AM]\n\n#mantraskilpauk #mantraspureveg #mantras #chennaieat #foodtalkchennai #things2doinchennai\n#unseenchennai",
+      "tag_description": "Watch short videos about chennaifood from people around the world.",
+      "scraped_at": "2026-10-26T07:38:39.762089"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennaifood",
+      "text": "📌 Save this reel and Tag your snack partners \n•\n•\n•\n•\n\n[Food, Street Food, Chennai Food, Chennai Eats, Thattu Vadai, Thattu Vadai Set, Norukkal, Beach Food, Evening Snacks, Budget Eats, Affordable Food, Veg, Non-Veg, Crispy]\n#fyp #foodstagram #foodlover #chennai #foodies",
+      "tag_description": "Watch short videos about chennaifood from people around the world.",
+      "scraped_at": "2026-10-26T07:38:39.762089"
+    },
+    {
+      "source": "instagram_ocr_llm",
+      "type": "ocr_reel",
+      "hashtag": "chennaifood",
+      "post_url": "https://www.instagram.com/reel/DLE3ZDpIkUM/",
+      "spot": "azzanee",
+      "text": "azzanee",
+      "scraped_at": "2026-10-26T07:39:30.613884"
+    },
+    {
+      "source": "instagram_ocr_llm",
+      "type": "ocr_reel",
+      "hashtag": "chennaifood",
+      "post_url": "https://www.instagram.com/reel/DLE3ZDpIkUM/",
+      "spot": "Oroko",
+      "text": "Oroko",
+      "scraped_at": "2026-10-26T07:39:30.613884"
+    },
+    {
+      "source": "instagram_ocr_llm",
+      "type": "ocr_reel",
+      "hashtag": "chennaifood",
+      "post_url": "https://www.instagram.com/reel/DTp8yQkkYd2/",
+      "spot": "venestia",
+      "text": "venestia",
+      "scraped_at": "2026-10-26T07:43:47.595815"
+    },
+    {
+      "source": "instagram_ocr_llm",
+      "type": "ocr_reel",
+      "hashtag": "chennaifood",
+      "post_url": "https://www.instagram.com/reel/DTp8yQkkYd2/",
+      "spot": "thirstia",
+      "text": "thirstia",
+      "scraped_at": "2026-10-26T07:43:47.595815"
+    },
+    {
+      "source": "instagram_ocr_llm",
+      "type": "ocr_reel",
+      "hashtag": "chennaifood",
+      "post_url": "https://www.instagram.com/reel/DTp8yQkkYd2/",
+      "spot": "gullywood",
+      "text": "gullywood",
+      "scraped_at": "2026-10-26T07:43:47.595815"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bestrestaurantschennai",
+      "text": "Contact Uploading & Non-Users",
+      "tag_description": "",
+      "scraped_at": "2026-10-26T07:44:04.481034"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "chennaidining",
+      "text": "Contact Uploading & Non-Users",
+      "tag_description": "",
+      "scraped_at": "2026-10-26T07:44:22.901440"
+    }
+  ]
+}

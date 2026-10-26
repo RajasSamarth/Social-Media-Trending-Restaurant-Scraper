@@ -1,0 +1,13 @@
+{
+  "category": "restaurants",
+  "location": "Gurgaon",
+  "sources": [
+    "instagram",
+    "facebook",
+    "google_maps",
+    "google"
+  ],
+  "scraped_at": "2026-10-22_09-19-02",
+  "count": 0,
+  "records": []
+}

@@ -1,0 +1,129 @@
+{
+  "category": "restaurants",
+  "location": "Gurugram",
+  "sources": [
+    "venues",
+    "google"
+  ],
+  "scraped_at": "2026-10-22T09:21:39.966625",
+  "total_spots": 9,
+  "spots": [
+    {
+      "rank": 1,
+      "spot": "Farmville Restaurant",
+      "category": "restaurants",
+      "location": "Gurugram",
+      "mention_count": 1,
+      "trend_score": 84,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Farmville Restaurant (Restaurant) located in Gurugram",
+      "extracted_at": "2026-10-22T09:21:39.945065"
+    },
+    {
+      "rank": 2,
+      "spot": "Park Baluchi",
+      "category": "restaurants",
+      "location": "Gurugram",
+      "mention_count": 1,
+      "trend_score": 84,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Park Baluchi (Restaurant) located in Gurugram",
+      "extracted_at": "2026-10-22T09:21:39.945065"
+    },
+    {
+      "rank": 3,
+      "spot": "Cafe Coffee Day",
+      "category": "restaurants",
+      "location": "Gurugram",
+      "mention_count": 1,
+      "trend_score": 84,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Cafe Coffee Day (Cafe) located in Gurugram",
+      "extracted_at": "2026-10-22T09:21:39.945065"
+    },
+    {
+      "rank": 4,
+      "spot": "Carnatic Cafe",
+      "category": "restaurants",
+      "location": "Gurugram",
+      "mention_count": 1,
+      "trend_score": 84,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Carnatic Cafe (Cafe) located in Gurugram",
+      "extracted_at": "2026-10-22T09:21:39.945065"
+    },
+    {
+      "rank": 5,
+      "spot": "Chai Point",
+      "category": "restaurants",
+      "location": "Gurugram",
+      "mention_count": 1,
+      "trend_score": 84,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Chai Point (Cafe) located in Gurugram",
+      "extracted_at": "2026-10-22T09:21:39.945065"
+    },
+    {
+      "rank": 6,
+      "spot": "Tealogy Cafe",
+      "category": "restaurants",
+      "location": "Gurugram",
+      "mention_count": 1,
+      "trend_score": 84,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Tealogy cafe (Cafe) located in Gurugram",
+      "extracted_at": "2026-10-22T09:21:39.945065"
+    },
+    {
+      "rank": 7,
+      "spot": "Cafe Espresso Nook",
+      "category": "restaurants",
+      "location": "Gurugram",
+      "mention_count": 1,
+      "trend_score": 84,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Cafe Espresso Nook (Cafe) located in Gurugram",
+      "extracted_at": "2026-10-22T09:21:39.945065"
+    },
+    {
+      "rank": 8,
+      "spot": "3Lue Farms Cafe",
+      "category": "restaurants",
+      "location": "Gurugram",
+      "mention_count": 1,
+      "trend_score": 84,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: 3lue Farms Cafe (Cafe) located in Gurugram",
+      "extracted_at": "2026-10-22T09:21:39.945065"
+    },
+    {
+      "rank": 9,
+      "spot": "Cafe Sandoz",
+      "category": "restaurants",
+      "location": "Gurugram",
+      "mention_count": 1,
+      "trend_score": 84,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Cafe Sandoz (Cafe) located in Gurugram",
+      "extracted_at": "2026-10-22T09:21:39.945065"
+    }
+  ]
+}

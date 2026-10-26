@@ -1,0 +1,21 @@
+rank,spot,category,location,trend_score,mention_count,sources,sample_context,extracted_at
+1,Shabana Bakery,bakeries,Nagpur,90,2,verified_poi,Verified venue: Shabana bakery (Bakery) located in Nagpur,2026-10-17T11:18:35.980132
+2,Manish Bakery,bakeries,Nagpur,90,2,verified_poi,Verified venue: Manish Bakery (Bakery) located in Nagpur,2026-10-17T11:18:35.980132
+3,Medical Square,bakeries,Nagpur,90,2,verified_poi,Verified venue: Medical Square (Bakery) located in Nagpur,2026-10-17T11:18:35.980132
+4,Saibaba Bakery,bakeries,Nagpur,90,2,verified_poi,Verified venue: Saibaba Bakery (Bakery) located in Nagpur,2026-10-17T11:18:35.980132
+5,Suwarn Bakery,bakeries,Nagpur,90,2,verified_poi,Verified venue: Suwarn Bakery (Bakery) located in Nagpur,2026-10-17T11:18:35.980132
+6,Madhuban Dairy Products,bakeries,Nagpur,90,2,verified_poi,Verified venue: Madhuban Dairy Products (Bakery) located in Nagpur,2026-10-17T11:18:35.980132
+7,Prince Bakery,bakeries,Nagpur,90,2,verified_poi,Verified venue: Prince Bakery (Bakery) located in Nagpur,2026-10-17T11:18:35.980132
+8,Sai Chanduram,bakeries,Nagpur,90,2,verified_poi,Verified venue: Sai Chanduram (Bakery) located in Nagpur,2026-10-17T11:18:35.980132
+9,Paras Bakery,bakeries,Nagpur,90,2,verified_poi,Verified venue: Paras Bakery (Bakery) located in Nagpur,2026-10-17T11:18:35.980132
+10,Maharashtra,bakeries,Nagpur,66,2,web_trends,"Bakeries in Nagpur . Get address, phone numbers, reviews and more for all Bakeries in Nagpur on yellowpages.webindia123....",2026-10-17T11:18:35.980132
+11,Cakesinn,bakeries,Nagpur,63,1,web_trends,"Bakeries in Nagpur . Get address, phone numbers, reviews and more for all Bakeries in Nagpur on yellowpages.webindia123....",2026-10-17T11:18:35.980132
+12,Banarasi Sweets,bakeries,Nagpur,63,1,web_trends,"Bakeries in Nagpur . Get address, phone numbers, reviews and more for all Bakeries in Nagpur on yellowpages.webindia123....",2026-10-17T11:18:35.980132
+13,Pastry Shops,bakeries,Nagpur,63,1,web_trends,"3124 Bakeries in Nagpur . Find Cake Shops, Pastry Shops, Biscuit Dealers, Confectioneries in Nagpur . Get Phone Numbers,...",2026-10-17T11:18:35.980132
+14,"Photos, Maps For Top Bakeries",bakeries,Nagpur,63,1,web_trends,"3124 Bakeries in Nagpur . Find Cake Shops, Pastry Shops, Biscuit Dealers, Confectioneries in Nagpur . Get Phone Numbers,...",2026-10-17T11:18:35.980132
+15,Sadar Bazar,bakeries,Nagpur,63,1,web_trends,"Bakeries in Nagpur . Get address, phone numbers, reviews and more for all Bakeries in Nagpur on yellowpages.webindia123....",2026-10-17T11:18:35.980132
+16,K Square Baker,bakeries,Nagpur,63,1,web_trends,"Bakeries in Nagpur . Get address, phone numbers, reviews and more for all Bakeries in Nagpur on yellowpages.webindia123....",2026-10-17T11:18:35.980132
+17,Tauby'S,bakeries,Nagpur,63,1,web_trends,"Bakeries in Nagpur . Get address, phone numbers, reviews and more for all Bakeries in Nagpur on yellowpages.webindia123....",2026-10-17T11:18:35.980132
+18,Paris Bakery,bakeries,Nagpur,63,1,web_trends,"Bakeries in Nagpur . Get address, phone numbers, reviews and more for all Bakeries in Nagpur on yellowpages.webindia123....",2026-10-17T11:18:35.980132
+19,Harry'S,bakeries,Nagpur,63,1,web_trends,"Harry's Pastry Corner is a beloved bakery in Nagpur , cherished by locals of all ages for its delectable cakes and savor...",2026-10-17T11:18:35.980132
+20,Pastry Corner,bakeries,Nagpur,63,1,web_trends,"Harry's Pastry Corner is a beloved bakery in Nagpur , cherished by locals of all ages for its delectable cakes and savor...",2026-10-17T11:18:35.980132

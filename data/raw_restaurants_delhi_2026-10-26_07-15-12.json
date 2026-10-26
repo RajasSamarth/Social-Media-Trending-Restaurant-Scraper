@@ -1,0 +1,2548 @@
+{
+  "category": "restaurants",
+  "location": "Delhi",
+  "sources": [
+    "instagram",
+    "facebook",
+    "reddit",
+    "google_maps",
+    "google"
+  ],
+  "scraped_at": "2026-10-26_07-15-12",
+  "count": 273,
+  "records": [
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Delhi",
+      "query": "best restaurants in delhi",
+      "rank": 1,
+      "value": 100,
+      "scraped_at": "2026-10-26T07:02:21.625070"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Delhi",
+      "query": "best restaurants in delhi for family dinner",
+      "rank": 2,
+      "value": 95,
+      "scraped_at": "2026-10-26T07:02:21.625070"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Delhi",
+      "query": "best restaurants in delhi for dinner",
+      "rank": 3,
+      "value": 90,
+      "scraped_at": "2026-10-26T07:02:21.625070"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Delhi",
+      "query": "best restaurants in delhi for family",
+      "rank": 4,
+      "value": 85,
+      "scraped_at": "2026-10-26T07:02:21.625070"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Delhi",
+      "query": "best restaurants in delhi for couples",
+      "rank": 5,
+      "value": 80,
+      "scraped_at": "2026-10-26T07:02:21.625070"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Delhi",
+      "query": "best restaurants in delhi for lunch",
+      "rank": 6,
+      "value": 75,
+      "scraped_at": "2026-10-26T07:02:21.625070"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Delhi",
+      "query": "best restaurants in delhi ncr",
+      "rank": 7,
+      "value": 70,
+      "scraped_at": "2026-10-26T07:02:21.625070"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Delhi",
+      "query": "best restaurants in delhi gurgaon",
+      "rank": 8,
+      "value": 65,
+      "scraped_at": "2026-10-26T07:02:21.625070"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Delhi",
+      "query": "best restaurants in delhi with good ambience",
+      "rank": 9,
+      "value": 60,
+      "scraped_at": "2026-10-26T07:02:21.625070"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Delhi",
+      "query": "best restaurants in delhi aerocity",
+      "rank": 10,
+      "value": 55,
+      "scraped_at": "2026-10-26T07:02:21.625070"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Delhi",
+      "query": "famous restaurants in delhi",
+      "rank": 1,
+      "value": 100,
+      "scraped_at": "2026-10-26T07:02:21.999462"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Delhi",
+      "query": "famous restaurants in delhi for dinner",
+      "rank": 2,
+      "value": 95,
+      "scraped_at": "2026-10-26T07:02:21.999462"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Delhi",
+      "query": "famous restaurants in delhi ncr",
+      "rank": 3,
+      "value": 90,
+      "scraped_at": "2026-10-26T07:02:21.999462"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Delhi",
+      "query": "famous restaurants in delhi cp",
+      "rank": 4,
+      "value": 85,
+      "scraped_at": "2026-10-26T07:02:21.999462"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Delhi",
+      "query": "famous restaurant in delhi jama masjid",
+      "rank": 5,
+      "value": 80,
+      "scraped_at": "2026-10-26T07:02:21.999462"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Delhi",
+      "query": "famous restaurant in delhi 6",
+      "rank": 6,
+      "value": 75,
+      "scraped_at": "2026-10-26T07:02:21.999462"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Delhi",
+      "query": "famous restaurant in delhi for butter chicken",
+      "rank": 7,
+      "value": 70,
+      "scraped_at": "2026-10-26T07:02:21.999462"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Delhi",
+      "query": "best restaurants in delhi",
+      "rank": 8,
+      "value": 65,
+      "scraped_at": "2026-10-26T07:02:21.999462"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Delhi",
+      "query": "famous food in delhi",
+      "rank": 9,
+      "value": 60,
+      "scraped_at": "2026-10-26T07:02:21.999462"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Delhi",
+      "query": "top restaurants in delhi",
+      "rank": 10,
+      "value": 55,
+      "scraped_at": "2026-10-26T07:02:21.999462"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Delhi",
+      "query": "top restaurants in delhi",
+      "rank": 1,
+      "value": 100,
+      "scraped_at": "2026-10-26T07:02:22.373136"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Delhi",
+      "query": "top restaurants in delhi ncr",
+      "rank": 2,
+      "value": 95,
+      "scraped_at": "2026-10-26T07:02:22.373136"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Delhi",
+      "query": "top restaurants in delhi for dinner",
+      "rank": 3,
+      "value": 90,
+      "scraped_at": "2026-10-26T07:02:22.373136"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Delhi",
+      "query": "top restaurants in delhi for lunch",
+      "rank": 4,
+      "value": 85,
+      "scraped_at": "2026-10-26T07:02:22.373136"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Delhi",
+      "query": "top restaurants in delhi mumbai expressway",
+      "rank": 5,
+      "value": 80,
+      "scraped_at": "2026-10-26T07:02:22.373136"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Delhi",
+      "query": "top restaurants in delhi for couples",
+      "rank": 6,
+      "value": 75,
+      "scraped_at": "2026-10-26T07:02:22.373136"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Delhi",
+      "query": "top restaurants in delhi aerocity",
+      "rank": 7,
+      "value": 70,
+      "scraped_at": "2026-10-26T07:02:22.373136"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Delhi",
+      "query": "top restaurants in delhi cp",
+      "rank": 8,
+      "value": 65,
+      "scraped_at": "2026-10-26T07:02:22.373136"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Delhi",
+      "query": "top restaurants in delhi 5 star",
+      "rank": 9,
+      "value": 60,
+      "scraped_at": "2026-10-26T07:02:22.373136"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Delhi",
+      "query": "best restaurants in delhi",
+      "rank": 10,
+      "value": 55,
+      "scraped_at": "2026-10-26T07:02:22.373136"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "must visit restaurants in Delhi",
+      "query": "must visit restaurants in delhi",
+      "rank": 1,
+      "value": 100,
+      "scraped_at": "2026-10-26T07:02:22.763639"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "must visit restaurants in Delhi",
+      "query": "must visit restaurants in delhi ncr",
+      "rank": 2,
+      "value": 95,
+      "scraped_at": "2026-10-26T07:02:22.763639"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "must visit restaurants in Delhi",
+      "query": "must try restaurants in delhi",
+      "rank": 3,
+      "value": 90,
+      "scraped_at": "2026-10-26T07:02:22.763639"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "must visit restaurants in Delhi",
+      "query": "must eat restaurants in delhi",
+      "rank": 4,
+      "value": 85,
+      "scraped_at": "2026-10-26T07:02:22.763639"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "must visit restaurants in Delhi",
+      "query": "must visit eateries in delhi",
+      "rank": 5,
+      "value": 80,
+      "scraped_at": "2026-10-26T07:02:22.763639"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "must visit restaurants in Delhi",
+      "query": "must visit restaurants in south delhi",
+      "rank": 6,
+      "value": 75,
+      "scraped_at": "2026-10-26T07:02:22.763639"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "must visit restaurants in Delhi",
+      "query": "must visit restaurants in cp delhi",
+      "rank": 7,
+      "value": 70,
+      "scraped_at": "2026-10-26T07:02:22.763639"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "must visit restaurants in Delhi",
+      "query": "must visit cafes and restaurants in delhi",
+      "rank": 8,
+      "value": 65,
+      "scraped_at": "2026-10-26T07:02:22.763639"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "must visit restaurants in Delhi",
+      "query": "must try indian restaurants in delhi",
+      "rank": 9,
+      "value": 60,
+      "scraped_at": "2026-10-26T07:02:22.763639"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "must visit restaurants in Delhi",
+      "query": "must try restaurants in new delhi",
+      "rank": 10,
+      "value": 55,
+      "scraped_at": "2026-10-26T07:02:22.763639"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Delhi",
+      "query": "popular restaurants in delhi",
+      "rank": 1,
+      "value": 100,
+      "scraped_at": "2026-10-26T07:02:23.140851"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Delhi",
+      "query": "best restaurants in delhi",
+      "rank": 2,
+      "value": 95,
+      "scraped_at": "2026-10-26T07:02:23.140851"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Delhi",
+      "query": "top restaurants in delhi",
+      "rank": 3,
+      "value": 90,
+      "scraped_at": "2026-10-26T07:02:23.140851"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Delhi",
+      "query": "famous restaurants in delhi",
+      "rank": 4,
+      "value": 85,
+      "scraped_at": "2026-10-26T07:02:23.140851"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Delhi",
+      "query": "best restaurants in delhi for family",
+      "rank": 5,
+      "value": 80,
+      "scraped_at": "2026-10-26T07:02:23.140851"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Delhi",
+      "query": "best restaurants in delhi for family dinner",
+      "rank": 6,
+      "value": 75,
+      "scraped_at": "2026-10-26T07:02:23.140851"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Delhi",
+      "query": "best restaurants in delhi ncr",
+      "rank": 7,
+      "value": 70,
+      "scraped_at": "2026-10-26T07:02:23.140851"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Delhi",
+      "query": "best restaurants in delhi for dinner",
+      "rank": 8,
+      "value": 65,
+      "scraped_at": "2026-10-26T07:02:23.140851"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Delhi",
+      "query": "best restaurants in delhi for couples",
+      "rank": 9,
+      "value": 60,
+      "scraped_at": "2026-10-26T07:02:23.140851"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Delhi",
+      "query": "best restaurants in delhi for lunch",
+      "rank": 10,
+      "value": 55,
+      "scraped_at": "2026-10-26T07:02:23.140851"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "trending restaurants in Delhi",
+      "query": "trending restaurants in delhi",
+      "rank": 1,
+      "value": 100,
+      "scraped_at": "2026-10-26T07:02:23.529832"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "trending restaurants in Delhi",
+      "query": "trending restaurants in delhi ncr",
+      "rank": 2,
+      "value": 95,
+      "scraped_at": "2026-10-26T07:02:23.529832"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "trending restaurants in Delhi",
+      "query": "popular restaurants in delhi",
+      "rank": 3,
+      "value": 90,
+      "scraped_at": "2026-10-26T07:02:23.529832"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "trending restaurants in Delhi",
+      "query": "trending food in delhi",
+      "rank": 4,
+      "value": 85,
+      "scraped_at": "2026-10-26T07:02:23.529832"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "trending restaurants in Delhi",
+      "query": "trending places to eat in delhi",
+      "rank": 5,
+      "value": 80,
+      "scraped_at": "2026-10-26T07:02:23.529832"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "trending restaurants in Delhi",
+      "query": "new trending restaurants in delhi",
+      "rank": 6,
+      "value": 75,
+      "scraped_at": "2026-10-26T07:02:23.529832"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "trending restaurants in Delhi",
+      "query": "most trending restaurants in delhi",
+      "rank": 7,
+      "value": 70,
+      "scraped_at": "2026-10-26T07:02:23.529832"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "trending restaurants in Delhi",
+      "query": "trending restaurants in south delhi",
+      "rank": 8,
+      "value": 65,
+      "scraped_at": "2026-10-26T07:02:23.529832"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "trending restaurants in Delhi",
+      "query": "most popular restaurants in delhi",
+      "rank": 9,
+      "value": 60,
+      "scraped_at": "2026-10-26T07:02:23.529832"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "trending restaurants in Delhi",
+      "query": "popular restaurants in cp delhi",
+      "rank": 10,
+      "value": 55,
+      "scraped_at": "2026-10-26T07:02:23.529832"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous restaurants in Delhi",
+      "text": "A list of the famous restaurants in Delhi , from humble dhabas to fine dining. These are the restaurants you don't want to miss while in Delhi !",
+      "scraped_at": "2026-10-26T07:02:24.604001"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous restaurants in Delhi",
+      "text": "Best Dining in New Delhi , National Capital Territory of Delhi : See 202,680 Tripadvisor traveler reviews of 10,239 New Delhi restaurants and search by cuisine, price, location, and more.",
+      "scraped_at": "2026-10-26T07:02:24.604001"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous restaurants in Delhi",
+      "text": "Dining in New Delhi , National Capital Territory of Delhi : See 2,02,680 Tripadvisor traveller reviews of 10,239 New Delhi restaurants and search by cuisine, price, location, and more.",
+      "scraped_at": "2026-10-26T07:02:24.604001"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous restaurants in Delhi",
+      "text": "Nine restaurants from Delhi NCR just made it to the top 50 at Condé Nast Traveller's Top Restaurant Awards. The best restaurants in Delhi NCR underscore the capital's pull as a dining destination. Indian Accent continues to define modern Indian dining, while INJA shakes things up with its Indian-Japanese experiments.",
+      "scraped_at": "2026-10-26T07:02:24.604001"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous restaurants in Delhi",
+      "text": "Delhi is one of the best cities in India for a proper food tour. The famous food places in Delhi cover every budget and every craving. This guide rounds up the city's most iconic eateries, an Old Delhi food walk route, late-night options, and honest notes on spots that have closed. Everything below is fact-checked and updated. Prices are approximate as of 2026 and may change with menu ...",
+      "scraped_at": "2026-10-26T07:02:24.604001"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous restaurants in Delhi",
+      "text": "Best Fine Dining Restaurants in New Delhi , National Capital Territory of Delhi : Find Tripadvisor traveler reviews of THE BEST New Delhi Fine Dining Restaurants and search by price, location, and more.",
+      "scraped_at": "2026-10-26T07:02:24.604001"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous restaurants in Delhi",
+      "text": "Discover Delhi's top 10 restaurants , from cosy family spots to luxurious fine dining experiences. Perfect guide for every food lover in the city!",
+      "scraped_at": "2026-10-26T07:02:24.604001"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous restaurants in Delhi",
+      "text": "Best Indian Restaurants in New Delhi , National Capital Territory of Delhi : Find Tripadvisor traveller reviews of New Delhi Indian restaurants and search by price, location, and more.",
+      "scraped_at": "2026-10-26T07:02:24.604001"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous restaurants in Delhi",
+      "text": "These 22 restaurants in Delhi , are best at what they do, from breakfast paranthas to waffles for dessert, their dishes will always have you going back for more.",
+      "scraped_at": "2026-10-26T07:02:24.604001"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous restaurants in Delhi",
+      "text": "Featuring an inventive spin on classic Indian dishes, chef Manish Mehrotra's Indian Accent has put Delhi on the gastronomical map—it was part of the World's 50 Best Restaurants 2018 list, and has been awarded the San Pellegrino Best Restaurant Award in India at Asia's 50 Best Restaurants 2019 for the fifth consecutive year.",
+      "scraped_at": "2026-10-26T07:02:24.604001"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous restaurants in Delhi",
+      "text": "suzannewandersdelhi.com/most-famous-restaurants-in-delhi-not-to-miss/",
+      "scraped_at": "2026-10-26T07:02:24.605002"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous restaurants in Delhi",
+      "text": "www.tripadvisor.com/Restaurants-g304551-New_Delhi_National_Capital_Territory_of_Delhi.html",
+      "scraped_at": "2026-10-26T07:02:24.605002"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous restaurants in Delhi",
+      "text": "www.tripadvisor.in/Restaurants-g304551-New_Delhi_National_Capital_Territory_of_Delhi.html",
+      "scraped_at": "2026-10-26T07:02:24.605002"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous restaurants in Delhi",
+      "text": "www.cntraveller.in/story/the-best-restaurants-in-delhi-ncr-2025-top-restaurant-awards/",
+      "scraped_at": "2026-10-26T07:02:24.605002"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous restaurants in Delhi",
+      "text": "www.thedelhitours.com/blog/famous-food-places-in-delhi/",
+      "scraped_at": "2026-10-26T07:02:24.605002"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous restaurants in Delhi",
+      "text": "www.tripadvisor.com/Restaurants-g304551-zfp10954-New_Delhi_National_Capital_Territory_of_Delhi.html",
+      "scraped_at": "2026-10-26T07:02:24.605002"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous restaurants in Delhi",
+      "text": "delhidive.com/best-restaurants-in-delhi/",
+      "scraped_at": "2026-10-26T07:02:24.605002"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous restaurants in Delhi",
+      "text": "www.tripadvisor.in/Restaurants-g304551-c24-New_Delhi_National_Capital_Territory_of_Delhi.html",
+      "scraped_at": "2026-10-26T07:02:24.605002"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous restaurants in Delhi",
+      "text": "lbb.in/delhi/iconic-places-to-visit-in-delhi-to-eat/",
+      "scraped_at": "2026-10-26T07:02:24.605002"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous restaurants in Delhi",
+      "text": "www.vogue.in/content/best-iconic-restaurants-in-new-delhi-food-trail",
+      "scraped_at": "2026-10-26T07:02:24.605002"
+    },
+    {
+      "source": "reddit",
+      "text": "Hey guys, Looking for a Male Muslim roommate to share a PG in Laxmi Nagar. Rent is ₹9000/month and food's included. The place is clean, chill, and in a good location (metro nearby). Wi-Fi, washing machine, and all basic stuff sorted. If you're a student or working professional and want a peaceful setup, hit me up in DMs for pics and more details.",
+      "context": "Delhi] Looking for a Muslim roommate | PG in Laxmi Nagar | ₹9k (food included)",
+      "permalink": "https://www.reddit.com/r/delhi/comments/1ogck59/delhi_looking_for_a_muslim_roommate_pg_in_laxmi/",
+      "subreddit": "delhi",
+      "upvotes": 0,
+      "num_comments": 11,
+      "sentiment": 0.15625,
+      "reddit_post_id": "1ogck59",
+      "spot": "Male Muslim",
+      "value": 55
+    },
+    {
+      "source": "reddit",
+      "text": "Hey guys, Looking for a Male Muslim roommate to share a PG in Laxmi Nagar. Rent is ₹9000/month and food's included. The place is clean, chill, and in a good location (metro nearby). Wi-Fi, washing machine, and all basic stuff sorted. If you're a student or working professional and want a peaceful setup, hit me up in DMs for pics and more details.",
+      "context": "Delhi] Looking for a Muslim roommate | PG in Laxmi Nagar | ₹9k (food included)",
+      "permalink": "https://www.reddit.com/r/delhi/comments/1ogck59/delhi_looking_for_a_muslim_roommate_pg_in_laxmi/",
+      "subreddit": "delhi",
+      "upvotes": 0,
+      "num_comments": 11,
+      "sentiment": 0.15625,
+      "reddit_post_id": "1ogck59",
+      "spot": "Rent",
+      "value": 55
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "Olive Bar & Kitchen",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: Olive Bar & Kitchen - Mile 6, One Style, 8, Kalka Das Marg, Seth Sarai, Mehrauli, New Delhi, Delhi 110030 | 4.6 | 8790 (https://www.google.com/maps/place/Olive+Bar+%26+Kitchen/data=!4m7!3m6!1s0x390ce2f15b20d0fd:0xaaa8607911b1bdf!8m2!3d28.5257701!4d77.1841311!16s%2Fg%2F1q64qjzb6!19sChIJ_dAgW_HiDDkR3xsbkQeGqgo?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 91,
+      "scraped_at": "2026-10-26T07:04:54.596779+00:00",
+      "address": "Mile 6, One Style, 8, Kalka Das Marg, Seth Sarai, Mehrauli, New Delhi, Delhi 110030",
+      "rating": "4.6",
+      "reviews": "8790",
+      "place_url": "https://www.google.com/maps/place/Olive+Bar+%26+Kitchen/data=!4m7!3m6!1s0x390ce2f15b20d0fd:0xaaa8607911b1bdf!8m2!3d28.5257701!4d77.1841311!16s%2Fg%2F1q64qjzb6!19sChIJ_dAgW_HiDDkR3xsbkQeGqgo?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "098102 35472",
+      "website": "",
+      "hours": "",
+      "category": "Mediterranean restaurant",
+      "latitude": 28.5257701,
+      "longitude": 77.1841311
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "Tamra Restaurant",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: Tamra Restaurant - Level 1 Shangri-La Eros New Delhi, 19, Ashoka Rd, Janpath, Connaught Place, New Delhi, Delhi 110001 | 4.4 | 5237 (https://www.google.com/maps/place/Tamra+Restaurant/data=!4m7!3m6!1s0x390cfd375c42903b:0xee81c91f1df72220!8m2!3d28.62096!4d77.218162!16s%2Fg%2F1vg6s3cg!19sChIJO5BCXDf9DDkRICL3HR_Jge4?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 89,
+      "scraped_at": "2026-10-26T07:04:54.596779+00:00",
+      "address": "Level 1 Shangri-La Eros New Delhi, 19, Ashoka Rd, Janpath, Connaught Place, New Delhi, Delhi 110001",
+      "rating": "4.4",
+      "reviews": "5237",
+      "place_url": "https://www.google.com/maps/place/Tamra+Restaurant/data=!4m7!3m6!1s0x390cfd375c42903b:0xee81c91f1df72220!8m2!3d28.62096!4d77.218162!16s%2Fg%2F1vg6s3cg!19sChIJO5BCXDf9DDkRICL3HR_Jge4?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "095997 87836",
+      "website": "http://www.shangri-la.com/newdelhi/erosshangrila/dining/restaurants/tamra/",
+      "hours": "",
+      "category": "Buffet restaurant",
+      "latitude": 28.62096,
+      "longitude": 77.218162
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "Megu",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: Megu - Africa Ave, Diplomatic Enclave, Chanakyapuri, New Delhi, Delhi 110023 | 4.7 | 4885 (https://www.google.com/maps/place/Megu/data=!4m7!3m6!1s0x390d1d7eae6d35df:0xe4526b3e7fead506!8m2!3d28.5803386!4d77.1896693!16s%2Fg%2F1ptwdjl8x!19sChIJ3zVtrn4dDTkRBtXqfz5rUuQ?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 92,
+      "scraped_at": "2026-10-26T07:04:54.596779+00:00",
+      "address": "Africa Ave, Diplomatic Enclave, Chanakyapuri, New Delhi, Delhi 110023",
+      "rating": "4.7",
+      "reviews": "4885",
+      "place_url": "https://www.google.com/maps/place/Megu/data=!4m7!3m6!1s0x390d1d7eae6d35df:0xe4526b3e7fead506!8m2!3d28.5803386!4d77.1896693!16s%2Fg%2F1ptwdjl8x!19sChIJ3zVtrn4dDTkRBtXqfz5rUuQ?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "011 3933 1212",
+      "website": "https://www.theleela.com/the-leela-palace-new-delhi/restaurants/megu?utm_source=GMBlisting&utm_medium=organic&utm_campaign=gbp-leela-palace-new-delhi-megu&utm_content=restaurant-website-click",
+      "hours": "",
+      "category": "Restaurant",
+      "latitude": 28.5803386,
+      "longitude": 77.1896693
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "Indian Accent",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: Indian Accent - The Lodhi, Lodhi Rd, CGO Complex, Pragati Vihar, New Delhi, Delhi 110003 | 4.7 | 7843 (https://www.google.com/maps/place/Indian+Accent/data=!4m7!3m6!1s0x390cfd309eebed77:0xfd133b52e7612c26!8m2!3d28.591792!4d77.2382252!16s%2Fg%2F11c561vl9w!19sChIJd-3rnjD9DDkRJixh51I7E_0?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 92,
+      "scraped_at": "2026-10-26T07:04:54.596779+00:00",
+      "address": "The Lodhi, Lodhi Rd, CGO Complex, Pragati Vihar, New Delhi, Delhi 110003",
+      "rating": "4.7",
+      "reviews": "7843",
+      "place_url": "https://www.google.com/maps/place/Indian+Accent/data=!4m7!3m6!1s0x390cfd309eebed77:0xfd133b52e7612c26!8m2!3d28.591792!4d77.2382252!16s%2Fg%2F11c561vl9w!19sChIJd-3rnjD9DDkRJixh51I7E_0?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "098711 17968",
+      "website": "https://indianaccent.com/newdelhi",
+      "hours": "",
+      "category": "Fine dining restaurant",
+      "latitude": 28.591792,
+      "longitude": 77.2382252
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "Saravana Bhavan",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: Saravana Bhavan - 50, Janpath Rd, Atul Grove Road, Janpath, Connaught Place, New Delhi, Delhi 110001 | 4.4 | 28895 (https://www.google.com/maps/place/Saravana+Bhavan/data=!4m7!3m6!1s0x390cfd35a5050ac9:0x9ff61a521b9fd13f!8m2!3d28.6269979!4d77.2197673!16s%2Fg%2F11cn92srf1!19sChIJyQoFpTX9DDkRP9GfG1Ia9p8?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 89,
+      "scraped_at": "2026-10-26T07:04:54.596779+00:00",
+      "address": "50, Janpath Rd, Atul Grove Road, Janpath, Connaught Place, New Delhi, Delhi 110001",
+      "rating": "4.4",
+      "reviews": "28895",
+      "place_url": "https://www.google.com/maps/place/Saravana+Bhavan/data=!4m7!3m6!1s0x390cfd35a5050ac9:0x9ff61a521b9fd13f!8m2!3d28.6269979!4d77.2197673!16s%2Fg%2F11cn92srf1!19sChIJyQoFpTX9DDkRP9GfG1Ia9p8?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "011 2331 7755",
+      "website": "https://saravanabhavan.com/",
+      "hours": "",
+      "category": "South Indian restaurant",
+      "latitude": 28.6269979,
+      "longitude": 77.2197673
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "Bukhara",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: Bukhara - ITC MAURYA, Sardar Patel Marg, Akhaura Block, Diplomatic Enclave, Chanakyapuri, New Delhi, Delhi 110021 | 4.5 | 9575 (https://www.google.com/maps/place/Bukhara/data=!4m7!3m6!1s0x390d1d3ff605d8a1:0x9a71477f84e8b93d!8m2!3d28.5970575!4d77.173717!16s%2Fm%2F02qsqzq!19sChIJodgF9j8dDTkRPbnohH9HcZo?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 90,
+      "scraped_at": "2026-10-26T07:04:54.596779+00:00",
+      "address": "ITC MAURYA, Sardar Patel Marg, Akhaura Block, Diplomatic Enclave, Chanakyapuri, New Delhi, Delhi 110021",
+      "rating": "4.5",
+      "reviews": "9575",
+      "place_url": "https://www.google.com/maps/place/Bukhara/data=!4m7!3m6!1s0x390d1d3ff605d8a1:0x9a71477f84e8b93d!8m2!3d28.5970575!4d77.173717!16s%2Fm%2F02qsqzq!19sChIJodgF9j8dDTkRPbnohH9HcZo?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "011 2611 2233",
+      "website": "https://www.itchotels.com/in/en/itcmaurya-new-delhi",
+      "hours": "",
+      "category": "North Indian restaurant",
+      "latitude": 28.5970575,
+      "longitude": 77.173717
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "Dr. Zombie - Restaurant and Beyond",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: Dr. Zombie - Restaurant and Beyond - First Floor, C Block, C 35, Inner Cir, Connaught Place, New Delhi, Delhi 110001 | 4.5 | 3614 (https://www.google.com/maps/place/Dr.+Zombie+-+Restaurant+and+Beyond/data=!4m7!3m6!1s0x390cfd8580c6ebbf:0xc509aad8b27d01c2!8m2!3d28.6342443!4d77.2202471!16s%2Fg%2F11h3sq6zqb!19sChIJv-vGgIX9DDkRwgF9stiqCcU?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 90,
+      "scraped_at": "2026-10-26T07:04:54.596779+00:00",
+      "address": "First Floor, C Block, C 35, Inner Cir, Connaught Place, New Delhi, Delhi 110001",
+      "rating": "4.5",
+      "reviews": "3614",
+      "place_url": "https://www.google.com/maps/place/Dr.+Zombie+-+Restaurant+and+Beyond/data=!4m7!3m6!1s0x390cfd8580c6ebbf:0xc509aad8b27d01c2!8m2!3d28.6342443!4d77.2202471!16s%2Fg%2F11h3sq6zqb!19sChIJv-vGgIX9DDkRwgF9stiqCcU?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "069090 90905",
+      "website": "http://www.drzombie.in/",
+      "hours": "",
+      "category": "Restaurant",
+      "latitude": 28.6342443,
+      "longitude": 77.2202471
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "The Spice Route",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: The Spice Route - The Imperial, Janpath Lane, Connaught Place, New Delhi, Delhi 110001 | 4.5 | 654 (https://www.google.com/maps/place/The+Spice+Route/data=!4m7!3m6!1s0x390cfd3565ee2c55:0x2ec17e6c197da51b!8m2!3d28.6254339!4d77.2180041!16s%2Fg%2F1pw3ykhsj!19sChIJVSzuZTX9DDkRG6V9GWx-wS4?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 90,
+      "scraped_at": "2026-10-26T07:04:54.596779+00:00",
+      "address": "The Imperial, Janpath Lane, Connaught Place, New Delhi, Delhi 110001",
+      "rating": "4.5",
+      "reviews": "654",
+      "place_url": "https://www.google.com/maps/place/The+Spice+Route/data=!4m7!3m6!1s0x390cfd3565ee2c55:0x2ec17e6c197da51b!8m2!3d28.6254339!4d77.2180041!16s%2Fg%2F1pw3ykhsj!19sChIJVSzuZTX9DDkRG6V9GWx-wS4?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "011 4111 6605",
+      "website": "https://theimperialindia.com/restaurant-bars/spice-route/",
+      "hours": "",
+      "category": "Asian restaurant",
+      "latitude": 28.6254339,
+      "longitude": 77.2180041
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "Daryaganj Restaurant",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: Daryaganj Restaurant - 4.4 | 3725 (https://www.google.com/maps/place/Daryaganj+Restaurant/data=!4m7!3m6!1s0x390cfd9d99706035:0xade2cd0fa29734f6!8m2!3d28.6300558!4d77.2174404!16s%2Fg%2F11h4_s5wz6!19sChIJNWBwmZ39DDkR9jSXog_N4q0?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 89,
+      "scraped_at": "2026-10-26T07:04:54.596779+00:00",
+      "address": "",
+      "rating": "4.4",
+      "reviews": "3725",
+      "place_url": "https://www.google.com/maps/place/Daryaganj+Restaurant/data=!4m7!3m6!1s0x390cfd9d99706035:0xade2cd0fa29734f6!8m2!3d28.6300558!4d77.2174404!16s%2Fg%2F11h4_s5wz6!19sChIJNWBwmZ39DDkR9jSXog_N4q0?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "",
+      "website": "",
+      "hours": "",
+      "category": "restaurants",
+      "latitude": 28.6300558,
+      "longitude": 77.2174404
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "INJA Restaurant",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: INJA Restaurant - INJA Restaurant, The Manor Hotel, 77, NH-19, Friends Colony West, New Delhi, Delhi, 110065 | 4.6 | 582 (https://www.google.com/maps/place/INJA+Restaurant/data=!4m7!3m6!1s0x390ce3dd2ca5f7e3:0xdecb1153a6aec022!8m2!3d28.570486!4d77.2566362!16s%2Fg%2F11sjrsjr9n!19sChIJ4_elLN3jDDkRIsCuplMRy94?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 91,
+      "scraped_at": "2026-10-26T07:04:54.596779+00:00",
+      "address": "INJA Restaurant, The Manor Hotel, 77, NH-19, Friends Colony West, New Delhi, Delhi, 110065",
+      "rating": "4.6",
+      "reviews": "582",
+      "place_url": "https://www.google.com/maps/place/INJA+Restaurant/data=!4m7!3m6!1s0x390ce3dd2ca5f7e3:0xdecb1153a6aec022!8m2!3d28.570486!4d77.2566362!16s%2Fg%2F11sjrsjr9n!19sChIJ4_elLN3jDDkRIsCuplMRy94?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "081308 05333",
+      "website": "https://www.injarestaurant.com/",
+      "hours": "",
+      "category": "Japanese restaurant",
+      "latitude": 28.570486,
+      "longitude": 77.2566362
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "Raajsik - Indian Cuisine Restaurant",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: Raajsik - Indian Cuisine Restaurant - National Highway 48, Rajokri Rd, D Block, 6:Samalkha, New Delhi, Delhi 110097 | 4.6 | 410 (https://www.google.com/maps/place/Raajsik+-+Indian+Cuisine+Restaurant/data=!4m7!3m6!1s0x390d1b8379d5a60d:0xb8667c9600644a2d!8m2!3d28.5256632!4d77.0985268!16s%2Fg%2F11gjj825kh!19sChIJDabVeYMbDTkRLUpkAJZ8Zrg?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 91,
+      "scraped_at": "2026-10-26T07:04:54.596779+00:00",
+      "address": "National Highway 48, Rajokri Rd, D Block, 6:Samalkha, New Delhi, Delhi 110097",
+      "rating": "4.6",
+      "reviews": "410",
+      "place_url": "https://www.google.com/maps/place/Raajsik+-+Indian+Cuisine+Restaurant/data=!4m7!3m6!1s0x390d1b8379d5a60d:0xb8667c9600644a2d!8m2!3d28.5256632!4d77.0985268!16s%2Fg%2F11gjj825kh!19sChIJDabVeYMbDTkRLUpkAJZ8Zrg?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "011 4770 7070",
+      "website": "https://theumrao.com/dining",
+      "hours": "",
+      "category": "North Indian restaurant",
+      "latitude": 28.5256632,
+      "longitude": 77.0985268
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "Dum Pukht",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: Dum Pukht - ITC MAURYA, Sardar Patel Marg, Akhaura Block, Diplomatic Enclave, Chanakyapuri, New Delhi, Delhi 110021 | 4.4 | 1280 (https://www.google.com/maps/place/Dum+Pukht/data=!4m7!3m6!1s0x390d1d571c595833:0x173c94c50b63860d!8m2!3d28.597131!4d77.1737083!16s%2Fg%2F11gv0qc2lb!19sChIJM1hZHFcdDTkRDYZjC8WUPBc?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 89,
+      "scraped_at": "2026-10-26T07:04:54.596779+00:00",
+      "address": "ITC MAURYA, Sardar Patel Marg, Akhaura Block, Diplomatic Enclave, Chanakyapuri, New Delhi, Delhi 110021",
+      "rating": "4.4",
+      "reviews": "1280",
+      "place_url": "https://www.google.com/maps/place/Dum+Pukht/data=!4m7!3m6!1s0x390d1d571c595833:0x173c94c50b63860d!8m2!3d28.597131!4d77.1737083!16s%2Fg%2F11gv0qc2lb!19sChIJM1hZHFcdDTkRDYZjC8WUPBc?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "011 2611 2233",
+      "website": "https://www.itchotels.com/in/en/itcmaurya-new-delhi",
+      "hours": "",
+      "category": "Awadhi Restaurant",
+      "latitude": 28.597131,
+      "longitude": 77.1737083
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "Moti Mahal Delux",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: Moti Mahal Delux - Metro Station South Extension, E 31-32, NH 48, South Extension II, New Delhi, Delhi 110049 | 4.1 | 3885 (https://www.google.com/maps/place/Moti+Mahal+Delux/data=!4m7!3m6!1s0x390ce22d40000001:0x347eb9fe9a178e44!8m2!3d28.5683427!4d77.219174!16s%2Fg%2F11xjbvb6g!19sChIJAQAAQC3iDDkRRI4Xmv65fjQ?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 87,
+      "scraped_at": "2026-10-26T07:04:54.596779+00:00",
+      "address": "Metro Station South Extension, E 31-32, NH 48, South Extension II, New Delhi, Delhi 110049",
+      "rating": "4.1",
+      "reviews": "3885",
+      "place_url": "https://www.google.com/maps/place/Moti+Mahal+Delux/data=!4m7!3m6!1s0x390ce22d40000001:0x347eb9fe9a178e44!8m2!3d28.5683427!4d77.219174!16s%2Fg%2F11xjbvb6g!19sChIJAQAAQC3iDDkRRI4Xmv65fjQ?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "087008 77544",
+      "website": "https://motimahaldelux.in/",
+      "hours": "",
+      "category": "North Indian restaurant",
+      "latitude": 28.5683427,
+      "longitude": 77.219174
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "Viva all-day dining Holiday Inn Aerocity",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: Viva all-day dining Holiday Inn Aerocity - Asset Area 12 Hospitality District, Holiday Inn New Delhi International Airport, Asset Area 12,, Hospitality District, Aerocity, Indira Gandhi International Airport, Aerocity, New Delhi, Delhi 110037 | 4.7 | 2260 (https://www.google.com/maps/place/Viva+all-day+dining+Holiday+Inn+Aerocity/data=!4m7!3m6!1s0x390d1c6a32bf98df:0x86c0007fe3df78f6!8m2!3d28.5500169!4d77.1230354!16s%2Fg%2F1pwfv5c5f!19sChIJ35i_MmocDTkR9njf438AwIY?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 92,
+      "scraped_at": "2026-10-26T07:04:54.596779+00:00",
+      "address": "Asset Area 12 Hospitality District, Holiday Inn New Delhi International Airport, Asset Area 12,, Hospitality District, Aerocity, Indira Gandhi International Airport, Aerocity, New Delhi, Delhi 110037",
+      "rating": "4.7",
+      "reviews": "2260",
+      "place_url": "https://www.google.com/maps/place/Viva+all-day+dining+Holiday+Inn+Aerocity/data=!4m7!3m6!1s0x390d1c6a32bf98df:0x86c0007fe3df78f6!8m2!3d28.5500169!4d77.1230354!16s%2Fg%2F1pwfv5c5f!19sChIJ35i_MmocDTkR9njf438AwIY?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "011 4222 2026",
+      "website": "http://www.ihg.com/holidayinn/hotels/us/en/new-delhi/delap/hoteldetail/dining",
+      "hours": "",
+      "category": "Buffet restaurant",
+      "latitude": 28.5500169,
+      "longitude": 77.1230354
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "Zaffran BY KASBAH",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: Zaffran BY KASBAH - Block Market, N2 N, N Block, Greater Kailash I, Greater Kailash, New Delhi, Delhi 110048 | 4.6 | 781 (https://www.google.com/maps/place/Zaffran+BY+KASBAH/data=!4m7!3m6!1s0x390ce249c49902bf:0x70eae54605223aab!8m2!3d28.5569422!4d77.2329081!16s%2Fg%2F11q2ykc7nz!19sChIJvwKZxEniDDkRqzoiBUbl6nA?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 91,
+      "scraped_at": "2026-10-26T07:04:54.596779+00:00",
+      "address": "Block Market, N2 N, N Block, Greater Kailash I, Greater Kailash, New Delhi, Delhi 110048",
+      "rating": "4.6",
+      "reviews": "781",
+      "place_url": "https://www.google.com/maps/place/Zaffran+BY+KASBAH/data=!4m7!3m6!1s0x390ce249c49902bf:0x70eae54605223aab!8m2!3d28.5569422!4d77.2329081!16s%2Fg%2F11q2ykc7nz!19sChIJvwKZxEniDDkRqzoiBUbl6nA?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "085888 54072",
+      "website": "",
+      "hours": "",
+      "category": "North Indian restaurant",
+      "latitude": 28.5569422,
+      "longitude": 77.2329081
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "Spice Art",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: Spice Art - Crowne Plaza, Twin District Centre, Swarn Jayanti Park, Sector 10, Rohini, Delhi 110085 | 4.5 | 1012 (https://www.google.com/maps/place/Spice+Art/data=!4m7!3m6!1s0x390d013217ea8b91:0x58b5d50e0037b579!8m2!3d28.7200321!4d77.1101128!16s%2Fg%2F11byxgc9vs!19sChIJkYvqFzIBDTkRebU3AA7VtVg?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 90,
+      "scraped_at": "2026-10-26T07:04:54.596779+00:00",
+      "address": "Crowne Plaza, Twin District Centre, Swarn Jayanti Park, Sector 10, Rohini, Delhi 110085",
+      "rating": "4.5",
+      "reviews": "1012",
+      "place_url": "https://www.google.com/maps/place/Spice+Art/data=!4m7!3m6!1s0x390d013217ea8b91:0x58b5d50e0037b579!8m2!3d28.7200321!4d77.1101128!16s%2Fg%2F11byxgc9vs!19sChIJkYvqFzIBDTkRebU3AA7VtVg?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "011 4488 4488",
+      "website": "https://www.ihg.com/crowneplaza/hotels/gb/en/new-delhi/delba/hoteldetail?qDest=Delhi%20Gandhi%20Airport,%20India&qCiD=17&qCoD=18&qCiMy=62019&qCoMy=62019&qAdlt=1&qChld=0&qRms=1&qWch=0&qSmP=1&setPMCookies=true&qRtP=6CBARC&qAAR=6CBARC&qAkamaiCC=IN&srb_u=1&qRad=30&qRdU=mi&presentationViewType=null&qSrt=sDD&qBrs=re.ic.in.vn.cp.vx.hi.ex.rs.cv.sb.cw.ma.ul.ki.va",
+      "hours": "",
+      "category": "North Indian restaurant",
+      "latitude": 28.7200321,
+      "longitude": 77.1101128
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "Andhra Pradesh Bhavan",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: Andhra Pradesh Bhavan - 1, Ashoka Rd, near India Gate, Pataudi House, New Delhi, Delhi 110001 | 4.3 | 6633 (https://www.google.com/maps/place/Andhra+Pradesh+Bhavan/data=!4m7!3m6!1s0x390ce2ce08640973:0x5b85ddaba64ca75c!8m2!3d28.6170202!4d77.2256337!16s%2Fm%2F0h1hs_g!19sChIJcwlkCM7iDDkRXKdMpqvdhVs?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 88,
+      "scraped_at": "2026-10-26T07:04:54.596779+00:00",
+      "address": "1, Ashoka Rd, near India Gate, Pataudi House, New Delhi, Delhi 110001",
+      "rating": "4.3",
+      "reviews": "6633",
+      "place_url": "https://www.google.com/maps/place/Andhra+Pradesh+Bhavan/data=!4m7!3m6!1s0x390ce2ce08640973:0x5b85ddaba64ca75c!8m2!3d28.6170202!4d77.2256337!16s%2Fm%2F0h1hs_g!19sChIJcwlkCM7iDDkRXKdMpqvdhVs?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "011 2338 7499",
+      "website": "https://andhrapradeshbhavan.shop/",
+      "hours": "",
+      "category": "Andhra restaurant",
+      "latitude": 28.6170202,
+      "longitude": 77.2256337
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "Spezia Bistro",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: Spezia Bistro - 2525, First Floor, near Metro Station, Hudson Lane, GTB Nagar, New Delhi, Delhi, 110009 | 4.4 | 5450 (https://www.google.com/maps/place/Spezia+Bistro/data=!4m7!3m6!1s0x390cfd47419925bf:0x5acef7865b0646eb!8m2!3d28.6948586!4d77.2042882!16s%2Fg%2F11k3pywxkq!19sChIJvyWZQUf9DDkR60YGW4b3zlo?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 89,
+      "scraped_at": "2026-10-26T07:04:54.596779+00:00",
+      "address": "2525, First Floor, near Metro Station, Hudson Lane, GTB Nagar, New Delhi, Delhi, 110009",
+      "rating": "4.4",
+      "reviews": "5450",
+      "place_url": "https://www.google.com/maps/place/Spezia+Bistro/data=!4m7!3m6!1s0x390cfd47419925bf:0x5acef7865b0646eb!8m2!3d28.6948586!4d77.2042882!16s%2Fg%2F11k3pywxkq!19sChIJvyWZQUf9DDkR60YGW4b3zlo?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "099901 43653",
+      "website": "https://speziabistro.com/",
+      "hours": "",
+      "category": "Bistro",
+      "latitude": 28.6948586,
+      "longitude": 77.2042882
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "1911 Restaurant",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: 1911 Restaurant - The Imperial Hotel, Janpath, Connaught Place, New Delhi, Delhi 110001 | 4.4 | 333 (https://www.google.com/maps/place/1911+Restaurant/data=!4m7!3m6!1s0x390cfdbeb0c7a051:0x1a0e318be0eb755!8m2!3d28.6250845!4d77.2179346!16s%2Fg%2F11r4q0b31q!19sChIJUaDHsL79DDkRVbcOvhjjoAE?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 89,
+      "scraped_at": "2026-10-26T07:04:54.596779+00:00",
+      "address": "The Imperial Hotel, Janpath, Connaught Place, New Delhi, Delhi 110001",
+      "rating": "4.4",
+      "reviews": "333",
+      "place_url": "https://www.google.com/maps/place/1911+Restaurant/data=!4m7!3m6!1s0x390cfdbeb0c7a051:0x1a0e318be0eb755!8m2!3d28.6250845!4d77.2179346!16s%2Fg%2F11r4q0b31q!19sChIJUaDHsL79DDkRVbcOvhjjoAE?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "011 4111 6603",
+      "website": "https://theimperialindia.com/restaurant-bars/1911-restaurant/",
+      "hours": "",
+      "category": "Restaurant",
+      "latitude": 28.6250845,
+      "longitude": 77.2179346
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "PLATS RESTAURANT",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: PLATS RESTAURANT - ground floor, C-51, Shivalik Rd, Block C, Shivalik Colony, Malviya Nagar, New Delhi, Delhi 110017 | 4.5 | 1071 (https://www.google.com/maps/place/PLATS+RESTAURANT/data=!4m7!3m6!1s0x390ce34c51b525fb:0x3725de7aae5ca846!8m2!3d28.5389786!4d77.2121424!16s%2Fg%2F11fnqls5r3!19sChIJ-yW1UUzjDDkRRqhcrnreJTc?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 90,
+      "scraped_at": "2026-10-26T07:04:54.596779+00:00",
+      "address": "ground floor, C-51, Shivalik Rd, Block C, Shivalik Colony, Malviya Nagar, New Delhi, Delhi 110017",
+      "rating": "4.5",
+      "reviews": "1071",
+      "place_url": "https://www.google.com/maps/place/PLATS+RESTAURANT/data=!4m7!3m6!1s0x390ce34c51b525fb:0x3725de7aae5ca846!8m2!3d28.5389786!4d77.2121424!16s%2Fg%2F11fnqls5r3!19sChIJ-yW1UUzjDDkRRqhcrnreJTc?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "088821 55809",
+      "website": "http://www.plats.co.in/",
+      "hours": "",
+      "category": "Modern European restaurant",
+      "latitude": 28.5389786,
+      "longitude": 77.2121424
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "Rajinder Da Dhaba",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: Rajinder Da Dhaba - AB-14B, नौरोजी नगर मार्ग, opposite Safdarjung Enclave, New Delhi, Delhi 110029 | 4.2 | 51425 (https://www.google.com/maps/place/Rajinder+Da+Dhaba/data=!4m7!3m6!1s0x390ce27993649fc7:0x2b810781a0970e9d!8m2!3d28.5655965!4d77.1993187!16s%2Fg%2F11b69bzg1d!19sChIJx59kk3niDDkRnQ6XoIEHgSs?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 88,
+      "scraped_at": "2026-10-26T07:04:54.596779+00:00",
+      "address": "AB-14B, नौरोजी नगर मार्ग, opposite Safdarjung Enclave, New Delhi, Delhi 110029",
+      "rating": "4.2",
+      "reviews": "51425",
+      "place_url": "https://www.google.com/maps/place/Rajinder+Da+Dhaba/data=!4m7!3m6!1s0x390ce27993649fc7:0x2b810781a0970e9d!8m2!3d28.5655965!4d77.1993187!16s%2Fg%2F11b69bzg1d!19sChIJx59kk3niDDkRnQ6XoIEHgSs?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "",
+      "website": "https://www.rajinderdadhaba.in/",
+      "hours": "",
+      "category": "North Indian restaurant",
+      "latitude": 28.5655965,
+      "longitude": 77.1993187
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "Pindi Restaurant Delhi",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: Pindi Restaurant Delhi - 16, Pandara Rd, Pandara Flats, Market, New Delhi, Delhi 110003 | 4.2 | 3518 (https://www.google.com/maps/place/Pindi+Restaurant+Delhi/data=!4m7!3m6!1s0x1467f753b0aec1e1:0xff8915987672298b!8m2!3d28.6078991!4d77.2296411!16s%2Fg%2F1tdgn680!19sChIJ4cGusFP3ZxQRiylydpgVif8?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 88,
+      "scraped_at": "2026-10-26T07:04:54.596779+00:00",
+      "address": "16, Pandara Rd, Pandara Flats, Market, New Delhi, Delhi 110003",
+      "rating": "4.2",
+      "reviews": "3518",
+      "place_url": "https://www.google.com/maps/place/Pindi+Restaurant+Delhi/data=!4m7!3m6!1s0x1467f753b0aec1e1:0xff8915987672298b!8m2!3d28.6078991!4d77.2296411!16s%2Fg%2F1tdgn680!19sChIJ4cGusFP3ZxQRiylydpgVif8?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "098187 39131",
+      "website": "",
+      "hours": "",
+      "category": "North Indian restaurant",
+      "latitude": 28.6078991,
+      "longitude": 77.2296411
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "Yiga Restaurant",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: Yiga Restaurant - 4.9 | 456 (https://www.google.com/maps/place/Yiga+Restaurant/data=!4m7!3m6!1s0x390cfd022e00552d:0xf0cfd332b21dae05!8m2!3d28.7030226!4d77.227871!16s%2Fg%2F11jsj97c8x!19sChIJLVUALgL9DDkRBa4dsjLTz_A?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 94,
+      "scraped_at": "2026-10-26T07:04:54.596779+00:00",
+      "address": "",
+      "rating": "4.9",
+      "reviews": "456",
+      "place_url": "https://www.google.com/maps/place/Yiga+Restaurant/data=!4m7!3m6!1s0x390cfd022e00552d:0xf0cfd332b21dae05!8m2!3d28.7030226!4d77.227871!16s%2Fg%2F11jsj97c8x!19sChIJLVUALgL9DDkRBa4dsjLTz_A?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "",
+      "website": "",
+      "hours": "",
+      "category": "restaurants",
+      "latitude": 28.7030226,
+      "longitude": 77.227871
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Sikkim Restaurants Delhi",
+      "url": "https://www.facebook.com/sikkim.restaurants.delhi",
+      "text": "Facebook page: Sikkim Restaurants Delhi (https://www.facebook.com/sikkim.restaurants.delhi)",
+      "value": 60,
+      "scraped_at": "2026-10-26T07:02:26.806625"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Alif Restaurants Delhi",
+      "url": "https://www.facebook.com/people/Alif-Restaurants-Delhi/pfbid0ebNB4VuywRzye4pcqRLT8f99LuwrFmF3cgjYrJqYisYMTrAh4SCojedRpTNe4z19l",
+      "text": "Facebook page: Alif Restaurants Delhi (https://www.facebook.com/people/Alif-Restaurants-Delhi/pfbid0ebNB4VuywRzye4pcqRLT8f99LuwrFmF3cgjYrJqYisYMTrAh4SCojedRpTNe4z19l)",
+      "value": 60,
+      "scraped_at": "2026-10-26T07:02:26.806625"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Delhi Darbar Restaurants",
+      "url": "https://www.facebook.com/people/Delhi-Darbar-Restaurants/pfbid02PYLetPJYxfmFbbZ8tCVJ2XVRZTG1FaoySVgjvdnzFVr7h3jib2rDDSsLiA4PLopKl",
+      "text": "Facebook page: Delhi Darbar Restaurants (https://www.facebook.com/people/Delhi-Darbar-Restaurants/pfbid02PYLetPJYxfmFbbZ8tCVJ2XVRZTG1FaoySVgjvdnzFVr7h3jib2rDDSsLiA4PLopKl)",
+      "value": 60,
+      "scraped_at": "2026-10-26T07:02:26.806625"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Shree Shyam Restaurants Delhi",
+      "url": "https://www.facebook.com/people/Shree-Shyam-Restaurants-Delhi/pfbid02oaxDJTGYEqccXSvHsxYM5xvxyTqrqEx45TiqR3RCR9H7o1wENMdVCEweADM5b2zDl",
+      "text": "Facebook page: Shree Shyam Restaurants Delhi (https://www.facebook.com/people/Shree-Shyam-Restaurants-Delhi/pfbid02oaxDJTGYEqccXSvHsxYM5xvxyTqrqEx45TiqR3RCR9H7o1wENMdVCEweADM5b2zDl)",
+      "value": 60,
+      "scraped_at": "2026-10-26T07:02:26.806625"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Restaurants Yard (Restaurant accessories yard)",
+      "url": "https://www.facebook.com/people/Restaurants-Yard/pfbid02aRgat1Rfs95YzUxPvC5yRhFmXwGCQdWLhwYxursXGtzgWGH232o4uVmbQCU6uTNJl",
+      "text": "Facebook page: Restaurants Yard (Restaurant accessories yard) (https://www.facebook.com/people/Restaurants-Yard/pfbid02aRgat1Rfs95YzUxPvC5yRhFmXwGCQdWLhwYxursXGtzgWGH232o4uVmbQCU6uTNJl)",
+      "value": 60,
+      "scraped_at": "2026-10-26T07:02:26.807604"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Shalimar Restaurants",
+      "url": "https://www.facebook.com/people/Shalimar-Restaurants/pfbid0EAN8c7sJBc3E1S1SuHZ3H46PJMCjvXqkBnQvW6VnsHj3Bf3oWia7U6oi7GiwWNAJl",
+      "text": "Facebook page: Shalimar Restaurants (https://www.facebook.com/people/Shalimar-Restaurants/pfbid0EAN8c7sJBc3E1S1SuHZ3H46PJMCjvXqkBnQvW6VnsHj3Bf3oWia7U6oi7GiwWNAJl)",
+      "value": 60,
+      "scraped_at": "2026-10-26T07:02:26.808617"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Swaranjali Restaurants",
+      "url": "https://www.facebook.com/people/Swaranjali-Restaurants/pfbid0b68H6ZzW5sfo1AwwApBqujTkNr1j74JYgLJ5xXdFG6d8vFFWfTngtD8QqhWBecnXl",
+      "text": "Facebook page: Swaranjali Restaurants (https://www.facebook.com/people/Swaranjali-Restaurants/pfbid0b68H6ZzW5sfo1AwwApBqujTkNr1j74JYgLJ5xXdFG6d8vFFWfTngtD8QqhWBecnXl)",
+      "value": 60,
+      "scraped_at": "2026-10-26T07:02:26.808617"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Tasteofchamparan Foods",
+      "url": "https://www.facebook.com/tasteofchamparan.restaurants.9",
+      "text": "Facebook page: Tasteofchamparan Foods (https://www.facebook.com/tasteofchamparan.restaurants.9)",
+      "value": 60,
+      "scraped_at": "2026-10-26T07:02:26.809625"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Gangaur Restaurants Delhi",
+      "url": "https://www.facebook.com/people/Gangaur-Restaurants-Delhi/pfbid0LhDRZB3UhXCh4wKXwqH7M3VL1mVgTytivAEp5so5LRVBVJX4EEfZxjDszxjx9hpZl",
+      "text": "Facebook page: Gangaur Restaurants Delhi (https://www.facebook.com/people/Gangaur-Restaurants-Delhi/pfbid0LhDRZB3UhXCh4wKXwqH7M3VL1mVgTytivAEp5so5LRVBVJX4EEfZxjDszxjx9hpZl)",
+      "value": 60,
+      "scraped_at": "2026-10-26T07:02:26.809625"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Dili Restaurants",
+      "url": "https://www.facebook.com/people/Dili-Restaurants/pfbid02L72jqHGkr2dz5ALk7n8DaSxnTFZxuBxVrTNomPZiZ1Gj9AzQb3CG3Muoa6Dj1LhCl",
+      "text": "Facebook page: Dili Restaurants (https://www.facebook.com/people/Dili-Restaurants/pfbid02L72jqHGkr2dz5ALk7n8DaSxnTFZxuBxVrTNomPZiZ1Gj9AzQb3CG3Muoa6Dj1LhCl)",
+      "value": 60,
+      "scraped_at": "2026-10-26T07:02:26.810537"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Delhi Belly Cafe And Restaurant",
+      "url": "https://www.facebook.com/delhi.belly.cafe.and.restaurant",
+      "text": "Facebook page: Delhi Belly Cafe And Restaurant (https://www.facebook.com/delhi.belly.cafe.and.restaurant)",
+      "value": 60,
+      "scraped_at": "2026-10-26T07:02:26.810537"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Restaurants Jobs",
+      "url": "https://www.facebook.com/people/Restaurants-Jobs/pfbid02APHhELyESiycNAWpEXDDQjWSJz6AaXh4pffL6xEnZUPeLfefGdc3HaAtnxayzbt8l",
+      "text": "Facebook page: Restaurants Jobs (https://www.facebook.com/people/Restaurants-Jobs/pfbid02APHhELyESiycNAWpEXDDQjWSJz6AaXh4pffL6xEnZUPeLfefGdc3HaAtnxayzbt8l)",
+      "value": 60,
+      "scraped_at": "2026-10-26T07:02:34.159533"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Delhi Bites Indiano Restaurante",
+      "url": "https://www.facebook.com/lovejt97",
+      "text": "Facebook page: Delhi Bites Indiano Restaurante (https://www.facebook.com/lovejt97)",
+      "value": 60,
+      "scraped_at": "2026-10-26T07:02:34.159533"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Naazmughlai Restaurants",
+      "url": "https://www.facebook.com/naazmughlai.restaurants",
+      "text": "Facebook page: Naazmughlai Restaurants (https://www.facebook.com/naazmughlai.restaurants)",
+      "value": 60,
+      "scraped_at": "2026-10-26T07:02:34.159533"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Restaurants Deli",
+      "url": "https://www.facebook.com/people/Restaurants-Deli/pfbid026goMQJfs8G8W8kNz9tL3z9hSAKBCP2vLY1JWPZ11g15xKSUbD4etKSDdmajjqpfpl",
+      "text": "Facebook page: Restaurants Deli (https://www.facebook.com/people/Restaurants-Deli/pfbid026goMQJfs8G8W8kNz9tL3z9hSAKBCP2vLY1JWPZ11g15xKSUbD4etKSDdmajjqpfpl)",
+      "value": 60,
+      "scraped_at": "2026-10-26T07:02:34.159533"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Deli Restaurants",
+      "url": "https://www.facebook.com/people/Deli-Restaurants/pfbid02bzsc5zzPDMGQjnKHGgXPnmNGr6aitYJJGN7aML9ZJbA8H4EwwhXd9B7zjh77KZXRl",
+      "text": "Facebook page: Deli Restaurants (https://www.facebook.com/people/Deli-Restaurants/pfbid02bzsc5zzPDMGQjnKHGgXPnmNGr6aitYJJGN7aML9ZJbA8H4EwwhXd9B7zjh77KZXRl)",
+      "value": 60,
+      "scraped_at": "2026-10-26T07:02:41.040940"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Foods Bloggers Wala",
+      "url": "https://www.facebook.com/people/Foods-Bloggers-Wala/pfbid0gUuN1muw6NWGNAYNyYY5P58y27kcU6X3YNTfgZKrQQdujsPaRETi56EAatq6vNJ2l",
+      "text": "Facebook page: Foods Bloggers Wala (https://www.facebook.com/people/Foods-Bloggers-Wala/pfbid0gUuN1muw6NWGNAYNyYY5P58y27kcU6X3YNTfgZKrQQdujsPaRETi56EAatq6vNJ2l)",
+      "value": 60,
+      "scraped_at": "2026-10-26T07:02:48.016581"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Atc Foods Rice Mill",
+      "url": "https://www.facebook.com/atc.foods.rice.mill",
+      "text": "Facebook page: Atc Foods Rice Mill (https://www.facebook.com/atc.foods.rice.mill)",
+      "value": 60,
+      "scraped_at": "2026-10-26T07:02:48.019714"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Inthefood Kalkaji (In the food)",
+      "url": "https://www.facebook.com/people/Inthefood-Kalkaji/pfbid027zGGvMC8dX4yfx7xqKmLZudt75ccP61i7wSok9JQMV3WsmrZFK7ZWDR3JCDN22pml",
+      "text": "Facebook page: Inthefood Kalkaji (In the food) (https://www.facebook.com/people/Inthefood-Kalkaji/pfbid027zGGvMC8dX4yfx7xqKmLZudt75ccP61i7wSok9JQMV3WsmrZFK7ZWDR3JCDN22pml)",
+      "value": 60,
+      "scraped_at": "2026-10-26T07:02:48.019714"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Ritu Foodie",
+      "url": "https://www.facebook.com/people/Ritu-Foodie/pfbid0EvGT4MdbYvEXtTNGbPCX2Nic7v3SC979kNY33HcPkqnNmZ53k791Q6Ybbay7qmWwl",
+      "text": "Facebook page: Ritu Foodie (https://www.facebook.com/people/Ritu-Foodie/pfbid0EvGT4MdbYvEXtTNGbPCX2Nic7v3SC979kNY33HcPkqnNmZ53k791Q6Ybbay7qmWwl)",
+      "value": 60,
+      "scraped_at": "2026-10-26T07:02:48.020734"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Foodie Juber",
+      "url": "https://www.facebook.com/people/Foodie-Juber/pfbid0zFX6yazBxdiPLbJ8k6iYkMnpd8XfAcDqNX5SJXvTPFh5KRT9kfSYXyNFJh4CUFxJl",
+      "text": "Facebook page: Foodie Juber (https://www.facebook.com/people/Foodie-Juber/pfbid0zFX6yazBxdiPLbJ8k6iYkMnpd8XfAcDqNX5SJXvTPFh5KRT9kfSYXyNFJh4CUFxJl)",
+      "value": 60,
+      "scraped_at": "2026-10-26T07:02:48.020734"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Delhi Fast Food",
+      "url": "https://www.facebook.com/delhi.fast.food.2025",
+      "text": "Facebook page: Delhi Fast Food (https://www.facebook.com/delhi.fast.food.2025)",
+      "value": 60,
+      "scraped_at": "2026-10-26T07:02:48.020734"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Gill Property (Gill Foodie)",
+      "url": "https://www.facebook.com/people/Gill-Property/pfbid08Q5BqkdASsHiiqhK33NWS4FwAG65JP1Jr7xfnBgwrK4WEwPxo6dms92CSTifUEdql",
+      "text": "Facebook page: Gill Property (Gill Foodie) (https://www.facebook.com/people/Gill-Property/pfbid08Q5BqkdASsHiiqhK33NWS4FwAG65JP1Jr7xfnBgwrK4WEwPxo6dms92CSTifUEdql)",
+      "value": 60,
+      "scraped_at": "2026-10-26T07:02:48.021733"
+    },
+    {
+      "source": "facebook",
+      "type": "hashtag_post",
+      "hashtag": "delhirestaurants",
+      "text": "foodhuntersgang October 1 at 11:00 AM · Ramesh Nagar में 200+ Recipes Sizzling Non-Veg Platter | Safe Sky Kitchen Delhi . . . . Safe Sky Kitchen, Ramesh Nagar, Delhi Address: pillor number, before red light E- 1, 367, main road, Block E, Bali Nagar, New Delhi, Delhi, 110015 Phone: 095555 27775 . . #SizzlingPlatter #DelhiFoodie #FoodHunters #DelhiRestaurants #FoodVlog",
+      "value": 55,
+      "post_age_days": null,
+      "scraped_at": "2026-10-26T07:03:04.685659"
+    },
+    {
+      "source": "facebook",
+      "type": "hashtag_post",
+      "hashtag": "delhifoodie",
+      "text": "Food Promotion Group · Join Vijay Pandey · October 17 at 11:32 PM · दिल्ली के फेमस स्विमिंग पूल वाले छोले-कुलचे आज ट्राई किया दिल्ली का मशहूर स्विमिंग पूल वाले छोले-कुलचे! मसालेदार छोले, ऊपर से हरा धनिया और साथ में नरम-नरम कुलचे… स्वाद ऐसा कि खाते ही मज़ा आ गया! दिल्ली के स्ट्रीट फूड का जवाब नहीं! आपने कभी ट्राई किया है? कमेंट में जरूर बताना! #DelhiStreetFood #CholeKulche #DelhiFoodie #FoodReview #StreetFoodLovers #FoodVlog",
+      "value": 55,
+      "post_age_days": null,
+      "scraped_at": "2026-10-26T07:04:12.656807"
+    },
+    {
+      "source": "facebook",
+      "type": "hashtag_post",
+      "hashtag": "delhifood",
+      "text": "Delhi Food Walks · Join Gopal Mehra · October 11 at 4:17 PM · दिल्ली की फेमस छोले भटूरे! गरमा-गरम भटूरे, मसालेदार छोले और साथ में चटपटा अचार—एकदम देसी स्वाद! #CholeBhature #DelhiFood #StreetFood #DelhiStreetFood #Foodie #DesiFood #FoodLovers",
+      "value": 55,
+      "post_age_days": null,
+      "scraped_at": "2026-10-26T07:04:31.178695"
+    },
+    {
+      "source": "facebook",
+      "type": "hashtag_post",
+      "hashtag": "delhieats",
+      "text": "Zubaansediltak 2 days ago 2d · This one meal that’ll definitely satisfy every non-vegetarian’s soul! Wingwala, North & West Delhi Chicken Wings, Non Vegetarian Food, Best Delhi Eats, Delhi Foodie, South Delhi Food",
+      "value": 55,
+      "post_age_days": 2,
+      "scraped_at": "2026-10-26T07:04:49.636544"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhirestaurants",
+      "text": "📍Amaare Breeze Bar, Aurbindo Marg, Adchini, New Delhi\n\n( amaare delhi m cafe explore cafe hopping friends new places restaurant viralplace aesthetic relatable fyp food, food blogger, cafe, cafes of Delhi, explorepage, explore, foryou, delhi, best cafes in delhi, best food)\n\n#cafehopping #delhicafe #delhirestaurants #foodlover #food",
+      "tag_description": "Watch short videos about delhirestaurants from people around the world.",
+      "scraped_at": "2026-10-26T07:02:38.111541"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhirestaurants",
+      "text": "REALITY of India’s Most Hyped Restuarant⚠️⚠️ Good👍🏻 or Bad👎🏻\n.\n#benne #delhirestaurants #southdelhi #southindiancuisine #bennedosa",
+      "tag_description": "Watch short videos about delhirestaurants from people around the world.",
+      "scraped_at": "2026-10-26T07:02:38.111541"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhirestaurants",
+      "text": "My fav cafe in whole of Delhi-NCR!\nCafe Lota in Pragati Maidan is located inside Crafts Museum and serves Indian food with a twist...\nDo visit if haven't already..\n.\n.\n.\n#cafe #delhi #restaurant #cafelover #cafelota #lota #pragatimaidan #dilli #delhidiaries #cafevibes #resto #café #cafes #food #foodie #indian #indianfood #indianfoodbloggers #foodporn #foodblogger #foodreels #foodreel #cafereels #restaurantreview #delhirestaurants #bestcafe #dilli #delhifood #delhiblogger #delhigram",
+      "tag_description": "Watch short videos about delhirestaurants from people around the world.",
+      "scraped_at": "2026-10-26T07:02:38.111541"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhirestaurants",
+      "text": "There’s something about finding a place that gets everything right without trying too hard. The kind of spot you walk into for a quick bite and end up staying longer than planned. 🫡\n\nFrom that perfectly crisp, buttery benne dosa that feels straight out of Bangalore, to a strong, no-nonsense filter coffee that does exactly what it’s supposed to wake you up and comfort you at the same time. And then comes the surprise element: a filter coffee soft serve that’s creamy, bold, and honestly a little addictive. 💛\n\nThe vibe is fresh, the food hits every craving, and the best part? It doesn’t burn a hole in your pocket.\n\nThis is your sign to stop gatekeeping your cravings and start exploring better South Indian spots in the city. 🥰\n\nI’m at📍Chutney Culture in Lajpat Nagar 1 \n\n-\n[south indian food de",
+      "tag_description": "Watch short videos about delhirestaurants from people around the world.",
+      "scraped_at": "2026-10-26T07:02:38.111541"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhirestaurants",
+      "text": "क्या अपने ही देश में अपना पहनावा पहनना गुनाह है? आप भी सोच रहे होंगे कि ये कैसा सवाल है? मगर राजधानी दिल्ली में सूट सलवार पहनी महिला को उसके कपड़ों के कारण रेस्टोरेंट में घुसने नहीं दिया गया. उसके पति ने भी पैंट टीशर्ट पहनी थी, जिसे देख रेस्टोरेंट वालों ने कहा- आपके कपड़े हमारे रेस्टोरेंट की ड्रेस कोड पॉलिसी के मुताबिक नहीं हैं. कपल को ये बात काफी अटपटी लगी. इसका वीडियो बनाकर उन्होंने सोशल मीडिया पर वायरल किया, जिस पर दिल्ली सरकार ने जांच के आदेश दिए हैं.\n\nमामला पीतमनगर स्थित टुबाटा नाम के एक रेस्टोरेंट से जुड़ा है. यह रेस्टोरेंट पीतमपुरा मेट्रो स्टेशन परिसर में स्थित है. दरअसल, 3 अगस्त को एक कपल इस रेस्टोरेंट में खाना खाने पहुंचा था. दोनों ने साधारण भारतीय कपड़े पहन रखे थे. पति ने पोलो टी-शर्ट और पैंट के साथ जूते पहने थे, जबकि पत्नी ने सलवार-सूट और दुपट्टा लिया हुआ था. लेकिन रेस्टोरेंट स्",
+      "tag_description": "Watch short videos about delhirestaurants from people around the world.",
+      "scraped_at": "2026-10-26T07:02:38.111541"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhirestaurants",
+      "text": "My people know I’m a disaster in the kitchen, but guess what? I have triumphantly mastered the art of crafting three salads 🥗 , all thanks to the culinary 🍴guidance of @elina.vara 😏🤗 \n\n.\n.\n.\n.\n\n#styledbyankita #kochharsisters #fashionbloggers  #mood #fashionmood #lifestyleblogger\n#midsizefashion #fashionblogger #fashioninfluencer #luxuryinfluencer #mominfluencerindia #cookingtime #saladtime #summerworkshop #delhisummerworkshops #delhirestaurants #cafe #farmtofork",
+      "tag_description": "Watch short videos about delhirestaurants from people around the world.",
+      "scraped_at": "2026-10-26T07:02:38.111541"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhirestaurants",
+      "text": "Two food lovers. One passion — exceptional food.\nGet a taste of what happens when Priyank Sukhija and Lorenzo Lanzoni join forces to bring Italy to Delhi with Mi Piaci — a restaurant where passion meets plate. From stories of pasta and prosecco to Delhi’s ever-evolving food scene,this is just a glimpse of what’s to come\n\n🎥 The full interview is coming soon — and trust us, you’ll want the whole serving!\n\n#MiPiaciDelhi #ItalianCuisine #DelhiRestaurants #FoodStories #PriyankSukhija #LorenzoLanzoni #RestaurantInterview #DelhiEats #BehindTheBite",
+      "tag_description": "Watch short videos about delhirestaurants from people around the world.",
+      "scraped_at": "2026-10-26T07:02:38.111541"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhirestaurants",
+      "text": "Sharing my list, comment & tell me your favorites. 🍳 Happy weekend! ☀️",
+      "tag_description": "Watch short videos about delhirestaurants from people around the world.",
+      "scraped_at": "2026-10-26T07:02:38.111541"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhirestaurants",
+      "text": "#CTDiscovery New Delhi’s Most Royal Restaurant\n\n📍 Begam, Third Floor, D 5, Block D, Defence Colony, Defence Colony, New Delhi\n\nInspired by the grandeur of Mughal and Rajasthani historical architects, Begam presents a unique fusion that reflects both traditions. \n\nAs the sun sets,it is  transformed into a magical space with the illumination of 200+ candles daily.\n\nFollow @curly.tales for more \n\n#reelit #reelinstagram #delhi #begamrestaurant #delhidiaries #delhibloggers #delhirestaurants #explorepage #reel",
+      "tag_description": "Watch short videos about delhirestaurants from people around the world.",
+      "scraped_at": "2026-10-26T07:02:38.111541"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhirestaurants",
+      "text": "All the #foodlovers in town, do visit @myskydelhi for luxurious experience and mouth-watering dishes 😍\n\n📍: Gujranwala Town, North Delhi \n\nFollow @herzindagi for #galigaliswaad food stories!! \n\n#foodvlog #newintown #delhicafes #delhirestaurants #delhifood #mysky",
+      "tag_description": "Watch short videos about delhirestaurants from people around the world.",
+      "scraped_at": "2026-10-26T07:02:38.111541"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhirestaurants",
+      "text": "Do you like BRUNCHES?\n\nI do. And, one of my favourite brunch places in Delhi is @cafelotadelhi at @craftsmuseum. The food is amazing and so is the ambiance. They create magic with regional dishes. Love their seasonal specials and all-time favourites like Palak Patta Chaat and Kathal Biryani.\n\nBesides food what I love about this place is the village complex that houses15 structures from different parts of India\n\nSo, do check out this place when you are looking at eating out next time.\n\n#delhirestaurants #brunchplaces #travelblogger #dekhoapnadesh #incredibleindia #travelseewrite #DelhiGirls #trendingreels #reelkarofeelkaro #travelphotography #travelgram",
+      "tag_description": "Watch short videos about delhirestaurants from people around the world.",
+      "scraped_at": "2026-10-26T07:02:38.111541"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhirestaurants",
+      "text": "Where the vibes are high and the nights feel young ✨\nBaardos Delhi made the evening extra special!!\n\n#baardosdelhi #delhinightlife #delhirestaurants #delhifoodblogger #delhivibes foodieindia",
+      "tag_description": "Watch short videos about delhirestaurants from people around the world.",
+      "scraped_at": "2026-10-26T07:02:38.111541"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhirestaurants",
+      "text": "Dakshin at @sheraton_newdelhi  is a paradise for South Indian food lovers.\n\nAuthentic flavours, bold curries, flavourful biryanis and flaky parottas — every dish feels indulgent and rooted in tradition. 🤍\n\n#DelhiRestaurants #DelhiFoodie #DelhiFood #DelhiFineDine #SouthIndianRestaurant",
+      "tag_description": "Watch short videos about delhirestaurants from people around the world.",
+      "scraped_at": "2026-10-26T07:02:38.111541"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhirestaurants",
+      "text": "Wait… you didn’t know Delhi has a cave you can eat in? \n\nThis is a cave-styled restaurant built with warm textures, carved contours and that cozy, cocooned vibe you never expect in the middle of Delhi. It’s earthy, immersive, and instantly feels like you stepped out of the city without leaving it.\n\nSend this to your friend group and say, “We’re going here next, no arguments!”\n\n•\n•\n•\n[CaveDelhi, ExperentialDining, DelhiRestaurants, WhereToEatDelhi)\n•\n•\n•\n#CovahDelhi #ExperientialDining #DelhiRestaurants #NewFinds #Convoydelhi",
+      "tag_description": "Watch short videos about delhirestaurants from people around the world.",
+      "scraped_at": "2026-10-26T07:02:38.111541"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhirestaurants",
+      "text": "हमसे निपट लोगे रेस्तरां वाले क्या?\nसोचना… कल वीडियो डाला था, और आज रात 12 बजे तुम्हारे 24 घंटे पूरे हो जाएंगे।\nइसके बाद तुम ज़िम्मेदार हो हमारे और सनातनियों का सामना करने के लिए।\nऑल द बेस्ट,\nग्रैंडमास्टर शिफूजी शौर्य भारद्वाज\n\n#delhi #delhirestaurants #delhieats #dilli #capitalofindia #15thaugust #mastershifuji #grandmastershifuji #missionprahar #bharat #indian #sanatan #hindu #bhartiya",
+      "tag_description": "Watch short videos about delhirestaurants from people around the world.",
+      "scraped_at": "2026-10-26T07:02:38.111541"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhirestaurants",
+      "text": "What do you show off? #foodie #delhifood #delhirestaurants",
+      "tag_description": "Watch short videos about delhirestaurants from people around the world.",
+      "scraped_at": "2026-10-26T07:02:38.111541"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhirestaurants",
+      "text": "The recently launched Erawaan at The Claridges, New Delhi brings you an exciting fusion of traditional and modern Thai dishes. Curated by Thai Master Chef Tarathip Nooriengsai (@nooriengsai), the menu draws inspiration from the vibrant street food culture of Thailand as well as Michelin-starred chefs who present their imaginative take on the cuisine. \n\nThe restaurant’s décor features vibrant Thai art and magnificent mandalas.\n\nMeal for two: 4000\nAddress: The Claridges, 12, Dr APJ Abdul Kalam Rd, Tees January Road Area, Motilal Nehru Marg Area, New Delhi\n\n🎥: @kayanaaaaat",
+      "tag_description": "Watch short videos about delhirestaurants from people around the world.",
+      "scraped_at": "2026-10-26T07:02:38.111541"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhirestaurants",
+      "text": "I tried the chef’s tasting menu at 📍Ottimo, ITC Maurya and I genuinely loved it!! \n\nEvery dish just worked, especially the asparagus torte with truffle and those stuffed morels. And the desserts are not to be missed. \nProper sit-down, enjoy-your-meal kind of experience!🫶🏻\n\n#FineDining #DelhiRestaurants #LuxuryDining #FoodExperience #DelhiHotspots\n\nluxury dining, fine dining, ITC Maurya, Ottimo, Delhi hotspots, Delhi restaurants, Italian cuisine, chef tasting menu, gourmet experience, food journey",
+      "tag_description": "Watch short videos about delhirestaurants from people around the world.",
+      "scraped_at": "2026-10-26T07:02:38.111541"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhirestaurants",
+      "text": "Which is your favourite restaurant in NCR ?\n\n#food #ncr #foodie #restaurant #delhirestaurants",
+      "tag_description": "Watch short videos about delhirestaurants from people around the world.",
+      "scraped_at": "2026-10-26T07:02:38.111541"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhirestaurants",
+      "text": "Looking for authentic Bengali food in Delhi? @6ballygungeplace brings the flavours of Kolkata to Malviya Nagar with a refined dining experience. From classic fish fry with kasundi and comforting luchi mangsho to Kolkata-style biryani with potato and egg, the menu stays true to traditional recipes. Don’t miss their malpua and other regional desserts. With terracotta-inspired interiors and warm hospitality, it’s a great place to enjoy a proper Bengali meal in the city.\n\n#BengaliFood #DelhiFoodGuide #DelhiEats #KolkataCuisine #DelhiRestaurants",
+      "tag_description": "Watch short videos about delhirestaurants from people around the world.",
+      "scraped_at": "2026-10-26T07:02:38.111541"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhirestaurants",
+      "text": "A slice of Mexico in the heart of Delhi\nWhere bold flavors meet boho vibes—Daisy Mae Cantina, Khan Market’s hidden gem\n.\n.\n.\nMexican food Delhi | Khan Market restaurants | authentic tacos in Delhi | best Mexican cuisine India | Daisy Mae Cantina\n.\n.\n.\n#mexicanfood #delhifoodblogger #tacolovers #delhieats #delhirestaurants",
+      "tag_description": "Watch short videos about delhirestaurants from people around the world.",
+      "scraped_at": "2026-10-26T07:02:38.111541"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhirestaurants",
+      "text": "Tag someone who really love North-eastern food 😍\n\nTasty Adda Season 2 I Chicken Shapta I Tigmo I Ema Datshi 🤤\n\n#tastyaddaseason2 #tastyadda #namyasaxena #lhakitchen #lhakitchendelhi #delhifood #delhifoodie #delhifood #food #foodie #foodlovers #delhicafe #delhirestaurant #delhirestaurants #nepalifood #thakali #thakalikhana #trendingreels #reels",
+      "tag_description": "Watch short videos about delhirestaurants from people around the world.",
+      "scraped_at": "2026-10-26T07:02:38.111541"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhirestaurants",
+      "text": "LITERALLY THE BEST SANDWICHES IN DELHI 🥪🔥\n\nSandwiches are honestly so underrated, and I found the most perfect spot at @savagesandwichshop in Hauz Khas.\n\nEverything I had was out of this world—\njuicy, messy, flavour-packed, and SO satisfying.\nThe kind of sandwich that feels like a full meal and makes your whole day better.\n\nHere’s what I ate:\n🥪 Hot Mess Express — Fried chicken sandwich\n🥪 Drip Season — Pulled pork sandwich\n🍦 Napoleon Complex — Ice cream sandwich\n\nAlso, this place is by the owners of @chard.india so you already know the quality is top-tier.\nDefinitely worth a try.\n\nShare this reel with someone who loves a good sandwich 🥪🔥\n\n#delhi #delhifood #delhibestfood #delhirestaurants #fyp",
+      "tag_description": "Watch short videos about delhirestaurants from people around the world.",
+      "scraped_at": "2026-10-26T07:02:38.111541"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhirestaurants",
+      "text": "Finally north delhi has its own authentic South Indian cuisine restaurant, doors are open for all food lovers, congratulations 🥳 \n\n@ashishgoel1980 \n@dineshgoel.dth … \nKeep inspiring keep shining ♥️✨ #food #foodlovers #delhidiaries #delhirestaurants #delhitrends #delhifood #delhifoodie #delhifoodies #delhifood #delhiuniversity #delhiblogger #delhigram #trendingreels #trendingtopic #creativespot #creativephotography #foodlovers #foodlover #foodies #foodblogger #healthyfood #instafood #instagram #instamoment",
+      "tag_description": "Watch short videos about delhirestaurants from people around the world.",
+      "scraped_at": "2026-10-26T07:02:38.111541"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhirestaurants",
+      "text": "This place in Delhi literally feels like dining inside a quiet forest 🌿✨ \n.\n.\n.\n📍Forest Table, Chanakyapuri, New Delhi\n\n#dining #finedining #chanakyapuri #delhi #delhirestaurants \n\n[ fine dining, fine dining restaurants, chanakyapuri, delhi, delhi restaurants, fine dining restaurants in delhi, restaurants in chanakyapuri ]",
+      "tag_description": "Watch short videos about delhirestaurants from people around the world.",
+      "scraped_at": "2026-10-26T07:02:38.111541"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhirestaurants",
+      "text": "We got a BIG thumbs up from the OGs 🙌🏻🙌🏻 Here’s what chefs across India have to say about our Unmutton Dhaba Curry! We just loved their reactions ❤️ Consider this your cue to get some UDC action today 😋 Available on www.gooddot.in and Amazon.\n\n#gooddot #plantbasedmeat #mockmeat #veganmeat #muttoncurry #muttonbiryani #muttonrecipes #vegan #plantbasedfood #mumbairestaurants #hotelsofindia #indianhotels #restaurantsofindia #delhirestaurants #bangalorerestaurants",
+      "tag_description": "Watch short videos about delhirestaurants from people around the world.",
+      "scraped_at": "2026-10-26T07:02:38.111541"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhirestaurants",
+      "text": "Something Delhi NCR has never seen before.\nThe largest live kitchen restaurant experience is coming soon. \n#DelhiNCR #DelhiEats #NCRFood #DelhiRestaurants #LiveKitchen #LiveKitchenExperience #BiggestRestaurant #NewInDelhi #OpeningSoonDelhi #DelhiFoodies #FoodLoversIndia #LuxuryDining #FineDiningIndia #PremiumExperience #FoodTheatre #DineInStyle #RestaurantLaunch #DelhiFoodScene #InstaFoodDelhi #ExploreDelhi #GurgaonFoodies",
+      "tag_description": "Watch short videos about delhirestaurants from people around the world.",
+      "scraped_at": "2026-10-26T07:02:38.111541"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhirestaurants",
+      "text": "Scheduled to open it’s doors to public in mid March, INJA offers a harmonic representation of Indian and Japanese flavours. The experience is a mascot of a beautiful marriage between the two cuisines, with the complexities of robust Indian ingredients and the delicate nature of the Japanese techniques.\n.\n.\n.\n.\n.\n.\n.\n#indojapanese #finedine #finedining #themanor #delhi #inja #injarestaurant #delhirestaurants #indianjapanesefood #food #foodie #india",
+      "tag_description": "Watch short videos about delhirestaurants from people around the world.",
+      "scraped_at": "2026-10-26T07:02:38.111541"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhirestaurants",
+      "text": "Rani Bagh Pure Veg Family Restaurant😍\nBest pure veg family restaurant in Rani Bagh Delhi.\n\n🎁 Free Kebab on minimum order of ₹499\n\n📍 Ras & Angaar- Rani Bagh, Delhi\n\nFollow @swaad_loo For More Swaadish Reels.💛\n\n#ranibagh #purevegrestaurant #delhifood #delhirestaurants #swaadloo\nRani Bagh Pure Veg Restaurant | Rani Bagh Delhi | Best Pure Veg Restaurant In Delhi | Budget Restaurant In Delhi | Pure Veg Family Restaurant Delhi | Family Restaurant",
+      "tag_description": "Watch short videos about delhirestaurants from people around the world.",
+      "scraped_at": "2026-10-26T07:02:38.111541"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhirestaurants",
+      "text": "Golden hour, breezy vibes, and the perfect sundowner in Delhi 🌇🍹\nAt Amaare Breeze and Bar, every sunset feels a little more special — stunning ambience, refreshing drinks, and a vibe that’s hard to leave.\nIf you’re looking for the ultimate sundowner spot, this one deserves to be on your list ✨🥂\n \n \n \n \n\n#Sundowner #DelhiSunset #DelhiFoodie #DelhiRestaurants #AmaareBreezeAndBar \n[DelhiNightlife, Sundowner Vibes, Delhi Diaries, DelhiReels, FoodAndDrinks ,Luxury Dining, Delhi Hangouts, WeekendInDelhi, Rooftop Vibes, Delhi Spots]",
+      "tag_description": "Watch short videos about delhirestaurants from people around the world.",
+      "scraped_at": "2026-10-26T07:02:38.111541"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhifoodie",
+      "text": "It’s finally in West Delhi!!!😳\n\nThe cafe got Spacious Modern Interior, Lively corners, Delicious food, and the best service. It totally worth the hype.😍\n\n📍Cafe Sandoz, Rajouri Garden\n🍽️ Katsu Thai Curry, Jalepeno poppers, Pizza, Tiramisu\n\nDon’t miss out on their premium cold coffee 🤌🏻\n\nFollow @delhicioushub @delhicioushub ✨✨\n\n#fyp #fypage #foryou #explore #explorepage",
+      "tag_description": "Watch short videos about delhifoodie from people around the world.",
+      "scraped_at": "2026-10-26T07:06:18.859394"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhifoodie",
+      "text": "📍 Location: Dilli Cartel, Shop No. 5, Bus Stand, C-8 Ln, B-4 Block, Keshav Puram, Tri Nagar, Delhi, 110035.\n\nI ordered —\n\n1. Malai Chaap 🤤\n2. Nutri Kulcha 🫓\n3. Chicken Momos 🥟\n4. Chicken Shawarma 🌯\n5. Rara Chicken 🍗🔥\n\nIf you’re around Keshav Puram/Tri Nagar and craving some proper desi food, this spot is definitely worth trying! 👀\n\n#foodgasm #delhifood #northdelhi #foodie #trendingreels",
+      "tag_description": "Watch short videos about delhifoodie from people around the world.",
+      "scraped_at": "2026-10-26T07:06:18.859394"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhifoodie",
+      "text": "random plans, good food & a little too much ordering 🤌🏻\n\n@kukdukoo104 , you were a good find.\n\n#Kukuruku #DelhiFood #DelhiCafes #FoodieDelhi #CafeHopping\n\n[kukuruku, kukuruku delhi, delhi cafes, delhi food, delhi food spots, delhi cafe hopping, cafes in delhi, delhi food blogger, delhi foodies, food places in delhi, delhi restaurant, chicken lollipop, chilli chicken, momos, chicken butter masala, garlic naan, biryani, best momos in delhi, food reels, cafe reels, delhi reels, food vlog, cafe hopping, foodie, food lover, restaurant hopping, delhi hangout spots, places to eat in delhi, weekend plans delhi, delhi lifestyle, food content creator, cafe content creator]",
+      "tag_description": "Watch short videos about delhifoodie from people around the world.",
+      "scraped_at": "2026-10-26T07:06:18.859394"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhifoodie",
+      "text": "Finally tried Dumbo, Delhi and I'm impressed with the branding. The price and details are in the video and bill. Definitely worth a try!\n\n#sandwichesofinstagram #breakfastsandwich #foodsofig #matchalove #matchaholic #foodiesince96",
+      "tag_description": "Watch short videos about delhifoodie from people around the world.",
+      "scraped_at": "2026-10-26T07:06:18.859394"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhifoodie",
+      "text": "Delhi wasn’t lying about this one. 🍕 Finally tried the pizza that’s been all over my feed... and yeah, the hype is actually justified. \n@galaxypizza.in \n\n#pizza #delhi #gurgaon #viral #food \n\nDelhi pizza, New York style pizza, Best pizza in Delhi, Delhi food, Delhi food blogger, Pizza review, Viral food Delhi, Must try pizza, Best garlic bread, Food reels",
+      "tag_description": "Watch short videos about delhifoodie from people around the world.",
+      "scraped_at": "2026-10-26T07:06:18.859394"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhifoodie",
+      "text": "Comment “ cafe “ for the exact location. \n@dibsdelhi is serving one of the best food and coffee in Town with cute aesthetic vibe.😍\n\n( east delhi cafe, aesthetic cafe in east delhi, coffee spot in Delhi, coffee spot, surajmal vihar, surajmal vihar cafe, cosy cafe spot in delhi, best coffee in east delhi)",
+      "tag_description": "Watch short videos about delhifoodie from people around the world.",
+      "scraped_at": "2026-10-26T07:06:18.859394"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhifoodie",
+      "text": "such a FUNN day with @pratishtha___ at safdarjung🥰🥟\n\n✨Deets: \n🥟@tinkukitchen amazing laphing and momo!!!\n🍲@lhakitchen.delhi overhyped\n🍵@streetchaofficial matcha quality was good, maybe should have asked for oat milk, overall didn’t find it worth the price! 360 for a normal matcha latte with normal milk?!?! Noo!🫢\n☕️@tuoimoi.eats WOW! I wanna go backk AGAINNNN!!!!! 😭😭😭😭 mindblowingggg tiramisu! Wanna try more things here😋\n\nWhats your favourite spot here???\n.\n.\n.\n.\n[safdarjung, Humayunpur, Safdarjung Humayunpur, must try things in Safdarjung, must try in Humayunpur, Humayunpur cafes, Humayunpur food guide, lha kitchen, tuio moi, street cha, how much I spend in a day, rating everything we ate in safdarjung] \n\n#delhi #safdarjungenclave #vlog #humayunpur",
+      "tag_description": "Watch short videos about delhifoodie from people around the world.",
+      "scraped_at": "2026-10-26T07:06:18.859394"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhifoodie",
+      "text": "A little café discovery that was too good not to share. 🤎🍫\n\n📍9 C23A, Vijay Nagar, North Campus, University of Delhi\n\nCafe, delhi cafe, collab, coffee, dessert, cocoa, trending\n#collab #delhicafe #goviral #fyp #desserts",
+      "tag_description": "Watch short videos about delhifoodie from people around the world.",
+      "scraped_at": "2026-10-26T07:06:18.859394"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhifoodie",
+      "text": "In love with this new spot 😭🎀\n@rishabhchawlaaa made the best coffee house fr💕\n@chahatseth ❤️\n📍 @thesukindia ❤️\n[coffee spot delhi, Delhi cute cafés , viral , instagram, fyp, explorepage, cafe hopping, trending, influencer’s viral cafe, influencer cafe,Pinterest, Pinterest vibes, reels, delhi, day out]\n.\n.\n#cafehopping #viralcafe #cafesofinsta #dayout #fypppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp",
+      "tag_description": "Watch short videos about delhifoodie from people around the world.",
+      "scraped_at": "2026-10-26T07:06:18.859394"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhifoodie",
+      "text": "📍 Havemore, Pandara Road, New Delhi.\n\nSome places serve food, and some places serve nostalgia, comfort & a little bit of magic. ✨❤️\n\nAt Havemore, Delhi, the rich flavours, timeless charm and that iconic Butter Chicken with Garlic Naan make every visit feel special. 🍗🫓\n\nAnd honestly, some traditions are just too delicious to give up. 🤌🏻\n\n#havemore #delhincr #butterchicken #DelhiFoodie #cityonplate",
+      "tag_description": "Watch short videos about delhifoodie from people around the world.",
+      "scraped_at": "2026-10-26T07:06:18.859394"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhifoodie",
+      "text": "Finally checked out Delhi’s first window cafe in East Delhi🤎☕️\nThe place is really cute & insta worthy, also their super talented chef Dev makes the whole experience even better! \nIf you are planning a bestie meet up this place surely hits the spot.\n\n@liqd.india \n📍Shrestha Vihar, East Delhi\n\n💰Cost for two: 600-800Rs (approximately)\n\nWhat I ordered:\n🍶Iced latte 3/5✨\n🍷lavender strawberry 4.5/5✨\n🥟Mushroom Momos 5/5✨\n\nFollow @thecountless_calories 🫶🏻\nThankyou @chatgpt for such an amazing cover🌼💛\n\n[window style coffee, delhi coffee spot, coffee window in east delhi , cafes in Karkardooma, best coffee spot in delhi, doodles, chatgpt]\n.\n#delhicafe #coffee #window #delhifoodblogger cafesineastdelh",
+      "tag_description": "Watch short videos about delhifoodie from people around the world.",
+      "scraped_at": "2026-10-26T07:06:18.859394"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhifoodie",
+      "text": "A meal that felt comforting, flavours that stayed with me, and hospitality that made the experience even more special. Heer is definitely one of Delhi’s newest spots worth checking out. 🥰\n\nWhat’s your ultimate comfort food? 🍽️\n\n#Foodie #DelhiCafe #DelhiRestaurants #ButterChickenLove #NorthIndianCuisine\n\nDelhi food, Delhi restaurants, Heer, Heer Panchshila Rendezvous, north Indian food, malai chicken tikka, rasmalai, kokum drink, panna drink, new restaurants in Delhi, Delhi food blogger, food review, restaurant recommendation, fine dining Delhi, ambience, hospitality, Indian cuisine, food reels, Delhi eats.",
+      "tag_description": "Watch short videos about delhifoodie from people around the world.",
+      "scraped_at": "2026-10-26T07:06:18.859394"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhifoodie",
+      "text": "9 places to try in North Delhi that deserve a spot on your saved list 👀❤️\n\nFrom Shalimar Bagh to Model Town, Kamla Nagar to North Campus — we covered everything ✨\nWhether you’re looking for luxurious fine dining, desi-style cold coffee, good matcha spots, or dessert places for your sweet cravings… this reel literally has it all 😮‍💨☕🍰\n\nPerfect for college students, café hopping scenes, and “aaj kaha chalein?” plans with friends 🫶\n\nWatch till the end and tell us — which North Delhi spot is your favourite? 👇\nAnd what else should we cover in North Delhi next? 👀\n\n#nonsponsored \n…………………………\nFollow @lifeofpaetoo if you are a curious soul🥰\n……………………….. \n#northdelhi #delhifood #kamlanagar #modeltown \n\n[Life of Paetoo, Shalimar Bagh, North Campus, Kamla Nagar, Pizza, Cafe, Carts, Coffee, Fine dine, lu",
+      "tag_description": "Watch short videos about delhifoodie from people around the world.",
+      "scraped_at": "2026-10-26T07:06:18.859394"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhifoodie",
+      "text": "Momo district\n\nA-173, Block A, Kalkaji, New Delhi, Delhi 110019\n\nmomodistrict #momoslover #kalkaji",
+      "tag_description": "Watch short videos about delhifoodie from people around the world.",
+      "scraped_at": "2026-10-26T07:06:18.859394"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhifoodie",
+      "text": "Your new waffle spot in South Delhi is here 🧇🎀🤎\n\nSweet cravings? You know where to go! ✨\n\n📍 Waffle Chaupaal, A-23, Devli Road, Khanpur Extension, New Delhi — near Burger King.\n\n#WaffleChaupaal #Khanpur #SouthDelhiFoodies #DelhiFoodie #DelhiEats WaffleLovers FoodieFinds",
+      "tag_description": "Watch short videos about delhifoodie from people around the world.",
+      "scraped_at": "2026-10-26T07:06:18.859394"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhifoodie",
+      "text": "Found the actual blueprint for the perfect dessert date spot in Delhi NCR 🍰✨\n\nWe pulled up on the community to see if Dee’s Bake Studio is worth the hype, and the feedback was loud and clear.\n\nthe mains: iconic churros served with a rich, hot cheese fondue.\nthe savories: their signature steak burger + crisp golden fries.\nthe seasonal drop: a fresh mango pastry paired with a super thick mango smoothie.\n\n📍 where to find it: C-177, Ramprastha Colony, Ramprastha, Ghaziabad.\n\n👇 save this to your food board for your next café run.\n\n#delhibakery #ghaziabadfoodie #churros #cafeasthtetic #voxpop\n\n[ Best bakeries in Delhi NCR 2026, Dees Bake Studio Ghaziabad menu, Authentic churros with cheese fondue, Best mango smoothie pastries, Pink aesthetic cafes near Noida, Gen Z street style food reviews, Aff",
+      "tag_description": "Watch short videos about delhifoodie from people around the world.",
+      "scraped_at": "2026-10-26T07:06:18.859394"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhifoodie",
+      "text": "Khaate peete raha karo kuchu puchu😘\n\nfood reel, food video, indian food, delhi food, delhi foodie, best food in delhi, delhi street food, delhi cafes, foodstagram india, viral food reel, food blogger, foodie life, tasty food, delicious food, what i ate today, food review, must try food",
+      "tag_description": "Watch short videos about delhifoodie from people around the world.",
+      "scraped_at": "2026-10-26T07:06:18.859394"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhifoodie",
+      "text": "Reviewing @cravingbowl06 OLD DELHI’s CHINESE FOOD ❤️\n\n#fyp #olddelhi",
+      "tag_description": "Watch short videos about delhifoodie from people around the world.",
+      "scraped_at": "2026-10-26T07:06:18.859394"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhifoodie",
+      "text": "My East Delhi food tier list is here 👀\n\nSome deserved S-tier, some barely made the cut 😭\n\nBut this is just my take — what would you change?\n\nTell me your East Delhi favourite 👇\n\n#EastDelhi #DelhiFoodie #DelhiEats #DelhiFood #FoodInDelhi",
+      "tag_description": "Watch short videos about delhifoodie from people around the world.",
+      "scraped_at": "2026-10-26T07:06:18.859394"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhifoodie",
+      "text": "A winter walk in Delhi for Kadhi and Rajma Chawal followed by a nap is just the right way to start this year. Introducing Episode#1 of What's On The Menu with me, Chef Saransh along with my fab host and dost Prakhar as we walk down the memory lane to Jain Chawal Wale. Keep watching for my secret twist to make this meal even more delishaaas!\n\n#Foodmarks #CocaColaIndia #CocaColaFoodmarks #JainChawalWale",
+      "tag_description": "Watch short videos about delhifoodie from people around the world.",
+      "scraped_at": "2026-10-26T07:06:18.859394"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhifoodie",
+      "text": "cafes i’m currently obsessed with as a delhi college girl ☕️🍝 \n\n📍Call Chotu, Greater Kailash \ncozy all-day diner with comforting indian food like rajma chawal, parathas and a really good breakfast menu.\n\n📍Black Jack, Punjabi Bagh \nperfect for loaded fries, burgers, sandwiches and thick shakes. pure comfort food with friends.\n\n📍Cafe Hawkers, Connaught Place \ncasual cp cafe serving lasagna, chinese, shakes and desserts — great for quick bites and long catch-ups.\n\n📍Plum by Bent Chair, Connaught Place \nan aesthetic pan-asian spot known for sushi, asian dishes and interiors that are perfect for pictures.\n\n📍Ivoryy, Connaught Place \na stylish restaurant serving asian and fusion dishes with a modern vibe. great for dinner plans.\n\n📍736 AD, Hudson Lane \na du student favourite with a huge menu of con",
+      "tag_description": "Watch short videos about delhifoodie from people around the world.",
+      "scraped_at": "2026-10-26T07:06:18.859394"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhifoodie",
+      "text": "If you haven't had a cheese dosa, please go and have it here cause its a BANGERRR south indian spot that people don't know about. Thank me later👼\n.\n.\n.\n.\n.\n.\n{ delhi restaurants, south indian food in delhi, dosa in delhi, new restaurants in delhi, south Indian restaurants, new in delhi, foodies in delhi}",
+      "tag_description": "Watch short videos about delhifoodie from people around the world.",
+      "scraped_at": "2026-10-26T07:06:18.859394"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhifoodie",
+      "text": "Share this with your north delhi friends \n@delifrance.hudsonlane ♥️",
+      "tag_description": "Watch short videos about delhifoodie from people around the world.",
+      "scraped_at": "2026-10-26T07:06:18.859394"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhifoodie",
+      "text": "Aapne kabhi ye jagah try ki because this is Not just a meal, a whole experience 🌍✨\nIndia’s only earthquake dining restaurant serving unbeatable tandoori,\nand Butter Chicken & Dal Makhani that steal hearts ❤️\n.\n📍Heaven’s kitchen, under Defence Colony flyover, Block C market, Delhi 🫶 Phone: 9899814999\n\n(Best North Indian food, explore, street food, butter chicken, sweets)",
+      "tag_description": "Watch short videos about delhifoodie from people around the world.",
+      "scraped_at": "2026-10-26T07:06:18.859394"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhifoodie",
+      "text": "Episode 3 of finding places in Delhi that look like another country 🇫🇷✨\n\nMonique genuinely feels like a tiny little French escape in Delhi — and that hot chocolate??? 10/10 winter plans. 🍫☕\n\n📍 Monique, Friends Colony, Delhi\n\n[Delhi hidden gems, places to visit in Delhi, French cafe Delhi, cafes in South Delhi, Friends Colony cafes, places in Delhi that look like France, Parisian cafe Delhi, aesthetic cafes Delhi, winter cafes Delhi, Delhi food guide, Monique Delhi, French hot chocolate Delhi, Delhi cafe hopping, unique places in Delhi, things to do in Delhi]\n\n#DelhiCafes #DelhiFoodie #FrenchCafeDelhi #DelhiFoodGuide #FriendsColony",
+      "tag_description": "Watch short videos about delhifoodie from people around the world.",
+      "scraped_at": "2026-10-26T07:06:18.859394"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhifoodie",
+      "text": "Bhai, kya fries bana diye in logo ne! So this is a newly opened, beautiful cafe in West Delhi, and they are going crazy with their menu! 🤯🔥\n\nFollow for more food spots & share this with your gang! ☕🍟\n\n📍 Location: Amble, Bali Nagar, West Delhi (Walking distance from Ramesh Nagar Metro Station)\n\n(Amble Bali Nagar, Amble Cafe West Delhi, New Cafe in West Delhi, Aesthetic Cafes in Delhi, Best Loaded Fries Delhi, Ramesh Nagar Metro Station, West Delhi Food Spots, Cafe Hopping Delhi, Newly Opened Cafe Delhi, Unique Food West Delhi, Delhi Food Vlogs, Delhi Street Food, Viral Food Reels, Delhi Food Bloggers, West Delhi Vlogger)\n\n#westdelhi #cafe #trendingreels",
+      "tag_description": "Watch short videos about delhifoodie from people around the world.",
+      "scraped_at": "2026-10-26T07:06:18.859394"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhifoodie",
+      "text": "At @qureshisdastarkhwan ♥️ 9/10 food guys, review ⤵️\n\nMusssst try Malai tikka, Chicken Gilafi kabab, Mutton Rara, Kheer ♥️ \nLocation- 145, Meharchand Market, Lodhi Colony, Delhi\n\n( food, food review, non veg restaurant, non veg reviews, restaurant in Delhi, old Delhi food)\n\n#foodreviews #kabab #nonvegetarian #reelsinstagram #fyp",
+      "tag_description": "Watch short videos about delhifoodie from people around the world.",
+      "scraped_at": "2026-10-26T07:06:18.859394"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhifoodie",
+      "text": "@dfc_delhi serving the best Fried Chicken in West Delhi😋😋.\nMust try their chicken maharaja burger and DFC bucket😋😋😍. \nLocation: DFC C4E market Janakpuri New Delhi\n•\n•\n•\n•\n•\n•\n(delhi, Affordable, cafes, crispy, follow, like, chicken, comment, janakpuri)",
+      "tag_description": "Watch short videos about delhifoodie from people around the world.",
+      "scraped_at": "2026-10-26T07:06:18.859394"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhifoodie",
+      "text": "Wait till you see where I found this café! 🌿\n\nA beautiful garden café in Delhi NCR with open-air seating, greenery all around and such a peaceful vibe — honestly, the kind of place where you just want to slow down and spend a few hours.\n\nFood-wise, I tried their Mushroom & Cheese Croissant, Smoky BBQ Chicken Wings, Loaded Mexican Nachos and the Alfredo Veg Neapolitan Pizza — definitely one of the highlights.\n\nFor drinks, the Coconut Cloud Coffee and Hazelnut Frappe were also worth trying.\n\nIf you’re looking for a beautiful café that feels a little different from the usual, add this one to your list. 📍\n\n#DelhiCafes #rajourigarden #CafeHopping #DelhiNCR #delhifood \n\n{garden cafe Delhi NCR, best cafes in Rajouri Garden, Rajouri Garden cafes, Delhi NCR cafes, garden cafes, beautiful cafes in D",
+      "tag_description": "Watch short videos about delhifoodie from people around the world.",
+      "scraped_at": "2026-10-26T07:06:18.859394"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhifoodie",
+      "text": "gained 2 kgs from all the food we ate at Meharchand Market 😭🥢🫶🏻 \n\n@benscookies_india @garnitasdelhi @dumbo.deli @shibuyameharchand \n\nWhich place should we try next? 👉🏻👈🏻 \n\n[ casfe hopping, viral places in delhi, viral cafes in delhi, aesthetic cafes in south delhi, best places to eat in delhi, cafes in delhi, meharchand market, cafes in lodhi colony] \n\n#reelsoftheday #ᴠɪʀᴀʟᴘᴏsᴛ #exploring #fyp #viralreels",
+      "tag_description": "Watch short videos about delhifoodie from people around the world.",
+      "scraped_at": "2026-10-26T07:06:18.859394"
+    },
+    {
+      "source": "instagram_ocr",
+      "type": "ocr_reel",
+      "hashtag": "delhifoodie",
+      "post_url": "https://www.instagram.com/reel/DcD3Y3ZtoHA/",
+      "spot": "West Delhi",
+      "text": "West Delhi",
+      "scraped_at": "2026-10-26T07:06:29.273000"
+    },
+    {
+      "source": "instagram_ocr",
+      "type": "ocr_reel",
+      "hashtag": "delhifoodie",
+      "post_url": "https://www.instagram.com/reel/DcD3Y3ZtoHA/",
+      "spot": "Cafe San Jose",
+      "text": "Cafe San Jose",
+      "scraped_at": "2026-10-26T07:06:29.273723"
+    },
+    {
+      "source": "instagram_ocr",
+      "type": "ocr_reel",
+      "hashtag": "delhifoodie",
+      "post_url": "https://www.instagram.com/reel/Db09SR_SjRj/",
+      "spot": "North Delhi",
+      "text": "North Delhi",
+      "scraped_at": "2026-10-26T07:08:19.969538"
+    },
+    {
+      "source": "instagram_ocr_llm",
+      "type": "ocr_reel",
+      "hashtag": "delhifoodie",
+      "post_url": "https://www.instagram.com/reel/DdwBOyPpBI1/",
+      "spot": "Kruppuku",
+      "text": "Kruppuku",
+      "scraped_at": "2026-10-26T07:08:31.182540"
+    },
+    {
+      "source": "instagram_ocr_llm",
+      "type": "ocr_reel",
+      "hashtag": "delhifoodie",
+      "post_url": "https://www.instagram.com/reel/DdwBOyPpBI1/",
+      "spot": "Vihani",
+      "text": "Vihani",
+      "scraped_at": "2026-10-26T07:08:31.182540"
+    },
+    {
+      "source": "instagram_ocr_llm",
+      "type": "ocr_reel",
+      "hashtag": "delhifoodie",
+      "post_url": "https://www.instagram.com/reel/Dbk0Zkthd1N/",
+      "spot": "Sardovkrist",
+      "text": "Sardovkrist",
+      "scraped_at": "2026-10-26T07:08:58.224722"
+    },
+    {
+      "source": "instagram_ocr_llm",
+      "type": "ocr_reel",
+      "hashtag": "delhifoodie",
+      "post_url": "https://www.instagram.com/reel/Dbk0Zkthd1N/",
+      "spot": "tusskiny pizza",
+      "text": "tusskiny pizza",
+      "scraped_at": "2026-10-26T07:08:58.224722"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhieats",
+      "text": "DIL SE GUIDE | VOL. 03 | Delhi Ke Top 7 Veg Dishes\n\n📍 1. Sardar Ji Parathe Wale\nMaharao Krishna Marg, Bahadur Shah Zafar Marg, Balmiki Basti, Vikram Nagar, New Delhi, Delhi 110002\n⏰ 7 PM – 11:30 PM\n\n📍 2. Dahi Ke Sholay\n26B, Sri Aurobindo Marg, Aviation Colony, INA Colony, New Delhi, Delhi 110023\n⏰ 10 AM – 8:30 PM\n\n📍 3. Lotan Chole Kulche Wala\n2353, Chatta Shahji Rd, Old Delhi, Manohar Market, Nai Wala, Old Delhi, New Delhi, Delhi 110006\n⏰ 7 AM – 2 PM\n\n📍 4. Fateh Chand Ki Kachori\nSt. Xaviers School, 4, Raj Niwas Marg, Ludlow Castle, Civil Lines, New Delhi, Delhi 110054\n⏰ 10:30 AM – 4 PM\n\n📍 5. Bade Mian Ki Kheer – Old Kheer Shop\n2867, Bazar Sirkiwalan, Chawri Bazar, Chandni Chowk, New Delhi, Delhi 110006\n⏰ 10 AM – 11 PM\n\n📍 6. Haji Zainul Sweets\n6230, Quresh Nagar, Police Colony, Sarai Khalil",
+      "tag_description": "Watch short videos about delhieats from people around the world.",
+      "scraped_at": "2026-10-26T07:09:17.607872"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhieats",
+      "text": "DIL SE GUIDE | VOL. 04 | Delhi Ke Top 10 Kababs\n\n📍 10. Ghalib Kabab Corner\nServes Chicken & Mutton Kabab\nMasjid, Markazi, Hazrat Nizamuddin Marg, Nizammudin West Slum, Nizamuddin West, New Delhi, Delhi 110013\n⏰ 12 PM – 12 AM\n📞 098107 86479\n\n📍 9. Nawab Kabab Wale\nServes Buff Kabab only\n1437, Gali Number 50, Chauhan Banger, Shahdara, Delhi 110053\n⏰ 6 PM – 12 AM\n📞 093546 88571\n\n📍 8. Babu Bhai Kabab Wale\nServes Chicken, Mutton & Buff Kabab\n1465, Bazar Chitli Qabar, Jama Masjid, Chandni Chowk, New Delhi, Delhi 110006\n⏰ 1 PM – 12 AM\n📞 098993 62993\n\n📍 7. Lucknowi Gulawati Kebab\nServes Chicken, Mutton & Buff Kabab\nShop No. 2, Gali 12, Zakir Nagar Main Rd, Okhla, New Delhi, Delhi 110025\n⏰ 5 PM – 11 PM\n📞 099113 94786\n\n📍 6. Nazeers Delicacies\nServes Mutton & Chicken Kabab\nK-28, Kashmiri Market, Vivek",
+      "tag_description": "Watch short videos about delhieats from people around the world.",
+      "scraped_at": "2026-10-26T07:09:17.607872"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhieats",
+      "text": "@roslyn_coffee just opened at NSP and I had to check it out! 🌺\n\nA 100% vegetarian spot with a live bakery, live kitchen and a menu full of comforting favourites. \nFrom the Pizza Alla Pala, White Sauce Lasagna and Pala Sandwich to their Carrot Cake, Tres Leches and Banoffee Pie there’s a little something for every craving. 🤌🏻🍰\n\nDefinitely adding this one to my NSP café list! 🤍\n\n📍 Unity One Elegante Mall, NSP\n\nMarketing & PR : @mworks.social @mworks.pr\n\n#roslyn #unityone #delhifoodies #delhicafes #delhieats cafehopping",
+      "tag_description": "Watch short videos about delhieats from people around the world.",
+      "scraped_at": "2026-10-26T07:09:17.607872"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhieats",
+      "text": "Be honest… is this enough for two people? 👇\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n#DelhiFood #BanarasiPatiala #FoodReels #DelhiEats #Social",
+      "tag_description": "Watch short videos about delhieats from people around the world.",
+      "scraped_at": "2026-10-26T07:09:17.607872"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhieats",
+      "text": "Think rice bowls are boring? Think again. 🍚🔥\nFound this hidden gem serving delicious, filling, and pocket-friendly rice bowls starting at just ₹79. From Indo-Chinese to Italian-inspired bowls, every bite is packed with flavor. If you’re looking for an affordable meal that actually satisfies, this place deserves a spot on your food list.\n\n📍 Mr. Rice, Delhi\n💬 Would you try it? Comment your favorite rice bowl!\n\n#DelhiFood #RiceBowl #DelhiEats #FoodReels HiddenGemsDelhi\n\nMr Rice Delhi, rice bowls Delhi, best rice bowls Delhi, affordable food Delhi, budget meals Delhi, pocket friendly food, Delhi food blogger, Delhi food reels, hidden food spots Delhi, Chinese food Delhi, Italian food Delhi, lunch places Delhi, dinner places Delhi, food under 100, best budget food, viral food Delhi, street food",
+      "tag_description": "Watch short videos about delhieats from people around the world.",
+      "scraped_at": "2026-10-26T07:09:17.607872"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhieats",
+      "text": "मुस्तफाबाद की वो निहारी जिसके चर्चे सिर्फ मुस्तफाबाद तक नहीं हैं! 🔥🥘\n\nआज फैमिली के साथ पहुँची Aliza Nihari और भाई… Mutton Nihari ने दिल जीत लिया! 🤤❤️\nSoft mutton, rich मसालेदार gravy और गरमा-गरम naan — पूरा Delhi food lover वाला combo! 😮‍💨🔥\n\nDelhi वालों, ये जगह try की है या अभी बाकी है? 👀👇🏻\n\n📍 Mustafabad, Delhi\n\n#DelhiFood #DelhiFoodie #Mustafabad #Nihari #DelhiEats",
+      "tag_description": "Watch short videos about delhieats from people around the world.",
+      "scraped_at": "2026-10-26T07:09:17.607872"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhieats",
+      "text": "South Indian cravings, sorted! 🤍✨ From buttery Benne Masala Dosa to softest Thatte Idli and refreshing Filter Coffee — The Darshini Cafe is serving authentic flavours with a delicious, comforting vibe. 🥰\n\n📍The Darshini Cafe, CP\n\n#TheDarshiniCafe #SouthIndianFood #DelhiFoodie #CPFoodie #FoodieDelhi BenneMasalaDosa SouthIndianCuisine DelhiEats FoodReels",
+      "tag_description": "Watch short videos about delhieats from people around the world.",
+      "scraped_at": "2026-10-26T07:09:17.607872"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhieats",
+      "text": "You came for one dosa and ended up ordering the whole menu 🤭✨\n\nVisited Tanjore, Malviya Nagar for their authentic South Indian flavours and every dish brought something different to the table 🌿\n\nFrom the signature Murugan Dosa to the spicy Karam, flavourful Chettinad, rich Mysore Dosa & Ghee Podi Idli — full marks on taste and presentation 🤍\n\nSummer specials were the perfect finish ☀️\n🥤 Gond Katira Buttermilk\n🍋 Shikanji\n🌹 Rose Milk Soda\n\n📍 22, Block B, New Market, Malviya Nagar, New Delhi, Delhi 110017\n\nSave this for your next food date 🍽️\n#DelhiFoodBlogger #SouthIndianFood #DosaTrail #DelhiEats",
+      "tag_description": "Watch short videos about delhieats from people around the world.",
+      "scraped_at": "2026-10-26T07:09:17.607872"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhieats",
+      "text": "Good food, good vibes & a plate full of happiness! 😋✨\nAam restaurant ka delicious food — ek baar try karoge toh baar-baar aane ka mann karega! ❤️🍽️\n\n#AamRestaurant #Foodie #FoodLover #DelhiFoodie #FoodReview RestaurantFood FoodReels Foodstagram YummyFood MustTry FoodieLife DelhiEats InstaFood FoodLovers",
+      "tag_description": "Watch short videos about delhieats from people around the world.",
+      "scraped_at": "2026-10-26T07:09:17.607872"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhieats",
+      "text": "Delhi mein Lebanese cravings ka ek solid spot mil gaya! 🤌🏻🔥\n\nFrom juicy Shawarmas & loaded Fries to Pita Pockets, Hummus, Rice Bowls and more — The Lebanese House has a lot to explore! 😍\n\nPlus, their sauces & preparations are made in-house for that fresh, house-special taste. ❤️\n\n📍 New Ashok Nagar, Delhi\n🛵 Available on Swiggy & Zomato\n🔥 20% OFF on offline orders\n\nSave this place for your next Lebanese food craving! 👀\n\n#TheLebaneseHouse #LebaneseFood #DelhiFood #DelhiFoodie #DelhiEats",
+      "tag_description": "Watch short videos about delhieats from people around the world.",
+      "scraped_at": "2026-10-26T07:09:17.607872"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhieats",
+      "text": "Shalimar Bagh mein bhature lovers ke liye ek spot you definitely need to try! 🤤🔥 From Paneer Stuffed Bhature & Chole to Chole Palak Rice and thick, refreshing Lassi — Batura Time has a delicious spread. And the best part? Order 4 plates of Bhature and get 1 Lassi absolutely FREE! 😍\n\n📍 Bhatura time, Shalimar Bagh, near BW Gurudwara\n⏰ 8 AM – 5 PM\n\n#BaturaTime #ShalimarBagh #DelhiFoodie #BhaturaLovers #DelhiEats",
+      "tag_description": "Watch short videos about delhieats from people around the world.",
+      "scraped_at": "2026-10-26T07:09:17.607872"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhieats",
+      "text": "Pahard wali thali for just ₹120! 😳🍽️\nIs this really possible in Delhi? 😱🔥\n\nSo much food on one plate… and only ₹120! 🤯❤️\nWould you try this?\n\n📍 Delhi\n\nFollow @agraeaters for more amazing food finds, hidden gems & food updates! ❤️\n\n#DelhiFood #DelhiFoodie #DelhiEats #DelhiStreetFood #DelhiFoodGuide DelhiFoodLovers DelhiFoodBlogger DelhiStreetFoodie FoodReels ViralReels TrendingReels ReelsIndia InstaFood Foodie FoodLovers IndianFood StreetFoodIndia Agraeaters",
+      "tag_description": "Watch short videos about delhieats from people around the world.",
+      "scraped_at": "2026-10-26T07:09:17.607872"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhieats",
+      "text": "📍 Oye Hoye Chaap, Shop No. 3/41 shop no 3 subhash nagar  Main Road, Subhash Nagar, New Delhi\n\n#OyeHoyeChaap #SubhashNagar #DelhiFood #DelhiFoodie #ChaapLovers TandooriChaap MalaiChaap StreetFood FoodReels FoodBlogger FoodReview DelhiEats IndianStreetFood FoodGram Foodstagram MustTry ExploreDelhi FoodExplorer ReelIndia ViralReels",
+      "tag_description": "Watch short videos about delhieats from people around the world.",
+      "scraped_at": "2026-10-26T07:09:17.607872"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhieats",
+      "text": "Two spots, one proper food run in Kailash Colony. 🍽️✨\n\nStarted at Uncultured, then headed to Gastronomic Kitchen — tried some really good food across both spots. 🤌🏻\n\nAnd yes, we paid through Swiggy Dineout and saved on the final bill. 💸\n\nNext time you dine out, don’t forget to check the offers on Swiggy Dineout. 👀\n\n#swiggydineout #foodblog #foodblogger #kailashcolony #delhieats",
+      "tag_description": "Watch short videos about delhieats from people around the world.",
+      "scraped_at": "2026-10-26T07:09:17.607872"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhieats",
+      "text": "Tag someone & Bolo Pav Bhaji khilane ko 😛 | Location 👇 \n\n📍 Temple Street, Tilak Nagar or Old Rajinder Nagar, Delhi 🇮🇳\n\nDM @capturingraw for any queries 💙\nFollow @capturingraw for more ❤️\n\n[ Pav Bhaji, Street Food, Delhi Foodies, West Delhi, Karol Bagh, Tilak Nagar, North Indian Food, Punjabi Food, Rajendra Nagar, Janakpuri ]\n\n#pavbhaji #streetfoodindia #delhistreetfood #westdelhi #explorepage",
+      "tag_description": "Watch short videos about delhieats from people around the world.",
+      "scraped_at": "2026-10-26T07:09:17.607872"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhieats",
+      "text": "A little escape from the usual plans ✨🤍\nPretty aesthetics, cozy corners, rooftop vibes & some seriously good food! 🍕🍜🥟\nIlios, Rajouri Garden is definitely giving the perfect hangout vibes! 🫶🏻✨\n\n#IliosRajouriGarden #RajouriGarden #DelhiFoodie #DelhiCafe #DelhiEats",
+      "tag_description": "Watch short videos about delhieats from people around the world.",
+      "scraped_at": "2026-10-26T07:09:17.607872"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhieats",
+      "text": "#CTDiscovery Dhurandhar 2 Thaali In Delhi For Free? 😱\n\nEk hi plate mein almost 40 dishes… aur naam hai Dhurandhar 2 Thaali! 👀\nHere’s the twist - agar 1 person ne 10 minutes mein finish kar di, toh yeh thaali bilkul FREE😳\nWarna dene padenge ₹1199 💸\n\n📍 Location: Angithi Tadka by Madaan, Tilak Nagar ,Delhi \n\nYeh sirf khaana nahi, ek full-on challenge hai 💪\n\nTag your foodie friend or that one person who always says, “I can finish it all” 😂\n\nAur haan… free mein khaana hai toh 10 min wala challenge accept karke dikhao 😎🍽️\n\n#CTDiscovery #Dhurandhar2 #Dhurandhar2Thaali #DelhiEats #FoodChallenge",
+      "tag_description": "Watch short videos about delhieats from people around the world.",
+      "scraped_at": "2026-10-26T07:09:17.607872"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhieats",
+      "text": "Option 1 — Best Default\n\nRajma Chawal that tastes like pure Delhi comfort food! ❤️🍚\n\nToday we tried the famous Rajma Chawal at Gupta Famous Food, Shankar Market — simple, homely and absolutely satisfying! 🤤\n\nWould you try this plate? 👀\n\n📍 Gupta Famous Food, Shankar Market, Delhi\n\n#RajmaChawal #DelhiFood #DelhiFoodie #ShankarMarket #DelhiStreetFood FoodVlog DesiFood FoodInDelhi DelhiEats IndianFood",
+      "tag_description": "Watch short videos about delhieats from people around the world.",
+      "scraped_at": "2026-10-26T07:09:17.607872"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhieats",
+      "text": "3 budget street foods in Connaught Place, Delhi you must try.👌\n.\n.\n.\n.\n.\n.\n#connaughtplace #streetfood #delhifoodie #cholebhature #delhieats \n.\n.\n.\n.\n.\n[Budget Friendly Food in Connaught Place, Street Food, Bhogal Chole Bhature, Yogesh Mini Samosa, Dhaba Food, Rajma Chawal, Rajma Rice, Pocket Friendly Food, Connaught Place, Delhi CP, Food, Street Food in Connaught Place, Delhi, Good Food, Must try food in connaught place, Chole Bhature, Mini Samosa, Rajma Chawal with raita ]",
+      "tag_description": "Watch short videos about delhieats from people around the world.",
+      "scraped_at": "2026-10-26T07:09:17.607872"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhieats",
+      "text": "🪳 Find it. Tag it. FREE it. 🍔 Who’s ready for the RiV-YoU challenge? 🤯\n\n📍 RiV-YoU Near Nirman Vihar Metro Station, Vikas Marg, Delhi.\nOpposite Metro Pillar No-59.\n\n#RiVYou #FreeTheCockroach #EastDelhi #NirmanVihar DelhiFood DelhiFoodie FoodChallenge FoodBlogger DelhiEats FoodReels ExploreDelhi FoodLover InstaFood ReelItFeelIt ViralReels",
+      "tag_description": "Watch short videos about delhieats from people around the world.",
+      "scraped_at": "2026-10-26T07:09:17.607872"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhieats",
+      "text": "South Delhi ke Aya Nagar mein khana khane ka asli mazaa yahin hai! 😋🔥\nGaram-garam, fresh, aur tasty food — Prajapati Food Point mein har bite kuch khaas hai. Agar abhi tak try nahi kiya, toh ab time hai!\n\n📍 PRAJAPATI FOOD POINT, Chaudhary Farm ,Baba mangal Dass park, Shiv Hansa Ground, Aya Nagar, New Delhi, Delhi 110047\n\n📞 Order/Visit ke liye DM karo \n\nTag karo apne us dost ko jo iska deewana ho jaayega! 👇 And best comment Karo , jiska best comment hoga usko best offer milega \n.\n\n.\n\n.\n\n#foodiereel #AyaNagarFood #PrajapatiFoodPoint #DelhiFoodie #DelhiEats",
+      "tag_description": "Watch short videos about delhieats from people around the world.",
+      "scraped_at": "2026-10-26T07:09:17.607872"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhieats",
+      "text": "Delhi ka juicy roasted chicken! 🍗🔥\n\nYe chicken normal tarike se nahi, special roasting machine mein cook hota hai—aur result hai super juicy roasted chicken. 🤤\n\n📍 The Grill - Taste of Heaven, Shaheen Bagh, Okhla, Delhi\n\nDelhi ke non-veg lovers, ye chicken try karoge? 👀🔥\n\n#RoastedChicken #DelhiFood #DelhiFoodie #ChickenLovers #DelhiFoodBloggers #DelhiNonVeg #NonVegLovers #ShaheenBagh #Okhla #ChickenInDelhi #DelhiEats #FoodInDelhi #BasEkBite #IndianFood #FoodReels\n\nroasted chicken in Delhi | best chicken in Delhi | juicy chicken Delhi | Shaheen Bagh food | Okhla food | Delhi non veg food | chicken lovers Delhi",
+      "tag_description": "Watch short videos about delhieats from people around the world.",
+      "scraped_at": "2026-10-26T07:09:17.607872"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhieats",
+      "text": "To kab chlein fir nalli nihari khane?.\n@.\n.\n.\n.\n.\n.\n#DelhiFood #DelhiFoodie #FoodieAleena #DelhiEats #FoodReels\n.\n.\n(Delhi food, Sundar Nagri food, A One Hotel, Ambedkar Park food, Delhi food blogger, Delhi street food, food reels, must try food Delhi, Jamnapaar food, viral food reel)",
+      "tag_description": "Watch short videos about delhieats from people around the world.",
+      "scraped_at": "2026-10-26T07:09:17.607872"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhieats",
+      "text": "Old Delhi vibes and the best comfort food. 😋❤️\n.\n.\n#OldDelhi #StreetFoodIndia #DelhiEats #foodreels #viralreeĺs",
+      "tag_description": "Watch short videos about delhieats from people around the world.",
+      "scraped_at": "2026-10-26T07:09:17.607872"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhieats",
+      "text": "A chic South Delhi restaurant bringing global taste with local warmth\n.\n.\n.\nThe Palm South Delhi | South Delhi Restaurant | Fine Dining Delhi | Best Food Delhi | Delhi Foodie Spot | Trending Restaurants Delhi | New Restaurant Launch Delhi | Delhi NCR Dining | Instagram Food Delhi | Delhi Food Reels\n.\n.\n.\n#delhieats #delhifoodie #fypppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp",
+      "tag_description": "Watch short videos about delhieats from people around the world.",
+      "scraped_at": "2026-10-26T07:09:17.607872"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhieats",
+      "text": "Delhi ke Top 4 Chole Bhature 🤤🔥\nEk plate toh banti hai! 😮‍💨🥘\nWhich one is your favourite? 👇\n\n#CholeBhature #DelhiEats #DelhiFoodie #DilliFood #foodreels",
+      "tag_description": "Watch short videos about delhieats from people around the world.",
+      "scraped_at": "2026-10-26T07:09:17.607872"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhieats",
+      "text": "POV: You said “bas ek plate chaat khaungi”…\nand then the entire table started looking like a chaat festival. 😭😂\n\nSRS House of Chaat in Vivek Vihar is officially on my East Delhi favourites list! 🌶️✨\n\n#SRSHouseOfChaat #VivekVihar #VivekViharFood #EastDelhiFood #EastDelhiFoodie EastDelhiEats DelhiFoodie DelhiFoodBloggers DelhiEats DelhiStreetFood DelhiChaat ChaatLovers ChaatCravings PalakPattaChaat AlooTikki HaridwarKiTikki KathiKebab PavBhaji IndianStreetFood StreetFoodDelhi FoodPlacesInDelhi DelhiFoodGuide FoodieDelhi DelhiFoodReels DelhiReels FoodReelsIndia TrendingReels ViralReels FoodVloggerIndia DelhiFoodVlogger SRS House of Chaat Vivek Vihar, SRS House of Chaat Delhi, best chaat in Vivek Vihar, best chaat in East Delhi, East Delhi food places, East Delhi food spots, Vivek Vihar food p",
+      "tag_description": "Watch short videos about delhieats from people around the world.",
+      "scraped_at": "2026-10-26T07:09:17.607872"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhieats",
+      "text": "#CTIconics 68-year-old spot serves Delhi’s best chole bhature\n\nOm di hatti, Kamla Nagar Delhi 📍\n\n68 years, same recipe, same iconic taste ❤️‍🔥This isn’t just another chole bhature spot in Delhi… it’s a legacy built over generations.\n\n#CTIconics #DelhiEats #CholeBhatureLove #CurlyTales  #Omdihatti",
+      "tag_description": "Watch short videos about delhieats from people around the world.",
+      "scraped_at": "2026-10-26T07:09:17.607872"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhieats",
+      "text": "The hype around this **Masala Dosa in Lodhi Colony** is REAL! 👀🔥\n\nSo I had to try it myself and find out if it actually deserves all the attention.\n\nCrispy dosa, flavorful masala, and that classic South Indian chutney combo. 😋\n\n**Worth the hype or just another viral food spot?** Watch till the end for my honest verdict!\n\n#MasalaDosa #LodhiColony #DelhiFood #SouthIndianFood #FoodReview #DelhiEats #Foodie #Shorts",
+      "tag_description": "Watch short videos about delhieats from people around the world.",
+      "scraped_at": "2026-10-26T07:09:17.607872"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhieats",
+      "text": "Summer food soiree at Nexus Select CITYWALK, Saket ☀️🍴\n\nFrom Paul’s Peach Pesto Pizza and Andrea’s Eatery’s Summer Is Back drink to Nineteen78’s Charred Avocado, The Summer Table’s Jamun Cooler & Curd Rice, and Burma Burma’s Broad Bean Hummus—every stop brought the best of the season.\n\nIf you’re looking for the best summer menus in Delhi, add this to your list before these limited-time specials are gone.\n\n📍 Nexus Select CITYWALK, Saket\n\nSave this reel & tag your foodie gang. ✨\n\n#selectcitywalk #delhieats #finedinning #familydining",
+      "tag_description": "Watch short videos about delhieats from people around the world.",
+      "scraped_at": "2026-10-26T07:09:17.607872"
+    },
+    {
+      "source": "instagram_ocr_llm",
+      "type": "ocr_reel",
+      "hashtag": "delhieats",
+      "post_url": "https://www.instagram.com/reel/DcD3nuVAQWE/",
+      "spot": "La Zanya",
+      "text": "La Zanya",
+      "scraped_at": "2026-10-26T07:11:15.100196"
+    },
+    {
+      "source": "instagram_ocr_llm",
+      "type": "ocr_reel",
+      "hashtag": "delhieats",
+      "post_url": "https://www.instagram.com/reel/DcD3nuVAQWE/",
+      "spot": "Eligante Mall",
+      "text": "Eligante Mall",
+      "scraped_at": "2026-10-26T07:11:15.100196"
+    },
+    {
+      "source": "instagram_ocr",
+      "type": "ocr_reel",
+      "hashtag": "delhieats",
+      "post_url": "https://www.instagram.com/reel/DbNKrY-oYGW/",
+      "spot": "North Campus",
+      "text": "North Campus",
+      "scraped_at": "2026-10-26T07:12:05.017833"
+    },
+    {
+      "source": "instagram_ocr",
+      "type": "ocr_reel",
+      "hashtag": "delhieats",
+      "post_url": "https://www.instagram.com/reel/DbNKrY-oYGW/",
+      "spot": "Delhi University",
+      "text": "Delhi University",
+      "scraped_at": "2026-10-26T07:12:05.017833"
+    },
+    {
+      "source": "instagram_ocr_llm",
+      "type": "ocr_reel",
+      "hashtag": "delhieats",
+      "post_url": "https://www.instagram.com/reel/DbNKrY-oYGW/",
+      "spot": "Mr. Rises",
+      "text": "Mr. Rises",
+      "scraped_at": "2026-10-26T07:12:05.019848"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhifood",
+      "text": "Aslam Chicken ka ye taste dekh ke bhookh lag jayegi! 🔥🍗😋\n\n#AslamChicken #ChickenLovers #DelhiFood #Foodie #ViralReels @aslam_chicken.official",
+      "tag_description": "Watch short videos about delhifood from people around the world.",
+      "scraped_at": "2026-10-26T07:12:23.654470"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhifood",
+      "text": "I Helped a Struggling Restaurant\n.\n.\n.\n#minivlog #food #streetfood #delhifood #foodie",
+      "tag_description": "Watch short videos about delhifood from people around the world.",
+      "scraped_at": "2026-10-26T07:12:23.654470"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhifood",
+      "text": "🔥 Jafrabad ka Viral Ahmad Pulao! 🔥\nJisne taste se logon ke dilon mein aag laga di! ❤️‍🔥🍗🍚\nAgar aap bhi try karna chahte ho ye delicious Pulao & Kebab, toh poori jankari ke liye abhi call karein 👇\n📞 9650514596\n📍 Jafrabad – Ahmad Pulao\nTag karo us dost ko jiske saath ye pulao try karna hai! 😋🔥\n#AhmadPulao #Jafrabad #ViralPulao #PulaoLovers #DelhiFood DelhiFoodie Foodie KebabLovers FoodReels ViralFood MustTry DesiFood FoodViral",
+      "tag_description": "Watch short videos about delhifood from people around the world.",
+      "scraped_at": "2026-10-26T07:12:23.654470"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhifood",
+      "text": "Delhi mein Chole Bhature ke liye mil gaya ek naya favourite spot! 🤤🔥\n📍 Bhaturewala, Bharat Nagar — proper North Indian comfort food.\nCrispy Bhature, masaledaar Chole aur kaafi tasty combos! ❤️\nAgar aas-paas ho, definitely give it a try! 🙌\n\n#CholeBhature #DelhiFood #DelhiFoodies #Bhaturewala #NorthIndianFood\n\nDelhi Chole Bhature, Bharat Nagar Food, Best Chole Bhature Delhi, Delhi Street Food, North Indian Food, Bhaturewala, Delhi Food Vlog, Delhi Food Blogger, Chole Rice, Rice Bowls, Lassi, Food Review Delhi, Delhi Restaurants, QSR Food, Indian Comfort Food, Delhi Eats, FoodiesOfDelhi, Best Food Delhi, Chole Combo, Crispy Bhature, Affordable Food Delhi, Delhi Food Recommendations, Local Food Delhi, Indian Food Review, Delhi Food Places, Bharat Nagar Eats, Food Reel, Instagram Food Review, D",
+      "tag_description": "Watch short videos about delhifood from people around the world.",
+      "scraped_at": "2026-10-26T07:12:23.654470"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhifood",
+      "text": "Chur Chur Naan Thali just 99/-\n\nFollow @food.o.holic 😍\n\n📍- DM for location \n\n#streetfood #indianfood #northindianfood #thali #delhifood",
+      "tag_description": "Watch short videos about delhifood from people around the world.",
+      "scraped_at": "2026-10-26T07:12:23.654470"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhifood",
+      "text": "Chole kulche ka roll 😍\n\n#reels #viral #reelkarofeelkaro #reelitfeelit #delhifood",
+      "tag_description": "Watch short videos about delhifood from people around the world.",
+      "scraped_at": "2026-10-26T07:12:23.654470"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhifood",
+      "text": "DIM-SUMS that you can't just have SOME 😋, no worries as @dimsumbox_dwarkasec6 has you covered with an unlimited variety of melt-in-your-mouth dimsums! 🥟 Not in a momo mood? Not to worry  they’ve got everything from rich, creamy pastas to spicy Chinese favorites and refreshing drinks that are simply superb \n\nToh bhai sahab aap Convince Ho Gaye ya main aur bolu ? \n\n📍Dimsum Box , Dwarka Sector 6 , Delhi , India \n:\n:\n:\n:\n:\n:\n:\n#dimsums #bestdimsumsindelhi #delhifood #bestmomosindelhi #momolovers \nMomo | Momo Lovers | Foodie | Dimsums | Dimsumbox Dwarka | Dwarka Foodies | Dwarka Food Outlets | Things to do in Dwarka |",
+      "tag_description": "Watch short videos about delhifood from people around the world.",
+      "scraped_at": "2026-10-26T07:12:23.654470"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhifood",
+      "text": "24 घंटे मिलते हैं यहाँ Chole Bhature… और इन्हें खाने के लिए लोगों का मेला लगता है! 😍\n\nये है Civil Lines Wale Chole Bhature — जहाँ मिलते हैं फूले-फूले, खस्ता-करारे भटूरे, लटपटे-चटपटे छोले और वो देसी स्वाद जिसके लिए लोग बार-बार वापस आते हैं! 🤌🏻\n\nएक प्लेट छोले-भटूरे के साथ एक कुल्हड़ लस्सी ले ली ना… बस फिर Food Coma Guaranteed! 😂\nComment Chole Bhature for all details 🙌\n\n📍 Save this reel for your next food hunt\n👯 और उस दोस्त को tag करो जो छोले-भटूरे के नाम पर कभी “ना” नहीं बोलता!\n\nMain Branch \nHARISH CIVIL LINE WALE \nOLD JUDICIAL COMPLEX \nCIVIL LINE GURGAON \nMobile no.-9999468625\n\nBranch \nHARISH CIVIL LINE WALE \nSILOKRA MOD , NEAR STAR MALL ,SEC-30 GURGAON\nMobile no.-9999468625\n\nBranch \nHARISH CIVIL LINE WALE \nMAIN SOHNA ROAD NEAR BESTECH BUSINESS PARK\nGURGAON \nMobile no.-9999468625\n\nBranch\nHA",
+      "tag_description": "Watch short videos about delhifood from people around the world.",
+      "scraped_at": "2026-10-26T07:12:23.654470"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhifood",
+      "text": "🥙🔥 Vikaspuri ke Famous Chole Kulche – Har bite mein asli Delhi ka swaad! 🤤❤️\n\nMasaledar chole, soft kulche aur chatpata masala… ek plate kabhi kaafi nahi lagti! 😍✨\n\n📍Vikaspuri\n💬 Kya aapne yeh famous Chole Kulche try kiye hain? Comment below! 👇\n\n#CholeKulche #Vikaspuri #DelhiStreetFood #DelhiFood #StreetFoodIndia Foodie FoodReels DesiFood FoodGram InstaFood MustTry ExplorePage ViralReels FoodLover RudraEats",
+      "tag_description": "Watch short videos about delhifood from people around the world.",
+      "scraped_at": "2026-10-26T07:12:23.654470"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhifood",
+      "text": "Gulab Jamun + Shahi Tukda for just ₹5?! 🤯🔥\n\nTwo classic Indian desserts, one crazy-good combo, and a price you probably won’t believe! 😍🍮\n\nSweet, rich, desi, and seriously worth trying. ❤️\n\nWould you try this ₹5 dessert combo? 👀\nTag someone who would finish this with you! 👇\n\nKeyword Tags: Gulab Jamun, Shahi Tukda, Indian Desserts, Delhi Street Food, Desi Sweets, Indian Street Food, Budget Food, Cheap Eats, Delhi Food, Foodie, Dessert Lovers, Street Food India\n\n#GulabJamun #ShahiTukda #IndianDesserts #DelhiFood #delhistreetfood",
+      "tag_description": "Watch short videos about delhifood from people around the world.",
+      "scraped_at": "2026-10-26T07:12:23.654470"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhifood",
+      "text": "Send this to someone who will take you out for lunch/dinner😍\n\nFollow @kravings_withkinger for more\n\n#tastyfood #delhifood #cafefood #musttryfood #kravings_withkinger",
+      "tag_description": "Watch short videos about delhifood from people around the world.",
+      "scraped_at": "2026-10-26T07:12:23.654470"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhifood",
+      "text": "Korean street food in Delhi… and that too starting at just ₹50! 🇰🇷🥹\n\nLapping, cheesy corndog, Maggi, momos, popping boba & mojitos — this little Korean Street Treat stall has so many things to try! 🤤✨\n\nAnd the prices? ₹50–₹100 mein kaafi kuch! 👀\n\nWould you try this Korean street food spot? 🇰🇷👇🏻\n\nSave this reel for your next food hunt! 📌\n\n#KoreanStreetFood #KoreanFoodIndia #DelhiFoodie #DelhiFood #DelhiNCR DelhiStreetFood KoreanFood StreetFoodIndia FoodReels FoodieIndia DelhiReels FoodHunt KoreanStreetTreat Momos Corndog PoppingBoba ExploreDelhi ReelsIndia",
+      "tag_description": "Watch short videos about delhifood from people around the world.",
+      "scraped_at": "2026-10-26T07:12:23.654470"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhifood",
+      "text": "Dwarka’s Famous Malai Chaap🤤❤️ | 📍Lokesh Momos Dwarka\n.\n.\n#reels #malaichaap #dwarka #delhifood #viral",
+      "tag_description": "Watch short videos about delhifood from people around the world.",
+      "scraped_at": "2026-10-26T07:12:23.654470"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhifood",
+      "text": "Happy independence day 🇮🇳❤️\nJai hind 🇮🇳\n.\nFollow for more food appetite \n@appetizingfoodfeed_ ❤️\n.\n#indianthali#independenceday🇮🇳 #jaihind#delhifood#cravings",
+      "tag_description": "Watch short videos about delhifood from people around the world.",
+      "scraped_at": "2026-10-26T07:12:23.654470"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhifood",
+      "text": "🥟 Vada Pav Girl ke baad ab Momos ka chamatkar! 👀🔥\n\n@chandrika.dixit \nChandrika Dixit ne Ranibagh mein open kiya hai apna naya momo cart — CDG Ke Chamatkaari Momos! ❤️\n\nYahan milenge hatke flavours ke momos, homemade style mein, jahan maida ka use bhi limited rakha gaya hai. Aur sirf momos hi nahi, inki chutneys bhi homemade hain! 🌶️🤤\n\n📍 Ranibagh, Opposite Bittu Tikki Wala\n\nVada Pav Girl ke Vada Pav toh try kiye hi honge, ab dekhna hai ki Chamatkari Momos ka taste kitna chamatkaari hai! 😋\n\nApne momo lover dost ko ye reel share karo aur try karne zaroor jaana! 🥟❤️\n.\n.\n.\n\n#Momos #MomoLovers #DelhiFood #DelhiFoodies #StreetFood Foodie FoodLovers MomoTime NewInDelhi FoodCart StreetFoodDelhi FoodReels MustTryFood",
+      "tag_description": "Watch short videos about delhifood from people around the world.",
+      "scraped_at": "2026-10-26T07:12:23.654470"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhifood",
+      "text": "Tag your friends and puchlo unse 😛😝🤣\n\nDM @capturingraw for any queries 💙\nFollow @capturingraw for more ❤️\n\n[ Chole Bhature, Samosa, Aloo Tikki, Pakode, Street Food in Tilak Nagar, Krishna Nagar, East Delhi, Chandni chowk, Chawri Bazar, Connaught Place, Streets of Delhi, Delhi Foodies, West Delhi, Karol Bagh ]\n\n#cholebhature #alootikki #streetfoodindia #delhistreetfood #streetsofdelhi",
+      "tag_description": "Watch short videos about delhifood from people around the world.",
+      "scraped_at": "2026-10-26T07:12:23.654470"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhifood",
+      "text": "Craving authentic Jharkhand-Bihar style non-veg in CP? 🔥🍗\n\nFrom Chicken Rice & Fish Fry to the loaded Kumbhakaran Thali — Sakhuaa is serving a proper desi feast! 🤤\n\n📍 300 meter from rajiv chowk gate no. 7 ( A-25/36, Middle Cir, Block A, Connaught Place, New Delhi – 110001\n\n#Sakhuaa #ConnaughtPlace #CPDelhi #DelhiFood #DelhiFoodie JharkhandFood BiharFood",
+      "tag_description": "Watch short videos about delhifood from people around the world.",
+      "scraped_at": "2026-10-26T07:12:23.654470"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhifood",
+      "text": "मुस्तफाबाद की वो निहारी जिसके चर्चे सिर्फ मुस्तफाबाद तक नहीं हैं! 🔥🥘\n\nआज फैमिली के साथ पहुँची Aliza Nihari और भाई… Mutton Nihari ने दिल जीत लिया! 🤤❤️\nSoft mutton, rich मसालेदार gravy और गरमा-गरम naan — पूरा Delhi food lover वाला combo! 😮‍💨🔥\n\nDelhi वालों, ये जगह try की है या अभी बाकी है? 👀👇🏻\n\n📍 Mustafabad, Delhi\n\n#DelhiFood #DelhiFoodie #Mustafabad #Nihari #DelhiEats",
+      "tag_description": "Watch short videos about delhifood from people around the world.",
+      "scraped_at": "2026-10-26T07:12:23.654470"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhifood",
+      "text": "📍 Purani Dilli ka crispy stop! 🍗🧀🍟\n\nAaj visit kiya Crispers, Lal Kuan (Old Delhi) aur try kiya unka Chizza, Chicken Popcorn,Crispy Chicken aur Cheesy Fries. 🤤\n🔥 Chizza cheesy aur loaded tha, Chicken Popcorn super crispy & juicy, aur Cheesy Fries ne taste ko next level bana diya. Agar aap Old Delhi mein kuch hatke chicken snacks try karna chahte ho, toh is place ko zaroor visit karo!\n\n📍 Location: Crispers, 1501 Farash Khana, Shardhanand Market, Lal Kuan, Chandni Chowk, Old Delhi.\n\n#foodreels #delhifood #indianfood #streetfood #explore",
+      "tag_description": "Watch short videos about delhifood from people around the world.",
+      "scraped_at": "2026-10-26T07:12:23.654470"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhifood",
+      "text": "Shawarma lovers, meet kawarma.\n\nThis Delhi luxury Middle Eastern diner serves hot, fluffy pita breads with their signature Hummus Kawarma — a rich lamb mezze with spiced minced meat, hummus, pine nuts and ghee.\n\nYes, ghee — not olive oil.\n\nIt’s Chef Karim’s Syrian roots showing up beautifully on the plate, and honestly, this is one of those dishes that makes you want to tear into the pita immediately.\n\nWhere? Syrah, Hyatt Regency Delhi\nWhat? Hummus Kawarma\nPrice? iNR 950\n\n#Foodelhi #DelhiFood #MiddleEasternFood\n\nBest hummus in Delhi\nHummus Kawarma Delhi\nBest pita bread in Delhi\nMiddle Eastern food in Delhi NCR",
+      "tag_description": "Watch short videos about delhifood from people around the world.",
+      "scraped_at": "2026-10-26T07:12:23.654470"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhifood",
+      "text": "NEW RAMEN SPOT IN DELHI 🍜🇯🇵\n\n📍 Oichii – The Ramen Bar\n62-J, Humayunpur, Safdarjung Enclave, New Delhi\n@oichiitheramenbar \n\nFound this little ramen spot in Safdarjung and had to try it as a Japanese guy 👀\n\nAt Oichii, you can customize your own bowl and choose from different soup bases and toppings!\n\nMy favorite was definitely the SOY SAUCE RAMEN 🍜🔥\nAnd the chicken chashu was SO GOOD!!\n\nOne thing that surprised me though… the noodle options were SOMEN or UDON 😂\nI’d love to try this again with actual ramen noodles!\n\nBut overall, such a fun experience and definitely worth trying if you’re a ramen lover in Delhi!\n\nWhat’s your favorite ramen in Delhi? 👀🍜\n\n#delhi #delhifood #ramen #japanesefood #delhifoodie",
+      "tag_description": "Watch short videos about delhifood from people around the world.",
+      "scraped_at": "2026-10-26T07:12:23.654470"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhifood",
+      "text": "Delhi ka juicy roasted chicken! 🍗🔥\n\nYe chicken normal tarike se nahi, special roasting machine mein cook hota hai—aur result hai super juicy roasted chicken. 🤤\n\n📍 The Grill - Taste of Heaven, Shaheen Bagh, Okhla, Delhi\n\nDelhi ke non-veg lovers, ye chicken try karoge? 👀🔥\n\n#RoastedChicken #DelhiFood #DelhiFoodie #ChickenLovers #DelhiFoodBloggers #DelhiNonVeg #NonVegLovers #ShaheenBagh #Okhla #ChickenInDelhi #DelhiEats #FoodInDelhi #BasEkBite #IndianFood #FoodReels\n\nroasted chicken in Delhi | best chicken in Delhi | juicy chicken Delhi | Shaheen Bagh food | Okhla food | Delhi non veg food | chicken lovers Delhi",
+      "tag_description": "Watch short videos about delhifood from people around the world.",
+      "scraped_at": "2026-10-26T07:12:23.654470"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhifood",
+      "text": "Rajma Chawal premi Kaun Kaun hai? Share karo!\n\nFollow @food_quotient \n\n#rajmachawal #indianfood #foodreels #foodvideo #delhifood",
+      "tag_description": "Watch short videos about delhifood from people around the world.",
+      "scraped_at": "2026-10-26T07:12:23.654470"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhifood",
+      "text": "🍛 Guddu Bawarchi Biryani — every grain full of flavor and tradition. Taste the real Mughlai magic! ✨🔥\n\n#GudduBawarchi #BiryaniLovers #MughlaiFood #FoodReels #DelhiFood Foodie BiryaniTime",
+      "tag_description": "Watch short videos about delhifood from people around the world.",
+      "scraped_at": "2026-10-26T07:12:23.654470"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhifood",
+      "text": "Rasgulla + Bread 😋🍥🍞 — a simple but delicious combo you’ll find in Nehru Place, Delhi!\n\nWould you try this combination? 👀\n\n📍 Nehru Place, New Delhi\n🍴 Delhi Street Food\n\n#Rasgulla #NehruPlace #DelhiFood #DelhiStreetFood #StreetFoodDelhi IndianStreetFood DelhiFoodie FoodieDelhi FoodInDelhi NehruPlaceFood StreetFoodIndia IndianFood DesiFood FoodReels DelhiReels FoodLovers TastyIndianStreets ReelsIndia InstaFood FoodVideo",
+      "tag_description": "Watch short videos about delhifood from people around the world.",
+      "scraped_at": "2026-10-26T07:12:23.654470"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhifood",
+      "text": "such a FUNNNNN day at majnu ka tila with my bestie⭐️🥰\n\nDeets: \n✨Tenzin Aunty’s laphing is UNBEATABLE! She is now at a new location so find her out there\n\n🍜Tee Dee’s is genuinely sooo underrated, and its soo worth it!!!! Staff is thoda weird but food is top notch!!!!! Try the thukpa!!!\n\n🍣Wonghden Cafe is one of my another favvv! We always go there and spend hours and OMG the apple pie with ice cream is literally autumn in a dessert!!!!\n\n🍨 Wonghden Gelato is by far the BEST gelato i have had⭐️\n\n☕️Roafees is such a cutee spot and the coffee was reaaallytt gooooddd! But its very tiny and i think they are opening a bigger space soon!\n\nWhats your fav MKT spot?!😋\n\n[majnu ka tila, exploring majnu ka tilla, rating everything i ate at majnu ka tila, eveything you must try at majnu ka tila, majnu ka ",
+      "tag_description": "Watch short videos about delhifood from people around the world.",
+      "scraped_at": "2026-10-26T07:12:23.654470"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhifood",
+      "text": "Party package for 10 person food in just 1400/- \n\n#delhifood #streetfood #foodreels #reels #viralreels",
+      "tag_description": "Watch short videos about delhifood from people around the world.",
+      "scraped_at": "2026-10-26T07:12:23.654470"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhifood",
+      "text": "Old Delhi ki 146 saal purani kheer ki qadimi dukan\n\n📍2867, Bazar Sirkiwalan, Chawri Bazar, Chandni Chowk, New Delhi – 110006\n\n🕒 Time: 1pm–9pm\n\n�📞 098116 21763�\n\nFollow/Subscribe kariye aise aur legendary food spots ke liye �\n\n#OldDelhi #ChandniChowk #DelhiFood #IndianSweets #Foodie",
+      "tag_description": "Watch short videos about delhifood from people around the world.",
+      "scraped_at": "2026-10-26T07:12:23.654470"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhifood",
+      "text": "Chicken Changezi 🍗🔥\n\nRich, creamy and full of desi flavours — Chicken Changezi that’s made for true chicken lovers!\n\n📍 No. 16 & 17, Kabool Nagar, Near Wine & Beer Shop, Shahdara, Delhi\n\nWould you try this?\n\nFollow @the_makerhub\n\n#ChickenChangezi #ShahdaraFood #DelhiFood #ChickenLovers #StreetFood TheMakerHub",
+      "tag_description": "Watch short videos about delhifood from people around the world.",
+      "scraped_at": "2026-10-26T07:12:23.654470"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhifood",
+      "text": "7200Rs/- ++ Lunch at DELHI’S BEST Newly Opened RESTAURANT😱😱\n.\n📍 Grammie, Sangam Courtyard, Delhi\n.\n#delhirestaurants #delhifood #delhicafe #southdelhi #restaurantreview",
+      "tag_description": "Watch short videos about delhifood from people around the world.",
+      "scraped_at": "2026-10-26T07:12:23.654470"
+    },
+    {
+      "source": "instagram_ocr",
+      "type": "ocr_reel",
+      "hashtag": "delhifood",
+      "post_url": "https://www.instagram.com/reel/DcvnJfSBvWm/",
+      "spot": "Proper North Indian Comfort Food",
+      "text": "Proper North Indian Comfort Food",
+      "scraped_at": "2026-10-26T07:14:20.261378"
+    },
+    {
+      "source": "instagram_ocr_llm",
+      "type": "ocr_reel",
+      "hashtag": "delhifood",
+      "post_url": "https://www.instagram.com/reel/DcvnJfSBvWm/",
+      "spot": "Jamilda",
+      "text": "Jamilda",
+      "scraped_at": "2026-10-26T07:14:20.261378"
+    },
+    {
+      "source": "instagram_ocr_llm",
+      "type": "ocr_reel",
+      "hashtag": "delhifood",
+      "post_url": "https://www.instagram.com/reel/DcvnJfSBvWm/",
+      "spot": "Krisvi",
+      "text": "Krisvi",
+      "scraped_at": "2026-10-26T07:14:20.261378"
+    },
+    {
+      "source": "instagram_ocr_llm",
+      "type": "ocr_reel",
+      "hashtag": "delhifood",
+      "post_url": "https://www.instagram.com/reel/DcvnJfSBvWm/",
+      "spot": "Ek Dham",
+      "text": "Ek Dham",
+      "scraped_at": "2026-10-26T07:14:20.261378"
+    },
+    {
+      "source": "instagram_ocr_llm",
+      "type": "ocr_reel",
+      "hashtag": "delhifood",
+      "post_url": "https://www.instagram.com/reel/DcvnJfSBvWm/",
+      "spot": "Marajum",
+      "text": "Marajum",
+      "scraped_at": "2026-10-26T07:14:20.261378"
+    },
+    {
+      "source": "instagram_ocr_llm",
+      "type": "ocr_reel",
+      "hashtag": "delhifood",
+      "post_url": "https://www.instagram.com/reel/DcvnJfSBvWm/",
+      "spot": "Dilri",
+      "text": "Dilri",
+      "scraped_at": "2026-10-26T07:14:20.261378"
+    },
+    {
+      "source": "instagram_ocr_llm",
+      "type": "ocr_reel",
+      "hashtag": "delhifood",
+      "post_url": "https://www.instagram.com/reel/DcvnJfSBvWm/",
+      "spot": "Amna Badmayan",
+      "text": "Amna Badmayan",
+      "scraped_at": "2026-10-26T07:14:20.261378"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bestrestaurantsdelhi",
+      "text": "Contact Uploading & Non-Users",
+      "tag_description": "",
+      "scraped_at": "2026-10-26T07:14:48.182128"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "delhidining",
+      "text": "Contact Uploading & Non-Users",
+      "tag_description": "",
+      "scraped_at": "2026-10-26T07:15:05.835226"
+    }
+  ]
+}

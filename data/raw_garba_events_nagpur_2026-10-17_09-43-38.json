@@ -1,0 +1,476 @@
+{
+  "category": "garba events",
+  "location": "Nagpur",
+  "sources": [
+    "venues",
+    "google"
+  ],
+  "scraped_at": "2026-10-17_09-43-38",
+  "count": 56,
+  "records": [
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Vidharhba Cricket Association Stadium",
+      "venue_type": "Stadium",
+      "text": "Verified venue: Vidharhba Cricket Association Stadium (Stadium) located in Nagpur",
+      "value": 90,
+      "scraped_at": "2026-10-17T09:43:22.663929"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Regional Sports Complex",
+      "venue_type": "Stadium",
+      "text": "Verified venue: Regional Sports Complex (Stadium) located in Nagpur",
+      "value": 90,
+      "scraped_at": "2026-10-17T09:43:22.663929"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Yashwant Stadium",
+      "venue_type": "Stadium",
+      "text": "Verified venue: Yashwant Stadium (Stadium) located in Nagpur",
+      "value": 90,
+      "scraped_at": "2026-10-17T09:43:22.663929"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Chitnis Park Stadium",
+      "venue_type": "Stadium",
+      "text": "Verified venue: Chitnis Park Stadium (Stadium) located in Nagpur",
+      "value": 90,
+      "scraped_at": "2026-10-17T09:43:22.663929"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Pt. Jawaharlal Nehru Stadium",
+      "venue_type": "Stadium",
+      "text": "Verified venue: Pt. Jawaharlal Nehru stadium (Stadium) located in Nagpur",
+      "value": 90,
+      "scraped_at": "2026-10-17T09:43:22.663929"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Vidarbha Cricket Association Stadium",
+      "venue_type": "Stadium",
+      "text": "Verified venue: Vidarbha Cricket Association Stadium (Stadium) located in Nagpur",
+      "value": 90,
+      "scraped_at": "2026-10-17T09:43:22.665070"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Nehru Ground",
+      "venue_type": "Stadium",
+      "text": "Verified venue: Nehru Ground (Stadium) located in Nagpur",
+      "value": 90,
+      "scraped_at": "2026-10-17T09:43:22.665070"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Vnit Sports Complex",
+      "venue_type": "Sports Centre",
+      "text": "Verified venue: VNIT Sports Complex (Sports Centre) located in Nagpur",
+      "value": 90,
+      "scraped_at": "2026-10-17T09:43:22.714750"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "The Gondwana Club",
+      "venue_type": "Commercial",
+      "text": "Verified venue: The Gondwana Club (Commercial) located in Nagpur",
+      "value": 90,
+      "scraped_at": "2026-10-17T09:43:22.805014"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Vishwa Life Skill Club",
+      "venue_type": "Farmyard",
+      "text": "Verified venue: Vishwa life skill club (Farmyard) located in Nagpur",
+      "value": 90,
+      "scraped_at": "2026-10-17T09:43:22.809937"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Mujumdar Sports Club",
+      "venue_type": "Pitch",
+      "text": "Verified venue: Mujumdar Sports Club (Pitch) located in Nagpur",
+      "value": 90,
+      "scraped_at": "2026-10-17T09:43:22.809937"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Shivaji Nagar Basketball Club",
+      "venue_type": "Playground",
+      "text": "Verified venue: Shivaji Nagar Basketball Club (Playground) located in Nagpur",
+      "value": 90,
+      "scraped_at": "2026-10-17T09:43:22.809937"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Club Office Building",
+      "venue_type": "Yes",
+      "text": "Verified venue: Club Office Building (Yes) located in Nagpur",
+      "value": 90,
+      "scraped_at": "2026-10-17T09:43:22.809937"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Vnit Health Club",
+      "venue_type": "Yes",
+      "text": "Verified venue: VNIT Health Club (Yes) located in Nagpur",
+      "value": 90,
+      "scraped_at": "2026-10-17T09:43:22.809937"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Gondwana Club Swimming Pool",
+      "venue_type": "Swimming Pool",
+      "text": "Verified venue: Gondwana Club Swimming Pool (Swimming Pool) located in Nagpur",
+      "value": 90,
+      "scraped_at": "2026-10-17T09:43:22.809937"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Cmpdi Club/Badminton Court",
+      "venue_type": "Yes",
+      "text": "Verified venue: CMPDI Club/Badminton Court (Yes) located in Nagpur",
+      "value": 90,
+      "scraped_at": "2026-10-17T09:43:22.809937"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Cp Club",
+      "venue_type": "Pub",
+      "text": "Verified venue: CP Club (Pub) located in Nagpur",
+      "value": 90,
+      "scraped_at": "2026-10-17T09:43:22.809937"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Suraburdi Club",
+      "venue_type": "Hotel",
+      "text": "Verified venue: Suraburdi Club (Hotel) located in Nagpur",
+      "value": 90,
+      "scraped_at": "2026-10-17T09:43:22.809937"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Ssd Volleyball Club",
+      "venue_type": "Sport",
+      "text": "Verified venue: SSD Volleyball Club (Sport) located in Nagpur",
+      "value": 90,
+      "scraped_at": "2026-10-17T09:43:22.810848"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Shivaji Gymnastics Club",
+      "venue_type": "Sport",
+      "text": "Verified venue: Shivaji Gymnastics Club (Sport) located in Nagpur",
+      "value": 90,
+      "scraped_at": "2026-10-17T09:43:22.810848"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Ladies Club Square",
+      "venue_type": "Yes",
+      "text": "Verified venue: Ladies Club Square (Yes) located in Nagpur",
+      "value": 90,
+      "scraped_at": "2026-10-17T09:43:22.810848"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Fitness Club",
+      "venue_type": "Fitness Centre",
+      "text": "Verified venue: fitness club (Fitness Centre) located in Nagpur",
+      "value": 90,
+      "scraped_at": "2026-10-17T09:43:22.810848"
+    },
+    {
+      "source": "event_venues",
+      "type": "event_venue",
+      "spot": "Halff Time Venue",
+      "venue_type": "Event Ground / Venue",
+      "text": "Event 'Sunidhi Chauhan' scheduled at Halff Time Venue in Nagpur",
+      "value": 92,
+      "scraped_at": "2026-10-17T09:43:23.471946"
+    },
+    {
+      "source": "event_venues",
+      "type": "event_venue",
+      "spot": "7 Vachann - Best Celebration Lawn In",
+      "venue_type": "Event Ground / Venue",
+      "text": "Event 'Raasera' scheduled at 7 Vachann - Best Celebration Lawn in in Nagpur",
+      "value": 92,
+      "scraped_at": "2026-10-17T09:43:23.471946"
+    },
+    {
+      "source": "event_venues",
+      "type": "event_venue",
+      "spot": "Suresh Chandra Suri Ground",
+      "venue_type": "Event Ground / Venue",
+      "text": "Event 'The Philosophy of Resonance' scheduled at Suresh Chandra Suri Ground in Nagpur",
+      "value": 92,
+      "scraped_at": "2026-10-17T09:43:23.471946"
+    },
+    {
+      "source": "event_venues",
+      "type": "event_venue",
+      "spot": "Jhulelal Sports Park",
+      "venue_type": "Event Ground / Venue",
+      "text": "Event 'Sindhu Maharas Garba Mahotsav 2026' scheduled at Jhulelal Sports Park in Nagpur",
+      "value": 92,
+      "scraped_at": "2026-10-17T09:43:23.471946"
+    },
+    {
+      "source": "event_venues",
+      "type": "event_venue",
+      "spot": "The Studs - Sports Bar Grill",
+      "venue_type": "Event Ground / Venue",
+      "text": "Event 'Raas &amp; Rhythm – Live Dj &amp; Percussion at The Studs Nagpur' scheduled at The Studs - Sports Bar Grill in Nagpur",
+      "value": 92,
+      "scraped_at": "2026-10-17T09:43:23.471946"
+    },
+    {
+      "source": "event_venues",
+      "type": "event_venue",
+      "spot": "Shri Sai Sabhagruha",
+      "venue_type": "Event Ground / Venue",
+      "text": "Event 'Aawaz-e-Ishq' scheduled at Shri Sai Sabhagruha in Nagpur",
+      "value": 92,
+      "scraped_at": "2026-10-17T09:43:23.471946"
+    },
+    {
+      "source": "event_venues",
+      "type": "event_venue",
+      "spot": "Tathastu Pench - Luxury Wildlife Resort: Seoni",
+      "venue_type": "Event Ground / Venue",
+      "text": "Event 'Mahakal The Play' scheduled at Tathastu Pench - Luxury Wildlife Resort: Seoni in Nagpur",
+      "value": 92,
+      "scraped_at": "2026-10-17T09:43:23.471946"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best garba events in Nagpur",
+      "query": "best garba events in nagpur",
+      "rank": 1,
+      "value": 100,
+      "scraped_at": "2026-10-17T09:43:24.696270"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous garba events in Nagpur",
+      "query": "best garba events in nagpur",
+      "rank": 1,
+      "value": 100,
+      "scraped_at": "2026-10-17T09:43:25.071770"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top garba events in Nagpur",
+      "query": "best garba events in nagpur",
+      "rank": 1,
+      "value": 100,
+      "scraped_at": "2026-10-17T09:43:25.447711"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular garba events in Nagpur",
+      "query": "best garba events in nagpur",
+      "rank": 1,
+      "value": 100,
+      "scraped_at": "2026-10-17T09:43:26.212320"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular garba events in Nagpur",
+      "query": "garba events in nagpur",
+      "rank": 2,
+      "value": 95,
+      "scraped_at": "2026-10-17T09:43:26.212320"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular garba events in Nagpur",
+      "query": "garba events in nagpur 2025",
+      "rank": 3,
+      "value": 90,
+      "scraped_at": "2026-10-17T09:43:26.212320"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular garba events in Nagpur",
+      "query": "garba events in nagpur today",
+      "rank": 4,
+      "value": 85,
+      "scraped_at": "2026-10-17T09:43:26.212320"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous garba events in Nagpur",
+      "text": "Nagpur bursts into life during Navratri, with Garba and Dandiya illuminating the city in music, colour and dance. Whether you love the traditional beats or the modern spin, here are the top 10 Garba events in Nagpur that you absolutely should be part of this season. (This list isn't ranked; just meant to help you choose!) 1.",
+      "scraped_at": "2026-10-17T09:43:27.600834"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous garba events in Nagpur",
+      "text": "Garba Events in Nagpur Garba is a form of dance that originated in the state of Gujarat in India. The name is derived from the Sanskrit term Garbha. Many traditional Garba is performed around a centrally lit lamp or a picture or statue of the Goddess Shakti. Traditionally, it is performed during the nine-day Hindu festival Navaratri. People all over India are seen in traditional attire as they ...",
+      "scraped_at": "2026-10-17T09:43:27.600834"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous garba events in Nagpur",
+      "text": "Celebrate Navratri 2026 in Nagpur with the best Garba nights, Dandiya events , live performances, cultural celebrations, Garba classes, Durga Puja events , and Navratri festivals. Discover upcoming events and book your tickets online.",
+      "scraped_at": "2026-10-17T09:43:27.600834"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous garba events in Nagpur",
+      "text": "Discover the top 10 Navratri Garba events in Nagpur ! Dance, celebrate, and enjoy the vibrant cultural festivities.",
+      "scraped_at": "2026-10-17T09:43:27.600834"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous garba events in Nagpur",
+      "text": "Experience Navratri Garba Nagpur with vibrant Garba events , energetic Garba and dandiya nights, lively music, rich culture, colorful outfits, and festive magic.",
+      "scraped_at": "2026-10-17T09:43:27.600834"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous garba events in Nagpur",
+      "text": "Get your dandiya sticks ready, because the city is about to dance! This Navratri, seven grounds across Nagpur are throwing open their gates for free garba nights, with no tickets, no passes and no price tag on the fun.",
+      "scraped_at": "2026-10-17T09:43:27.600834"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous garba events in Nagpur",
+      "text": "Surbhi Garba is central India's biggest Navratri Garba Mahotsav. Nine nights of Garba and Dandiya at Chattarpur Farms, Nagpur , 11-19 October 2026. Book now.",
+      "scraped_at": "2026-10-17T09:43:27.600834"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous garba events in Nagpur",
+      "text": "Book tickets & passes to experience the best Garba and Dandiya events this Navratri 2026 in Nagpur . Book now on BookMyShow for top navratri festival celebrations near you.",
+      "scraped_at": "2026-10-17T09:43:27.600834"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous garba events in Nagpur",
+      "text": "Is Surbhi Garba the best and most famous Garba in Nagpur ? Yes. Surbhi Navratra Garba Mahotsav is widely regarded as Nagpur's best and most famous Garba , drawing thousands of devotees every night of Navratri along with prominent figures from the city's cultural, business and civic circles.",
+      "scraped_at": "2026-10-17T09:43:27.600834"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous garba events in Nagpur",
+      "text": "Dress in your festive best , gather your favourite people and step into the rhythm of Garba . This October, celebrate tradition and togetherness at Nagada Garba Mahotsav in Manish Nagar.",
+      "scraped_at": "2026-10-17T09:43:27.600834"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous garba events in Nagpur",
+      "text": "ournagpur.com/navratri-garba-nights-in-nagpur-top-10-events/",
+      "scraped_at": "2026-10-17T09:43:27.602457"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous garba events in Nagpur",
+      "text": "ournagpur.com/garba-events-in-nagpur/",
+      "scraped_at": "2026-10-17T09:43:27.602457"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous garba events in Nagpur",
+      "text": "allevents.in/nagpur/navratri",
+      "scraped_at": "2026-10-17T09:43:27.602457"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous garba events in Nagpur",
+      "text": "nagpurupdates.in/garba-nagpur/",
+      "scraped_at": "2026-10-17T09:43:27.602457"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous garba events in Nagpur",
+      "text": "www.swagstay.com/blog/best-navratri-garba-events-in-nagpur",
+      "scraped_at": "2026-10-17T09:43:27.602457"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous garba events in Nagpur",
+      "text": "thelivenagpur.com/2026/10/13/garba-fever-hits-nagpur-7-grounds-zero-entry-fee/",
+      "scraped_at": "2026-10-17T09:43:27.602457"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous garba events in Nagpur",
+      "text": "surbhigarba.in",
+      "scraped_at": "2026-10-17T09:43:27.602457"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous garba events in Nagpur",
+      "text": "in.bookmyshow.com/explore/navratri-nagpur",
+      "scraped_at": "2026-10-17T09:43:27.602457"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous garba events in Nagpur",
+      "text": "surbhigarba.in/faq.html",
+      "scraped_at": "2026-10-17T09:43:27.602457"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous garba events in Nagpur",
+      "text": "nagadagarba.com",
+      "scraped_at": "2026-10-17T09:43:27.602457"
+    }
+  ]
+}

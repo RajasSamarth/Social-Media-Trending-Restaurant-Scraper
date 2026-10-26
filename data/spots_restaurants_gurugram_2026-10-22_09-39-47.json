@@ -1,0 +1,105 @@
+{
+  "category": "restaurants",
+  "location": "Gurugram",
+  "sources": [
+    "instagram",
+    "facebook",
+    "google_maps",
+    "google"
+  ],
+  "scraped_at": "2026-10-22T09:39:47.201837",
+  "total_spots": 7,
+  "spots": [
+    {
+      "rank": 1,
+      "spot": "Gurgaon Cafes",
+      "category": "restaurants",
+      "location": "Gurugram",
+      "mention_count": 8,
+      "trend_score": 72,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "POV: You’re about to fall in love… spoon first. 🥄💖\n\n[Gurgaon Cafe, Gurgaon Cafes, Gurugram Cafe, Gurugram Cafes, Hidden...",
+      "extracted_at": "2026-10-22T09:39:47.192326"
+    },
+    {
+      "rank": 2,
+      "spot": "Bengali Supper Club",
+      "category": "restaurants",
+      "location": "Gurugram",
+      "mention_count": 8,
+      "trend_score": 72,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "The best Supper Club in town with @toontooniguha 🫶💛\n\n#supperclub #supperclubgurgaon #gurgaon #gurgaonfood #gurgaonfoodie...",
+      "extracted_at": "2026-10-22T09:39:47.192326"
+    },
+    {
+      "rank": 3,
+      "spot": "Vegetarian Restaurant Gurgaon",
+      "category": "restaurants",
+      "location": "Gurugram",
+      "mention_count": 1,
+      "trend_score": 57,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "An elegant culinary escape for vegetarian food lovers — Tulsi, India Reimagined Pure Vegetarian at Elan Epic Mall, Gurug...",
+      "extracted_at": "2026-10-22T09:39:47.192326"
+    },
+    {
+      "rank": 4,
+      "spot": "Unitech Cyber Park",
+      "category": "restaurants",
+      "location": "Gurugram",
+      "mention_count": 1,
+      "trend_score": 57,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "Visited KB2 Restaurant and tried their Chinese — hands down the best part of my meal 🥢✨\nLoved the flavours and the overa...",
+      "extracted_at": "2026-10-22T09:39:47.192326"
+    },
+    {
+      "rank": 5,
+      "spot": "The Shrijee Cafe",
+      "category": "restaurants",
+      "location": "Gurugram",
+      "mention_count": 1,
+      "trend_score": 57,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "Found this newly opened cafe  in Sector 51, Gurugram – The Shrijee Cafe! \n\nIndulge in amazing food with Authentic Desi v...",
+      "extracted_at": "2026-10-22T09:39:47.192326"
+    },
+    {
+      "rank": 6,
+      "spot": "Business Club",
+      "category": "restaurants",
+      "location": "Gurugram",
+      "mention_count": 1,
+      "trend_score": 57,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "Ever wondered what goes on behind the scenes at The Kachori Story? From fresh prep to perfect packing, every order is se...",
+      "extracted_at": "2026-10-22T09:39:47.192326"
+    },
+    {
+      "rank": 7,
+      "spot": "Cafe Bella Italia",
+      "category": "restaurants",
+      "location": "Gurugram",
+      "mention_count": 1,
+      "trend_score": 57,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "Most Hidden Spot in Gurgaon with feels like Italy and with Private Dining Cabins🤩\n\n📍Caffe Bella Italia @caffebellaitalia...",
+      "extracted_at": "2026-10-22T09:39:47.192326"
+    }
+  ]
+}

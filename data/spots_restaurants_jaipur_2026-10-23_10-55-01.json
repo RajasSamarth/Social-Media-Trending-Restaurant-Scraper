@@ -1,0 +1,12 @@
+{
+  "category": "restaurants",
+  "location": "Jaipur",
+  "sources": [
+    "instagram",
+    "google_maps",
+    "google"
+  ],
+  "scraped_at": "2026-10-23T10:55:01.787606",
+  "total_spots": 0,
+  "spots": []
+}

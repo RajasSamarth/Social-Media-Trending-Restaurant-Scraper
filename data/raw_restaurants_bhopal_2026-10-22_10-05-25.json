@@ -1,0 +1,1116 @@
+{
+  "category": "restaurants",
+  "location": "Bhopal",
+  "sources": [
+    "instagram",
+    "facebook",
+    "google_maps",
+    "google",
+    "venues"
+  ],
+  "scraped_at": "2026-10-22_10-05-25",
+  "count": 126,
+  "records": [
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "The Famous Chourasiya Dhaba& Restaurant",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: the famous chourasiya dhaba& restaurant (Restaurant) located in Bhopal",
+      "value": 90,
+      "scraped_at": "2026-10-22T10:00:45.280096"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "The Famous Chourasiya Dhaba Restaurant",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: the famous chourasiya dhaba restaurant (Restaurant) located in Bhopal",
+      "value": 90,
+      "scraped_at": "2026-10-22T10:00:45.281075"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Narmada Restaurant",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Narmada Restaurant (Restaurant) located in Bhopal",
+      "value": 90,
+      "scraped_at": "2026-10-22T10:00:45.281075"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Raj Darbar",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Raj Darbar (Restaurant) located in Bhopal",
+      "value": 90,
+      "scraped_at": "2026-10-22T10:00:45.281075"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Shagun",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Shagun (Restaurant) located in Bhopal",
+      "value": 90,
+      "scraped_at": "2026-10-22T10:00:45.281075"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "New Darbar",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: New Darbar (Restaurant) located in Bhopal",
+      "value": 90,
+      "scraped_at": "2026-10-22T10:00:45.281075"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Shuddh Barfi House",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: SHUDDH BARFI HOUSE (Restaurant) located in Bhopal",
+      "value": 90,
+      "scraped_at": "2026-10-22T10:00:45.281075"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Manohar Dairy & Restaurant",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Manohar dairy & Restaurant (Restaurant) located in Bhopal",
+      "value": 90,
+      "scraped_at": "2026-10-22T10:00:45.281075"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Filfora",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Filfora (Restaurant) located in Bhopal",
+      "value": 90,
+      "scraped_at": "2026-10-22T10:00:45.281075"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "The Taste Of Nepal",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: The taste of Nepal (Restaurant) located in Bhopal",
+      "value": 90,
+      "scraped_at": "2026-10-22T10:00:45.281075"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Canteens Hg C Canteen",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: CanteenS Hg C Canteen (Restaurant) located in Bhopal",
+      "value": 90,
+      "scraped_at": "2026-10-22T10:00:45.281075"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "A-One Bhojnalaya",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: A-One Bhojnalaya (Restaurant) located in Bhopal",
+      "value": 90,
+      "scraped_at": "2026-10-22T10:00:45.281075"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Moringa",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Moringa (Restaurant) located in Bhopal",
+      "value": 90,
+      "scraped_at": "2026-10-22T10:00:45.281075"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Daddy'S Kitchen",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Daddy's Kitchen (Restaurant) located in Bhopal",
+      "value": 90,
+      "scraped_at": "2026-10-22T10:00:45.281075"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Mess - 6",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Mess - 6 (Restaurant) located in Bhopal",
+      "value": 90,
+      "scraped_at": "2026-10-22T10:00:45.281075"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Mess - 4",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Mess - 4 (Restaurant) located in Bhopal",
+      "value": 90,
+      "scraped_at": "2026-10-22T10:00:45.281075"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Mess - 5",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Mess - 5 (Restaurant) located in Bhopal",
+      "value": 90,
+      "scraped_at": "2026-10-22T10:00:45.281075"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Rajoriya Family Restaurant",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Rajoriya Family Restaurant (Restaurant) located in Bhopal",
+      "value": 90,
+      "scraped_at": "2026-10-22T10:00:45.281075"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Mess - 3",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Mess - 3 (Restaurant) located in Bhopal",
+      "value": 90,
+      "scraped_at": "2026-10-22T10:00:45.281075"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Evergreen Restaurant",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Evergreen Restaurant (Restaurant) located in Bhopal",
+      "value": 90,
+      "scraped_at": "2026-10-22T10:00:45.281075"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Shree Krishna Chaat",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Shree Krishna Chaat (Restaurant) located in Bhopal",
+      "value": 90,
+      "scraped_at": "2026-10-22T10:00:45.281075"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Akash Garden",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Akash garden (Restaurant) located in Bhopal",
+      "value": 90,
+      "scraped_at": "2026-10-22T10:00:45.281075"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Mess - 2",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Mess - 2 (Restaurant) located in Bhopal",
+      "value": 90,
+      "scraped_at": "2026-10-22T10:00:45.281075"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Mess - 1",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Mess - 1 (Restaurant) located in Bhopal",
+      "value": 90,
+      "scraped_at": "2026-10-22T10:00:45.281075"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Sakshi Dhaba",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Sakshi Dhaba (Restaurant) located in Bhopal",
+      "value": 90,
+      "scraped_at": "2026-10-22T10:00:47.140997"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Pooja Bhojanalaya",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Pooja Bhojanalaya (Restaurant) located in Bhopal",
+      "value": 90,
+      "scraped_at": "2026-10-22T10:00:47.987244"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Pizza Palace",
+      "venue_type": "Cafe",
+      "text": "Verified venue: Pizza palace (Cafe) located in Bhopal",
+      "value": 90,
+      "scraped_at": "2026-10-22T10:00:49.097328"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Chaifeteria",
+      "venue_type": "Cafe",
+      "text": "Verified venue: Chaifeteria (Cafe) located in Bhopal",
+      "value": 90,
+      "scraped_at": "2026-10-22T10:00:49.097328"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Krishna Tea Stall",
+      "venue_type": "Cafe",
+      "text": "Verified venue: Krishna Tea Stall (Cafe) located in Bhopal",
+      "value": 90,
+      "scraped_at": "2026-10-22T10:00:49.097328"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "The Coffee Concept",
+      "venue_type": "Cafe",
+      "text": "Verified venue: The Coffee Concept (Cafe) located in Bhopal",
+      "value": 90,
+      "scraped_at": "2026-10-22T10:00:49.097328"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Chai Kaapi",
+      "venue_type": "Cafe",
+      "text": "Verified venue: Chai Kaapi (Cafe) located in Bhopal",
+      "value": 90,
+      "scraped_at": "2026-10-22T10:00:49.097328"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Royal Tea Spot",
+      "venue_type": "Cafe",
+      "text": "Verified venue: Royal Tea Spot (Cafe) located in Bhopal",
+      "value": 90,
+      "scraped_at": "2026-10-22T10:00:49.097328"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Raju Tea Stall",
+      "venue_type": "Cafe",
+      "text": "Verified venue: Raju Tea Stall (Cafe) located in Bhopal",
+      "value": 90,
+      "scraped_at": "2026-10-22T10:00:49.097328"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Ideation Hut",
+      "venue_type": "Cafe",
+      "text": "Verified venue: Ideation Hut (Cafe) located in Bhopal",
+      "value": 90,
+      "scraped_at": "2026-10-22T10:00:49.097328"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Lakeview Coffee House",
+      "venue_type": "Cafe",
+      "text": "Verified venue: Lakeview Coffee House (Cafe) located in Bhopal",
+      "value": 90,
+      "scraped_at": "2026-10-22T10:00:49.097328"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Indian Coffee House",
+      "venue_type": "Cafe",
+      "text": "Verified venue: Indian Coffee House (Cafe) located in Bhopal",
+      "value": 90,
+      "scraped_at": "2026-10-22T10:00:49.097328"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Cafe Coffee Day",
+      "venue_type": "Cafe",
+      "text": "Verified venue: Cafe Coffee Day (Cafe) located in Bhopal",
+      "value": 90,
+      "scraped_at": "2026-10-22T10:00:49.097328"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Nescafé Outlet",
+      "venue_type": "Cafe",
+      "text": "Verified venue: Nescafé Outlet (Cafe) located in Bhopal",
+      "value": 90,
+      "scraped_at": "2026-10-22T10:00:49.097328"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Chimes Bistro Cafe",
+      "venue_type": "Cafe",
+      "text": "Verified venue: Chimes Bistro Cafe (Cafe) located in Bhopal",
+      "value": 90,
+      "scraped_at": "2026-10-22T10:00:49.097328"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Unique Cafe",
+      "venue_type": "Cafe",
+      "text": "Verified venue: Unique Cafe (Cafe) located in Bhopal",
+      "value": 90,
+      "scraped_at": "2026-10-22T10:00:49.097328"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Lake Ccd",
+      "venue_type": "Cafe",
+      "text": "Verified venue: Lake CCD (Cafe) located in Bhopal",
+      "value": 90,
+      "scraped_at": "2026-10-22T10:00:49.097328"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Fruit Crush Cafe",
+      "venue_type": "Cafe",
+      "text": "Verified venue: Fruit Crush Cafe (Cafe) located in Bhopal",
+      "value": 90,
+      "scraped_at": "2026-10-22T10:00:49.097328"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Sweet Tooth Cafe",
+      "venue_type": "Cafe",
+      "text": "Verified venue: Sweet Tooth Cafe (Cafe) located in Bhopal",
+      "value": 90,
+      "scraped_at": "2026-10-22T10:00:49.097328"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Daily Escape",
+      "venue_type": "Cafe",
+      "text": "Verified venue: Daily Escape (Cafe) located in Bhopal",
+      "value": 90,
+      "scraped_at": "2026-10-22T10:00:49.097328"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Rebound Cafe",
+      "venue_type": "Cafe",
+      "text": "Verified venue: Rebound Cafe (Cafe) located in Bhopal",
+      "value": 90,
+      "scraped_at": "2026-10-22T10:00:49.097328"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Pandit Ji",
+      "venue_type": "Cafe",
+      "text": "Verified venue: Pandit ji (Cafe) located in Bhopal",
+      "value": 90,
+      "scraped_at": "2026-10-22T10:00:49.097328"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Nescafe",
+      "venue_type": "Cafe",
+      "text": "Verified venue: Nescafe (Cafe) located in Bhopal",
+      "value": 90,
+      "scraped_at": "2026-10-22T10:00:49.097328"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Amul",
+      "venue_type": "Cafe",
+      "text": "Verified venue: Amul (Cafe) located in Bhopal",
+      "value": 90,
+      "scraped_at": "2026-10-22T10:00:49.097328"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Bombay Tea Stall",
+      "venue_type": "Cafe",
+      "text": "Verified venue: Bombay Tea Stall (Cafe) located in Bhopal",
+      "value": 90,
+      "scraped_at": "2026-10-22T10:00:49.097328"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Hidden Cafe",
+      "venue_type": "Cafe",
+      "text": "Verified venue: HIDDEN CAFE (Cafe) located in Bhopal",
+      "value": 90,
+      "scraped_at": "2026-10-22T10:00:49.097328"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Bhopal",
+      "query": "best restaurants in bhopal",
+      "rank": 1,
+      "value": 100,
+      "scraped_at": "2026-10-22T10:00:44.635085"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Bhopal",
+      "query": "best restaurants in bhopal near railway station",
+      "rank": 2,
+      "value": 95,
+      "scraped_at": "2026-10-22T10:00:44.635085"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Bhopal",
+      "query": "best restaurants in bhopal for couples",
+      "rank": 3,
+      "value": 90,
+      "scraped_at": "2026-10-22T10:00:44.635085"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Bhopal",
+      "query": "best restaurants in bhopal for family",
+      "rank": 4,
+      "value": 85,
+      "scraped_at": "2026-10-22T10:00:44.635085"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Bhopal",
+      "query": "best restaurants in bhopal for dinner",
+      "rank": 5,
+      "value": 80,
+      "scraped_at": "2026-10-22T10:00:44.635085"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Bhopal",
+      "query": "best restaurants in bhopal veg",
+      "rank": 6,
+      "value": 75,
+      "scraped_at": "2026-10-22T10:00:44.635085"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Bhopal",
+      "query": "best restaurants in bhopal for breakfast",
+      "rank": 7,
+      "value": 70,
+      "scraped_at": "2026-10-22T10:00:44.635085"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Bhopal",
+      "query": "best restaurants in bhopal for birthday party",
+      "rank": 8,
+      "value": 65,
+      "scraped_at": "2026-10-22T10:00:44.635085"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Bhopal",
+      "query": "best restaurants in bhopal pure veg",
+      "rank": 9,
+      "value": 60,
+      "scraped_at": "2026-10-22T10:00:44.635085"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Bhopal",
+      "query": "best restaurants in bhopal non veg",
+      "rank": 10,
+      "value": 55,
+      "scraped_at": "2026-10-22T10:00:44.635085"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Bhopal",
+      "query": "famous restaurants in bhopal",
+      "rank": 1,
+      "value": 100,
+      "scraped_at": "2026-10-22T10:00:44.997989"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Bhopal",
+      "query": "famous restaurant in bhopal ashoka garden",
+      "rank": 2,
+      "value": 95,
+      "scraped_at": "2026-10-22T10:00:44.997989"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Bhopal",
+      "query": "best restaurants in bhopal",
+      "rank": 3,
+      "value": 90,
+      "scraped_at": "2026-10-22T10:00:44.997989"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Bhopal",
+      "query": "best restaurants in bhopal for family",
+      "rank": 4,
+      "value": 85,
+      "scraped_at": "2026-10-22T10:00:44.997989"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Bhopal",
+      "query": "top restaurants in bhopal",
+      "rank": 5,
+      "value": 80,
+      "scraped_at": "2026-10-22T10:00:44.997989"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Bhopal",
+      "query": "best restaurants in bhopal for couples",
+      "rank": 6,
+      "value": 75,
+      "scraped_at": "2026-10-22T10:00:44.997989"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Bhopal",
+      "query": "best restaurants in bhopal veg",
+      "rank": 7,
+      "value": 70,
+      "scraped_at": "2026-10-22T10:00:44.997989"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Bhopal",
+      "query": "best restaurants in bhopal near railway station",
+      "rank": 8,
+      "value": 65,
+      "scraped_at": "2026-10-22T10:00:44.997989"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Bhopal",
+      "query": "best restaurants in bhopal near me",
+      "rank": 9,
+      "value": 60,
+      "scraped_at": "2026-10-22T10:00:44.997989"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Bhopal",
+      "query": "famous places to eat in bhopal",
+      "rank": 10,
+      "value": 55,
+      "scraped_at": "2026-10-22T10:00:44.997989"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Bhopal",
+      "query": "top restaurants in bhopal",
+      "rank": 1,
+      "value": 100,
+      "scraped_at": "2026-10-22T10:00:45.419795"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Bhopal",
+      "query": "top restaurants in bhopal for dinner",
+      "rank": 2,
+      "value": 95,
+      "scraped_at": "2026-10-22T10:00:45.419795"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Bhopal",
+      "query": "top restaurants in bhopal near me",
+      "rank": 3,
+      "value": 90,
+      "scraped_at": "2026-10-22T10:00:45.419795"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Bhopal",
+      "query": "top restaurants in bhopal with price",
+      "rank": 4,
+      "value": 85,
+      "scraped_at": "2026-10-22T10:00:45.419795"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Bhopal",
+      "query": "best restaurants in bhopal",
+      "rank": 5,
+      "value": 80,
+      "scraped_at": "2026-10-22T10:00:45.419795"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Bhopal",
+      "query": "best restaurants in bhopal for family",
+      "rank": 6,
+      "value": 75,
+      "scraped_at": "2026-10-22T10:00:45.419795"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Bhopal",
+      "query": "good restaurants in bhopal",
+      "rank": 7,
+      "value": 70,
+      "scraped_at": "2026-10-22T10:00:45.419795"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Bhopal",
+      "query": "best restaurants in bhopal for couples",
+      "rank": 8,
+      "value": 65,
+      "scraped_at": "2026-10-22T10:00:45.419795"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Bhopal",
+      "query": "fine dining restaurants in bhopal",
+      "rank": 9,
+      "value": 60,
+      "scraped_at": "2026-10-22T10:00:45.419795"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Bhopal",
+      "query": "best restaurants in bhopal veg",
+      "rank": 10,
+      "value": 55,
+      "scraped_at": "2026-10-22T10:00:45.419795"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "must visit restaurants in Bhopal",
+      "query": "must visit restaurants in bhopal",
+      "rank": 1,
+      "value": 100,
+      "scraped_at": "2026-10-22T10:00:45.803364"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Bhopal",
+      "query": "popular restaurants in bhopal",
+      "rank": 1,
+      "value": 100,
+      "scraped_at": "2026-10-22T10:00:46.161748"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Bhopal",
+      "query": "best restaurants in bhopal",
+      "rank": 2,
+      "value": 95,
+      "scraped_at": "2026-10-22T10:00:46.161748"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Bhopal",
+      "query": "best restaurants in bhopal for family",
+      "rank": 3,
+      "value": 90,
+      "scraped_at": "2026-10-22T10:00:46.161748"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Bhopal",
+      "query": "top restaurants in bhopal",
+      "rank": 4,
+      "value": 85,
+      "scraped_at": "2026-10-22T10:00:46.161748"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Bhopal",
+      "query": "famous restaurants in bhopal",
+      "rank": 5,
+      "value": 80,
+      "scraped_at": "2026-10-22T10:00:46.161748"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Bhopal",
+      "query": "best restaurants in bhopal for couples",
+      "rank": 6,
+      "value": 75,
+      "scraped_at": "2026-10-22T10:00:46.161748"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Bhopal",
+      "query": "best restaurants in bhopal veg",
+      "rank": 7,
+      "value": 70,
+      "scraped_at": "2026-10-22T10:00:46.161748"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Bhopal",
+      "query": "best restaurants in bhopal near railway station",
+      "rank": 8,
+      "value": 65,
+      "scraped_at": "2026-10-22T10:00:46.161748"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Bhopal",
+      "query": "best restaurants in bhopal near me",
+      "rank": 9,
+      "value": 60,
+      "scraped_at": "2026-10-22T10:00:46.161748"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Bhopal",
+      "query": "best restaurants in bhopal for birthday party",
+      "rank": 10,
+      "value": 55,
+      "scraped_at": "2026-10-22T10:00:46.161748"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "trending restaurants in Bhopal",
+      "query": "popular restaurants in bhopal",
+      "rank": 1,
+      "value": 100,
+      "scraped_at": "2026-10-22T10:00:46.543987"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "trending restaurants in Bhopal",
+      "query": "most popular restaurants in bhopal",
+      "rank": 2,
+      "value": 95,
+      "scraped_at": "2026-10-22T10:00:46.543987"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bhopalrestaurants",
+      "text": "Contact Uploading & Non-Users",
+      "tag_description": "",
+      "scraped_at": "2026-10-22T10:01:00.759089"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bhopalfoodie",
+      "text": "Itni quantity, itna zaika 🤯\nBhopal foodies, miss mat karo!\n\n📍 Marhaba Restaurant - C196, BDA Colony, lake breezeapartment, Bhopal, Madhya Pradesh 462001\n\nFollow for more food reels 😋",
+      "tag_description": "Watch short videos about bhopalfoodie from people around the world.",
+      "scraped_at": "2026-10-22T10:01:18.765519"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bhopalfoodie",
+      "text": "keerti.here_'s profile picture",
+      "tag_description": "Watch short videos about bhopalfoodie from people around the world.",
+      "scraped_at": "2026-10-22T10:01:18.765519"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bhopalfoodie",
+      "text": "DM FOR LOCATION \n\n🍽️ 399₹ में इतना सारा Buffet? 😍\nBhopal foodies, this place is seriously worth trying! 🤤🔥\n\nUnlimited flavors, delicious desserts, veg + non-veg options & full paisa vasool experience 💯\n\nTag your foodie gang 🍕🍗🍰\nPlan your next buffet outing now! 👇\n\n#399buffet",
+      "tag_description": "Watch short videos about bhopalfoodie from people around the world.",
+      "scraped_at": "2026-10-22T10:01:18.765519"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bhopalfoodie",
+      "text": "bhopali_harmal_wala's profile picture",
+      "tag_description": "Watch short videos about bhopalfoodie from people around the world.",
+      "scraped_at": "2026-10-22T10:01:18.765519"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bhopalfoodie",
+      "text": "Your palate wants a world tour, and we’ve got the ticket. Mediterranean meets Asian—now serving. 🥙🥢\n.\n.\n📍 Find us at Boscos, 4th Floor, DB Mall, Bhopal\n📞 Reserve: +91 9302352025, 07556644401\n[For Reservation check link in Bio]\n\n🍽 Prefer staying in?\n\nZomato: Visit Boscos on Zomato to explore our menu.\n\nSwiggy: Check out Boscos on Swiggy for online ordering.\n\nFine dining, romantic dinner, Bhopal foodies, date night vibes, rooftop lounge, DB Mall Bhopal, Italian cuisine, candlelight dinner, luxury dining, food photography, couple goals, Bhopal restaurants, weekend plans, gourmet food, hospitality, Boscos Bhopal, celebratory dinner, pasta lovers, cozy ambiance, city views\n[fine dining], [romantic dinner], [Bhopal foodies], [date night vibes], [rooftop lounge], [DB Mall Bhopal], [Italian cuisin",
+      "tag_description": "Watch short videos about bhopalfoodie from people around the world.",
+      "scraped_at": "2026-10-22T10:01:18.765519"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bhopalfoodie",
+      "text": "boscos_restaurant's profile picture",
+      "tag_description": "Watch short videos about bhopalfoodie from people around the world.",
+      "scraped_at": "2026-10-22T10:01:18.765519"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bhopalfoodie",
+      "text": "“Summer’s better with cool deals and cooler coffee.”\n\n– Combo @ ₹199 (fries + cheese maggi + cold coffee)\n– Buy 2 cold coffees, get 1 free\n– Students: Flash your ID for 10% off\n\n📍Location - Bites and Brilliance, Near mount carmel school.\nComment for google map location.\n\n{Bhopal Food, Bhopal Food offers, Bhopal Foodies, Offers, Bhopal Food Lovers, Bhopal City Updates, bhopal diaries, Katara Hills, Baghmughalia, Baghsewaniya, Best Food in Bhopal}",
+      "tag_description": "Watch short videos about bhopalfoodie from people around the world.",
+      "scraped_at": "2026-10-22T10:01:18.765519"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bhopalfoodie",
+      "text": "bhopal_for_u_'s profile picture",
+      "tag_description": "Watch short videos about bhopalfoodie from people around the world.",
+      "scraped_at": "2026-10-22T10:01:18.765519"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bhopalfoodie",
+      "text": "Bhopal foodies, your new favourite veg spot is here - Paaji Di Chaap!\n\nLocated in MP Nagar Zone 2, near Chetak Bridge, Paaji Di Chaap is a pure veg outlet serving a wide range of flavour-packed dishes in a clean, cozy setting.\n\nFrom signature Tandoori, Malai, and Afghani Chaap to delicious Momos, Paneer Tikka, and Rolls, every dish is prepared fresh with rich spices and authentic taste.\n\nPure Veg Outlet\n\nHygienic, Fresh & Flavorful\n\nConvenient Location - Near Chetak Bridge,\n\nMP Nagar Zone 2\n\nDine-in & Takeaway Available",
+      "tag_description": "Watch short videos about bhopalfoodie from people around the world.",
+      "scraped_at": "2026-10-22T10:01:18.765519"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bhopalfoodie",
+      "text": "harshitparte09's profile picture",
+      "tag_description": "Watch short videos about bhopalfoodie from people around the world.",
+      "scraped_at": "2026-10-22T10:01:18.765519"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bhopalfoodie",
+      "text": "Bhopal, your favourite café is coming closer to you! 🧡🔥\n\nGood food, great vibes & now… NO NEED TO STEP OUT! 👀\n\n🚨 BROTHERS CAFÉ IS COMING SOON ON SWIGGY! 🛵✨\n\nFrom café cravings to couch cravings — we’ve got you covered. 😮‍💨🍔☕️\n\n📲 Coming soon on Swiggy.\nStay tuned… your cravings are about to get delivered! 🔥\n\n📍 Brothers Café, Anand Nagar, Bhopal\n\nBrothers Cafe, Brothers Cafe Bhopal, Cafe in Bhopal, Best Cafe in Bhopal, Anand Nagar Cafe, Bhopal Food, Bhopal Cafes, Cafe Vibes, Foodie Bhopal, Bhopal Foodies, Cafe Hopping, Good Food Good Mood, Cafe Hangout, Friends Hangout, Date Spot Bhopal, Food Reels, Cafe Reels, Bhopal Reels, Swiggy Bhopal, Coming Soon on Swiggy, Food Delivery Bhopal, Bhopal Instagram, Trending Reels, Viral Reels, Foodie Reels, Cafe Aesthetic, Bhopal Lifestyle, Must Visit Caf",
+      "tag_description": "Watch short videos about bhopalfoodie from people around the world.",
+      "scraped_at": "2026-10-22T10:01:18.765519"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bhopalfoodie",
+      "text": "yana_lalwani's profile picture",
+      "tag_description": "Watch short videos about bhopalfoodie from people around the world.",
+      "scraped_at": "2026-10-22T10:01:18.765519"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bhopalfoodie",
+      "text": "Bhopal foodies, yeh deal miss mat karna! 🔥🍢\nUnlimited starters, delicious main course & desserts ka full combo — woh bhi budget-friendly price mein 😍🍦\n\n📍 Perfect for birthday parties, family dinners, corporate lunch & kitty parties!\nTag your foodie gang aur plan banao ASAP 👇\n\n#Bhopal #BhopalFoodie #BhopalBlogger #BhopalFood #BhopalCafe BhopalFoodExplorer FoodReels InstaFood FoodLover UnlimitedFood BuffetLove BarbequeNation BBQNation BhopalRestaurants FoodiesOfInstagram BhopalDiaries LunchGoals DinnerTime FamilyDinner PartyPlace VegBuffet NonVegLover DessertLover IceCreamLove FoodHunt BhopalCity FoodVlogger ReelsIndia TrendingReels ExploreBhopal",
+      "tag_description": "Watch short videos about bhopalfoodie from people around the world.",
+      "scraped_at": "2026-10-22T10:01:18.765519"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bhopalfoodie",
+      "text": "bhopal_culture's profile picture",
+      "tag_description": "Watch short videos about bhopalfoodie from people around the world.",
+      "scraped_at": "2026-10-22T10:01:18.765519"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bhopalfoodie",
+      "text": "🔥 Bhopal Foodies, Friday = offers Day! 🍽️😋\n\nThis Friday, 26 December, get ready for pocket-friendly cravings in Bhopal with crazy Swiggy deals on👇\n\nThe Lazy Spoon- \nDeal at just ₹29 (Original ₹199)\nFlat ₹125 OFF up to ₹199\nCold Coffee – ₹29\nSandwich – ₹29\nVeg Biryani – ₹39\nVeg Noodles – ₹39\nDal Makhni with Rice – ₹49\nChole with 2 Lacha Paratha – ₹49\n\nShri Balaji Family Restaurant\nVeg Biryani – ₹39\nOther Biryanis – ₹59\n\nOrder now and make your Friday extra tasty without burning your wallet!\n\nOrder from Swiggy to avail these offers..\n\n#bhopalfoodies #swiggydeals #bhopalcity #foodoffers #budgetmeals fridayfeast bhopalfood cheapandeats",
+      "tag_description": "Watch short videos about bhopalfoodie from people around the world.",
+      "scraped_at": "2026-10-22T10:01:18.765519"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bhopalfoodie",
+      "text": "foodiebhopali's profile picture",
+      "tag_description": "Watch short videos about bhopalfoodie from people around the world.",
+      "scraped_at": "2026-10-22T10:01:18.765519"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bhopalfoodie",
+      "text": "Follow @bhopalitales04 For More Videos ✅\n\nDelhi ka asli Nihari taste ab Bhopal mein! 🤤🔥\n\nHaji Sultan Ki Nihari — ek baar khaoge, Delhi ka swaad yaad aa jayega! ❤️\n\n#BhopalFood #BhopalFoodies #Delhi #Authentic #Nihari \n\nKeywords:- Haji Sultan Nihari, Delhi Style Nihari, Delhi Taste in Bhopal, Bhopal Food, Bhopal Foodies, Nihari Lovers, Bhopal Street Food, Authentic Nihari, Mughlai Food, Non Veg Lovers, Bhopal Food Blog, Foodie Bhopal, Hidden Food Gems, Must Try Food Bhopal",
+      "tag_description": "Watch short videos about bhopalfoodie from people around the world.",
+      "scraped_at": "2026-10-22T10:01:18.765519"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bhopalfoodie",
+      "text": "bhopalitales04's profile picture",
+      "tag_description": "Watch short videos about bhopalfoodie from people around the world.",
+      "scraped_at": "2026-10-22T10:01:18.765519"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bhopalfoodie",
+      "text": "Love life ke chakkar mein poori kitchen delay ho gayi.🙂\n \n📍 15+ outlets across Bhopal\n📦 Now delivering on Zomato & Swiggy\n\n[Sharma And Vishnu, Restaurant Meme, Chef Meme, Viral Reel, Relationship Humour, Funny Reels, Bhopal Foodies, Kitchen Chaos, Restaurant Humour]\n\n#SharmaAndVishnu #ChefMeme #RelatableContent #RestaurantLife #TrendingReels",
+      "tag_description": "Watch short videos about bhopalfoodie from people around the world.",
+      "scraped_at": "2026-10-22T10:01:18.765519"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bhopalfoodie",
+      "text": "sharma_vishnu_official's profile picture",
+      "tag_description": "Watch short videos about bhopalfoodie from people around the world.",
+      "scraped_at": "2026-10-22T10:01:18.765519"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bhopalfoodie",
+      "text": "🚨 Bhopal Foodies! 🚨\nQuick Bite Khanugao lekar aaya hai 2 new dhamaka dishes 🔥\n🍗 Korean Chicken Wings ₹120/-\n🍟 Double Chicken Double Cheese Loaded Fries ₹150/-\n\nJo try karega wahi bolega – “bhai, ye toh next level hai!” 😍\n\n⏰ Location: Quick Bite, Khanugao (pumping iron ke paas)\n\n#QuickBiteBhopal #bhopalfoodies #streetfoodindia #foodreel #koreanwings #loadedfries #foodlover #foodviral #bhopaleats #foodstagram #foodieindia #reelfoodie #viralfood \n\n[Korean Chicken Wings, DOUBLE CHICKEN AND DOUBLE CHEESE LOADED FRIES, QUICK BITE, KHANUGAO, HALALFOODBHOPAL, 2025]",
+      "tag_description": "Watch short videos about bhopalfoodie from people around the world.",
+      "scraped_at": "2026-10-22T10:01:18.765519"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bhopalfoodie",
+      "text": "halalfoodbhopal's profile picture",
+      "tag_description": "Watch short videos about bhopalfoodie from people around the world.",
+      "scraped_at": "2026-10-22T10:01:18.765519"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bhopalfoodie",
+      "text": "Ever felt like you want to try everything on the menu? 🤤\n\nFrom the cheese-pull on the pizza to the perfect Korean Cheese Bun and that refreshing KitKat shake—we’ve got your cravings covered.\n\n📍 Visit us at Chaileela, Arera Colony, Bhopal and start your own tasting tour! ☕🍕\n\n(Bhopal Foodie, Arera Colony Eats, Bhopal Cafes, City of Lakes Food, MP Foodies, Korean Cheese Bun, Cheese Pull, Peri Peri Fries, KitKat Shake, Chai Lovers, Continental Snacks, Foodie Problems, Indecisive Eater, Cafe Dates, Snack Break, Weekend Vibes, Comfort Food, Chaileela, Bhopal Foodies, Arera Colony, Bhopal Diaries, Korean Cheese Bun, Pizza Lovers, Chai Time, Bhopal Cafes, Food Gram India, Cheese Pull, City Of Lakes)\n\n#chaileela #apniwalijagah #bhopal #chailovers #bhopaldiaries",
+      "tag_description": "Watch short videos about bhopalfoodie from people around the world.",
+      "scraped_at": "2026-10-22T10:01:18.765519"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bhopalfoodie",
+      "text": "chaileelaofficial's profile picture",
+      "tag_description": "Watch short videos about bhopalfoodie from people around the world.",
+      "scraped_at": "2026-10-22T10:01:18.765519"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bhopalfoodie",
+      "text": "🥤 𝗦𝗶𝗽, 𝗦𝗮𝘃𝗼𝗿, 𝗥𝗲𝗽𝗲𝗮𝘁🍹\n\nDiscover the ultimate destination for Bhopal foodies at One Dine Street:\n\n- 📍 One Dine Street SHOP NO. 4-5, MAHINDRA BUSINESS SQUARE, BAWADIYA KALAN, BHOPAL (M.P.) - 462026\n\n- Specializing in juices, shakes, and more: @juicemasterbar juicemasterbar\n\n- Experience the vibrant taste of the best juice master in Bhopal\n\n- Juice & Shakes, Vibrant Flavors, and Much More\n\n- Operating from 6:00 AM to 12:00 AM,fulfilling cravings from sunrise to midnight\n\nContact Yogesh Jat for a flavorful journey:\n📞 M: +91 7999716434\n📞 8966918007\n\nCheers to delectable delights! 🌟🍊\n\n#JuiceMasterBhopal #OneDineStreet #bhopal #juicemaster",
+      "tag_description": "Watch short videos about bhopalfoodie from people around the world.",
+      "scraped_at": "2026-10-22T10:01:18.765519"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bhopalfoodie",
+      "text": "bhopal_city_update's profile picture",
+      "tag_description": "Watch short videos about bhopalfoodie from people around the world.",
+      "scraped_at": "2026-10-22T10:01:18.765519"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bhopalfoodie",
+      "text": "What brought you here? \nMaybe it’s the cravings… maybe it’s the Ganesham favourites waiting for you. \n\nGanesham Fast Food, Bhopal Foodies, Favourite Food, Chur Chur Naan, Cafe & Fast Food, Food Lovers\n\n#GaneshamFastFood #BhopalFoodies #FoodLovers #BhopalEats #FoodieIndia",
+      "tag_description": "Watch short videos about bhopalfoodie from people around the world.",
+      "scraped_at": "2026-10-22T10:01:18.766529"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bhopalfoodie",
+      "text": "ganeshamfastfoodofficial's profile picture",
+      "tag_description": "Watch short videos about bhopalfoodie from people around the world.",
+      "scraped_at": "2026-10-22T10:01:18.766529"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bhopalfoodie",
+      "text": "### 🇮🇳 Independence Day Special at BeCafe ☕✨\n\n**Iss Independence Day, celebrate freedom with great food, premium coffee & unbelievable savings! 🇮🇳❤️**\n\nBeCafe brings you a **₹1000 Coupon Book for just ₹500** — packed with exciting coupons on **Beverages, Food & Desserts** that you can redeem on your visits. 😍\n\nAnd there’s more! 🍫\n**₹500+ ki billing par get a delicious Chocolate Brownie absolutely FREE!** ❤️\n\nSo, this 15th August, gather your favourite people, grab your favourite coffee and make your celebration a little more delicious. ☕✨\n\n🔥 **₹1000 BENEFIT @ JUST ₹500**\n🍫 **₹500+ Billing = FREE Brownie**\n📍 **BeCafe, BHEL Petrol Pump, Ayodhya Bypass**\n\n**Freedom ka celebration ho, toh taste aur savings dono zaroori hain! 🇮🇳**\n\nTag your coffee & food buddy 👇❤️\n\n#BeCafe #IndependenceDay #Bho",
+      "tag_description": "Watch short videos about bhopalfoodie from people around the world.",
+      "scraped_at": "2026-10-22T10:01:18.766529"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bhopalfoodie",
+      "text": "the_city_of_lakes_bhopal_mp04's profile picture",
+      "tag_description": "Watch short videos about bhopalfoodie from people around the world.",
+      "scraped_at": "2026-10-22T10:01:18.766529"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bestrestaurantsbhopal",
+      "text": "Contact Uploading & Non-Users",
+      "tag_description": "",
+      "scraped_at": "2026-10-22T10:05:03.054327"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bhopaldining",
+      "text": "Contact Uploading & Non-Users",
+      "tag_description": "",
+      "scraped_at": "2026-10-22T10:05:22.060468"
+    }
+  ]
+}

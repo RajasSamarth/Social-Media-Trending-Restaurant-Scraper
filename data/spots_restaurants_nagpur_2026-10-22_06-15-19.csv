@@ -1,0 +1,19 @@
+rank,spot,category,location,trend_score,mention_count,sources,sample_context,extracted_at
+1,New Punjabi Khalsa Dhaba,restaurants,Nagpur,88,2,verified_poi,Verified venue: New Punjabi Khalsa Dhaba (Hotel) located in Nagpur,2026-10-22T06:15:19.502860
+2,Tandoori Villa,restaurants,Nagpur,84,1,verified_poi,Verified venue: Tandoori Villa (Restaurant) located in Nagpur,2026-10-22T06:15:19.502860
+3,Hotel Indian Tandoori,restaurants,Nagpur,84,1,verified_poi,Verified venue: Hotel Indian Tandoori (Restaurant) located in Nagpur,2026-10-22T06:15:19.502860
+4,Shrisant Kirpa Family Restaurant,restaurants,Nagpur,84,1,verified_poi,Verified venue: Shrisant Kirpa Family Restaurant (Restaurant) located in Nagpur,2026-10-22T06:15:19.502860
+5,Shashi'S Barbeque Kitchen,restaurants,Nagpur,84,1,verified_poi,Verified venue: Shashi's Barbeque Kitchen (Restaurant) located in Nagpur,2026-10-22T06:15:19.502860
+6,Jagdish Restaurant & Mess,restaurants,Nagpur,84,1,verified_poi,Verified venue: Jagdish Restaurant & Mess (Restaurant) located in Nagpur,2026-10-22T06:15:19.502860
+7,Amaira Atharvam,restaurants,Nagpur,84,1,verified_poi,Verified venue: Amaira Atharvam (Restaurant) located in Nagpur,2026-10-22T06:15:19.502860
+8,Calcutta Rolls,restaurants,Nagpur,84,1,verified_poi,Verified venue: Calcutta Rolls (Restaurant) located in Nagpur,2026-10-22T06:15:19.502860
+9,Dashmesh Dhaba,restaurants,Nagpur,84,1,verified_poi,Verified venue: Dashmesh Dhaba (Restaurant) located in Nagpur,2026-10-22T06:15:19.502860
+10,Rajkamal Dhaba,restaurants,Nagpur,84,1,verified_poi,Verified venue: Rajkamal Dhaba (Restaurant) located in Nagpur,2026-10-22T06:15:19.502860
+11,Adwani Dhaba,restaurants,Nagpur,84,1,verified_poi,Verified venue: Adwani Dhaba (Restaurant) located in Nagpur,2026-10-22T06:15:19.502860
+12,Ashu Da Dhaba Family Restaurant,restaurants,Nagpur,84,1,verified_poi,Verified venue: Ashu Da Dhaba Family Restaurant (Restaurant) located in Nagpur,2026-10-22T06:15:19.502860
+13,Sam'S Cafe,restaurants,Nagpur,84,1,verified_poi,Verified venue: Sam's Cafe (Cafe) located in Nagpur,2026-10-22T06:15:19.502860
+14,Cafe Coffee Day,restaurants,Nagpur,84,1,verified_poi,Verified venue: Cafe Coffee Day (Cafe) located in Nagpur,2026-10-22T06:15:19.502860
+15,Bouffage Cafe And Bistro,restaurants,Nagpur,84,1,verified_poi,Verified venue: Bouffage Cafe And Bistro (Cafe) located in Nagpur,2026-10-22T06:15:19.502860
+16,The Belgian Waffle Co,restaurants,Nagpur,84,1,verified_poi,Verified venue: The Belgian Waffle Co (Cafe) located in Nagpur,2026-10-22T06:15:19.502860
+17,Sapling'S Cafe,restaurants,Nagpur,84,1,verified_poi,Verified venue: Sapling's Cafe (Cafe) located in Nagpur,2026-10-22T06:15:19.502860
+18,Cafe Illusions,restaurants,Nagpur,84,1,verified_poi,Verified venue: Cafe Illusions (Cafe) located in Nagpur,2026-10-22T06:15:19.502860

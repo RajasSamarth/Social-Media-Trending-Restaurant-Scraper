@@ -1,0 +1,24 @@
+{
+  "category": "restaurants",
+  "location": "Nagpur",
+  "sources": [
+    "reddit"
+  ],
+  "scraped_at": "2026-10-25T17:24:52.853681",
+  "total_spots": 1,
+  "spots": [
+    {
+      "rank": 1,
+      "spot": "Hotel Ashoka",
+      "category": "restaurants",
+      "location": "Nagpur",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "Hotel Ashoka, Sadar Frontier post, Tulu international Sardar ji ki rasaoi Whistling woods,Wardha road",
+      "extracted_at": "2026-10-25T17:24:52.853681"
+    }
+  ]
+}

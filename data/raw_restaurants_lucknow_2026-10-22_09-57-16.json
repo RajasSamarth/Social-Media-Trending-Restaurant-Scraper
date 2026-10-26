@@ -1,0 +1,1578 @@
+{
+  "category": "restaurants",
+  "location": "Lucknow",
+  "sources": [
+    "instagram",
+    "facebook",
+    "google_maps",
+    "google",
+    "venues"
+  ],
+  "scraped_at": "2026-10-22_09-57-16",
+  "count": 184,
+  "records": [
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Rail Coach Restaurant",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Rail Coach Restaurant (Restaurant) located in Lucknow",
+      "value": 90,
+      "scraped_at": "2026-10-22T09:46:45.556742"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Sendha",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Sendha (Restaurant) located in Lucknow",
+      "value": 90,
+      "scraped_at": "2026-10-22T09:46:45.556742"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Sheroe'S Hangout Cafe",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Sheroe's Hangout Cafe (Restaurant) located in Lucknow",
+      "value": 90,
+      "scraped_at": "2026-10-22T09:46:45.556742"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Golden Tulip Hotel",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Golden Tulip Hotel (Restaurant) located in Lucknow",
+      "value": 90,
+      "scraped_at": "2026-10-22T09:46:45.567386"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Sassy Canteen",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Sassy Canteen (Restaurant) located in Lucknow",
+      "value": 90,
+      "scraped_at": "2026-10-22T09:46:45.567386"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Mishra Bhojanalaya",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Mishra Bhojanalaya (Restaurant) located in Lucknow",
+      "value": 90,
+      "scraped_at": "2026-10-22T09:46:45.567386"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Tundai Kababi",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Tundai Kababi (Restaurant) located in Lucknow",
+      "value": 90,
+      "scraped_at": "2026-10-22T09:46:45.567386"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Srivastava Bhojnalaya",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Srivastava Bhojnalaya (Restaurant) located in Lucknow",
+      "value": 90,
+      "scraped_at": "2026-10-22T09:46:45.567386"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Jannat",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Jannat (Restaurant) located in Lucknow",
+      "value": 90,
+      "scraped_at": "2026-10-22T09:46:45.567386"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Aryans",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Aryans (Restaurant) located in Lucknow",
+      "value": 90,
+      "scraped_at": "2026-10-22T09:46:45.567386"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Pizza Hut",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Pizza Hut (Restaurant) located in Lucknow",
+      "value": 90,
+      "scraped_at": "2026-10-22T09:46:45.567386"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Tanatan",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Tanatan (Restaurant) located in Lucknow",
+      "value": 90,
+      "scraped_at": "2026-10-22T09:46:45.567386"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Rovers Ranjan",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Rovers Ranjan (Restaurant) located in Lucknow",
+      "value": 90,
+      "scraped_at": "2026-10-22T09:46:45.567386"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Indian Coffee House",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Indian Coffee House (Restaurant) located in Lucknow",
+      "value": 90,
+      "scraped_at": "2026-10-22T09:46:45.567386"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Curry Leaf",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Curry Leaf (Restaurant) located in Lucknow",
+      "value": 90,
+      "scraped_at": "2026-10-22T09:46:45.567386"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Moti Mahal",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Moti Mahal (Restaurant) located in Lucknow",
+      "value": 90,
+      "scraped_at": "2026-10-22T09:46:45.567386"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Buttercup Bungalow",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Buttercup Bungalow (Restaurant) located in Lucknow",
+      "value": 90,
+      "scraped_at": "2026-10-22T09:46:45.567386"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Aadab E Dastarkhwan",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Aadab e Dastarkhwan (Restaurant) located in Lucknow",
+      "value": 90,
+      "scraped_at": "2026-10-22T09:46:45.567386"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Hons All Day Dining",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: HONS All Day Dining (Restaurant) located in Lucknow",
+      "value": 90,
+      "scraped_at": "2026-10-22T09:46:45.567386"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Royal Cafe",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Royal Cafe (Restaurant) located in Lucknow",
+      "value": 90,
+      "scraped_at": "2026-10-22T09:46:45.567386"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Jehangir Hotel",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Jehangir Hotel (Restaurant) located in Lucknow",
+      "value": 90,
+      "scraped_at": "2026-10-22T09:46:45.567386"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Bikanerwala",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Bikanerwala (Restaurant) located in Lucknow",
+      "value": 90,
+      "scraped_at": "2026-10-22T09:46:45.567386"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Baati Chokha",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Baati Chokha (Restaurant) located in Lucknow",
+      "value": 90,
+      "scraped_at": "2026-10-22T09:46:45.567386"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Azrak",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Azrak (Restaurant) located in Lucknow",
+      "value": 90,
+      "scraped_at": "2026-10-22T09:46:45.567386"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Punjabi Dhaba",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Punjabi Dhaba (Restaurant) located in Lucknow",
+      "value": 90,
+      "scraped_at": "2026-10-22T09:46:47.617444"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Veere Da Dhaba",
+      "venue_type": "Food Court",
+      "text": "Verified venue: Veere Da Dhaba (Food Court) located in Lucknow",
+      "value": 90,
+      "scraped_at": "2026-10-22T09:46:47.617444"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "K2 Khao Dhaba",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: K2 khao dhaba (Restaurant) located in Lucknow",
+      "value": 90,
+      "scraped_at": "2026-10-22T09:46:47.617444"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Sign-In Cafe",
+      "venue_type": "Cafe",
+      "text": "Verified venue: Sign-In Cafe (Cafe) located in Lucknow",
+      "value": 90,
+      "scraped_at": "2026-10-22T09:46:48.751011"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Cafe Coffee Day",
+      "venue_type": "Cafe",
+      "text": "Verified venue: Cafe Coffee Day (Cafe) located in Lucknow",
+      "value": 90,
+      "scraped_at": "2026-10-22T09:46:48.751011"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Cafe Repertwahr",
+      "venue_type": "Cafe",
+      "text": "Verified venue: Cafe Repertwahr (Cafe) located in Lucknow",
+      "value": 90,
+      "scraped_at": "2026-10-22T09:46:48.751011"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Chai Sutta Bar",
+      "venue_type": "Cafe",
+      "text": "Verified venue: Chai Sutta Bar (Cafe) located in Lucknow",
+      "value": 90,
+      "scraped_at": "2026-10-22T09:46:48.751011"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Sharma Ji Ki Chai",
+      "venue_type": "Cafe",
+      "text": "Verified venue: Sharma ji ki Chai (Cafe) located in Lucknow",
+      "value": 90,
+      "scraped_at": "2026-10-22T09:46:48.751011"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Shivneri Chai",
+      "venue_type": "Cafe",
+      "text": "Verified venue: Shivneri Chai (Cafe) located in Lucknow",
+      "value": 90,
+      "scraped_at": "2026-10-22T09:46:48.751011"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Café Cherry Tree",
+      "venue_type": "Cafe",
+      "text": "Verified venue: Café Cherry Tree (Cafe) located in Lucknow",
+      "value": 90,
+      "scraped_at": "2026-10-22T09:46:48.751011"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Foxx Cafe",
+      "venue_type": "Cafe",
+      "text": "Verified venue: Foxx Cafe (Cafe) located in Lucknow",
+      "value": 90,
+      "scraped_at": "2026-10-22T09:46:48.751011"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "All About Deserts",
+      "venue_type": "Cafe",
+      "text": "Verified venue: All About Deserts (Cafe) located in Lucknow",
+      "value": 90,
+      "scraped_at": "2026-10-22T09:46:48.752613"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Nothing Before Coffee",
+      "venue_type": "Cafe",
+      "text": "Verified venue: Nothing Before Coffee (Cafe) located in Lucknow",
+      "value": 90,
+      "scraped_at": "2026-10-22T09:46:48.752613"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Ginger Eats And Arts",
+      "venue_type": "Cafe",
+      "text": "Verified venue: Ginger Eats and Arts (Cafe) located in Lucknow",
+      "value": 90,
+      "scraped_at": "2026-10-22T09:46:48.752613"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "The Hazelnut Factory - Alambagh",
+      "venue_type": "Cafe",
+      "text": "Verified venue: The Hazelnut Factory - Alambagh (Cafe) located in Lucknow",
+      "value": 90,
+      "scraped_at": "2026-10-22T09:46:48.752613"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Pawpup",
+      "venue_type": "Cafe",
+      "text": "Verified venue: Pawpup (Cafe) located in Lucknow",
+      "value": 90,
+      "scraped_at": "2026-10-22T09:46:48.752613"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Fresh Fruit Juice And Shakes",
+      "venue_type": "Cafe",
+      "text": "Verified venue: Fresh Fruit Juice and Shakes (Cafe) located in Lucknow",
+      "value": 90,
+      "scraped_at": "2026-10-22T09:46:48.752613"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Kapoorthala Chauraha",
+      "venue_type": "Cafe",
+      "text": "Verified venue: Kapoorthala Chauraha (Cafe) located in Lucknow",
+      "value": 90,
+      "scraped_at": "2026-10-22T09:46:48.752613"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Chai Ki Chuski",
+      "venue_type": "Cafe",
+      "text": "Verified venue: Chai Ki Chuski (Cafe) located in Lucknow",
+      "value": 90,
+      "scraped_at": "2026-10-22T09:46:48.752613"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Cafe Wtf",
+      "venue_type": "Cafe",
+      "text": "Verified venue: Cafe WTF (Cafe) located in Lucknow",
+      "value": 90,
+      "scraped_at": "2026-10-22T09:46:48.752613"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Lucknow",
+      "query": "best restaurants in lucknow",
+      "rank": 1,
+      "value": 100,
+      "scraped_at": "2026-10-22T09:46:44.574456"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Lucknow",
+      "query": "best restaurants in lucknow for family with price",
+      "rank": 2,
+      "value": 95,
+      "scraped_at": "2026-10-22T09:46:44.574456"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Lucknow",
+      "query": "best restaurants in lucknow for family",
+      "rank": 3,
+      "value": 90,
+      "scraped_at": "2026-10-22T09:46:44.574456"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Lucknow",
+      "query": "best restaurants in lucknow veg",
+      "rank": 4,
+      "value": 85,
+      "scraped_at": "2026-10-22T09:46:44.574456"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Lucknow",
+      "query": "best restaurants in lucknow for couples",
+      "rank": 5,
+      "value": 80,
+      "scraped_at": "2026-10-22T09:46:44.574456"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Lucknow",
+      "query": "best restaurants in lucknow gomti nagar",
+      "rank": 6,
+      "value": 75,
+      "scraped_at": "2026-10-22T09:46:44.574456"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Lucknow",
+      "query": "best restaurants in lucknow for family dinner",
+      "rank": 7,
+      "value": 70,
+      "scraped_at": "2026-10-22T09:46:44.574456"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Lucknow",
+      "query": "best restaurants in lucknow for biryani",
+      "rank": 8,
+      "value": 65,
+      "scraped_at": "2026-10-22T09:46:44.574456"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Lucknow",
+      "query": "best restaurants in lucknow for date",
+      "rank": 9,
+      "value": 60,
+      "scraped_at": "2026-10-22T09:46:44.574456"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Lucknow",
+      "query": "best restaurants in lucknow for lunch",
+      "rank": 10,
+      "value": 55,
+      "scraped_at": "2026-10-22T09:46:44.574456"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Lucknow",
+      "query": "famous restaurants in lucknow",
+      "rank": 1,
+      "value": 100,
+      "scraped_at": "2026-10-22T09:46:44.969195"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Lucknow",
+      "query": "famous restaurants in lucknow veg",
+      "rank": 2,
+      "value": 95,
+      "scraped_at": "2026-10-22T09:46:44.969195"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Lucknow",
+      "query": "famous restaurants in lucknow for dinner",
+      "rank": 3,
+      "value": 90,
+      "scraped_at": "2026-10-22T09:46:44.969195"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Lucknow",
+      "query": "famous restaurants in lucknow for breakfast",
+      "rank": 4,
+      "value": 85,
+      "scraped_at": "2026-10-22T09:46:44.969195"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Lucknow",
+      "query": "famous restaurants in lucknow gomti nagar",
+      "rank": 5,
+      "value": 80,
+      "scraped_at": "2026-10-22T09:46:44.969195"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Lucknow",
+      "query": "best restaurants in lucknow",
+      "rank": 6,
+      "value": 75,
+      "scraped_at": "2026-10-22T09:46:44.969195"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Lucknow",
+      "query": "best restaurants in lucknow for family",
+      "rank": 7,
+      "value": 70,
+      "scraped_at": "2026-10-22T09:46:44.969195"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Lucknow",
+      "query": "famous places to eat in lucknow",
+      "rank": 8,
+      "value": 65,
+      "scraped_at": "2026-10-22T09:46:44.969195"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Lucknow",
+      "query": "best restaurants in lucknow near me",
+      "rank": 9,
+      "value": 60,
+      "scraped_at": "2026-10-22T09:46:44.969195"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Lucknow",
+      "query": "best restaurants in lucknow gomti nagar",
+      "rank": 10,
+      "value": 55,
+      "scraped_at": "2026-10-22T09:46:44.969195"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Lucknow",
+      "query": "top restaurants in lucknow",
+      "rank": 1,
+      "value": 100,
+      "scraped_at": "2026-10-22T09:46:45.639119"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Lucknow",
+      "query": "top restaurants in lucknow for dinner",
+      "rank": 2,
+      "value": 95,
+      "scraped_at": "2026-10-22T09:46:45.639119"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Lucknow",
+      "query": "top restaurants in lucknow gomti nagar",
+      "rank": 3,
+      "value": 90,
+      "scraped_at": "2026-10-22T09:46:45.639119"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Lucknow",
+      "query": "good restaurants in lucknow",
+      "rank": 4,
+      "value": 85,
+      "scraped_at": "2026-10-22T09:46:45.639119"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Lucknow",
+      "query": "fine dining restaurants in lucknow",
+      "rank": 5,
+      "value": 80,
+      "scraped_at": "2026-10-22T09:46:45.639119"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Lucknow",
+      "query": "best restaurants in lucknow near me",
+      "rank": 6,
+      "value": 75,
+      "scraped_at": "2026-10-22T09:46:45.639119"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Lucknow",
+      "query": "best restaurants in lucknow hazratganj",
+      "rank": 7,
+      "value": 70,
+      "scraped_at": "2026-10-22T09:46:45.639119"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Lucknow",
+      "query": "top places to eat in lucknow",
+      "rank": 8,
+      "value": 65,
+      "scraped_at": "2026-10-22T09:46:45.639119"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Lucknow",
+      "query": "best restaurants in lucknow uttar pradesh",
+      "rank": 9,
+      "value": 60,
+      "scraped_at": "2026-10-22T09:46:45.639119"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Lucknow",
+      "query": "best restaurants in lucknow veg",
+      "rank": 10,
+      "value": 55,
+      "scraped_at": "2026-10-22T09:46:45.639119"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "must visit restaurants in Lucknow",
+      "query": "must visit restaurants in lucknow",
+      "rank": 1,
+      "value": 100,
+      "scraped_at": "2026-10-22T09:46:46.283862"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Lucknow",
+      "query": "popular restaurants in lucknow",
+      "rank": 1,
+      "value": 100,
+      "scraped_at": "2026-10-22T09:46:47.273433"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Lucknow",
+      "query": "best restaurants in lucknow",
+      "rank": 2,
+      "value": 95,
+      "scraped_at": "2026-10-22T09:46:47.273433"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Lucknow",
+      "query": "famous restaurants in lucknow",
+      "rank": 3,
+      "value": 90,
+      "scraped_at": "2026-10-22T09:46:47.273433"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Lucknow",
+      "query": "best restaurants in lucknow for family",
+      "rank": 4,
+      "value": 85,
+      "scraped_at": "2026-10-22T09:46:47.273433"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Lucknow",
+      "query": "best restaurants in lucknow near me",
+      "rank": 5,
+      "value": 80,
+      "scraped_at": "2026-10-22T09:46:47.273433"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Lucknow",
+      "query": "best restaurants in lucknow gomti nagar",
+      "rank": 6,
+      "value": 75,
+      "scraped_at": "2026-10-22T09:46:47.273433"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Lucknow",
+      "query": "best restaurants in lucknow for couples",
+      "rank": 7,
+      "value": 70,
+      "scraped_at": "2026-10-22T09:46:47.273433"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Lucknow",
+      "query": "best restaurants in lucknow hazratganj",
+      "rank": 8,
+      "value": 65,
+      "scraped_at": "2026-10-22T09:46:47.273433"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Lucknow",
+      "query": "best restaurants in lucknow for dinner",
+      "rank": 9,
+      "value": 60,
+      "scraped_at": "2026-10-22T09:46:47.273433"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Lucknow",
+      "query": "best restaurants in lucknow for birthday party",
+      "rank": 10,
+      "value": 55,
+      "scraped_at": "2026-10-22T09:46:47.273433"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "trending restaurants in Lucknow",
+      "query": "trending restaurants in lucknow",
+      "rank": 1,
+      "value": 100,
+      "scraped_at": "2026-10-22T09:46:47.677074"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "trending restaurants in Lucknow",
+      "query": "popular restaurants in lucknow",
+      "rank": 2,
+      "value": 95,
+      "scraped_at": "2026-10-22T09:46:47.677074"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "trending restaurants in Lucknow",
+      "query": "cool restaurants in lucknow",
+      "rank": 3,
+      "value": 90,
+      "scraped_at": "2026-10-22T09:46:47.677074"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "trending restaurants in Lucknow",
+      "query": "most popular restaurants in lucknow",
+      "rank": 4,
+      "value": 85,
+      "scraped_at": "2026-10-22T09:46:47.677074"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "trending restaurants in Lucknow",
+      "query": "lucknow good restaurants",
+      "rank": 5,
+      "value": 80,
+      "scraped_at": "2026-10-22T09:46:47.677074"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "trending restaurants in Lucknow",
+      "query": "trending restaurants near me",
+      "rank": 6,
+      "value": 75,
+      "scraped_at": "2026-10-22T09:46:47.677074"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "lucknowrestaurants",
+      "text": "Contact Uploading & Non-Users",
+      "tag_description": "",
+      "scraped_at": "2026-10-22T09:47:00.942856"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "lucknowfoodie",
+      "text": "Visited this spot!?❤️‍🔥\n\n(Dosa, Lucknow foodies, lucknow food recommendation, south indian food, foodies)\n#reeitfeelit #fypジ #reels #viralreels #explorepage✨",
+      "tag_description": "Watch short videos about lucknowfoodie from people around the world.",
+      "scraped_at": "2026-10-22T09:47:20.734526"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "lucknowfoodie",
+      "text": "herr.dailyroutine's profile picture",
+      "tag_description": "Watch short videos about lucknowfoodie from people around the world.",
+      "scraped_at": "2026-10-22T09:47:20.734526"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "lucknowfoodie",
+      "text": "Desi Dragon Burger at just ₹39? 😯🎉🔥\nYeh hota hai asli Flavours ka Dhamaka at McDonald’s North & East India!😍\n\nRun to McDonald’s and grab the all-new Desi Dragon Burger, packed with full on flavours — and that too for ONLY ₹39! 😍\nMatlab seriously… 39 me itna yummy burger?! Full paisa vasool!\n\nLocation - Lucknow\n\nT&C apply.\nPrice may vary across restaurants.\nLimited time offer.\n\n[burger lovers, mcdonalds india, lucknow foodies, fries and coke, best value meals, pocket friendly eats, veg burger vibes, lucknow bloggers, foodie reels, reel caption ideas]\n\n#lucknow #lucknowfoodie #lucknowdiaries #lucknowblogger #lucknowreels #mcdonaldsindia #mcdonaldslove #mcdonaldsburger #burgerlove #burgerreels #mcdonaldsstyle #fastfoodlovers #fastfoodreels #foodielucknow #foodiesoflucknow #foodielove #frieslo",
+      "tag_description": "Watch short videos about lucknowfoodie from people around the world.",
+      "scraped_at": "2026-10-22T09:47:20.734526"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "lucknowfoodie",
+      "text": "chuphojavaani's profile picture",
+      "tag_description": "Watch short videos about lucknowfoodie from people around the world.",
+      "scraped_at": "2026-10-22T09:47:20.734526"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "lucknowfoodie",
+      "text": "Lucknow foodies, have you tried these viral dimsums yet? 😍🥟\nTook a bite tour at Momo Story and OMG 🤌\n✨ Moonlight cheesy mushroom dimsum – full paisa wasool\n🧀 Paneer Pan & super juicy Pocketful Green\n🥬 Steamed cheese spinach & cheese corn momo (total game-changer!)\n🔥 Kurkure momos that’ll steal your heart\n💥 Bonus: Join their group for daily discounts + coupons up to 60% & 40% OFF\n📍 Available at 4 locations in Lucknow \n1.Aliganj vision ias ke samne\n2.Mahanagar classic chaurah\n3.Aliganj upsc hall ke peeche- radhey lal chaat ke pass\n4.jankipuram sahara state ke pass\n\n.\n.\n.\n.\n( Momos in Lucknow , Viral Dimsum in Lucknow, trending momos and Dimsum, viral Dimsum , momos is love , momo story , trending momo , kurkure momos)\n.\n.\n#lucknow #viraldimsum #viralmomo #momolover #lucknowexplorer",
+      "tag_description": "Watch short videos about lucknowfoodie from people around the world.",
+      "scraped_at": "2026-10-22T09:47:20.734526"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "lucknowfoodie",
+      "text": "ishqbaaz.lucknow's profile picture",
+      "tag_description": "Watch short videos about lucknowfoodie from people around the world.",
+      "scraped_at": "2026-10-22T09:47:20.734526"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "lucknowfoodie",
+      "text": "New obsession unlocked 🍔\nKFC’s Chicken Kebab Burger = crispy + spicy + tandoori goodness + KFC Twist 🤌\nLucknow foodies… this one’s for YOU! ❤️\n\nOnly ₹89\nOnly in Lucknow (Selected Stores)\nOnly for limited time \n\n.\n..\n.\n.\n\n#kfcchickenkebabburger #lucknoweats #desitwist #foodiesoflucknow #kfcindia #collab #kfcchicken #kfc #lucknow #streetfood #trending #viral #rajajipuram",
+      "tag_description": "Watch short videos about lucknowfoodie from people around the world.",
+      "scraped_at": "2026-10-22T09:47:20.734526"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "lucknowfoodie",
+      "text": "being.foodie9's profile picture",
+      "tag_description": "Watch short videos about lucknowfoodie from people around the world.",
+      "scraped_at": "2026-10-22T09:47:20.734526"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "lucknowfoodie",
+      "text": "Who says Christmas can’t be biryani-flavoured? Biryani Blues brings that perfect blend of festive celebration and comfort food cravings. 🎅🍛 Visit Phoenix United Mall to feast at Biryani Blues. #TisTheSeasonAtPhoenix \n\n#PhoenixUnitedMall #PhoenixLucknow #BiryaniBlues #BiryaniAtPhoenix \n\nChristmas At Phoenix | Festive Flavours| Biryani Love| Lucknow Foodies",
+      "tag_description": "Watch short videos about lucknowfoodie from people around the world.",
+      "scraped_at": "2026-10-22T09:47:20.734526"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "lucknowfoodie",
+      "text": "phoenix_lucknow's profile picture",
+      "tag_description": "Watch short videos about lucknowfoodie from people around the world.",
+      "scraped_at": "2026-10-22T09:47:20.734526"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "lucknowfoodie",
+      "text": "Lucknow foodies, you need to try this Chilli Momo 🌶️🔥\n\n#fyp #trending #viral #wowmomo",
+      "tag_description": "Watch short videos about lucknowfoodie from people around the world.",
+      "scraped_at": "2026-10-22T09:47:20.734526"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "lucknowfoodie",
+      "text": "_anu__23's profile picture",
+      "tag_description": "Watch short videos about lucknowfoodie from people around the world.",
+      "scraped_at": "2026-10-22T09:47:20.734526"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "lucknowfoodie",
+      "text": "Lucknow foodies, you’re missing out if you haven’t tried this cloud kitchen yet! @thehungerdomain 🍜🔥\n\nStreet-style Chinese that’s pure perfection — don’t skip their Paneer Makhani Momos & White Sauce Pasta.\nCustomizable noodles/fried rice, shakes @₹79, and new juicy burgers you’ll love! 🍔✨\n\nOrder on Zomato!\n\n #lucknow #lucknowites #lucknowcity #lucknowcloudkitchen #lucknowfoodies #lucknowexplorer #lucknowfood #explorepage #chinesefood #momos",
+      "tag_description": "Watch short videos about lucknowfoodie from people around the world.",
+      "scraped_at": "2026-10-22T09:47:20.734526"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "lucknowfoodie",
+      "text": "life_onaroll's profile picture",
+      "tag_description": "Watch short videos about lucknowfoodie from people around the world.",
+      "scraped_at": "2026-10-22T09:47:20.734526"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "lucknowfoodie",
+      "text": "POV: You found the most aesthetic dining spot in the city 😍 @domendinecafe \nGreat food • cozy domes • perfect ambiance ✨\nUnlimited couple offer at just ₹889 💫\n📍 Dome & Dine, Kisan Bazaar\n\n#lucknowfoodies #lucknowreel #lucknowvibes #lucknowcafe #lucknow_diaries \n\n(lucknow food, lucknow cafe, aesthetic cafe in lucknow, best dining place in lucknow, dome dining experience, couple friendly restaurant, unlimited food offer, photogenic cafe, cozy ambiance, date place in lucknow, kisan bazaar cafe, good food good vibes, lucknow reels, lucknow foodies)",
+      "tag_description": "Watch short videos about lucknowfoodie from people around the world.",
+      "scraped_at": "2026-10-22T09:47:20.734526"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "lucknowfoodie",
+      "text": "d.i.v.y.a.5's profile picture",
+      "tag_description": "Watch short videos about lucknowfoodie from people around the world.",
+      "scraped_at": "2026-10-22T09:47:20.734526"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "lucknowfoodie",
+      "text": "THE PERFECT WEEKEND PLAN! @barbequenation 👇\nLulu Mall Dive into Heritage.\nBarbeque Nation: Follow up with unlimited, sizzling kebabs and grills! A MUST VISIT for  Lucknow Foodies!\nHurry! Time is running out!\n#AwadhiVirasat #LucknowFoodie #LuluMallLucknow HappeningNow ChefRituJaiswal BarbequeNation AgraFoodies WeekendVibes RoyalCuisine",
+      "tag_description": "Watch short videos about lucknowfoodie from people around the world.",
+      "scraped_at": "2026-10-22T09:47:20.734526"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "lucknowfoodie",
+      "text": "akankshaprajapatiii's profile picture",
+      "tag_description": "Watch short videos about lucknowfoodie from people around the world.",
+      "scraped_at": "2026-10-22T09:47:20.734526"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "lucknowfoodie",
+      "text": "Lucknow me sabse acche khaste kaha milte hai ?\n\nLucknow, up32, Uttar Pradesh , khasta , jalebi , Sharma tea , Sharma chai , morning in Lucknow , lko , Lucknow food , Lucknow foodies , rattilaal , khasta jalebi , Batashe , food in Lucknow, best food in Lucknow , Lucknow food",
+      "tag_description": "Watch short videos about lucknowfoodie from people around the world.",
+      "scraped_at": "2026-10-22T09:47:20.734526"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "lucknowfoodie",
+      "text": "chaiwaliiiiii's profile picture",
+      "tag_description": "Watch short videos about lucknowfoodie from people around the world.",
+      "scraped_at": "2026-10-22T09:47:20.734526"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "lucknowfoodie",
+      "text": "Kisko leke jaoge sath me khaane? \n\nWhere: Akbari Gate \n\nFollow @vego_chatkara \n\n#Chaat #Vegochatkara #streetfoodindia \n\n(Lucknow \nLucknow food\nStreet food of Lucknow \nLucknow foodies \nStreet food India \nAalu tikki \nChaat \nTikki chaat \nSpicy chaat \nTangy chaat \nLucknow ki chaat \nचाट \nआलू चाट)",
+      "tag_description": "Watch short videos about lucknowfoodie from people around the world.",
+      "scraped_at": "2026-10-22T09:47:20.734526"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "lucknowfoodie",
+      "text": "vego_chatkara's profile picture",
+      "tag_description": "Watch short videos about lucknowfoodie from people around the world.",
+      "scraped_at": "2026-10-22T09:47:20.734526"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "lucknowfoodie",
+      "text": "Lucknow me dubai wala maza 😳 \n📍Barkaas, aliganj\n.\n.\n.\n.\n.\n.\n.\nBarkas Lucknow vibes, tasty food, yummy food, food lovers, biryani lovers, Arabic food cravings, Arab vibes, Dubai food trends, Dubai feels, Saudi vibes, Middle East food, best biryani spot, Barkas India, trending reels, viral reels, Instagram reels trend, foodie reels, food vlog reels, spicy biryani, mandi lovers, chicken mandi, mutton mandi, Lucknow foodies, India food trends, viral food spots, must try food, aesthetic food reels, hungry moments, weekend food plans, reel trending sound, viral name ideas, desi foodie mood, explore page vibes, foodie life, food goals, Barkas flavors everywhere, travel food vibes, street to luxury food feels, reel it feel it.",
+      "tag_description": "Watch short videos about lucknowfoodie from people around the world.",
+      "scraped_at": "2026-10-22T09:47:20.734526"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "lucknowfoodie",
+      "text": "iuzmaaa._'s profile picture",
+      "tag_description": "Watch short videos about lucknowfoodie from people around the world.",
+      "scraped_at": "2026-10-22T09:47:20.734526"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "lucknowfoodie",
+      "text": "Lucknow, your cravings just got a steal deal!\nMcAloo Tikki Value Meal at only 299 and Veg Surprise Value Meal at #119 - with fries + coke! \n  Best value meals, unmatched taste,\nand pocket friendly joy. Add on a Veg Pizza McPuff or Chicken Puff to double the happiness Hurry - offer valid till 8th September only Don’t miss it!\n I’m lovin’ it!\n\n[burger lovers, mcdonalds india, lucknow foodies, fries and coke, best value meals, pocket friendly eats, veg burger vibes, lucknow bloggers, foodie reels, reel caption ideas]\n\n#lucknow #lucknowfoodie #lucknowdiaries #lucknowblogger #lucknowreels\n#mcdonaldsindia #mcdonaldslove\n#mcdonaldsburger #burgerlove #burgerreels #mcdonaldsstyle #fastfoodlovers #fastfoodreels #foodielucknow\n#foodiesoflucknow #foodielove #frieslove #cokelovers #tasteoflucknow #luck",
+      "tag_description": "Watch short videos about lucknowfoodie from people around the world.",
+      "scraped_at": "2026-10-22T09:47:20.734526"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "lucknowfoodie",
+      "text": "glamwithkarishmaa's profile picture",
+      "tag_description": "Watch short videos about lucknowfoodie from people around the world.",
+      "scraped_at": "2026-10-22T09:47:20.734526"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "lucknowfoodie",
+      "text": "✨ Lucknow ki subah ab banne wali hai bilkul royal! ✨\nHazratganj ke Gemini Continental – Zaika Restaurant mein mil raha hai\ncity ka sabse budget-friendly aur variety-loaded Breakfast Buffet! 😍🍽️\nSouth + North + English Breakfast… sab ek hi table par! 🔥\n🫶 South Indian lovers ke liye – dosa, idli, vada, sambar-chutney\n🫶 North Indian cravings – puri-sabzi, paratha, pav bhaji, dahi-jalebi\n🫶 English breakfast feel – croissant, pancakes & more 😋\nFresh fruits, juices, chai, coffee… sab unlimited, sab delicious! ☕🍉\nTaste bhi royal, price bhi perfect 💯💥\nAgle weekend ka breakfast plan fix samjho!\n📍 Zaika Restaurant, Gemini Continental – Hazratganj\nMust-try buffet for all Lucknow foodies! 😍✨\n#LucknowDiaries #LucknowFoodies #Hazratganj #BreakfastBuffet #LucknowEats #ZaikaRestaurant #GeminiContinental #",
+      "tag_description": "Watch short videos about lucknowfoodie from people around the world.",
+      "scraped_at": "2026-10-22T09:47:20.734526"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "lucknowfoodie",
+      "text": "lucknowdiaries32's profile picture",
+      "tag_description": "Watch short videos about lucknowfoodie from people around the world.",
+      "scraped_at": "2026-10-22T09:47:20.734526"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "lucknowfoodie",
+      "text": "Lucknow’s Rehmat Ali Sweets Corner was started in 1865 by Roshan Ali, who was a ‘khansama’ in the royal kitchens of Nawab Wajid Ali Khan! But this is not the only claim to fame of this iconic sweet shop. Ever heard of its Rs 4000/kg Kohinoor halwa? \n\n@sadaf_hussain takes us through the colourful history of Rehmat Ali’s Sweet Corner, right in the heart of “phool waali gully” in old Lucknow, in Khansama Chronicles!\n\n#khansamachronicles\n\nLucknow food walks, Old lucknow sweet shops, Lucknow foodies, Halwa shop in Lucknow, most expensive halwa of India, Indian food history, old Lucknow treasures, must visit in Lucknow\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n#slurrpcommunity #cookwithslurrp #DidYouKnow #foodhistory #slurrpfeature #historyoffood #lucknow #halwa #indianfoodhistory  #halw",
+      "tag_description": "Watch short videos about lucknowfoodie from people around the world.",
+      "scraped_at": "2026-10-22T09:47:20.734526"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "lucknowfoodie",
+      "text": "slurrpapp's profile picture",
+      "tag_description": "Watch short videos about lucknowfoodie from people around the world.",
+      "scraped_at": "2026-10-22T09:47:20.734526"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "lucknoweats",
+      "text": "यह हैं लखनऊ की सुबह का सेहत वाला नाश्ता 💛\n.\n.\n.\n.\n.\n.\n\nतेल वाले खाने से बढ़ते कोलेस्ट्रॉल को देखकर नीरज जी लखनऊ वालों की सेहत के लिए लाए सेहत इंदौरी पोहा। 2020 में हजरतगंज के छोटे स्टॉल से शुरू हुआ ये सफर और अब हो गए हैं 5 साल – लगातार लखनऊ वालों को सेहतमंद पोहा खिलाते हुए और लखनऊ वालों ने इस इंदौरी पोहा को अपनाकर “लखनवी पोहा” बना दिया और अब इनका सिलसिला गोमती नगर, कपूरथला, आशियाना, बी.बी.डी., इंजीनियरिंग चौराहा तक फैल चुका है!\nआपको यह @sehat_indauripoha वाला पोहा लखनऊ की इन जगहों पर रोज सुबह 6 से दोपहर 1 बजे तक मिल जाएगा!\n\nऔर भाईसाहब? क्रेज़ ऐसा लोग मॉर्निंग वॉक का नाम लेकर सीधा पोहे पर हमला करते हैं!😄🥄\n\nसेहतमंद, हल्का, किफायती और स्वाद में 10/10 ✅ इसलिए कहते हैं – यही हैं लखनऊ वालों का पोहा फैक्टर!\n\nAnd don’t forget to follow: @apnihira\n\nकमेन्ट कर के आप बताइए कि क्या आपने कभी यह पोहा खाय",
+      "tag_description": "Watch short videos about lucknoweats from people around the world.",
+      "scraped_at": "2026-10-22T09:50:09.759107"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "lucknoweats",
+      "text": "apnihira's profile picture",
+      "tag_description": "Watch short videos about lucknoweats from people around the world.",
+      "scraped_at": "2026-10-22T09:50:09.759107"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "lucknoweats",
+      "text": "Royal ambience. Multi-cuisine indulgence. Premium vibes. 👑✨\n\nHad the most amazing experience at The Kings Table — from refreshing fruit-based drinks to beautifully presented food that tastes just as good as it looks!\n\nWhether it’s a coffee date, a family dinner, or a chill evening with friends… this place truly makes you feel like royalty.\n\n📍 Kaisarbagh Chauraha, Lucknow\nDine like a King 👑\n\n#LucknowEats #LucknowFoodie #TheKingsTable #LuxuryDining #LucknowCafe MultiCuisine FoodReels RoyalVibes",
+      "tag_description": "Watch short videos about lucknoweats from people around the world.",
+      "scraped_at": "2026-10-22T09:50:09.759107"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "lucknoweats",
+      "text": "__bunny_talks_'s profile picture",
+      "tag_description": "Watch short videos about lucknoweats from people around the world.",
+      "scraped_at": "2026-10-22T09:50:09.759107"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "lucknoweats",
+      "text": "Jaipur’s most loved pizza brand, Zolocrust, has recently opened in Lucknow and it’s an experience that changed how the City eats pizza 🍕\n\nKnown for its artisanal sourdough pizzas, Zolocrust has built a cult following for doing things differently. From naturally fermented dough to fresh, high-quality ingredients, Zolocrust stands out for its signature square pan pizzas, crispy edges, airy base, and perfectly balanced toppings. \n\nTheir menu is a paradise for pizza lovers — whether you’re craving a classic Margherita, a loaded Mighty Meaty, or a creative half-and-half pizza, Zolocrust delivers on flavour every single time.\n\nOpen 24/7, Zolocrust located in Clarks Avadh, is the go-to spot for late-night cravings, casual meet-ups, work breaks or comfort food moments.\n\nIf you’re searching for aut",
+      "tag_description": "Watch short videos about lucknoweats from people around the world.",
+      "scraped_at": "2026-10-22T09:50:09.759107"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "lucknoweats",
+      "text": "life_onaroll's profile picture",
+      "tag_description": "Watch short videos about lucknoweats from people around the world.",
+      "scraped_at": "2026-10-22T09:50:09.759107"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "lucknoweats",
+      "text": "More Espresso ☕️Less Depresso 💙\nRajajipuram’s cutest coffee & sandwich spot 🤌🏻\nHeavy portions + aesthetic vibes + perfect coffee date place 😍\n📍The Beanwich Co., Lucknow\n@thebeanwichco._india \nSave & Share with your coffee partner ☕️💫\n👉🏻 “Bas yeh reel dikhaiye aur paaiye 10% ka special discount” 💙\n\n#LucknowFood #LucknowBlogger #LucknowEats\n#TheBeanwichCo #Rajajipuram",
+      "tag_description": "Watch short videos about lucknoweats from people around the world.",
+      "scraped_at": "2026-10-22T09:50:09.759107"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "lucknoweats",
+      "text": "jais_meethi's profile picture",
+      "tag_description": "Watch short videos about lucknoweats from people around the world.",
+      "scraped_at": "2026-10-22T09:50:09.759107"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "lucknoweats",
+      "text": "भाई, इतनी बड़ी ऑफ़र आपको कहीं और नहीं मिलने वाली…\nसिर्फ और सिर्फ Al Aziz Cafe में!\nतो देर किस बात की? आप भी जल्दी से आ जाइए! 🔥🍕\n\n#AlAzizCafe #MausamNagar #99Combo #BudgetFood #StreetFoodLovers FoodDeals LucknowEats PizzaLovers BurgerLove ShawarmaTime FoodReel ViralReel BestOffer PaisaVasool",
+      "tag_description": "Watch short videos about lucknoweats from people around the world.",
+      "scraped_at": "2026-10-22T09:50:09.759107"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "lucknoweats",
+      "text": "noreen__mantasha's profile picture",
+      "tag_description": "Watch short videos about lucknoweats from people around the world.",
+      "scraped_at": "2026-10-22T09:50:09.759107"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "lucknoweats",
+      "text": "The food carries history.\nThe space carries ease.\nTogether, they make an evening worth lingering over.\n\nCome spend it with us at Tanatan Lucknow.\n\n📍 94, Durga Bhavan, Mahatma Gandhi Marg, Hazratganj, Lucknow\n🕐 Noon to Midnight | Open Every Day\n📱 8657768894\n\n[lucknow ke kebabs, biryani, mughlai cuisine, authentic indian cusine, live singing experiences]\n\n#kebabs #lucknoweats #mughlaicuisine #indianrestaurantnearme",
+      "tag_description": "Watch short videos about lucknoweats from people around the world.",
+      "scraped_at": "2026-10-22T09:50:09.759107"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "lucknoweats",
+      "text": "tanatanlucknow's profile picture",
+      "tag_description": "Watch short videos about lucknoweats from people around the world.",
+      "scraped_at": "2026-10-22T09:50:09.759107"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "lucknoweats",
+      "text": "Mughlai Huttz – Lucknow ka Lazeez Shaahi Zaika 👑🍗\n\nTedhi Puliya, Lucknow ke paas chhupa ek gem Chicken Masala ho ya Chicken Changezi, Biryani ho ya Mutton Shami Kabab – har dish ka swaad lajawab Sabse khaas Mutton Korma, jo father saab khud apne haathon se tayaar karte hain Ambience bhi itna khoobsurat ke khana aur yaadein dono ban jaati hain Bhai agar yahan ka zaika miss kiya na, to Lucknow ka asli swaad miss kar diya 🤌🔥\n\nLocation 👉 26, Kursi Rd, Ashish Nagar, tedhi puliya, Lucknow\n\nTiming 👉 11AM TO 12 PM\n\n#LucknowFood #MughlaiHuttz #TedhiPuliya #LucknowEats #MughlaiFood NonVegLovers ChickenChangezi MuttonKorma ShamiKabab LucknowBiryani FoodieLife DesiZaika",
+      "tag_description": "Watch short videos about lucknoweats from people around the world.",
+      "scraped_at": "2026-10-22T09:50:09.759107"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "lucknoweats",
+      "text": "hungry_pooja's profile picture",
+      "tag_description": "Watch short videos about lucknoweats from people around the world.",
+      "scraped_at": "2026-10-22T09:50:09.759107"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "lucknoweats",
+      "text": "Lucknow ki garmi ka perfect solution mil gaya! 🍨✨\nAt The Belgian Waffle Co, you can now enjoy Any 2 Regular Sundaes for just ₹199 and Any 2 Large Sundaes for ₹249 🤩\n\nWe tried the Choco Brownie Sundae – rich chocolate ice cream with crispy waffle bites… and the Lotus Biscoff Sundae – creamy, crunchy and full of that amazing Biscoff flavour. Absolute dessert heaven! 🤤\n\nSo take a sweet break from the heat and let it Feel Like Sundae.\n\n📍 The Belgian Waffle Co\n.\nFollow @eattwithsid for more such content! 🤌🏻\n\n#LucknowFood #LucknowBlogger #LucknowEats #BelgianWaffleCo",
+      "tag_description": "Watch short videos about lucknoweats from people around the world.",
+      "scraped_at": "2026-10-22T09:50:09.759107"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "lucknoweats",
+      "text": "eattwithsid's profile picture",
+      "tag_description": "Watch short videos about lucknoweats from people around the world.",
+      "scraped_at": "2026-10-22T09:50:09.759107"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "lucknoweats",
+      "text": "Trying not to get caught in the photo \nBut you will get caught by our vibes ✨\nBirthdays, kitty parties, corporate events \ncelebrations start here.\n📍 The Encasa Bistro, Aliganj\n.\n.\n[reel Vibes, Encasa Bistro,Party Mood , Celebrations , Lucknow Eats ]\n.\n.\n#lucknoweats #encasavibes #cafevibes #lucknowcafe #encasabistro",
+      "tag_description": "Watch short videos about lucknoweats from people around the world.",
+      "scraped_at": "2026-10-22T09:50:09.759107"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "lucknoweats",
+      "text": "the_encasa_bistro's profile picture",
+      "tag_description": "Watch short videos about lucknoweats from people around the world.",
+      "scraped_at": "2026-10-22T09:50:09.759107"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "lucknoweats",
+      "text": "Unlimited buffet at just ₹399 😍🔥\nWelcome drinks, starters, live bites, main course & desserts – sab kuch ALL INCLUSIVE! 🍗🍛🍨\nFood lovers, this deal is a MUST TRY 🤌✨\n\n📍 The Garnet Buffet\nHotel Emperio Grand, Phoenix United Mall, Alambagh, Lucknow\n\nTag your foodie gang & plan now 👯‍♀️🍽️\n\n#TheGarnetBuffet\n#HotelEmperioGrand\n#LucknowFoodies\n#LucknowEats\n#UnlimitedBuffet\nBuffetLovers\nFoodDealsLucknow\nNonVegLovers\nVegFoodies\nFoodGramLucknow\nPhoenixUnitedMall\nBudgetBuffet",
+      "tag_description": "Watch short videos about lucknoweats from people around the world.",
+      "scraped_at": "2026-10-22T09:50:09.759107"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "lucknoweats",
+      "text": "bhukkadghumakkkad's profile picture",
+      "tag_description": "Watch short videos about lucknoweats from people around the world.",
+      "scraped_at": "2026-10-22T09:50:09.759107"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "lucknoweats",
+      "text": "Lucknow ke healthy style dimsums 😍 No Maida, No Preservatives! Save this spot \n.\n.\n.\n#LucknowFood #HealthyStreetFood #DimsumLove #NoMaida #StreetFoodIndia FoodReels LucknowEats FoodVlogger",
+      "tag_description": "Watch short videos about lucknoweats from people around the world.",
+      "scraped_at": "2026-10-22T09:50:09.759107"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "lucknoweats",
+      "text": "bandaonvibe's profile picture",
+      "tag_description": "Watch short videos about lucknoweats from people around the world.",
+      "scraped_at": "2026-10-22T09:50:09.759107"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "lucknoweats",
+      "text": "KoreanFood🍜 ..#lucknowfood\n#lucknowfoodie\n#lucknowfoodblogger\n#lucknowstreetfood\n#lucknoweats\nlucknowdiaries\nlucknowreels\noldlucknowfood",
+      "tag_description": "Watch short videos about lucknoweats from people around the world.",
+      "scraped_at": "2026-10-22T09:50:09.759107"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "lucknoweats",
+      "text": "lucknowgirl41's profile picture",
+      "tag_description": "Watch short videos about lucknoweats from people around the world.",
+      "scraped_at": "2026-10-22T09:50:09.759107"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "lucknoweats",
+      "text": "Asli ghee ka crunchy Amritsar Kulcha 🫓🤌\nHar bite me Punjab ka taste, aur saath me kadak chai ☕🔥\nAashiana Lucknow me kulcha lovers ke liye ekdum perfect spot!\nAao, pehle crunch suno… phir pyaar ho jayega ❤️\n\n📍 Mr. Kulcha, Aashiana – Lucknow\n \n#mrkulcha #amritsarkulcha #kulchalovers #lucknowfood #lucknowstreetfood #aashiana #aashianafood #aslighee #foodreelsindia #foodbloggerlucknow #indianstreetfood #kulchachai #foodieindia #lucknoweats #crunchykulcha",
+      "tag_description": "Watch short videos about lucknoweats from people around the world.",
+      "scraped_at": "2026-10-22T09:50:09.759107"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "lucknoweats",
+      "text": "lucknowwale2's profile picture",
+      "tag_description": "Watch short videos about lucknoweats from people around the world.",
+      "scraped_at": "2026-10-22T09:50:09.759107"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "lucknoweats",
+      "text": "What if your favourite coffee spot says — Half the bill, all the flavour! ☕✨ \n\nYes, Starbucks is giving you 50% OFF on food, beverages & merch via Swiggy Dineout – only on 17th & 18th Jan! \nPlus, try their all-new Protein Foam in Banana, Vanilla, and Chocolate – now health & taste go hand in hand! \nZero sugar flavours, maximum chill! 💛 \nTag your coffee squad & plan that Starbucks run NOW! 🍩🛍️\n\n..\n\n..\n\n..\n\n..\n\n..\n\n..\n\n..\n\n..\n\n#StarbucksIndia #SwiggyDineout #CoffeeLovers #50PercentOff #LucknowEats CafeVibes ProteinFoam",
+      "tag_description": "Watch short videos about lucknoweats from people around the world.",
+      "scraped_at": "2026-10-22T09:50:09.759107"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "lucknoweats",
+      "text": "mishraayushhhhh's profile picture",
+      "tag_description": "Watch short videos about lucknoweats from people around the world.",
+      "scraped_at": "2026-10-22T09:50:09.759107"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "lucknoweats",
+      "text": "All-new menu alert at Pizza Wings 🍕🔥\nFreshness, taste aur variety — sab kuch ek hi place par!\nLucknow mein agar aapko chahiye premium taste at pocket-friendly price, toh Pizza Wings is a must-visit 😍\nFrom pizzas to rolls, paneer tikka to chicken kebabs — full foodie vibe sorted!\nAur haan… unka masala lemonade miss mat karna 🤤🥤\nTag your friends & plan your next quick bite now! 👇\n#PizzaWings #LucknowFood #lucknoweats",
+      "tag_description": "Watch short videos about lucknoweats from people around the world.",
+      "scraped_at": "2026-10-22T09:50:09.759107"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "lucknoweats",
+      "text": "manshithakur1612's profile picture",
+      "tag_description": "Watch short videos about lucknoweats from people around the world.",
+      "scraped_at": "2026-10-22T09:50:09.759107"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "lucknowfood",
+      "text": "#location \n#rollercoastercafe \n#aashiyana \n#lucknow \n#explore \n\n@rollercoastercafe_lko \n\nBudget cafe lucknow, lucknow food, coffee hopping, chill vibes, work friendly cafe, lucknow food, lucknow foodie",
+      "tag_description": "Watch short videos about lucknowfood from people around the world.",
+      "scraped_at": "2026-10-22T09:52:57.475168"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "lucknowfood",
+      "text": "manshithakur1612's profile picture",
+      "tag_description": "Watch short videos about lucknowfood from people around the world.",
+      "scraped_at": "2026-10-22T09:52:57.475168"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "lucknowfood",
+      "text": "My 'Banarasi' friend tried 'Lucknow' street food… and her reactions were PERSONAL 😭🔥\n\n| Lucknow Food, Lucknowi Foodies, Banaras, Lucknow Girl, Street Food |\n\n#reelitfeelit #lucknowfoodies #lucknowfood  #banarasi #lucknowgirl",
+      "tag_description": "Watch short videos about lucknowfood from people around the world.",
+      "scraped_at": "2026-10-22T09:52:57.475168"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "lucknowfood",
+      "text": "shivi_mee's profile picture",
+      "tag_description": "Watch short videos about lucknowfood from people around the world.",
+      "scraped_at": "2026-10-22T09:52:57.475168"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "lucknowfood",
+      "text": "BTS OF RASAAWAL , AWADH’S TRADITIONAL SWEET !\n.\n.\nLucknow , Rasaawal , Lucknow food , Lucknow foodies , Lucknow food bloggers , Old Lucknow , Awadhi cuisine , Awadh ,  Lost recipes , Food culture , Indian food , Winter delicacy\n.\n.\n#lucknow #winterspecial #lucknowfoodblogger #lucknowfood #lucknowfoodies #lucknowdiaries #lucknowexplorer #sweetdish #indianfood #delicacies #traditionalfood #sugarcanejuice",
+      "tag_description": "Watch short videos about lucknowfood from people around the world.",
+      "scraped_at": "2026-10-22T09:52:57.475168"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "lucknowfood",
+      "text": "zakariaroams's profile picture",
+      "tag_description": "Watch short videos about lucknowfood from people around the world.",
+      "scraped_at": "2026-10-22T09:52:57.475168"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "lucknowfood",
+      "text": "Whenever we talk about Lucknow food, one thing that truly sets it apart is the masala. Not just any masala, but the kind that carries a legacy — made not only with spices, but also with herbs. In the old days, hakeems (traditional physicians) would advise the khansamas and bawarchis on what to use, ensuring food wasn’t just flavorful but also healing.\n\nOne such legacy blend is the Potli ka Masala. A special mix that finds its way into almost every iconic Awadhi dish — be it kebabs, nihari, or korma. It is this potli of spices that gives the food its fragrance, beauty, and distinct identity.\n\nIn this story, we document the making of Potli ka Masala with @chef_afzal_ahmad from @mahmudabad , who shares how this age-old recipe still holds its place in the kitchens of Lucknow.\n\nDo let me know i",
+      "tag_description": "Watch short videos about lucknowfood from people around the world.",
+      "scraped_at": "2026-10-22T09:52:57.475168"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "lucknowfood",
+      "text": "maroofculmen's profile picture",
+      "tag_description": "Watch short videos about lucknowfood from people around the world.",
+      "scraped_at": "2026-10-22T09:52:57.475168"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "lucknowfood",
+      "text": "Some places don’t just serve food, they serve tradition. ✨\nKareem Kababi — where every bite carries the taste of Nawabi heritage.\n.\n.\n.\n* Kareem Kababi\n* Lucknow Food\n* Nawabi Cuisine\n* Mughlai Food\n* Seekh Kebab\n* Galouti Kebab\n* Food Cinematic\n* Street Food",
+      "tag_description": "Watch short videos about lucknowfood from people around the world.",
+      "scraped_at": "2026-10-22T09:52:57.475168"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "lucknowfood",
+      "text": "kaifk_24's profile picture",
+      "tag_description": "Watch short videos about lucknowfood from people around the world.",
+      "scraped_at": "2026-10-22T09:52:57.475168"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "lucknowfood",
+      "text": "People who call Lucknow food “bad” probably never tasted the real flavours of the city. Honestly, even the best food from your city can’t compete with Lucknow’s taste.\n\nWe once ate at Taj in Lucknow thinking the food would be just okay… but the day we tried their nihari, we were shocked. It was unbelievably delicious — so rich that I literally wondered, “What is this magic?” You can’t find a taste like that anywhere else.\n\nAnd let me tell you, what hotels make is nothing compared to the real charm of Lucknow’s streets. The true magic lives in places like Jassal Street — where every bite feels unforgettable.",
+      "tag_description": "Watch short videos about lucknowfood from people around the world.",
+      "scraped_at": "2026-10-22T09:52:57.475168"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "lucknowfood",
+      "text": "the_uttar_pradesh_story's profile picture",
+      "tag_description": "Watch short videos about lucknowfood from people around the world.",
+      "scraped_at": "2026-10-22T09:52:57.475168"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "lucknowfood",
+      "text": "Honest Review of Naeem Bhai Biryani by @directedbyalpha 😎🪭\n.\n.\n.\n[ Lucknow Biryani, Naeem Bhai Biryani, 4AM Biryani, Lucknow Food, Lucknow Foodie, Lucknow Street Food, Lucknow Biryani Lovers, Best Biryani in Lucknow, Late Night Biryani, 4AM Food, Lucknow Night Food, Biryani Cravings, Awadhi Biryani, Lucknow Eats, Food in Lucknow ]\n.\n.\n#NaeemBhaiBiryani #LucknowBiryani #LucknowFoodie #4AMBiryani #lucknowfood",
+      "tag_description": "Watch short videos about lucknowfood from people around the world.",
+      "scraped_at": "2026-10-22T09:52:57.475168"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "lucknowfood",
+      "text": "ahmaddtarique's profile picture",
+      "tag_description": "Watch short videos about lucknowfood from people around the world.",
+      "scraped_at": "2026-10-22T09:52:57.475168"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "lucknowfood",
+      "text": "1990s ka Legendary Icon Gazal Cool Corner\n.\n.\n[ Gazal Cool Corner, Lucknow, Ice Cream Parlour, Desserts, Falooda, Kulfi, Sundae, Family Outing, Summer Treats, Sweet Cravings, Lucknow Food, Frozen Delights, Cafe Vibes, Foodie Spot, Refreshing Desserts, Local Favorite ]\n.\n.\nCinematographer @the_dynamic_sam\n.\n.\n#GazalCoolCorner #LucknowFoodies #IceCreamLover #fypppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp #lucknowcity",
+      "tag_description": "Watch short videos about lucknowfood from people around the world.",
+      "scraped_at": "2026-10-22T09:52:57.475168"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "lucknowfood",
+      "text": "iam_razahaider's profile picture",
+      "tag_description": "Watch short videos about lucknowfood from people around the world.",
+      "scraped_at": "2026-10-22T09:52:57.475168"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "lucknowfood",
+      "text": "🍴 लखनऊ का नया Food Court Vibe! 😍\n.\nThe Lucknow Chowk, Lucknow Food Court, Lucknow Food, Chowk Lucknow, Lucknow Foodie\n.\n#TheLucknowChowk #LucknowFood #LucknowFoodie #Lucknow #ChowkLucknow FoodCourt LucknowReels FoodReels",
+      "tag_description": "Watch short videos about lucknowfood from people around the world.",
+      "scraped_at": "2026-10-22T09:52:57.475168"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "lucknowfood",
+      "text": "real_life_with_dj's profile picture",
+      "tag_description": "Watch short videos about lucknowfood from people around the world.",
+      "scraped_at": "2026-10-22T09:52:57.475168"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "lucknowfood",
+      "text": "This place is serving dumplings and vibes 🥟✨\n\n( dumplings in Lucknow, Lucknow food, Lucknow foodies, aesthetic food spot, cute cafes in Lucknow, dumpling lovers, momo lovers, pan asian food, Asian food in Lucknow, food places in Lucknow, explore Lucknow, things to do in Lucknow, hidden gems in Lucknow, food blogger, lifestyle creator, food reel, aesthetic interiors, date spot in Lucknow, weekend plans, must try food )\n\n#LucknowFoodies #DumplingLovers #ExploreLucknow #FoodReels #HiddenGems",
+      "tag_description": "Watch short videos about lucknowfood from people around the world.",
+      "scraped_at": "2026-10-22T09:52:57.475168"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "lucknowfood",
+      "text": "lifeofakisha's profile picture",
+      "tag_description": "Watch short videos about lucknowfood from people around the world.",
+      "scraped_at": "2026-10-22T09:52:57.475168"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "lucknowfood",
+      "text": "😱 Raebareli ka ye Chocolate Sandwich internet par next viral food ban sakta hai! 🍫🥪\n\nMumbai se aaye 2 chefs bana rahe hain Raebareli ka special Chocolate Sandwich. Bahar se super crispy, andar se chocolate se loaded aur taste aisa ki food lovers baar-baar aa rahe hain! 🤤\n\nAgar tum Raebareli Street Food, Lucknow Food, Uttar Pradesh Street Food, Hidden Food Places in UP aur Best Chocolate Sandwich search karte ho, to is jagah ko apni food list mein zaroor add karo.\n\n📍 LOCATION chahiye? Comment “LOCATION” likho. \n❤️ Video Save karo aur apne foodie dost ko Tag karo. \n🔥 Tum is sandwich ko 10 mein se kitne number doge?\n\nKeywords: Raebareli Street Food | Chocolate Sandwich Raebareli | Lucknow Food | Uttar Pradesh Street Food | Best Chocolate Sandwich | Hidden Food Places UP\n\n#Raebareli #Raebareli",
+      "tag_description": "Watch short videos about lucknowfood from people around the world.",
+      "scraped_at": "2026-10-22T09:52:57.475168"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "lucknowfood",
+      "text": "shivan9shu's profile picture",
+      "tag_description": "Watch short videos about lucknowfood from people around the world.",
+      "scraped_at": "2026-10-22T09:52:57.475168"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "lucknowfood",
+      "text": "पेशावरी फ्रूट क्रीम !! छोटा इमामबाड़ा !! Lucknow food explore !! Foodie !!\n\n#blogger #foodie #explore #zaikaup32 #zaikaup32का \n\n@zaikaup32",
+      "tag_description": "Watch short videos about lucknowfood from people around the world.",
+      "scraped_at": "2026-10-22T09:52:57.475168"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "lucknowfood",
+      "text": "zaikaup32's profile picture",
+      "tag_description": "Watch short videos about lucknowfood from people around the world.",
+      "scraped_at": "2026-10-22T09:52:57.475168"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "lucknowfood",
+      "text": "Indulge in culinary delights at RINI FOOD CORNER, Lucknow’s premier food destination. Savor the unique Edible Kulhad Pizza – a must-try delicacy. Dive into a world of Veg Lolipops, featuring tempting options like Paneer Cheese, Soya Chap, and Broccoli. Crafted with top-notch ingredients and Veeba sauces, every bite is a flavorful journey. Open from 12 pm to 11 pm, it’s your go-to spot for delectable delights in the heart of Lucknow.\n\nContact No - \n7390987238 , 8429976949\n\nTiming - 12 pm to 11 pm\nLocation - Vivek Khand, Near Sun Motors, Gomtinagar\n\n#lucknowipetu #lucknowfoodies #lucknowfood #gomtinagar #kulhadpizza #pizza #streetfood\n[ Edible Kulhad Pizza, Pizza, Lucknow foodies, Lucknow Food, Best Pizza In Gomtinagar ]",
+      "tag_description": "Watch short videos about lucknowfood from people around the world.",
+      "scraped_at": "2026-10-22T09:52:57.475168"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "lucknowfood",
+      "text": "lucknowipetu's profile picture",
+      "tag_description": "Watch short videos about lucknowfood from people around the world.",
+      "scraped_at": "2026-10-22T09:52:57.475168"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "lucknowfood",
+      "text": "Street food of Lucknow🤌🏻❤️\n\nLucknow food hits different, especially when it comes to breakfast! Exploring new breakfast spots, discovering hidden gems, and falling in love with Lucknow’s food scene all over again. 🍳☕✨\nBecause in Lucknow, food is not just food, it’s an emotion! 🫶🏻🥹\n\n#foodvideo #streetfood #lucknowinfluencers #streetfoodlover #explore",
+      "tag_description": "Watch short videos about lucknowfood from people around the world.",
+      "scraped_at": "2026-10-22T09:52:57.475168"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "lucknowfood",
+      "text": "sprinkles_of_life_'s profile picture",
+      "tag_description": "Watch short videos about lucknowfood from people around the world.",
+      "scraped_at": "2026-10-22T09:52:57.475168"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "lucknowfood",
+      "text": "Does Lucknow food live up to the hype? Short answer ~ I think so 🤩\n#lucknowfood #lucknowdiaries #indianfood #explore #everythingiate",
+      "tag_description": "Watch short videos about lucknowfood from people around the world.",
+      "scraped_at": "2026-10-22T09:52:57.475168"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "lucknowfood",
+      "text": "sugarspiceniceindia's profile picture",
+      "tag_description": "Watch short videos about lucknowfood from people around the world.",
+      "scraped_at": "2026-10-22T09:52:57.475168"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bestrestaurantslucknow",
+      "text": "Contact Uploading & Non-Users",
+      "tag_description": "",
+      "scraped_at": "2026-10-22T09:56:50.653505"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "lucknowdining",
+      "text": "Contact Uploading & Non-Users",
+      "tag_description": "",
+      "scraped_at": "2026-10-22T09:57:07.867417"
+    }
+  ]
+}

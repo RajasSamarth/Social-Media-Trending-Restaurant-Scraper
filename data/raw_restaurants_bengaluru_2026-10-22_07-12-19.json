@@ -1,0 +1,1843 @@
+{
+  "category": "restaurants",
+  "location": "Bengaluru",
+  "sources": [
+    "instagram",
+    "facebook",
+    "google_maps",
+    "google",
+    "venues"
+  ],
+  "scraped_at": "2026-10-22_07-12-19",
+  "count": 218,
+  "records": [
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Parkview Hotel",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Parkview Hotel (Restaurant) located in Bengaluru",
+      "value": 90,
+      "scraped_at": "2026-10-22T06:52:15.589343"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Annapurneshwari Canteen",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Annapurneshwari Canteen (Restaurant) located in Bengaluru",
+      "value": 90,
+      "scraped_at": "2026-10-22T06:52:15.589343"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "High Court Canteen",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: High Court Canteen (Restaurant) located in Bengaluru",
+      "value": 90,
+      "scraped_at": "2026-10-22T06:52:15.589343"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Tijuori",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Tijuori (Restaurant) located in Bengaluru",
+      "value": 90,
+      "scraped_at": "2026-10-22T06:52:15.589343"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Lore",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: LORE (Restaurant) located in Bengaluru",
+      "value": 90,
+      "scraped_at": "2026-10-22T06:52:15.589343"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Madras Kitchen And The Bar",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Madras Kitchen and The Bar (Restaurant) located in Bengaluru",
+      "value": 90,
+      "scraped_at": "2026-10-22T06:52:15.589343"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "The Merak Brewhouse",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: The Merak Brewhouse (Restaurant) located in Bengaluru",
+      "value": 90,
+      "scraped_at": "2026-10-22T06:52:15.589343"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Nisarga",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Nisarga (Restaurant) located in Bengaluru",
+      "value": 90,
+      "scraped_at": "2026-10-22T06:52:15.589343"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Konark Kanteerava",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Konark Kanteerava (Restaurant) located in Bengaluru",
+      "value": 90,
+      "scraped_at": "2026-10-22T06:52:15.589343"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Cumulus",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Cumulus (Restaurant) located in Bengaluru",
+      "value": 90,
+      "scraped_at": "2026-10-22T06:52:15.589343"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Sozo Skyline",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Sozo Skyline (Restaurant) located in Bengaluru",
+      "value": 90,
+      "scraped_at": "2026-10-22T06:52:15.589343"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Botany Brew And Kitchen",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Botany Brew and Kitchen (Restaurant) located in Bengaluru",
+      "value": 90,
+      "scraped_at": "2026-10-22T06:52:15.594131"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Farzi Cafe",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Farzi Cafe (Restaurant) located in Bengaluru",
+      "value": 90,
+      "scraped_at": "2026-10-22T06:52:15.594131"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "St. Martha'S Canteen",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: St. Martha's Canteen (Restaurant) located in Bengaluru",
+      "value": 90,
+      "scraped_at": "2026-10-22T06:52:15.594131"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Cafe Noir",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Cafe Noir (Restaurant) located in Bengaluru",
+      "value": 90,
+      "scraped_at": "2026-10-22T06:52:15.594131"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Kgid Canteen",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: KGID Canteen (Restaurant) located in Bengaluru",
+      "value": 90,
+      "scraped_at": "2026-10-22T06:52:15.594131"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "One Night In Bangkok",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: One Night in Bangkok (Restaurant) located in Bengaluru",
+      "value": 90,
+      "scraped_at": "2026-10-22T06:52:15.594131"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Badmaash",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Badmaash (Restaurant) located in Bengaluru",
+      "value": 90,
+      "scraped_at": "2026-10-22T06:52:15.595157"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Riko",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Riko (Restaurant) located in Bengaluru",
+      "value": 90,
+      "scraped_at": "2026-10-22T06:52:15.595157"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Öz By Kebapçi",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Öz by Kebapçi (Restaurant) located in Bengaluru",
+      "value": 90,
+      "scraped_at": "2026-10-22T06:52:15.595157"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Royal China",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Royal China (Restaurant) located in Bengaluru",
+      "value": 90,
+      "scraped_at": "2026-10-22T06:52:15.595157"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Le Bistro",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Le Bistro (Restaurant) located in Bengaluru",
+      "value": 90,
+      "scraped_at": "2026-10-22T06:52:15.595157"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Atthemane Restaurants",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Atthemane Restaurants (Restaurant) located in Bengaluru",
+      "value": 90,
+      "scraped_at": "2026-10-22T06:52:16.213228"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Tandem Cafe And Restaurants",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Tandem Cafe and Restaurants (Restaurant) located in Bengaluru",
+      "value": 90,
+      "scraped_at": "2026-10-22T06:52:16.213228"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "The Yard, Whitefield",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: The Yard, Whitefield (Restaurant) located in Bengaluru",
+      "value": 90,
+      "scraped_at": "2026-10-22T06:52:16.213228"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Kolkata Famous Kati Roll",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Kolkata Famous Kati Roll (Restaurant) located in Bengaluru",
+      "value": 90,
+      "scraped_at": "2026-10-22T06:52:16.792727"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Dhaba - Estd 1986 Delhi",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Dhaba - Estd 1986 Delhi (Restaurant) located in Bengaluru",
+      "value": 90,
+      "scraped_at": "2026-10-22T06:52:17.462928"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Cafe Coffee Day",
+      "venue_type": "Cafe",
+      "text": "Verified venue: Cafe Coffee Day (Cafe) located in Bengaluru",
+      "value": 90,
+      "scraped_at": "2026-10-22T06:52:19.552188"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Blue Tokai Coffee Roasters",
+      "venue_type": "Cafe",
+      "text": "Verified venue: Blue Tokai Coffee Roasters (Cafe) located in Bengaluru",
+      "value": 90,
+      "scraped_at": "2026-10-22T06:52:19.553189"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Map Cafe",
+      "venue_type": "Cafe",
+      "text": "Verified venue: MAP Cafe (Cafe) located in Bengaluru",
+      "value": 90,
+      "scraped_at": "2026-10-22T06:52:19.553189"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "India Coffee House",
+      "venue_type": "Cafe",
+      "text": "Verified venue: India Coffee House (Cafe) located in Bengaluru",
+      "value": 90,
+      "scraped_at": "2026-10-22T06:52:19.553189"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Third Wave Coffee",
+      "venue_type": "Cafe",
+      "text": "Verified venue: Third Wave Coffee (Cafe) located in Bengaluru",
+      "value": 90,
+      "scraped_at": "2026-10-22T06:52:19.553189"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Caffe Macs",
+      "venue_type": "Cafe",
+      "text": "Verified venue: Caffe Macs (Cafe) located in Bengaluru",
+      "value": 90,
+      "scraped_at": "2026-10-22T06:52:19.553189"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Becafe",
+      "venue_type": "Cafe",
+      "text": "Verified venue: BeCafe (Cafe) located in Bengaluru",
+      "value": 90,
+      "scraped_at": "2026-10-22T06:52:19.553189"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "The Green Door Coffee House",
+      "venue_type": "Cafe",
+      "text": "Verified venue: The Green Door Coffee House (Cafe) located in Bengaluru",
+      "value": 90,
+      "scraped_at": "2026-10-22T06:52:19.553189"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Zed The Baker",
+      "venue_type": "Cafe",
+      "text": "Verified venue: Zed The Baker (Cafe) located in Bengaluru",
+      "value": 90,
+      "scraped_at": "2026-10-22T06:52:19.553189"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Boba Tree",
+      "venue_type": "Cafe",
+      "text": "Verified venue: Boba Tree (Cafe) located in Bengaluru",
+      "value": 90,
+      "scraped_at": "2026-10-22T06:52:19.553189"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Theobroma",
+      "venue_type": "Cafe",
+      "text": "Verified venue: Theobroma (Cafe) located in Bengaluru",
+      "value": 90,
+      "scraped_at": "2026-10-22T06:52:19.554213"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Sublime House Of Tea",
+      "venue_type": "Cafe",
+      "text": "Verified venue: Sublime House of Tea (Cafe) located in Bengaluru",
+      "value": 90,
+      "scraped_at": "2026-10-22T06:52:19.554213"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Starbucks",
+      "venue_type": "Cafe",
+      "text": "Verified venue: Starbucks (Cafe) located in Bengaluru",
+      "value": 90,
+      "scraped_at": "2026-10-22T06:52:19.554213"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "O'Ver Coffee",
+      "venue_type": "Cafe",
+      "text": "Verified venue: O'ver Coffee (Cafe) located in Bengaluru",
+      "value": 90,
+      "scraped_at": "2026-10-22T06:52:19.554213"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Coffee",
+      "venue_type": "Cafe",
+      "text": "Verified venue: Coffee (Cafe) located in Bengaluru",
+      "value": 90,
+      "scraped_at": "2026-10-22T06:52:19.554213"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Hatti Kappi Signature",
+      "venue_type": "Cafe",
+      "text": "Verified venue: Hatti Kappi Signature (Cafe) located in Bengaluru",
+      "value": 90,
+      "scraped_at": "2026-10-22T06:52:19.566361"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Dolci",
+      "venue_type": "Cafe",
+      "text": "Verified venue: Dolci (Cafe) located in Bengaluru",
+      "value": 90,
+      "scraped_at": "2026-10-22T06:52:19.568880"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Glen'S Bakehouse",
+      "venue_type": "Cafe",
+      "text": "Verified venue: Glen's Bakehouse (Cafe) located in Bengaluru",
+      "value": 90,
+      "scraped_at": "2026-10-22T06:52:19.568880"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Coffee Day",
+      "venue_type": "Cafe",
+      "text": "Verified venue: Coffee Day (Cafe) located in Bengaluru",
+      "value": 90,
+      "scraped_at": "2026-10-22T06:52:19.568880"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Isobel Coffee House",
+      "venue_type": "Cafe",
+      "text": "Verified venue: Isobel Coffee House (Cafe) located in Bengaluru",
+      "value": 90,
+      "scraped_at": "2026-10-22T06:52:19.568880"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Sweet Chariot",
+      "venue_type": "Cafe",
+      "text": "Verified venue: Sweet Chariot (Cafe) located in Bengaluru",
+      "value": 90,
+      "scraped_at": "2026-10-22T06:52:19.568880"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Dolci Cafe",
+      "venue_type": "Cafe",
+      "text": "Verified venue: Dolci Cafe (Cafe) located in Bengaluru",
+      "value": 90,
+      "scraped_at": "2026-10-22T06:52:19.569895"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Kame Matcha",
+      "venue_type": "Cafe",
+      "text": "Verified venue: Kame Matcha (Cafe) located in Bengaluru",
+      "value": 90,
+      "scraped_at": "2026-10-22T06:52:19.569895"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Bengaluru",
+      "query": "best restaurants in bengaluru",
+      "rank": 1,
+      "value": 100,
+      "scraped_at": "2026-10-22T06:52:14.321482"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Bengaluru",
+      "query": "best restaurants in bengaluru karnataka",
+      "rank": 2,
+      "value": 95,
+      "scraped_at": "2026-10-22T06:52:14.321482"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Bengaluru",
+      "query": "best places to eat in bengaluru",
+      "rank": 3,
+      "value": 90,
+      "scraped_at": "2026-10-22T06:52:14.321482"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Bengaluru",
+      "query": "top restaurants in bangalore",
+      "rank": 4,
+      "value": 85,
+      "scraped_at": "2026-10-22T06:52:14.321482"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Bengaluru",
+      "query": "good restaurants in bangalore",
+      "rank": 5,
+      "value": 80,
+      "scraped_at": "2026-10-22T06:52:14.321482"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Bengaluru",
+      "query": "best restaurants in indiranagar bengaluru karnataka",
+      "rank": 6,
+      "value": 75,
+      "scraped_at": "2026-10-22T06:52:14.321482"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Bengaluru",
+      "query": "best restaurants in koramangala bengaluru karnataka",
+      "rank": 7,
+      "value": 70,
+      "scraped_at": "2026-10-22T06:52:14.321482"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Bengaluru",
+      "query": "best restaurants in kammanahalli bengaluru karnataka",
+      "rank": 8,
+      "value": 65,
+      "scraped_at": "2026-10-22T06:52:14.321482"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Bengaluru",
+      "query": "best veg restaurants in bengaluru",
+      "rank": 9,
+      "value": 60,
+      "scraped_at": "2026-10-22T06:52:14.321482"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Bengaluru",
+      "query": "best restaurants in jayanagar bengaluru karnataka",
+      "rank": 10,
+      "value": 55,
+      "scraped_at": "2026-10-22T06:52:14.321482"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Bengaluru",
+      "query": "famous restaurants in bangalore",
+      "rank": 1,
+      "value": 100,
+      "scraped_at": "2026-10-22T06:52:14.704752"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Bengaluru",
+      "query": "famous restaurants in bangalore for lunch",
+      "rank": 2,
+      "value": 95,
+      "scraped_at": "2026-10-22T06:52:14.704752"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Bengaluru",
+      "query": "famous restaurants in bangalore for dinner",
+      "rank": 3,
+      "value": 90,
+      "scraped_at": "2026-10-22T06:52:14.704752"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Bengaluru",
+      "query": "famous restaurants in bangalore mysore highway",
+      "rank": 4,
+      "value": 85,
+      "scraped_at": "2026-10-22T06:52:14.704752"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Bengaluru",
+      "query": "famous restaurants in bangalore for breakfast",
+      "rank": 5,
+      "value": 80,
+      "scraped_at": "2026-10-22T06:52:14.704752"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Bengaluru",
+      "query": "famous restaurants in bangalore near me",
+      "rank": 6,
+      "value": 75,
+      "scraped_at": "2026-10-22T06:52:14.704752"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Bengaluru",
+      "query": "best restaurants in bengaluru",
+      "rank": 7,
+      "value": 70,
+      "scraped_at": "2026-10-22T06:52:14.704752"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Bengaluru",
+      "query": "best restaurants in bengaluru karnataka",
+      "rank": 8,
+      "value": 65,
+      "scraped_at": "2026-10-22T06:52:14.704752"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Bengaluru",
+      "query": "top restaurants in bangalore",
+      "rank": 9,
+      "value": 60,
+      "scraped_at": "2026-10-22T06:52:14.704752"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Bengaluru",
+      "query": "famous places to eat in bengaluru",
+      "rank": 10,
+      "value": 55,
+      "scraped_at": "2026-10-22T06:52:14.704752"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Bengaluru",
+      "query": "top restaurants in bangalore",
+      "rank": 1,
+      "value": 100,
+      "scraped_at": "2026-10-22T06:52:15.086235"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Bengaluru",
+      "query": "top restaurants in bangalore for dinner",
+      "rank": 2,
+      "value": 95,
+      "scraped_at": "2026-10-22T06:52:15.086235"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Bengaluru",
+      "query": "top restaurants in bangalore for lunch",
+      "rank": 3,
+      "value": 90,
+      "scraped_at": "2026-10-22T06:52:15.086235"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Bengaluru",
+      "query": "best restaurants in bengaluru",
+      "rank": 4,
+      "value": 85,
+      "scraped_at": "2026-10-22T06:52:15.086235"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Bengaluru",
+      "query": "best restaurants in bengaluru karnataka",
+      "rank": 5,
+      "value": 80,
+      "scraped_at": "2026-10-22T06:52:15.086235"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Bengaluru",
+      "query": "good restaurants in bangalore",
+      "rank": 6,
+      "value": 75,
+      "scraped_at": "2026-10-22T06:52:15.086235"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Bengaluru",
+      "query": "top 10 restaurants in bengaluru",
+      "rank": 7,
+      "value": 70,
+      "scraped_at": "2026-10-22T06:52:15.086235"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Bengaluru",
+      "query": "top restaurants in bangalore near me",
+      "rank": 8,
+      "value": 65,
+      "scraped_at": "2026-10-22T06:52:15.086235"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Bengaluru",
+      "query": "top restaurants in bangalore indiranagar",
+      "rank": 9,
+      "value": 60,
+      "scraped_at": "2026-10-22T06:52:15.086235"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Bengaluru",
+      "query": "top restaurants in bangalore mg road",
+      "rank": 10,
+      "value": 55,
+      "scraped_at": "2026-10-22T06:52:15.086235"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "must visit restaurants in Bengaluru",
+      "query": "must visit restaurants in bangalore",
+      "rank": 1,
+      "value": 100,
+      "scraped_at": "2026-10-22T06:52:15.556511"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "must visit restaurants in Bengaluru",
+      "query": "must try restaurants in bangalore",
+      "rank": 2,
+      "value": 95,
+      "scraped_at": "2026-10-22T06:52:15.556511"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "must visit restaurants in Bengaluru",
+      "query": "must eat restaurants in bangalore",
+      "rank": 3,
+      "value": 90,
+      "scraped_at": "2026-10-22T06:52:15.556511"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "must visit restaurants in Bengaluru",
+      "query": "must try restaurants in bangalore reddit",
+      "rank": 4,
+      "value": 85,
+      "scraped_at": "2026-10-22T06:52:15.556511"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "must visit restaurants in Bengaluru",
+      "query": "must visit veg restaurants in bangalore",
+      "rank": 5,
+      "value": 80,
+      "scraped_at": "2026-10-22T06:52:15.556511"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "must visit restaurants in Bengaluru",
+      "query": "best must visit restaurants in bangalore",
+      "rank": 6,
+      "value": 75,
+      "scraped_at": "2026-10-22T06:52:15.556511"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "must visit restaurants in Bengaluru",
+      "query": "must visit restaurants in bandra",
+      "rank": 7,
+      "value": 70,
+      "scraped_at": "2026-10-22T06:52:15.556511"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "must visit restaurants in Bengaluru",
+      "query": "must visit restaurants in pune",
+      "rank": 8,
+      "value": 65,
+      "scraped_at": "2026-10-22T06:52:15.556511"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Bengaluru",
+      "query": "best restaurants in bengaluru",
+      "rank": 1,
+      "value": 100,
+      "scraped_at": "2026-10-22T06:52:15.946180"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Bengaluru",
+      "query": "best restaurants in bengaluru karnataka",
+      "rank": 2,
+      "value": 95,
+      "scraped_at": "2026-10-22T06:52:15.946180"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Bengaluru",
+      "query": "top restaurants in bangalore",
+      "rank": 3,
+      "value": 90,
+      "scraped_at": "2026-10-22T06:52:15.946180"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Bengaluru",
+      "query": "famous restaurants in bangalore",
+      "rank": 4,
+      "value": 85,
+      "scraped_at": "2026-10-22T06:52:15.946180"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Bengaluru",
+      "query": "popular restaurants in bangalore",
+      "rank": 5,
+      "value": 80,
+      "scraped_at": "2026-10-22T06:52:15.946180"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Bengaluru",
+      "query": "best restaurants in indiranagar bengaluru karnataka",
+      "rank": 6,
+      "value": 75,
+      "scraped_at": "2026-10-22T06:52:15.946180"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Bengaluru",
+      "query": "best restaurants in koramangala bengaluru karnataka",
+      "rank": 7,
+      "value": 70,
+      "scraped_at": "2026-10-22T06:52:15.946180"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Bengaluru",
+      "query": "best restaurants in kammanahalli bengaluru karnataka",
+      "rank": 8,
+      "value": 65,
+      "scraped_at": "2026-10-22T06:52:15.946180"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Bengaluru",
+      "query": "best veg restaurants in bengaluru",
+      "rank": 9,
+      "value": 60,
+      "scraped_at": "2026-10-22T06:52:15.946180"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Bengaluru",
+      "query": "best restaurants in jayanagar bengaluru karnataka",
+      "rank": 10,
+      "value": 55,
+      "scraped_at": "2026-10-22T06:52:15.946180"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "trending restaurants in Bengaluru",
+      "query": "popular restaurants in bangalore",
+      "rank": 1,
+      "value": 100,
+      "scraped_at": "2026-10-22T06:52:16.365510"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "trending restaurants in Bengaluru",
+      "query": "trending restaurants in bangalore",
+      "rank": 2,
+      "value": 95,
+      "scraped_at": "2026-10-22T06:52:16.365510"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "trending restaurants in Bengaluru",
+      "query": "trending restaurants in pune",
+      "rank": 3,
+      "value": 90,
+      "scraped_at": "2026-10-22T06:52:16.365510"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "trending restaurants in Bengaluru",
+      "query": "trending restaurants",
+      "rank": 4,
+      "value": 85,
+      "scraped_at": "2026-10-22T06:52:16.365510"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "trending restaurants in Bengaluru",
+      "query": "10 best restaurants in bangalore",
+      "rank": 5,
+      "value": 80,
+      "scraped_at": "2026-10-22T06:52:16.365510"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "trending restaurants in Bengaluru",
+      "query": "date restaurants in bangalore",
+      "rank": 6,
+      "value": 75,
+      "scraped_at": "2026-10-22T06:52:16.365510"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous restaurants in Bengaluru",
+      "text": "Dining in Bengaluru , Bangalore District: See 1,44,732 Tripadvisor traveller reviews of 9,148 Bengaluru restaurants and search by cuisine, price, location, and more.",
+      "scraped_at": "2026-10-22T06:52:18.063841"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous restaurants in Bengaluru",
+      "text": "Best Dining in Bengaluru , Bangalore District: See 144,732 Tripadvisor traveler reviews of 9,148 Bengaluru restaurants and search by cuisine, price, location, and more.",
+      "scraped_at": "2026-10-22T06:52:18.063841"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous restaurants in Bengaluru",
+      "text": "Explore the best restaurants in Bangalore with our top picks for 2026. Indulge in the finest dining experiences in the city.",
+      "scraped_at": "2026-10-22T06:52:18.063841"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous restaurants in Bengaluru",
+      "text": "Discover Bangalore's best restaurants ranked by reviews — from Time Traveller's legendary buffets to Karavalli's coastal fine dining. Find ratings…",
+      "scraped_at": "2026-10-22T06:52:18.063841"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous restaurants in Bengaluru",
+      "text": "Explore Bangalore's top restaurants with authentic dishes, rooftop dining, street food spots, and must-try cafes for food enthusiasts.",
+      "scraped_at": "2026-10-22T06:52:18.064833"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous restaurants in Bengaluru",
+      "text": "Explore the top 10 iconic restaurants in Bangalore that capture the essence of the city's diverse and rich food culture. A must-read for every food lover visiting or living in Bangalore.",
+      "scraped_at": "2026-10-22T06:52:18.064833"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous restaurants in Bengaluru",
+      "text": "[ez-toc] Best Restaurants in Bangalore 2024 1]. Karavalli @ Taj Karavalli, since its inception in 1990, has been a pioneering force in showcasing the rich flavors of South India and stands among the finest dining establishments in the city. Karavalli is the Best Restaurant in Bangalore 2024. Its ambiance pays homage to its heritage, featuring a traditional Mangalorean-style interior with dark ...",
+      "scraped_at": "2026-10-22T06:52:18.064833"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous restaurants in Bengaluru",
+      "text": "With a mix of legendary eateries and exciting new hotspots, the culinary scene in Bengaluru is a delightful journey waiting to be savored. So, grab your fork and knife, and get ready to embark on a delicious adventure through the most famous restaurants that this city has to offer!",
+      "scraped_at": "2026-10-22T06:52:18.064833"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous restaurants in Bengaluru",
+      "text": "Nine restaurants from Bengaluru just made it to the top 50 at Condé Nast Traveller's Top Restaurant Awards. The best restaurants in Bengaluru span a wide range, from FarmLore's farm-to-table experimentation on 37 acres of land, LUPA's sweeping Italian dining room on MG Road, to the intimate, chef-led minimalism of NĀVU.",
+      "scraped_at": "2026-10-22T06:52:18.064833"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous restaurants in Bengaluru",
+      "text": "There's no denying that Bengaluru is a salad bowl of all things food and brews, and a look at Condé Nast Traveller's Top Restaurant Awards 2023 just confirms that. With 11 restaurants in the top 50, the city represented a wild mix of cuisines, cooking techniques, and innovations in fine dining. Alongside familiar names such as Falak and Burma Burma Restaurant & Tearoom, along with a bunch ...",
+      "scraped_at": "2026-10-22T06:52:18.064833"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous restaurants in Bengaluru",
+      "text": "www.tripadvisor.in/Restaurants-g297628-Bengaluru_Bangalore_District_Karnataka.html",
+      "scraped_at": "2026-10-22T06:52:18.087386"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous restaurants in Bengaluru",
+      "text": "www.tripadvisor.com/Restaurants-g297628-Bengaluru_Bangalore_District_Karnataka.html",
+      "scraped_at": "2026-10-22T06:52:18.087386"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous restaurants in Bengaluru",
+      "text": "wanderon.in/blogs/best-restaurants-in-bangalore",
+      "scraped_at": "2026-10-22T06:52:18.087386"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous restaurants in Bengaluru",
+      "text": "www.explorebangalore.com/restaurants",
+      "scraped_at": "2026-10-22T06:52:18.087386"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous restaurants in Bengaluru",
+      "text": "www.tusktravel.com/blog/restaurants-in-bangalore/",
+      "scraped_at": "2026-10-22T06:52:18.087386"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous restaurants in Bengaluru",
+      "text": "www.bangalorebeat.com/post/top-10-iconic-restaurants-in-bangalore",
+      "scraped_at": "2026-10-22T06:52:18.087386"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous restaurants in Bengaluru",
+      "text": "bangaloretoday.in/best-restaurants-in-bangalore/",
+      "scraped_at": "2026-10-22T06:52:18.087386"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous restaurants in Bengaluru",
+      "text": "wanderlog.com/list/geoCategory/36508/most-famous-restaurants-in-bengaluru",
+      "scraped_at": "2026-10-22T06:52:18.087386"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous restaurants in Bengaluru",
+      "text": "www.cntraveller.in/story/the-best-restaurants-in-bengaluru-2025-top-restaurant-awards/",
+      "scraped_at": "2026-10-22T06:52:18.087386"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous restaurants in Bengaluru",
+      "text": "www.cntraveller.in/story/the-11-best-restaurants-in-bengaluru-to-know-about-top-restaurant-awards/",
+      "scraped_at": "2026-10-22T06:52:18.087386"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bengalururestaurants",
+      "text": "Contact Uploading & Non-Users",
+      "tag_description": "",
+      "scraped_at": "2026-10-22T06:52:31.543695"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bengalurufoodie",
+      "text": "Chinese food cravings + crazy anniversary offers = perfect combo! 🤤🍜🔥\n\nTried our favourites at iChowman — American Chopsi, Gobi Manchurian, Veg Hakka Noodles, Fried Rice & more! ❤️\n\nAnd the 16th Anniversary offers are too good to miss! \n\n⏰ From 21st - 23rd August\n  12 PM–4 PM \nNew offer every hour\n\n🍜 Top 16 Signature Items @ ₹160\n\n🎁 Buy 1 Get 1 FREE\n\n🔥 Flat 32% OFF above ₹599\n\n😍 Flat 50% OFF on Top 16 Signature Items\n\nOpen the Chowman app before you order & grab the offers! 📲✨\n\n#chowman #anniversary #chinesefood #bengalurufoodie #foodie",
+      "tag_description": "Watch short videos about bengalurufoodie from people around the world.",
+      "scraped_at": "2026-10-22T06:52:54.031731"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bengalurufoodie",
+      "text": "foodiecouple_ig's profile picture",
+      "tag_description": "Watch short videos about bengalurufoodie from people around the world.",
+      "scraped_at": "2026-10-22T06:52:54.031731"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bengalurufoodie",
+      "text": "‼️Wedding-Style Biryani! 🍛✨‼️\nEvery grain of rice is infused with aromatic spices, tender meat, and slow-cooked to perfection using traditional recipes. Just like the unforgettable biryani served at grand weddings, every bite is packed with flavor, warmth, and celebration. Gather your family and friends and enjoy a feast that feels truly special. ❤️🤤\n\nTimings :- 12:30PM to 10:00PM ( Monday closed)\n\nLocation 📍opposite orion avenue mall, avanuBanaswadi, Dodda Banaswadi Main Rd, Jaibharath Nagar, Sathya Nagar, Maruthi Sevanagar, Bengaluru, Karnataka 560033\n\nContact :- 8123673224\nThey take under catering orders as well \n\nFollow @onemorebite_in for more!\nFollow @onemorebite_in for more!\n#bengaluru #biriyani #food #bengalurufoodie #banaswadi",
+      "tag_description": "Watch short videos about bengalurufoodie from people around the world.",
+      "scraped_at": "2026-10-22T06:52:54.031731"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bengalurufoodie",
+      "text": "onemorebite_in's profile picture",
+      "tag_description": "Watch short videos about bengalurufoodie from people around the world.",
+      "scraped_at": "2026-10-22T06:52:54.031731"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bengalurufoodie",
+      "text": "HOSKOTE BIRIYANI IS FINALLY IN SOUTH BENGALURU! ✨\n.\n.\nSay hello to early morning cravings because the legendary Hoskote Biriyani House is opening its doors in Bannerghatta Road on June 26th! \n.\n.\n🌅 direct from Hoskote, bringing over 4 decades of legacy, authentic wood-fired style recipes, and that iconic 4 AM Sunday Biriyani tradition.\n.\n.\n🔥 OPENING OFFERS (BUY 1 GET 1 FREE BIRIYANI):Fri, June 26: 6 PM - 9 PMSat, June 27: 9 AM - 12 NOON & 6 PM - 9 PMSun, June 28: 4 AM - 9 AM & 6 PM - 9 PM\n.\n.\nTag your biriyani squad and get ready to feast with a stunning lake view! 🪵🔥🍗\n.\n.\n📍 Hoskote Biriyani House, Gottigere, Bannerghatta Road.\n.\n#BannerghattaRoad #BengaluruFoodie #BangaloreBiriyani #4AMBiriyani NammaBengaluru BangaloreFoodies NewInBlr",
+      "tag_description": "Watch short videos about bengalurufoodie from people around the world.",
+      "scraped_at": "2026-10-22T06:52:54.031731"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bengalurufoodie",
+      "text": "forks_footprint's profile picture",
+      "tag_description": "Watch short videos about bengalurufoodie from people around the world.",
+      "scraped_at": "2026-10-22T06:52:54.031731"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bengalurufoodie",
+      "text": "🚨 UNLIMITED STREET FOOD FESTIVAL! 🚨\n\nSubz is hosting an epic Street Food Festival from 24th July to 2nd August! Explore authentic state flavours from across India all in one single destination, without booking a flight. 🇮🇳🗺️\nEnjoy a premium, 100% unlimited buffet experience with live counters and an exciting regional spread! 🍽️🔥\n🤤 MUST-TRIES:\n\n* Golgappa & Palak Chaat (Crisp & tangy)\n* Sattu Paratha & Ghugni (Regional classics)\n* Live Dosas & Paneer Curry (Hot & fresh)\n* Jalebi-Rabdi & Kheer Kadam (Sweet finish)\n\nTag your food squad and head over before it ends on 2nd August! 👥👇\n\n🗓️ 24th July – 2nd August\n📍 Subz, Cosmopolitan Club, Jayanagar 3rd Block, Bengaluru\n\n#SubzStreetFoodFestival #JayanagarEats #BangaloreBuffet #Bengalurufoodie #NammaBengaluru",
+      "tag_description": "Watch short videos about bengalurufoodie from people around the world.",
+      "scraped_at": "2026-10-22T06:52:54.031731"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bengalurufoodie",
+      "text": "bengalurufied's profile picture",
+      "tag_description": "Watch short videos about bengalurufoodie from people around the world.",
+      "scraped_at": "2026-10-22T06:52:54.031731"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bengalurufoodie",
+      "text": "50% OFF on Masala Dosa?! 😍🔥\nEvery Wednesday, Bengaluru Coffee Bar alli Masala Dosa mele 50% OFF ide! ❤️\n\nNaanu illi Mini Idli with Chana Curry, Pongal, Khara Bath, Kesari Bath, Masala Dosa & Filter Coffee try maadide — everything was so yummy, tasty & satisfying! 🤤✨\n\nSouth Indian food lovers, ee place definitely try maadi! 😍\nWednesday andre Masala Dosa 50% OFF miss maadbedi! 🔥\n\n📍 Bengaluru Coffee Bar\nBegur Hulimavu Main Road, Bhagy Lakshmi Avenue,\nRukmaiah Layout, Nyanappanahalli, Bengaluru, Karnataka.\n\n#BengaluruCoffeeBar #BangaloreFood #BengaluruFood #BangaloreFoodie #BengaluruFoodie SouthIndianFood MasalaDosa DosaLovers 50PercentOff BangaloreOffers BengaluruOffers SouthIndianBreakfast FilterCoffee MiniIdli Pongal KharaBath KesariBath BangaloreEats BengaluruEats FoodReels BangaloreReels ",
+      "tag_description": "Watch short videos about bengalurufoodie from people around the world.",
+      "scraped_at": "2026-10-22T06:52:54.031731"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bengalurufoodie",
+      "text": "mahejabeena_'s profile picture",
+      "tag_description": "Watch short videos about bengalurufoodie from people around the world.",
+      "scraped_at": "2026-10-22T06:52:54.031731"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bengalurufoodie",
+      "text": "Have you tried this thela yet? 😛 \n\n#chinese #chinesefood #bangalorefoodie #bengalurufoodie #hiddengem",
+      "tag_description": "Watch short videos about bengalurufoodie from people around the world.",
+      "scraped_at": "2026-10-22T06:52:54.031731"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bengalurufoodie",
+      "text": "foodie_doodless's profile picture",
+      "tag_description": "Watch short videos about bengalurufoodie from people around the world.",
+      "scraped_at": "2026-10-22T06:52:54.031731"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bengalurufoodie",
+      "text": "My favourite part of Bengaluru is finding food gems like this ❤️\n\n📍Shivanna Gulkand Centre \nVV Puram Food Street, Bengaluru\n\nOne of the most loved and share-worthy desserts in Bengaluru. If you’re planning a VV Puram food trail, don’t miss this one.\n\n📌 SAVE this for your next Bengaluru food outing.\n📤 SHARE this with your foodie friend.\n➕ FOLLOW @soulthreads99 for Bengaluru food discoveries worth saving.\n\nBengaluru food, Bangalore food, Bengaluru dessert, Bangalore dessert, VV Puram Food Street, VV Puram dessert, Bengaluru street food, Bangalore street food, Bengaluru food places, Bangalore food places, must try dessert Bengaluru, best dessert in Bengaluru, famous dessert Bangalore, Bengaluru food guide, Bangalore food guide, Bengaluru cafes, Bangalore eateries, Bengaluru foodie, Bangalore ",
+      "tag_description": "Watch short videos about bengalurufoodie from people around the world.",
+      "scraped_at": "2026-10-22T06:52:54.031731"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bengalurufoodie",
+      "text": "soulthreads99's profile picture",
+      "tag_description": "Watch short videos about bengalurufoodie from people around the world.",
+      "scraped_at": "2026-10-22T06:52:54.031731"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bengalurufoodie",
+      "text": "🍜 FREE Sushi with Ramen? Yes, it's real! 😍\n\nFrom Monday to Friday, order a ramen at IKU Ramen and get a FREE sushi! We tried the Naruto Maki Ramen with its rich chicken broth and flavourful spices, and the crispy prawn sushi was the perfect crunchy bonus.\n\n📍IKU Ramen, Bengaluru\n\nNo 466, Kendriya upadyayara sangha venkatapura, Outer Ring Rd, near Sector 6, Teacher's Colony, Santhosapuram, 1st Block Koramangala, HSR Layout, Bengaluru, Karnataka 560034\n\nTag your ramen buddy and don't miss this offer!\n\n#BangaloreFood #BengaluruFoodie #IKURamen #RamenLover #SushiLover FoodReels BangaloreEats AnimeFood NarutoRamen FoodDeals EatInBangalore FoodieIndia ReelKaroFeelKaro ExploreBangalore FreeFood",
+      "tag_description": "Watch short videos about bengalurufoodie from people around the world.",
+      "scraped_at": "2026-10-22T06:52:54.031731"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bengalurufoodie",
+      "text": "bengaluru_hungry_guy's profile picture",
+      "tag_description": "Watch short videos about bengalurufoodie from people around the world.",
+      "scraped_at": "2026-10-22T06:52:54.031731"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bengalurufoodie",
+      "text": "In  one of the \"26 impressions of love\", the 22nd impression was an Egg recipe and that's when @anirbanblah said - \n\"Now, you are throwing your weights and showing off\",\nWhat he meant was,how he has been impressed by Farmlore's intuitive eggs  and  in this case he was talking for the majority as well - offcourse what he said was nonchalantly quirky. \n.\n\nThank you for that ,and the offshoot was this recipe which ended up as a prologue for the  month of February. \n.\nIt's bit of a play on eggs in the west ( reminiscent of poached eggs with baked beans and bacon),\n.\n.\nBut, with local sensibilities - the intuitive eggs at the base of it / a sauce made with Lobia beans and coconut / Crispy bacon bits and to top it off some crispy Moringa leaf.\n.\n.\n#farmlore #farmloreblr #chefje #cheflife #chefta",
+      "tag_description": "Watch short videos about bengalurufoodie from people around the world.",
+      "scraped_at": "2026-10-22T06:52:54.031731"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bengalurufoodie",
+      "text": "chef.je2901's profile picture",
+      "tag_description": "Watch short videos about bengalurufoodie from people around the world.",
+      "scraped_at": "2026-10-22T06:52:54.031731"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bengalurufoodie",
+      "text": "Shuruaat hui Laal Maas Kebab se… uff, kya baat hai yaar! 🌶 Succulent mutton, mirchi ka zabardast flavour… aisa Laal Maas pehli baar khaya! 😍😍\n\nPhir aaya ek soothing Chicken Soup – taste aur calm dono ek saath. 🍲\nAur jaise hi mood banta gaya, saamne aayi Ahuna Mutton Handi jo bani thi sarson ke tel mein… rich, earthy aur bilkul naya ehsaas! 😋\nFir woh Thecha Mushroom… spicy as spicy can be 🔥\nAur sab ke beech cheer, laughter aur dosti ki khushboo at Old Mill Brewing Company. 🍻\nAur doston, jab aaya Mango Dessert… kya finale raha taste ka 😍\n\nLocation: Old Mill Brewing Co.\nAddress: Old Mill Brewing Co., Gunjur Rd, Varthur, Bengaluru, Karnataka 560087.\n\n#AshishVidyarthiEats #FoodWithAV #OldMillBrewingCompany #LaalMaasLove #FoodStories #bengaluru #bengalurufoodie #foodies #mutton #ahunamutton",
+      "tag_description": "Watch short videos about bengalurufoodie from people around the world.",
+      "scraped_at": "2026-10-22T06:52:54.031731"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bengalurufoodie",
+      "text": "ashishvidyarthi1's profile picture",
+      "tag_description": "Watch short videos about bengalurufoodie from people around the world.",
+      "scraped_at": "2026-10-22T06:52:54.031731"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bengalurufoodie",
+      "text": "Worth VARMA Worthuhhhhhh⚠️‼️\n📍ERODU AMMAN MESS,BROOKFIELD BENGALURU\n\n#bengaluru #fypppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp #trendingpost #bengalurufoodie #viral",
+      "tag_description": "Watch short videos about bengalurufoodie from people around the world.",
+      "scraped_at": "2026-10-22T06:52:54.031731"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bengalurufoodie",
+      "text": "shamru2003's profile picture",
+      "tag_description": "Watch short videos about bengalurufoodie from people around the world.",
+      "scraped_at": "2026-10-22T06:52:54.031731"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bengalurufoodie",
+      "text": "Bengaluru climate ki Vedi vedi Bajji!!🔥\n\nShop no.7, Aha godavari, near CMRIT College, opp. to sansar centre, B Block, AECS Layout, Brookefield, Bengaluru, Karnataka 560037\n\nExact location available in Google Maps!!\n\n[Bajji, Godavari, Andhra Style, Andhra Food, Street Style, Spicy, Dosa, Karam Podi, Mirchi Bajji, Punugulu, Vijayawada Punugulu, Famous Street Food, Eluru, Aratikay Bajji, Tomato Bajji, Spicy Food, Tasty, Aecs Layout, Brookfield, Whitefield, Marathahalli, Jayanagar, Sarjapur, Btm]\n\n#bengaluru #streetfood #godavari #bajji #bengalurufoodie",
+      "tag_description": "Watch short videos about bengalurufoodie from people around the world.",
+      "scraped_at": "2026-10-22T06:52:54.031731"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bengalurufoodie",
+      "text": "___bakasura___'s profile picture",
+      "tag_description": "Watch short videos about bengalurufoodie from people around the world.",
+      "scraped_at": "2026-10-22T06:52:54.031731"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bengalurufoodie",
+      "text": "Best Andhra Food at Nandhana Palace in Bengaluru😍😍 \n.\nSuper delicious food guys. Highly recommended.👍🏻👍🏻\n.\n#foodieincarnate #reelitfeelit #reelkarofeelkaro #reelsinstagram #reels #bengaluru #bengalurufoodie #bangalore #andhra #andhrafood #biryani #vegbiryani",
+      "tag_description": "Watch short videos about bengalurufoodie from people around the world.",
+      "scraped_at": "2026-10-22T06:52:54.031731"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bengalurufoodie",
+      "text": "foodie_incarnate's profile picture",
+      "tag_description": "Watch short videos about bengalurufoodie from people around the world.",
+      "scraped_at": "2026-10-22T06:52:54.031731"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bengalurufoodie",
+      "text": "If I can go all the way from Mumbai to @streetstoryssblr in Bengaluru, you know it’s worth it! Super super food, it fixed me in allll the right ways!\n\n#Foodie #bengalurufoodie",
+      "tag_description": "Watch short videos about bengalurufoodie from people around the world.",
+      "scraped_at": "2026-10-22T06:52:54.031731"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bengalurufoodie",
+      "text": "supaarwoman's profile picture",
+      "tag_description": "Watch short videos about bengalurufoodie from people around the world.",
+      "scraped_at": "2026-10-22T06:52:54.031731"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bengalurufoodie",
+      "text": "Sometimes the best food isn’t served by a big brand, it’s made with love by Uncle & Auntie. ❤️\n\nWe tried their Pehelwan Paneer Paratha, Bedmi Poori & Matar Kachori and every bite reminded us of authentic North Indian flavours.\n\n📍Makhan Lal, Yelahanka\n@makhhan.lal.foods \n\nSave this reel for your next food trip and tag someone who loves North Indian food! 🤤\n\n@indiafoodieandtravel follow for more update\n\n#paratha #yelahanka #bengalurufoodie #northindianfood",
+      "tag_description": "Watch short videos about bengalurufoodie from people around the world.",
+      "scraped_at": "2026-10-22T06:52:54.031731"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bengalurufoodie",
+      "text": "indiafoodieandtravel's profile picture",
+      "tag_description": "Watch short videos about bengalurufoodie from people around the world.",
+      "scraped_at": "2026-10-22T06:52:54.031731"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bengalurueats",
+      "text": "🔥 Craving something unforgettable? From juicy steaks to loaded burgers, cheesy pizzas, and delicious pasta — Tim’s Eatery in Kammanahalli is serving big flavours and even bigger bites! 😍🍖🍔🍕🍝\n\nGather your foodie squad and experience a meal that hits every craving. One visit and you’ll keep coming back for more!\n\n📍 Kammanahalli, Bengaluru\n\n#TimsEatery #Kammanahalli #BangaloreFoodies #FoodLovers #bengalurueats",
+      "tag_description": "Watch short videos about bengalurueats from people around the world.",
+      "scraped_at": "2026-10-22T06:58:41.609888"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bengalurueats",
+      "text": "arshak_coorgofficial_'s profile picture",
+      "tag_description": "Watch short videos about bengalurueats from people around the world.",
+      "scraped_at": "2026-10-22T06:58:41.609888"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bengalurueats",
+      "text": "Here’s a lunch hack for people who still have a life after lunch. 👀🍔\n\nGet your protein from Biggie’s grilled burgers.\nThen add an Activ Hippy High Energy shot to your drink for ₹49 and get clean caffeine from Robusta coffee beans plus gut-friendly fibre. Because sometimes lunch is followed by work, meetings, screens and approximately 47 things you still need to do.\nThis one’s for getting through all of that.\n\n#BiggiesBurger #ActivHippy #PourShakePowerOn #BengaluruEats",
+      "tag_description": "Watch short videos about bengalurueats from people around the world.",
+      "scraped_at": "2026-10-22T06:58:41.609888"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bengalurueats",
+      "text": "rishimamenon's profile picture",
+      "tag_description": "Watch short videos about bengalurueats from people around the world.",
+      "scraped_at": "2026-10-22T06:58:41.610911"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bengalurueats",
+      "text": "Tijouri means treasure chest and that’s exactly what this dinner turned out to be. \n\nA year of guest chefs from across India, Kashmiri, Bihari, Garhwali, Persian, Sri Lankan and each leaving behind a dish worth remembering. We tasted the the Ela Kola, Rajma Galawati Kebab, Akki Roti with Green Chilli Paneer, Kachak Hodami, and a warm Karanji to close.\n\nBut the food was only half of it. This was our first proper date night in almost two years, somewhere in the middle of parenting, we quietly stopped being a couple and just became mom and dad. Tonight, we got our window back.\n\n10/10 meal, 10/10 evening.\n\n#Tijouri #BengaluruEats #DateNightDiaries #BLRFoodDiaries #TreasureChestOfFlavours BangaloreRestaurants",
+      "tag_description": "Watch short videos about bengalurueats from people around the world.",
+      "scraped_at": "2026-10-22T06:58:41.610911"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bengalurueats",
+      "text": "iamnmbr1's profile picture",
+      "tag_description": "Watch short videos about bengalurueats from people around the world.",
+      "scraped_at": "2026-10-22T06:58:41.610911"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bengalurueats",
+      "text": "ಕನ್ನಡ ಚಲನಚಿತ್ರೋದ್ಯಮದ ಅತ್ಯಂತ ಜನಪ್ರಿಯ ತಾರೆ ಜಗ್ಗೇಶ್ ಸರ್ ಅವರನ್ನು ಜಯನಗರದ ಚಾಲುಕ್ಯ ಸಾಮ್ರಾಟ್‌ನಲ್ಲಿ ಆತಿಥ್ಯ ವಹಿಸುವ ಗೌರವ ನಮಗಿದೆ ✨\n\nನಿಮ್ಮ ಸೌಜನ್ಯಯುತ ಉಪಸ್ಥಿತಿ ಮತ್ತು ದಯೆಯ ಪ್ರತಿಕ್ರಿಯೆ ನಮಗೆ ನಿಜವಾಗಿಯೂ ಬಹಳ ಮುಖ್ಯ.\n\nಇಂತಹ ಕ್ಷಣಗಳು ಸಂಪ್ರದಾಯ, ಅಭಿರುಚಿ ಮತ್ತು ಕಾಲಾತೀತ ಆತಿಥ್ಯವನ್ನು ಪೂರೈಸಲು ನಮಗೆ ಸ್ಫೂರ್ತಿ ನೀಡುತ್ತವೆ. 🙏\n\nHonoured to host the ever-popular star of the Kannada film industry, Jaggesh Sir, at Chalukya Samrat, jayanagar ✨\n\nYour gracious presence and kind feedback truly mean a lot to us.\nMoments like these inspire us to keep serving tradition, taste, and timeless hospitality. 🙏\nactor_jaggesh \n\n#ChalukyaSamrat #Grateful #HonouredGuest #ThankYou #LegendaryTaste #PureVeg #bengalurueats \nChalukya Samrat, Jayanagar, Jaggesh, Kannada film industry, celebrity visit, honoured guest, grateful moments, guest feedback, tradi",
+      "tag_description": "Watch short videos about bengalurueats from people around the world.",
+      "scraped_at": "2026-10-22T06:58:41.610911"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bengalurueats",
+      "text": "chalukyasamrat's profile picture",
+      "tag_description": "Watch short videos about bengalurueats from people around the world.",
+      "scraped_at": "2026-10-22T06:58:41.610911"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bengalurueats",
+      "text": "✨ Here's what they have to say! Come, enjoy and experience it for yourself.\n\n🎟️Get your #KarunaduSwada2024 passes today on Book My Show. Tomorrow is the last day to experience the wonders of Karunadu Swada - Link in bio!\n\n*Unlimited food for 1 hour as per your preferred time slot.\n \n \n \n#KarnatakaFoodFest #FoodiesUnite #UnlimitedFlavors #mtrfoods #karunaduswada #karnataka #foodfestival #bangalore #foodies #explorers #travel #culture #mustvisit #homecooked #regionalflavours #bengalurufoodie #bengalurueats",
+      "tag_description": "Watch short videos about bengalurueats from people around the world.",
+      "scraped_at": "2026-10-22T06:58:41.610911"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bengalurueats",
+      "text": "mtr_foods's profile picture",
+      "tag_description": "Watch short videos about bengalurueats from people around the world.",
+      "scraped_at": "2026-10-22T06:58:41.610911"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bengalurueats",
+      "text": "₹349 Unlimited Veg Buffet 🤯🍕\n\nLooking for the best budget unlimited buffet in Bengaluru? 🤩\n📍 Desi Masala, Hesaraghatta offers an Unlimited Buffet for just ₹349 featuring 40+ delicious items including Live Pizza 🍕, Dosa 🥞, Momos 🥟, Paneer Starters 🧀, Sweets 🍨 and much more!\n🔥 Highlights: ✅ ₹349 Unlimited Buffet ✅ 40+ Unlimited Items ✅ Live Pizza, Dosa & Momo Counters ✅ Paneer Starters & Sweets 🎓 20% OFF for Students & Defence Personnel 👨‍👩‍👧 10% OFF for Groups of 10+ 🎉 Party Hall Available\n📍 Location:\nDesi Masala, Arunachalam Complex, 14/3, MEI Employees Housing Colony, Hesaraghatta, Bengaluru, Karnataka 560073\n🗺️ Google Maps: https://maps.google.com/?q=Desi+Masala+Hesaraghatta+Arunachalam+Complex+Bengaluru⁠�\n\nFollow @HungryThugs for more budget food discoveries in Bengaluru! 🍽️\n📍Google Loc",
+      "tag_description": "Watch short videos about bengalurueats from people around the world.",
+      "scraped_at": "2026-10-22T06:58:41.610911"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bengalurueats",
+      "text": "hungrythugs's profile picture",
+      "tag_description": "Watch short videos about bengalurueats from people around the world.",
+      "scraped_at": "2026-10-22T06:58:41.610911"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bengalurueats",
+      "text": "A Madras feast, right in the heart of Bengaluru\r\n\r\nLast night at The Madras Kitchens, UB City was a proper love letter to South India.\r\n\r\nChef Gopalakrishnan brought out small plates that set the tone: \r\n*Chicken Ghee Roast* - ghee-y, spicy, and perfectly charred \r\n*Royyala Vepudu* - crisp prawns with that classic coastal kick \r\n*Mutton Kola Urundai* - soft, peppery meatballs that disappeared fast\r\n\r\nFor the _main course_: \r\n*Kozhi Therakkal* - rich and comforting \r\n*Mutton Nilgiri Khorma* - my favorite of the night. Fragrant, mild, with that green masala depth. Absolutely delicious. \r\n*Dindigul Vegetable Biryani* - flavorful, not heavy \r\nFinished with *Kadala Prathaman* - sweet, nutty, the perfect end.\r\n\r\nThe Service was warm and attentive, and I loved learning that all of this comes from",
+      "tag_description": "Watch short videos about bengalurueats from people around the world.",
+      "scraped_at": "2026-10-22T06:58:41.610911"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bengalurueats",
+      "text": "prasad_bidapa's profile picture",
+      "tag_description": "Watch short videos about bengalurueats from people around the world.",
+      "scraped_at": "2026-10-22T06:58:41.610911"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bengalurueats",
+      "text": "Unlimited fish meals at just ₹120 in Bengaluru… sounds unreal, right? 👀🐟\nBut it’s 100% real and totally worth it!\n\nThe Anjal Uppu Munchi here is my absolute favourite — super fresh fish with perfectly balanced masala 🔥\nIf you’re a soup lover, their crab soup is a must-try… one sip and you’re hooked 🦀💯\nAnd don’t even get me started on the neer dose + prawns ghee roast combo — easily one of the best in town!\n\nIf you’re around Yeshwanthpur, this spot deserves a place on your food list ASAP 🙌\n\nNote- only rice fish curry and palya is unlimited in fish meals not all the fish shown in this video. Thanks\n\n📍 Coastal Machli\n\n2HH6+9MF, Gokula 1st Stage, Divanarapalya, Yeswanthpur, Bengaluru, Karnataka 560054\n\n📞 ‪+91 96068 69220‬\n\n#BangaloreFoodies #BengaluruEats #FishMeals #SeafoodLovers BudgetEatsBa",
+      "tag_description": "Watch short videos about bengalurueats from people around the world.",
+      "scraped_at": "2026-10-22T06:58:41.610911"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bengalurueats",
+      "text": "its_dhanush_shetty's profile picture",
+      "tag_description": "Watch short videos about bengalurueats from people around the world.",
+      "scraped_at": "2026-10-22T06:58:41.610911"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bengalurueats",
+      "text": "Fuel your workday with the wholesome flavours of WelcomCafe Jacaranda. Perfect for corporate lunches and relaxing dinners, our buffets keep you refreshed and satisfied. \n\nCorporate Working Lunch:- \nMonday – Friday | 12:30 PM – 3:00 PM\nINR 1400 + taxes per person\n\nDinner Buffet\nAll week | 7:00 PM – 11:00 PM\nINR 1750 + taxes per person\n\nDinner Buffet + Limited Select Beverages\nAll week | 7:00 PM – 11:00 PM\nINR 2299 + taxes per person\n\nFor reservations, call +91 98412 09608\n *Terms and conditions apply.\n\n#CorporateLunch #WorkingLunch #BengaluruEats #BuffetLovers #DinnerVibes #FoodieLife #WelcomCafeJacaranda #FoodGoals #CityEats #BengaluruFoodies #FoodAndDrinks",
+      "tag_description": "Watch short videos about bengalurueats from people around the world.",
+      "scraped_at": "2026-10-22T06:58:41.610911"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bengalurueats",
+      "text": "welcomhotel.bengaluru_rchmdrd's profile picture",
+      "tag_description": "Watch short videos about bengalurueats from people around the world.",
+      "scraped_at": "2026-10-22T06:58:41.610911"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bengalurueats",
+      "text": "Hoskote isn’t just about biryani anymore 👀💚\n\nIf you’re a vegetarian looking for a proper food stop around Hoskote, Swathi Aatithya deserves a spot on your list! ✨\n\nFrom their signature Mulbagal Dosa — crispy, golden & ghee-loaded 🤌🏻 — to fluffy Chole Bhature, a wholesome South Indian thali, and so much more… this place is a whole vegetarian comfort-food moment. 🌿\n\nAnd the best part? It’s right on the Hoskote highway, making it a convenient stop while travelling towards Tirupati, Kolaramma Temple, Kotilingeshwara, Chennai or Kanchipuram. 🚗✨\n\n📍 Swathi Aatithya, \nTaluk next to MCD, Dandupalya, Hoskote, Bengaluru\nAvailable in G-maps 🗺️\n\nSave this for your next Hoskote food stop! 💚\n\n.\n.\n#SwathiAatithya #hoskote #hoskotefood #hoskotefoodie #bangalorefoodie #bangalorefood #bangaloreeats #bangalor",
+      "tag_description": "Watch short videos about bengalurueats from people around the world.",
+      "scraped_at": "2026-10-22T06:58:41.610911"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bengalurueats",
+      "text": "sunshine._.ranii's profile picture",
+      "tag_description": "Watch short videos about bengalurueats from people around the world.",
+      "scraped_at": "2026-10-22T06:58:41.610911"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bengalurueats",
+      "text": "🔥 Finally visited Erode Amman Mess, Bangalore! 😍\n\nFull crowd today... but the wait was absolutely worth it! 🤤🍗🍛 Authentic Tamil-style flavors, packed house, and an amazing food experience. ❤️\n\nWho's been here? What's your favorite dish? 👇\n\n#ErodeAmmanMess #BangaloreFood #BengaluruEats #Foodie #TamilFood WeekendVibes FoodReels BangaloreRestaurants WorthTheWait NonVegLovers",
+      "tag_description": "Watch short videos about bengalurueats from people around the world.",
+      "scraped_at": "2026-10-22T06:58:41.610911"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bengalurueats",
+      "text": "bangaloretamilbrothers's profile picture",
+      "tag_description": "Watch short videos about bengalurueats from people around the world.",
+      "scraped_at": "2026-10-22T06:58:41.610911"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bengalurueats",
+      "text": "✨🍽️ Hey Bengaluru! 🍽️✨\n\nGet ready for a taste sensation this season at Ishaara! 🎉 Our new Sharavan Thali is here and it’s packed with mouth-watering vegetarian delights that will leave you craving for more. 😋🌱\n\nExclusively available at Phoenix Mall of Asia, our thali features an array of exciting dishes that are sure to tantalize your taste buds. From traditional favorites to innovative flavors, there’s something for everyone!\n\nCome indulge in a feast that’s as vibrant and diverse as Bengaluru itself. Hurry in and savor the season’s freshest flavors! 🥳🕉️\n\n📍 Phoenix Mall of Asia, Bengaluru\n📅 Limited time only\n\n#Ishaara #SharavanThali #BengaluruEats #VegetarianDelights #Foodie #PhoenixMallOfAsia #tastetheseason",
+      "tag_description": "Watch short videos about bengalurueats from people around the world.",
+      "scraped_at": "2026-10-22T06:58:41.610911"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bengalurueats",
+      "text": "phoenixmoa's profile picture",
+      "tag_description": "Watch short videos about bengalurueats from people around the world.",
+      "scraped_at": "2026-10-22T06:58:41.610911"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bengalurueats",
+      "text": "Found a hidden food spot in Bengaluru serving delicious Nalli Biryani, Biryani, Noodles, Fried Rice and more! 🍗🔥 Tucked inside a small lane, but the taste is definitely worth finding. Would you try this place?\n\n#BengaluruFood #NalliBiryani #BangaloreFoodies #FoodieFinds #BengaluruEats",
+      "tag_description": "Watch short videos about bengalurueats from people around the world.",
+      "scraped_at": "2026-10-22T06:58:41.610911"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bengalurueats",
+      "text": "insta_bharat_times's profile picture",
+      "tag_description": "Watch short videos about bengalurueats from people around the world.",
+      "scraped_at": "2026-10-22T06:58:41.610911"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bengalurueats",
+      "text": "A Taste of Farmlore, Bengalaru\n\nThe cuisine-agnostic restaurant is a rising star in the world of fine dining and has been named winner of the American Express One To Watch Award, ahead of Asia’s 50 Best Restaurants 2025.\n\nTo find out more about the venue and meet the team head to ‘latest articles’ in the link in bio.\n\n#Asias50Best #50BestRestaurants #Asias50BestRestaurants #Bengaluru #BengaluruRestaurant #BengaluruDining #SustainableRestaurant #FarmToTable #BengaluruEats @americanexpress @resy @farmlore.in",
+      "tag_description": "Watch short videos about bengalurueats from people around the world.",
+      "scraped_at": "2026-10-22T06:58:41.610911"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bengalurueats",
+      "text": "theworlds50best's profile picture",
+      "tag_description": "Watch short videos about bengalurueats from people around the world.",
+      "scraped_at": "2026-10-22T06:58:41.610911"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bengalurueats",
+      "text": "Excited to bring a slice of Turkey to Bengaluru! 🇹🇷🍴 \nI teamed up with incredible Chef Gokhan to craft a special Turkish menu at Indian Biere House. Expect authentic flavors, traditional techniques, and a touch of our creative flair. \n\nCan't wait to see you all there for this culinary adventure! \n@chefgokhaneserkesen\n\n#ChefSaby #TurkishFlavors #IndianBiereHouse #BengaluruEats #menulaunch #reelstrend #viral #explore \n\n[ New Menu Launch, Turkish Food, Bengaluru, Event, Chef Life]",
+      "tag_description": "Watch short videos about bengalurueats from people around the world.",
+      "scraped_at": "2026-10-22T06:58:41.610911"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bengalurueats",
+      "text": "sabygorai's profile picture",
+      "tag_description": "Watch short videos about bengalurueats from people around the world.",
+      "scraped_at": "2026-10-22T06:58:41.610911"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bengalurufood",
+      "text": "The most unexpected pizza buddy. 🍕😄\n\nBecause good pizza is always better shared.\nTag you pizza buddy.\n\n[Pizza Place | Bengaluru Food | Papa Johns | Electronic City | Hennur | Kasturinagar | Indiranagar | BTM Layout | Sarjapur Road | Koramangala]\n\n#PapaJohnsIndia #BetterIngredientsBetterPizza #IduAwesome #BetterGetYouSome #Bengaluru",
+      "tag_description": "Watch short videos about bengalurufood from people around the world.",
+      "scraped_at": "2026-10-22T07:02:17.995174"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bengalurufood",
+      "text": "papajohns_in's profile picture",
+      "tag_description": "Watch short videos about bengalurufood from people around the world.",
+      "scraped_at": "2026-10-22T07:02:17.995174"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bengalurufood",
+      "text": "Bangalore’s Legendary Ice Cream Parlor🤯🍨\n.\nFor more Interesting & Informational Food Explorations, Follow ME @idris.explores 🥳✅❤️\n.\nHey Explorers🥳 In today’s Legends of Bangalore Episode 2, we have visited Bangalore’s Oldest & Legendary Ice Cream Parlor, Lakeview Milkbar. This brand was established in 1930✅\n.\nThis spot is open up till late night, where people come in their Cars, order from their cars and eat ice cream in their cars🚗- as this place has Drive In concept.😱\n.\nWatch the full video to find out more!👀\n.\nDon’t forget to SAVE this video and Share it with your Bangalore Friends!🥳🔥\n.\n.\n.\n🔖Tags : [Bangalore city, bangalore, bangalore nightlife, bangalore food, bangalore food blogger, bangalore street food, bangalore foodies, bangalore street food, bangalore street shopping reels, wher",
+      "tag_description": "Watch short videos about bengalurufood from people around the world.",
+      "scraped_at": "2026-10-22T07:02:17.995174"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bengalurufood",
+      "text": "idris.explores's profile picture",
+      "tag_description": "Watch short videos about bengalurufood from people around the world.",
+      "scraped_at": "2026-10-22T07:02:17.995174"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bengalurufood",
+      "text": "Bro, unlimited rice andre we’re obviously going 😭\n\n[Raata Mandi Bangalore, Bengaluru Food, Mandi Bangalore, Unlimited Rice, Bangalore Food Spots, Bengaluru Foodies, Chicken Mandi, Bangalore Restaurants, Food in Bangalore, Bangalore Food Vlog]\n\n#viral #fypppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp #fypシ #reels #explore",
+      "tag_description": "Watch short videos about bengalurufood from people around the world.",
+      "scraped_at": "2026-10-22T07:02:17.995174"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bengalurufood",
+      "text": "bro_lets_eat's profile picture",
+      "tag_description": "Watch short videos about bengalurufood from people around the world.",
+      "scraped_at": "2026-10-22T07:02:17.995174"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bengalurufood",
+      "text": "Episode 5: Banging Budget Eats in Bengaluru. \nThis Affordable Chinese spot is so easy to miss because it’s literally inside their home. Started in 2006, initially called Luo Han in HSR, renamed to Fortune Kitchen post Covid, this place is nostalgic, homely and ticks all the boxes for Chinese food without feeling bloated or heavy. They only serve vegetarian food because they are Buddhists but honestly you don’t miss the meat here! \n\n📍Fortune (formerly Luo Han ) Authentic Chinese vegetarian kitchen, 403, 1st B Cross Rd, behind Chai Chowk, KHB Colony, 7th Block, Koramangala, Bengaluru, Karnataka 560095\n Timings: 11 am to 9 pm\n\nClosed on  Tuesdays \n\nOur go to: \n1) Steamed wontons ₹195\n2) Chilli Garlic Flat noodles ₹200\n3) Vegetable mini spring roll ₹195\n4) Mapo Tofu ₹195\n5) Chilli garlic fried",
+      "tag_description": "Watch short videos about bengalurufood from people around the world.",
+      "scraped_at": "2026-10-22T07:02:17.995174"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bengalurufood",
+      "text": "lets_eat_bengaluru's profile picture",
+      "tag_description": "Watch short videos about bengalurufood from people around the world.",
+      "scraped_at": "2026-10-22T07:02:17.995174"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bengalurufood",
+      "text": "Bengaluru Food is heaven ❤️\n\nHow many of you agree?\n\n#bangaloreepicure #trendingreels #trendingnow #bangalore #bengaluru #food #foodblogger #foodie #blogger #influencer",
+      "tag_description": "Watch short videos about bengalurufood from people around the world.",
+      "scraped_at": "2026-10-22T07:02:17.995174"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bengalurufood",
+      "text": "bangaloreepicure's profile picture",
+      "tag_description": "Watch short videos about bengalurufood from people around the world.",
+      "scraped_at": "2026-10-22T07:02:17.995174"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bengalurufood",
+      "text": "Chandralayout Tatte Idli 😋🔥 ఒక్కసారి తింటే మళ్లీ మళ్లీ రావాల్సిందే!”Chandralayout Tatte Idli, Chandralayout Food, Bangalore Food, Bengaluru Food, Tatte Idli, Bangalore Breakfast, South Indian Food, Bangalore Foodie, Street Food Bangalore, Food Reels#Chandralayout #TatteIdli #BangaloreFood #BengaluruFood #BangaloreFoodie",
+      "tag_description": "Watch short videos about bengalurufood from people around the world.",
+      "scraped_at": "2026-10-22T07:02:17.995174"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bengalurufood",
+      "text": "ananthavi_be's profile picture",
+      "tag_description": "Watch short videos about bengalurufood from people around the world.",
+      "scraped_at": "2026-10-22T07:02:17.995174"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bengalurufood",
+      "text": "📍 cafe karyasiddhi inside karyasiddhi temple Bengaluru .\n\nA Bengaluru food find worth knowing about\n\nFound this newly opened cafe in Bengaluru inside Karyasiddhi Temple, Girinagar.\n\n☕ Pure veg cafe\n🌿 Satvik food\n🧅 No onion • No garlic\n💰 Affordable food in Bengaluru\n❤️ Non-profit initiative\n\nIf you’re looking for unique cafes in Bengaluru, vegetarian food in Bengaluru, or new food spots in Bengaluru, this one is worth checking out.\n\n🏫 Proceeds support the construction of a school for hearing-impaired & visually impaired children.\n\n🕒 7:30 AM – 11:30 AM\n🕒 4:30 PM – 8:30 PM\n\n📍 Karyasiddhi Cafe, Girinagar\n\nSave this for your next temple run.\nShare it with your cafe hopping friend .\n\nFollow along for more Bengaluru food finds ✨\nFollow along for more Bengaluru food finds ✨\n\nDid you know Karyasidd",
+      "tag_description": "Watch short videos about bengalurufood from people around the world.",
+      "scraped_at": "2026-10-22T07:02:17.995174"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bengalurufood",
+      "text": "soulthreads99's profile picture",
+      "tag_description": "Watch short videos about bengalurufood from people around the world.",
+      "scraped_at": "2026-10-22T07:02:17.995174"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bengalurufood",
+      "text": "‼️oldest shop in chickpet\nNameless shop \ni tried bajji bonda nippat red groundnut \nBallapurpet, Nagarathpete, Bengaluru, Karnataka 560002\n#food #oldest",
+      "tag_description": "Watch short videos about bengalurufood from people around the world.",
+      "scraped_at": "2026-10-22T07:02:17.995174"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bengalurufood",
+      "text": "around_the_vibe's profile picture",
+      "tag_description": "Watch short videos about bengalurufood from people around the world.",
+      "scraped_at": "2026-10-22T07:02:17.995174"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bengalurufood",
+      "text": "I am still craving that Saag Chicken 🫠🫠\n\nBengaluru Food is surprising me everyday 🫨🫨\nFound this Dhaba in Kothanur and dude would highly recommend their Saag Chicken, Amritsari Fish Fry, Mix Veg with Fulka. Bahaut hi Swaad khana 🤌🏻\n\n📍Punjab - e - Dhaba in Kothanur\n\n#dhabafood #punjabifood \n\nProbably loving this Dhaba Series and this punjabi dhaba should be on your list",
+      "tag_description": "Watch short videos about bengalurufood from people around the world.",
+      "scraped_at": "2026-10-22T07:02:17.995174"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bengalurufood",
+      "text": "thecandidduo's profile picture",
+      "tag_description": "Watch short videos about bengalurufood from people around the world.",
+      "scraped_at": "2026-10-22T07:02:17.995174"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bengalurufood",
+      "text": "Share this with your Selected Candidates 🤣😌\nThey will buy you Ramen 🍜 ❤️\n.\n.\nFollow ~ @tummy_ticklings \n.\n.\n( Ramen , Kimchi , Noodles , Ramen Noodles , Korean Noodles , Bengaluru food , Bangalore food , cafés Bangalore, Kalyan Nagar food )\n.\n.\n#reelitfeelit #reelsindia #reelsfood #reelsviral #koreanfoodlover #kimchiramen #ramenlover #koreannoodles #kalyannagar #bangalorefood #foodiebangalore #tummyticklings",
+      "tag_description": "Watch short videos about bengalurufood from people around the world.",
+      "scraped_at": "2026-10-22T07:02:17.995174"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bengalurufood",
+      "text": "tummy_ticklings's profile picture",
+      "tag_description": "Watch short videos about bengalurufood from people around the world.",
+      "scraped_at": "2026-10-22T07:02:17.995174"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bengalurufood",
+      "text": "‼️🔥Tasty food, excellent service, good options for dining/lunch at Atithyaa (Since 1986)\n\nAddress: Gandhi Bazaar Main Rd, Gandhi Bazaar, Basavanagudi, Bengaluru, Karnataka 560004\n\n#love #food #girl #basavanagudi #gandhibazar",
+      "tag_description": "Watch short videos about bengalurufood from people around the world.",
+      "scraped_at": "2026-10-22T07:02:17.995174"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bengalurufood",
+      "text": "withakshith's profile picture",
+      "tag_description": "Watch short videos about bengalurufood from people around the world.",
+      "scraped_at": "2026-10-22T07:02:17.995174"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bengalurufood",
+      "text": "You might want to save this 🍣\nBut what’s your favourite?\n.\n.\n.\n.\n[bengaluru food, best bengaluru restaurants, food blog, must try in bengaluru]\n#bengaluru #insta #food #photography #explore",
+      "tag_description": "Watch short videos about bengalurufood from people around the world.",
+      "scraped_at": "2026-10-22T07:02:17.995174"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bengalurufood",
+      "text": "mooon.core's profile picture",
+      "tag_description": "Watch short videos about bengalurufood from people around the world.",
+      "scraped_at": "2026-10-22T07:02:17.995174"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bengalurufood",
+      "text": "Bengaluru food in general???",
+      "tag_description": "Watch short videos about bengalurufood from people around the world.",
+      "scraped_at": "2026-10-22T07:02:17.995174"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bengalurufood",
+      "text": "moreofkirankumar's profile picture",
+      "tag_description": "Watch short videos about bengalurufood from people around the world.",
+      "scraped_at": "2026-10-22T07:02:17.995174"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bengalurufood",
+      "text": "🤤👋 Get ready to say \"Haloooooo\" to pure deliciousness from Punjabi Rasoi! \n\nWho's hungry rn? Tag a friend who needs to see this! 👇\n\n#PunjabiRasoi #Haloooooo #Mouthwatering #IndianFood #FoodieVibes #Crave #Delicious #TrendingFood #bangalore #fypシ #Foodies \n\n[Bengaluru food, Punjabi cuisine, trending audio, food obsession, best Indian food, comfort food, foodie paradise]",
+      "tag_description": "Watch short videos about bengalurufood from people around the world.",
+      "scraped_at": "2026-10-22T07:02:17.995174"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bengalurufood",
+      "text": "punjabirasoiblr's profile picture",
+      "tag_description": "Watch short videos about bengalurufood from people around the world.",
+      "scraped_at": "2026-10-22T07:02:17.995174"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bengalurufood",
+      "text": "New breakfast spot in Bengaluru. \n\n[breakfast in Bengaluru , Bengaluru food , Maharashtrian food in Bengaluru, Maharashtra , good food , breakfast spot , pocket friendly breakfast , vada pav in Bengaluru , pav bhaji , misal pav , poha , healthy , healthy food , food for life , pocket friendly , cheap food , street food in Bengaluru, healthy street food , no palm oil]",
+      "tag_description": "Watch short videos about bengalurufood from people around the world.",
+      "scraped_at": "2026-10-22T07:02:17.995174"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bengalurufood",
+      "text": "tanisha_tripathi's profile picture",
+      "tag_description": "Watch short videos about bengalurufood from people around the world.",
+      "scraped_at": "2026-10-22T07:02:17.995174"
+    },
+    {
+      "source": "instagram_ocr",
+      "type": "ocr_reel",
+      "hashtag": "bengalurufood",
+      "post_url": "https://www.instagram.com/reel/C4H9ObpyOoQ/?utm_source=popular_topic_grid",
+      "text": "Lakeview Milk Bar",
+      "scraped_at": "2026-10-22T07:10:47.882856"
+    },
+    {
+      "source": "instagram_ocr",
+      "type": "ocr_reel",
+      "hashtag": "bengalurufood",
+      "post_url": "https://www.instagram.com/reel/C4H9ObpyOoQ/?utm_source=popular_topic_grid",
+      "text": "Lake View Millbar",
+      "scraped_at": "2026-10-22T07:10:47.882856"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bengalurudining",
+      "text": "Contact Uploading & Non-Users",
+      "tag_description": "",
+      "scraped_at": "2026-10-22T07:12:01.338367"
+    }
+  ]
+}

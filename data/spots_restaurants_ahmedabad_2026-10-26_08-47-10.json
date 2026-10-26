@@ -1,0 +1,666 @@
+{
+  "category": "restaurants",
+  "location": "Ahmedabad",
+  "sources": [
+    "instagram",
+    "facebook",
+    "reddit",
+    "google_maps",
+    "google"
+  ],
+  "scraped_at": "2026-10-26T08:47:10.242751",
+  "total_spots": 50,
+  "spots": [
+    {
+      "rank": 1,
+      "spot": "Araby's Restaurant",
+      "category": "restaurants",
+      "location": "Ahmedabad",
+      "mention_count": 1,
+      "trend_score": 85,
+      "sources": [
+        "google_maps"
+      ],
+      "sample_context": "Google Maps place: Araby's Restaurant - Opp. Dinbai Tower, Old City, Gheekanta, Lal Darwaja, Ahmedabad, Gujarat 380001 | 4.4 | 2801 (https://www.google.com/maps/place/Araby%27s+Restaurant/data=!4m7!3m6!1s0x395e844fb7f7a1f9:0xca311899f63f3f2a!8m2!3d23.0278115!4d72.5814564!16s%2Fg%2F11c1tdglmb!19sChIJ-aH3t0-EXjkRKj8_9pkYMco?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "extracted_at": "2026-10-26T08:47:10.183452"
+    },
+    {
+      "rank": 2,
+      "spot": "Nini's Kitchen - Panchvati",
+      "category": "restaurants",
+      "location": "Ahmedabad",
+      "mention_count": 2,
+      "trend_score": 83,
+      "sources": [
+        "google_maps"
+      ],
+      "sample_context": "Google Maps place: Nini's Kitchen - Panchvati - First Floor, Majestic Plaza, D and C, Panchvati Cir, Ahmedabad, Gujarat 380006 | 4.3 | 6203 (https://www.google.com/maps/place/Nini%27s+Kitchen+-+Panchvati/data=!4m7!3m6!1s0x395e84c27e5741ed:0x7c7d0a3d3547315e!8m2!3d23.024044!4d72.5580825!16s%2Fg%2F11f04cfd8q!19sChIJ7UFXfsKEXjkRXjFHNT0KfXw?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "extracted_at": "2026-10-26T08:47:10.183452"
+    },
+    {
+      "rank": 3,
+      "spot": "Vishalla Restaurant",
+      "category": "restaurants",
+      "location": "Ahmedabad",
+      "mention_count": 1,
+      "trend_score": 81,
+      "sources": [
+        "web_trends",
+        "google_maps"
+      ],
+      "sample_context": "Google Maps place: Vishalla restaurant - Opp APMC Market Vishala, Circle, Vasna, Ahmedabad, Gujarat 380055 | 4.2 | 6550 (https://www.google.com/maps/place/Vishalla+restaurant/data=!4m7!3m6!1s0x395e853c48a25205:0x7e32ec93f9765c84!8m2!3d22.9934786!4d72.5356142!16s%2Fg%2F1tg4zttm!19sChIJBVKiSDyFXjkRhFx2-ZPsMn4?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "extracted_at": "2026-10-26T08:47:10.183452"
+    },
+    {
+      "rank": 4,
+      "spot": "Rungg Premium Dining",
+      "category": "restaurants",
+      "location": "Ahmedabad",
+      "mention_count": 1,
+      "trend_score": 81,
+      "sources": [
+        "google_maps"
+      ],
+      "sample_context": "Google Maps place: Rungg Premium Dining - East Wing 416, 417 4th Floor Atrium, Stratum @Venus Grounds Jhansi Ki Rani Surendra mangaldas road, Satellite Rd, Nehru Nagar, Ahmedabad, Gujarat 380015 | 4.8 | 1245 (https://www.google.com/maps/place/Rungg+Premium+Dining/data=!4m7!3m6!1s0x395e85005377a7a7:0x9880ab4caae35b82!8m2!3d23.0221063!4d72.537561!16s%2Fg%2F11wxklt1vy!19sChIJp6d3UwCFXjkRglvjqkyrgJg?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "extracted_at": "2026-10-26T08:47:10.183452"
+    },
+    {
+      "rank": 5,
+      "spot": "Spiceville Restaurant - By Hotel Nalanda",
+      "category": "restaurants",
+      "location": "Ahmedabad",
+      "mention_count": 1,
+      "trend_score": 80,
+      "sources": [
+        "google_maps"
+      ],
+      "sample_context": "Google Maps place: Spiceville Restaurant - By Hotel Nalanda - HOTEL NALANDA, Mithakhali Six Rd, Maharashtra Society, Ellisbridge, Ahmedabad, Gujarat 380006 | 4.8 | 771 (https://www.google.com/maps/place/Spiceville+Restaurant+-+By+Hotel+Nalanda/data=!4m7!3m6!1s0x395e84f53fffffff:0x661f981b1a349fd7!8m2!3d23.0305308!4d72.5640707!16s%2Fg%2F1tnk_t6_!19sChIJ____P_WEXjkR1580GhuYH2Y?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "extracted_at": "2026-10-26T08:47:10.183452"
+    },
+    {
+      "rank": 6,
+      "spot": "Prime Dine Restaurant",
+      "category": "restaurants",
+      "location": "Ahmedabad",
+      "mention_count": 1,
+      "trend_score": 80,
+      "sources": [
+        "google_maps"
+      ],
+      "sample_context": "Google Maps place: Prime Dine Restaurant - 1st Floor, Sachet-4, Prernatirth Derasar Rd, opposite Satyam Complex, Jodhpur Village, Ahmedabad, Gujarat 380015 | 4.2 | 5868 (https://www.google.com/maps/place/Prime+Dine+Restaurant/data=!4m7!3m6!1s0x395e9b2cdf8722b9:0xbce87952aba005bd!8m2!3d23.0190808!4d72.5194116!16s%2Fg%2F124t52vbt!19sChIJuSKH3yybXjkRvQWgq1J56Lw?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "extracted_at": "2026-10-26T08:47:10.183452"
+    },
+    {
+      "rank": 7,
+      "spot": "Jungle Bhookh Restaurant",
+      "category": "restaurants",
+      "location": "Ahmedabad",
+      "mention_count": 1,
+      "trend_score": 80,
+      "sources": [
+        "google_maps"
+      ],
+      "sample_context": "Google Maps place: Jungle Bhookh Restaurant - Gujrat College, 103/B, Shahid Veer Kinariwala Marg, opp. Orient Club, Ellisbridge, Ahmedabad, Gujarat 380006 | 4.1 | 7355 (https://www.google.com/maps/place/Jungle+Bhookh+Restaurant/data=!4m7!3m6!1s0x395e84f9377603bf:0xf18788992ee4e099!8m2!3d23.0240295!4d72.5677963!16s%2Fg%2F1trpjlx5!19sChIJvwN2N_mEXjkRmeDkLpmIh_E?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "extracted_at": "2026-10-26T08:47:10.183452"
+    },
+    {
+      "rank": 8,
+      "spot": "TG'S -The Oriental Grill - Hyatt",
+      "category": "restaurants",
+      "location": "Ahmedabad",
+      "mention_count": 1,
+      "trend_score": 79,
+      "sources": [
+        "google_maps"
+      ],
+      "sample_context": "Google Maps place: TG'S -The Oriental Grill - Hyatt Ahmedabad - TGS, First Floor, Hyatt Ahmedabad, Lake, Plot no.216, Town Planning Rd, near Vastrapur, Scheme 1, Vastrapur, Ahmedabad, Gujarat 380054 | 4.5 | 603 (https://www.google.com/maps/place/TG%27S+-The+Oriental+Grill+-+Hyatt+Ahmedabad/data=!4m7!3m6!1s0x395e84b73e6319af:0x4eaab7b4a5325d41!8m2!3d23.0393205!4d72.5305048!16s%2Fg%2F11ggzlvzrd!19sChIJrxljPreEXjkRQV0ypbS3qk4?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "extracted_at": "2026-10-26T08:47:10.183452"
+    },
+    {
+      "rank": 9,
+      "spot": "Foodinn Restaurant",
+      "category": "restaurants",
+      "location": "Ahmedabad",
+      "mention_count": 1,
+      "trend_score": 79,
+      "sources": [
+        "google_maps"
+      ],
+      "sample_context": "Google Maps place: Foodinn Restaurant - Bhadra Marg, near Electricity House, opposite Sidi Saiyed Jali, Old City, Gheekanta, Lal Darwaja, Ahmedabad, Gujarat 380001 | 4.3 | 2169 (https://www.google.com/maps/place/Foodinn+Restaurant/data=!4m7!3m6!1s0x395e848ac8a7faf3:0x10be2dea6ae0b790!8m2!3d23.0267932!4d72.5815043!16s%2Fg%2F1th2261y!19sChIJ8_qnyIqEXjkRkLfgauotvhA?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "extracted_at": "2026-10-26T08:47:10.183452"
+    },
+    {
+      "rank": 10,
+      "spot": "Alpine Restaurant Banquet",
+      "category": "restaurants",
+      "location": "Ahmedabad",
+      "mention_count": 1,
+      "trend_score": 78,
+      "sources": [
+        "google_maps"
+      ],
+      "sample_context": "Google Maps place: Alpine Restaurant Banquet - Paldi Rd, opp. V.S. Hospital, Madalpur Gam, Ellisbridge, Ahmedabad, Gujarat 380006 | 4.0 | 1812 (https://www.google.com/maps/place/Alpine+Restaurant+Banquet/data=!4m7!3m6!1s0x395e8455b8d125eb:0xc1224c41bde42cc5!8m2!3d23.0202991!4d72.5697281!16s%2Fg%2F11f3zyp82n!19sChIJ6yXRuFWEXjkRxSzkvUFMIsE?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "extracted_at": "2026-10-26T08:47:10.183452"
+    },
+    {
+      "rank": 11,
+      "spot": "Burger King’S New Peri Peri Fest",
+      "category": "restaurants",
+      "location": "Ahmedabad",
+      "mention_count": 5,
+      "trend_score": 57,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "Burger King’s NEW Peri Peri Fest is LIVE! 🌶️✨\n\nIf you’re a fan of spicy, saucy and seriously addictive flavours, Burger...",
+      "extracted_at": "2026-10-26T08:47:10.183452"
+    },
+    {
+      "rank": 12,
+      "spot": "Shree Padnambham Cafe",
+      "category": "restaurants",
+      "location": "Ahmedabad",
+      "mention_count": 1,
+      "trend_score": 50,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "Naivedyam, Shree Padnambham Cafe, Dakshination, Radhika's Authentic South Indian, Udupi Cafe",
+      "extracted_at": "2026-10-26T08:47:10.183452"
+    },
+    {
+      "rank": 13,
+      "spot": "The Podi Cafe",
+      "category": "restaurants",
+      "location": "Ahmedabad",
+      "mention_count": 2,
+      "trend_score": 47,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "The Podi Cafe, personal favorite.",
+      "extracted_at": "2026-10-26T08:47:10.183452"
+    },
+    {
+      "rank": 14,
+      "spot": "Udipi Cafe",
+      "category": "restaurants",
+      "location": "Ahmedabad",
+      "mention_count": 2,
+      "trend_score": 47,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "Kovallam, Udipi Cafe (Paldi),Ishtaa",
+      "extracted_at": "2026-10-26T08:47:10.183452"
+    },
+    {
+      "rank": 15,
+      "spot": "Natural's Ice Cream",
+      "category": "restaurants",
+      "location": "Ahmedabad",
+      "mention_count": 2,
+      "trend_score": 47,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "Gidima, above Natural's Ice Cream, SBR",
+      "extracted_at": "2026-10-26T08:47:10.183452"
+    },
+    {
+      "rank": 16,
+      "spot": "Radhika's Authentic South",
+      "category": "restaurants",
+      "location": "Ahmedabad",
+      "mention_count": 2,
+      "trend_score": 47,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "Naivedyam, Shree Padnambham Cafe, Dakshination, Radhika's Authentic South Indian, Udupi Cafe",
+      "extracted_at": "2026-10-26T08:47:10.183452"
+    },
+    {
+      "rank": 17,
+      "spot": "SP Ringroad",
+      "category": "restaurants",
+      "location": "Ahmedabad",
+      "mention_count": 2,
+      "trend_score": 47,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "We used to go Shivshakti Dhaba on SG Highway and SP Ringroad. Maybe the Shivshakti Dhaba on SG highway is closed or replace by another Dhaba. Near Gota there are better options like Khodiyar Kathiyavadi, Gopi Dalbati etc, For premium you can visit TamJam or Tinsel Town for unlimited and multicusine options on sbr.",
+      "extracted_at": "2026-10-26T08:47:10.183452"
+    },
+    {
+      "rank": 18,
+      "spot": "Danny's Coffee",
+      "category": "restaurants",
+      "location": "Ahmedabad",
+      "mention_count": 2,
+      "trend_score": 47,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "I've been born and brought up in Ahmedabad, so I've seen the city's food culture change quite a bit. Prices are going up, but the quality and authenticity don't always seem to keep pace. I still miss the old taste many restaurants and cafés used to have. Take Crush Coffee near SP Ring Road. It was my go-to place 6–7 years ago, when the café culture was taking off. It used to be packed, especially on weekends. I remember their frappe costing ₹170–190; today it's ₹400+. Yet the same Saturday-night crowd seems to have disappeared. A few kilometres away, Danny's Coffee opposite K's Charcoal still ",
+      "extracted_at": "2026-10-26T08:47:10.183452"
+    },
+    {
+      "rank": 19,
+      "spot": "Mrs Jha's",
+      "category": "restaurants",
+      "location": "Ahmedabad",
+      "mention_count": 2,
+      "trend_score": 47,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "Sato Ramen in Naroda. Japanese korean place. Mrs Jha's kitchen near Satelite. Also Korean place but has ramen",
+      "extracted_at": "2026-10-26T08:47:10.183452"
+    },
+    {
+      "rank": 20,
+      "spot": "Hotel Privilon Iscon",
+      "category": "restaurants",
+      "location": "Ahmedabad",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "See, I have been living in Ahmedabad for 1 year and realized that Ahmedabad is not suitable for dating. I mean, people are quite Judgemental and they stare whenever we are walking together laughing and enjoying. Even I feel uncomfortable in these situations. So I am asking for help from you guys, Suggest me some Best affordable hotels in which we can spend time together without the fear of anything yknow like Police suddenly barging in and started asking and forcing us to call our parents and all. I fear all these things. I tell you guys, we both are Adults and have jobs we met and fell for each other. Moreover the picture above is from Hotel Privilon Iscon.",
+      "extracted_at": "2026-10-26T08:47:10.183452"
+    },
+    {
+      "rank": 21,
+      "spot": "Myself Dhruv",
+      "category": "restaurants",
+      "location": "Ahmedabad",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "Hey everyone, Myself Dhruv. I have been living in ahemdabad for more than 5 years and I am a big time foodie. I always wanted to start a food vlogging instagram page from the time when I moved here but never got courage. Now that I have started the page finally and made 4-5 videos till now. I am here looking for people who would like to join me for tasting different cuisines from new resturants/cafes accross the city.",
+      "extracted_at": "2026-10-26T08:47:10.183452"
+    },
+    {
+      "rank": 22,
+      "spot": "Chai Sutta Bar",
+      "category": "restaurants",
+      "location": "Ahmedabad",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "If anyone's up for a short hangout over chai/coffee, DM me. Place - Gurukrupa / Chai Sutta Bar / Teapost All near Vastrapur. Before anyone asks -- I'm M 29",
+      "extracted_at": "2026-10-26T08:47:10.183452"
+    },
+    {
+      "rank": 23,
+      "spot": "Teapost All",
+      "category": "restaurants",
+      "location": "Ahmedabad",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "If anyone's up for a short hangout over chai/coffee, DM me. Place - Gurukrupa / Chai Sutta Bar / Teapost All near Vastrapur. Before anyone asks -- I'm M 29",
+      "extracted_at": "2026-10-26T08:47:10.183452"
+    },
+    {
+      "rank": 24,
+      "spot": "Southern Tale",
+      "category": "restaurants",
+      "location": "Ahmedabad",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "I'd definitely recommend Vaani – A Southern Tale. Their dosas are super crispy, made fresh to order, and the Benne Dosa is a must-try if you enjoy authentic South Indian flavors. The chutneys and sambar are excellent too. Worth checking out! 😊 [",
+      "extracted_at": "2026-10-26T08:47:10.183452"
+    },
+    {
+      "rank": 25,
+      "spot": "Paniyaram",
+      "category": "restaurants",
+      "location": "Ahmedabad",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "Paniyaram is my go to place and cheese paper dosa is a must try 😋😋",
+      "extracted_at": "2026-10-26T08:47:10.183452"
+    },
+    {
+      "rank": 26,
+      "spot": "Maldhari Complex",
+      "category": "restaurants",
+      "location": "Ahmedabad",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "Bhagavati Dosa, Maldhari Complex, Odhav Variety of options available and are really awesome",
+      "extracted_at": "2026-10-26T08:47:10.183452"
+    },
+    {
+      "rank": 27,
+      "spot": "Odhav Variety",
+      "category": "restaurants",
+      "location": "Ahmedabad",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "Bhagavati Dosa, Maldhari Complex, Odhav Variety of options available and are really awesome",
+      "extracted_at": "2026-10-26T08:47:10.183452"
+    },
+    {
+      "rank": 28,
+      "spot": "Irani Cafe",
+      "category": "restaurants",
+      "location": "Ahmedabad",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "New Irani Cafe /s",
+      "extracted_at": "2026-10-26T08:47:10.183452"
+    },
+    {
+      "rank": 29,
+      "spot": "Panch Dakshin",
+      "category": "restaurants",
+      "location": "Ahmedabad",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "Panch Dakshin in Gota, 10/10 food and authentic af",
+      "extracted_at": "2026-10-26T08:47:10.183452"
+    },
+    {
+      "rank": 30,
+      "spot": "Dakshin Bhojnam",
+      "category": "restaurants",
+      "location": "Ahmedabad",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "Dakshin Bhojnam and Cafe Ramashrayam",
+      "extracted_at": "2026-10-26T08:47:10.183452"
+    },
+    {
+      "rank": 31,
+      "spot": "Cafe Ramashrayam",
+      "category": "restaurants",
+      "location": "Ahmedabad",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "Dakshin Bhojnam and Cafe Ramashrayam",
+      "extracted_at": "2026-10-26T08:47:10.183452"
+    },
+    {
+      "rank": 32,
+      "spot": "Udupi Cafe",
+      "category": "restaurants",
+      "location": "Ahmedabad",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "Naivedyam, Shree Padnambham Cafe, Dakshination, Radhika's Authentic South Indian, Udupi Cafe",
+      "extracted_at": "2026-10-26T08:47:10.183452"
+    },
+    {
+      "rank": 33,
+      "spot": "Sambhar Cafe",
+      "category": "restaurants",
+      "location": "Ahmedabad",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "Sambhar Cafe",
+      "extracted_at": "2026-10-26T08:47:10.183452"
+    },
+    {
+      "rank": 34,
+      "spot": "Do Air",
+      "category": "restaurants",
+      "location": "Ahmedabad",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "Do Air bnb or any good hotel from booking.com as per your budget. Check reviews. If you both are 18+ and both have consent you are doing nothing wrong. Just make sure you book the hotel from her account. And don't go to shobha reality air bnb this couple named ankita or akshita behaved rudely to my fiance and told her she's call police 🤷🏻‍♂️ just because I was negotiating for price. Rest are good and friendly.",
+      "extracted_at": "2026-10-26T08:47:10.183452"
+    },
+    {
+      "rank": 35,
+      "spot": "Ginger",
+      "category": "restaurants",
+      "location": "Ahmedabad",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "Go for Ginger hotel, they are big , usually 3 stat, not shady and still reasonably priced.",
+      "extracted_at": "2026-10-26T08:47:10.183452"
+    },
+    {
+      "rank": 36,
+      "spot": "Polo Forest",
+      "category": "restaurants",
+      "location": "Ahmedabad",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "Go to some resort near by like Polo Forest.. trip bhi ho jayega aur jungle mein mangal.",
+      "extracted_at": "2026-10-26T08:47:10.183452"
+    },
+    {
+      "rank": 37,
+      "spot": "Hotel Mahavir",
+      "category": "restaurants",
+      "location": "Ahmedabad",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "Hotel Mahavir, Old High court Metro. Affordable, safe and good quality.",
+      "extracted_at": "2026-10-26T08:47:10.183452"
+    },
+    {
+      "rank": 38,
+      "spot": "Take Crush Coffee",
+      "category": "restaurants",
+      "location": "Ahmedabad",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "I've been born and brought up in Ahmedabad, so I've seen the city's food culture change quite a bit. Prices are going up, but the quality and authenticity don't always seem to keep pace. I still miss the old taste many restaurants and cafés used to have. Take Crush Coffee near SP Ring Road. It was my go-to place 6–7 years ago, when the café culture was taking off. It used to be packed, especially on weekends. I remember their frappe costing ₹170–190; today it's ₹400+. Yet the same Saturday-night crowd seems to have disappeared. A few kilometres away, Danny's Coffee opposite K's Charcoal still ",
+      "extracted_at": "2026-10-26T08:47:10.183452"
+    },
+    {
+      "rank": 39,
+      "spot": "K's Charcoal",
+      "category": "restaurants",
+      "location": "Ahmedabad",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "I've been born and brought up in Ahmedabad, so I've seen the city's food culture change quite a bit. Prices are going up, but the quality and authenticity don't always seem to keep pace. I still miss the old taste many restaurants and cafés used to have. Take Crush Coffee near SP Ring Road. It was my go-to place 6–7 years ago, when the café culture was taking off. It used to be packed, especially on weekends. I remember their frappe costing ₹170–190; today it's ₹400+. Yet the same Saturday-night crowd seems to have disappeared. A few kilometres away, Danny's Coffee opposite K's Charcoal still ",
+      "extracted_at": "2026-10-26T08:47:10.183452"
+    },
+    {
+      "rank": 40,
+      "spot": "Prices",
+      "category": "restaurants",
+      "location": "Ahmedabad",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "I've been born and brought up in Ahmedabad, so I've seen the city's food culture change quite a bit. Prices are going up, but the quality and authenticity don't always seem to keep pace. I still miss the old taste many restaurants and cafés used to have. Take Crush Coffee near SP Ring Road. It was my go-to place 6–7 years ago, when the café culture was taking off. It used to be packed, especially on weekends. I remember their frappe costing ₹170–190; today it's ₹400+. Yet the same Saturday-night crowd seems to have disappeared. A few kilometres away, Danny's Coffee opposite K's Charcoal still ",
+      "extracted_at": "2026-10-26T08:47:10.183452"
+    },
+    {
+      "rank": 41,
+      "spot": "Govardhan Thal",
+      "category": "restaurants",
+      "location": "Ahmedabad",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "Skip the upscale fusion hubs and stick to foundational spots like Agashiye, Govardhan Thal, or Toran Dining Hall for an absolute feast that offers true value for money.",
+      "extracted_at": "2026-10-26T08:47:10.183452"
+    },
+    {
+      "rank": 42,
+      "spot": "Toran Dining Hall",
+      "category": "restaurants",
+      "location": "Ahmedabad",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "Skip the upscale fusion hubs and stick to foundational spots like Agashiye, Govardhan Thal, or Toran Dining Hall for an absolute feast that offers true value for money.",
+      "extracted_at": "2026-10-26T08:47:10.183452"
+    },
+    {
+      "rank": 43,
+      "spot": "Shivshakti Dhaba",
+      "category": "restaurants",
+      "location": "Ahmedabad",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "We used to go Shivshakti Dhaba on SG Highway and SP Ringroad. Maybe the Shivshakti Dhaba on SG highway is closed or replace by another Dhaba. Near Gota there are better options like Khodiyar Kathiyavadi, Gopi Dalbati etc, For premium you can visit TamJam or Tinsel Town for unlimited and multicusine options on sbr.",
+      "extracted_at": "2026-10-26T08:47:10.183452"
+    },
+    {
+      "rank": 44,
+      "spot": "SG Highway",
+      "category": "restaurants",
+      "location": "Ahmedabad",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "We used to go Shivshakti Dhaba on SG Highway and SP Ringroad. Maybe the Shivshakti Dhaba on SG highway is closed or replace by another Dhaba. Near Gota there are better options like Khodiyar Kathiyavadi, Gopi Dalbati etc, For premium you can visit TamJam or Tinsel Town for unlimited and multicusine options on sbr.",
+      "extracted_at": "2026-10-26T08:47:10.183452"
+    },
+    {
+      "rank": 45,
+      "spot": "Near Gota",
+      "category": "restaurants",
+      "location": "Ahmedabad",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "We used to go Shivshakti Dhaba on SG Highway and SP Ringroad. Maybe the Shivshakti Dhaba on SG highway is closed or replace by another Dhaba. Near Gota there are better options like Khodiyar Kathiyavadi, Gopi Dalbati etc, For premium you can visit TamJam or Tinsel Town for unlimited and multicusine options on sbr.",
+      "extracted_at": "2026-10-26T08:47:10.183452"
+    },
+    {
+      "rank": 46,
+      "spot": "Khodiyar Kathiyavadi",
+      "category": "restaurants",
+      "location": "Ahmedabad",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "We used to go Shivshakti Dhaba on SG Highway and SP Ringroad. Maybe the Shivshakti Dhaba on SG highway is closed or replace by another Dhaba. Near Gota there are better options like Khodiyar Kathiyavadi, Gopi Dalbati etc, For premium you can visit TamJam or Tinsel Town for unlimited and multicusine options on sbr.",
+      "extracted_at": "2026-10-26T08:47:10.183452"
+    },
+    {
+      "rank": 47,
+      "spot": "Gopi Dalbati",
+      "category": "restaurants",
+      "location": "Ahmedabad",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "We used to go Shivshakti Dhaba on SG Highway and SP Ringroad. Maybe the Shivshakti Dhaba on SG highway is closed or replace by another Dhaba. Near Gota there are better options like Khodiyar Kathiyavadi, Gopi Dalbati etc, For premium you can visit TamJam or Tinsel Town for unlimited and multicusine options on sbr.",
+      "extracted_at": "2026-10-26T08:47:10.183452"
+    },
+    {
+      "rank": 48,
+      "spot": "Maruti Nandan Pakwan Char",
+      "category": "restaurants",
+      "location": "Ahmedabad",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "Go to any highway side dhaba. Maruti Nandan Pakwan Char Rasta had nice outdoor sitting area.",
+      "extracted_at": "2026-10-26T08:47:10.183452"
+    },
+    {
+      "rank": 49,
+      "spot": "Navrangpura Sushito",
+      "category": "restaurants",
+      "location": "Ahmedabad",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "Non veg Noburu, Navrangpura Sushito, Bopal Veg Bento B, Bopal Itemashi, SBR",
+      "extracted_at": "2026-10-26T08:47:10.183452"
+    },
+    {
+      "rank": 50,
+      "spot": "Bopal Itemashi",
+      "category": "restaurants",
+      "location": "Ahmedabad",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "Non veg Noburu, Navrangpura Sushito, Bopal Veg Bento B, Bopal Itemashi, SBR",
+      "extracted_at": "2026-10-26T08:47:10.183452"
+    }
+  ]
+}

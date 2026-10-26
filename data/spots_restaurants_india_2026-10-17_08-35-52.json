@@ -1,0 +1,284 @@
+{
+  "category": "restaurants",
+  "location": "India",
+  "sources": [
+    "google"
+  ],
+  "scraped_at": "2026-10-17T08:35:52.198583",
+  "total_spots": 21,
+  "spots": [
+    {
+      "rank": 1,
+      "spot": "Indianapolis",
+      "category": "restaurants",
+      "location": "India",
+      "mention_count": 13,
+      "trend_score": 99,
+      "sources": [
+        "google_trends"
+      ],
+      "sample_context": "best restaurants in indianapolis",
+      "extracted_at": "2026-10-17T08:35:52.193815"
+    },
+    {
+      "rank": 2,
+      "spot": "Indiana",
+      "category": "restaurants",
+      "location": "India",
+      "mention_count": 7,
+      "trend_score": 91,
+      "sources": [
+        "google_trends"
+      ],
+      "sample_context": "best restaurants in indiana",
+      "extracted_at": "2026-10-17T08:35:52.193815"
+    },
+    {
+      "rank": 3,
+      "spot": "Indian Wells",
+      "category": "restaurants",
+      "location": "India",
+      "mention_count": 3,
+      "trend_score": 79,
+      "sources": [
+        "google_trends"
+      ],
+      "sample_context": "top restaurants in indian wells",
+      "extracted_at": "2026-10-17T08:35:52.193815"
+    },
+    {
+      "rank": 4,
+      "spot": "Indian Rocks Beach Fl",
+      "category": "restaurants",
+      "location": "India",
+      "mention_count": 3,
+      "trend_score": 79,
+      "sources": [
+        "google_trends"
+      ],
+      "sample_context": "best restaurants in indian rocks beach fl",
+      "extracted_at": "2026-10-17T08:35:52.193815"
+    },
+    {
+      "rank": 5,
+      "spot": "2026",
+      "category": "restaurants",
+      "location": "India",
+      "mention_count": 2,
+      "trend_score": 76,
+      "sources": [
+        "google_trends"
+      ],
+      "sample_context": "best restaurants in india 2026",
+      "extracted_at": "2026-10-17T08:35:52.193815"
+    },
+    {
+      "rank": 6,
+      "spot": "List",
+      "category": "restaurants",
+      "location": "India",
+      "mention_count": 2,
+      "trend_score": 76,
+      "sources": [
+        "google_trends"
+      ],
+      "sample_context": "best restaurants in india list",
+      "extracted_at": "2026-10-17T08:35:52.193815"
+    },
+    {
+      "rank": 7,
+      "spot": "Top 10",
+      "category": "restaurants",
+      "location": "India",
+      "mention_count": 1,
+      "trend_score": 73,
+      "sources": [
+        "google_trends"
+      ],
+      "sample_context": "best restaurants in india top 10",
+      "extracted_at": "2026-10-17T08:35:52.193815"
+    },
+    {
+      "rank": 8,
+      "spot": "Veg  In Mumbai",
+      "category": "restaurants",
+      "location": "India",
+      "mention_count": 1,
+      "trend_score": 73,
+      "sources": [
+        "google_trends"
+      ],
+      "sample_context": "must visit veg restaurants in mumbai",
+      "extracted_at": "2026-10-17T08:35:52.193815"
+    },
+    {
+      "rank": 9,
+      "spot": "Pune",
+      "category": "restaurants",
+      "location": "India",
+      "mention_count": 1,
+      "trend_score": 73,
+      "sources": [
+        "google_trends"
+      ],
+      "sample_context": "must visit restaurants in pune",
+      "extracted_at": "2026-10-17T08:35:52.193815"
+    },
+    {
+      "rank": 10,
+      "spot": "Ranking",
+      "category": "restaurants",
+      "location": "India",
+      "mention_count": 1,
+      "trend_score": 73,
+      "sources": [
+        "google_trends"
+      ],
+      "sample_context": "best restaurants in india ranking",
+      "extracted_at": "2026-10-17T08:35:52.193815"
+    },
+    {
+      "rank": 11,
+      "spot": "Mumbai",
+      "category": "restaurants",
+      "location": "India",
+      "mention_count": 1,
+      "trend_score": 73,
+      "sources": [
+        "google_trends"
+      ],
+      "sample_context": "must visit restaurants in mumbai",
+      "extracted_at": "2026-10-17T08:35:52.193815"
+    },
+    {
+      "rank": 12,
+      "spot": "Conde Nast",
+      "category": "restaurants",
+      "location": "India",
+      "mention_count": 1,
+      "trend_score": 73,
+      "sources": [
+        "google_trends"
+      ],
+      "sample_context": "best restaurants in india conde nast",
+      "extracted_at": "2026-10-17T08:35:52.193815"
+    },
+    {
+      "rank": 13,
+      "spot": "Restaurant Names",
+      "category": "restaurants",
+      "location": "India",
+      "mention_count": 1,
+      "trend_score": 73,
+      "sources": [
+        "google_trends"
+      ],
+      "sample_context": "trending restaurant names in india",
+      "extracted_at": "2026-10-17T08:35:52.193815"
+    },
+    {
+      "rank": 14,
+      "spot": "Veg  In Bangalore",
+      "category": "restaurants",
+      "location": "India",
+      "mention_count": 1,
+      "trend_score": 73,
+      "sources": [
+        "google_trends"
+      ],
+      "sample_context": "must visit veg restaurants in bangalore",
+      "extracted_at": "2026-10-17T08:35:52.193815"
+    },
+    {
+      "rank": 15,
+      "spot": "Habitat Centre",
+      "category": "restaurants",
+      "location": "India",
+      "mention_count": 1,
+      "trend_score": 73,
+      "sources": [
+        "google_trends"
+      ],
+      "sample_context": "best restaurants in india habitat centre",
+      "extracted_at": "2026-10-17T08:35:52.193815"
+    },
+    {
+      "rank": 16,
+      "spot": "Indianapolis Downtown",
+      "category": "restaurants",
+      "location": "India",
+      "mention_count": 1,
+      "trend_score": 73,
+      "sources": [
+        "google_trends"
+      ],
+      "sample_context": "top restaurants in indianapolis downtown",
+      "extracted_at": "2026-10-17T08:35:52.193815"
+    },
+    {
+      "rank": 17,
+      "spot": "Most Popular",
+      "category": "restaurants",
+      "location": "India",
+      "mention_count": 1,
+      "trend_score": 73,
+      "sources": [
+        "google_trends"
+      ],
+      "sample_context": "most popular restaurants in india",
+      "extracted_at": "2026-10-17T08:35:52.193815"
+    },
+    {
+      "rank": 18,
+      "spot": "Most Popular  In Indianapolis",
+      "category": "restaurants",
+      "location": "India",
+      "mention_count": 1,
+      "trend_score": 73,
+      "sources": [
+        "google_trends"
+      ],
+      "sample_context": "most popular restaurants in indianapolis",
+      "extracted_at": "2026-10-17T08:35:52.193815"
+    },
+    {
+      "rank": 19,
+      "spot": "Bloomington Indiana",
+      "category": "restaurants",
+      "location": "India",
+      "mention_count": 1,
+      "trend_score": 73,
+      "sources": [
+        "google_trends"
+      ],
+      "sample_context": "popular restaurants in bloomington indiana",
+      "extracted_at": "2026-10-17T08:35:52.193815"
+    },
+    {
+      "rank": 20,
+      "spot": "Good  In Indianapolis",
+      "category": "restaurants",
+      "location": "India",
+      "mention_count": 1,
+      "trend_score": 73,
+      "sources": [
+        "google_trends"
+      ],
+      "sample_context": "good restaurants in indianapolis",
+      "extracted_at": "2026-10-17T08:35:52.193815"
+    },
+    {
+      "rank": 21,
+      "spot": "Evansville Indiana",
+      "category": "restaurants",
+      "location": "India",
+      "mention_count": 1,
+      "trend_score": 73,
+      "sources": [
+        "google_trends"
+      ],
+      "sample_context": "popular restaurants in evansville indiana",
+      "extracted_at": "2026-10-17T08:35:52.193815"
+    }
+  ]
+}

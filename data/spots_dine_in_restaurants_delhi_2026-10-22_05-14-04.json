@@ -1,0 +1,222 @@
+{
+  "category": "dine in restaurants",
+  "location": "Delhi",
+  "sources": [
+    "instagram",
+    "facebook",
+    "google_maps",
+    "venues"
+  ],
+  "scraped_at": "2026-10-22T05:14:04.404665",
+  "total_spots": 16,
+  "spots": [
+    {
+      "rank": 1,
+      "spot": "Embassy Restaurant ( Samosa",
+      "category": "dine in restaurants",
+      "location": "Delhi",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Embassy Restaurant ( Samosa (Restaurant) located in Delhi",
+      "extracted_at": "2026-10-22T05:14:04.399656"
+    },
+    {
+      "rank": 2,
+      "spot": "Otb Courtyard",
+      "category": "dine in restaurants",
+      "location": "Delhi",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: OTB Courtyard (Restaurant) located in Delhi",
+      "extracted_at": "2026-10-22T05:14:04.399656"
+    },
+    {
+      "rank": 3,
+      "spot": "Cafe Mrp",
+      "category": "dine in restaurants",
+      "location": "Delhi",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Cafe MRP (Restaurant) located in Delhi",
+      "extracted_at": "2026-10-22T05:14:04.399656"
+    },
+    {
+      "rank": 4,
+      "spot": "Ganga Dhaba Area",
+      "category": "dine in restaurants",
+      "location": "Delhi",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Ganga Dhaba Area (Grass) located in Delhi",
+      "extracted_at": "2026-10-22T05:14:04.399656"
+    },
+    {
+      "rank": 5,
+      "spot": "Cafe Coffee Day",
+      "category": "dine in restaurants",
+      "location": "Delhi",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Cafe Coffee Day (Cafe) located in Delhi",
+      "extracted_at": "2026-10-22T05:14:04.399656"
+    },
+    {
+      "rank": 6,
+      "spot": "Barista",
+      "category": "dine in restaurants",
+      "location": "Delhi",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Barista (Cafe) located in Delhi",
+      "extracted_at": "2026-10-22T05:14:04.399656"
+    },
+    {
+      "rank": 7,
+      "spot": "Chai Point",
+      "category": "dine in restaurants",
+      "location": "Delhi",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Chai Point (Cafe) located in Delhi",
+      "extracted_at": "2026-10-22T05:14:04.399656"
+    },
+    {
+      "rank": 8,
+      "spot": "Wagh Bakri Tea Lounge",
+      "category": "dine in restaurants",
+      "location": "Delhi",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Wagh Bakri Tea Lounge (Cafe) located in Delhi",
+      "extracted_at": "2026-10-22T05:14:04.399656"
+    },
+    {
+      "rank": 9,
+      "spot": "Rajouri Garden",
+      "category": "dine in restaurants",
+      "location": "Delhi",
+      "mention_count": 2,
+      "trend_score": 66,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "✨🍃 𝐆𝐨𝐨𝐝 𝐅𝐨𝐨𝐝, 𝐆𝐨𝐨𝐝 𝐕𝐢𝐛𝐞𝐬 & 𝐀 𝐓𝐚𝐬𝐭𝐞 𝐎𝐟 𝐓𝐫𝐚𝐝𝐢𝐭𝐢𝐨𝐧! 🤎🍽️\n\nExploring 𝐒𝐀𝐍𝐀𝐓𝐀𝐍𝐀𝐌 in Rajouri Garden — where authentic Indian fla...",
+      "extracted_at": "2026-10-22T05:14:04.399656"
+    },
+    {
+      "rank": 10,
+      "spot": "The Sighri Cafe Janakpuri",
+      "category": "dine in restaurants",
+      "location": "Delhi",
+      "mention_count": 2,
+      "trend_score": 66,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "Janakpuri foodies, this one’s for you! 🔥🍗\n\nAaj hum पहुंचे The Sighri Cafe, Janakpuri — and yahan humne try kiya kuch ser...",
+      "extracted_at": "2026-10-22T05:14:04.399656"
+    },
+    {
+      "rank": 11,
+      "spot": "Sawan Park",
+      "category": "dine in restaurants",
+      "location": "Delhi",
+      "mention_count": 1,
+      "trend_score": 63,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "❤️ OUT OF STOCK? NOT OUT OF OPTIONS. 🔥\n\nAt Protein Nation, we don’t believe in saying just “Sorry, it’s unavailable.”\n\nW...",
+      "extracted_at": "2026-10-22T05:14:04.399656"
+    },
+    {
+      "rank": 12,
+      "spot": "Bazar Chitli Qabar",
+      "category": "dine in restaurants",
+      "location": "Delhi",
+      "mention_count": 1,
+      "trend_score": 63,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "DIL SE GUIDE | VOL. 04 | Delhi Ke Top 10 Kababs\n\n📍 10. Ghalib Kabab Corner\nServes Chicken & Mutton Kabab\nMasjid, Markazi...",
+      "extracted_at": "2026-10-22T05:14:04.399656"
+    },
+    {
+      "rank": 13,
+      "spot": "Gastronomic Kitchen",
+      "category": "dine in restaurants",
+      "location": "Delhi",
+      "mention_count": 1,
+      "trend_score": 63,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "Two spots, one proper food run in Kailash Colony. 🍽️✨\n\nStarted at Uncultured, then headed to Gastronomic Kitchen — tried...",
+      "extracted_at": "2026-10-22T05:14:04.399656"
+    },
+    {
+      "rank": 14,
+      "spot": "Ech Business Park",
+      "category": "dine in restaurants",
+      "location": "Delhi",
+      "mention_count": 1,
+      "trend_score": 63,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "24 घंटे मिलते हैं यहाँ Chole Bhature… और इन्हें खाने के लिए लोगों का मेला लगता है! 😍\n\nये है Civil Lines Wale Chole Bhatu...",
+      "extracted_at": "2026-10-22T05:14:04.399656"
+    },
+    {
+      "rank": 15,
+      "spot": "Amaare Breeze Bar",
+      "category": "dine in restaurants",
+      "location": "Delhi",
+      "mention_count": 1,
+      "trend_score": 63,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "📍Amaare Breeze Bar, Aurbindo Marg, Adchini, New Delhi\n\n( amaare delhi m cafe explore cafe hopping friends new places res...",
+      "extracted_at": "2026-10-22T05:14:04.399656"
+    },
+    {
+      "rank": 16,
+      "spot": "Cafe Lota",
+      "category": "dine in restaurants",
+      "location": "Delhi",
+      "mention_count": 1,
+      "trend_score": 63,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "My fav cafe in whole of Delhi-NCR!\nCafe Lota in Pragati Maidan is located inside Crafts Museum and serves Indian food wi...",
+      "extracted_at": "2026-10-22T05:14:04.399656"
+    }
+  ]
+}

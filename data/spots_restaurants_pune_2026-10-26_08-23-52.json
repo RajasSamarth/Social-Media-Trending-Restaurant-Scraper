@@ -1,0 +1,666 @@
+{
+  "category": "restaurants",
+  "location": "Pune",
+  "sources": [
+    "instagram",
+    "facebook",
+    "reddit",
+    "google_maps",
+    "google"
+  ],
+  "scraped_at": "2026-10-26T08:23:52.027185",
+  "total_spots": 50,
+  "spots": [
+    {
+      "rank": 1,
+      "spot": "Haldiram's Station",
+      "category": "restaurants",
+      "location": "Pune",
+      "mention_count": 1,
+      "trend_score": 87,
+      "sources": [
+        "google_maps"
+      ],
+      "sample_context": "Google Maps place: Haldiram's Pune Station - Platform No. 6, Side, Circulating Area, PUNE RAILWAY STATION, Tadiwala Rd, near DRM Office, Sangamvadi, Pune, Maharashtra 411001 | 4.7 | 11899 (https://www.google.com/maps/place/Haldiram%27s+Pune+Station/data=!4m7!3m6!1s0x3bc2c1a3ce6edfa1:0x97ade35eb4e64f8f!8m2!3d18.530279!4d73.8731734!16s%2Fg%2F11vklffvt_!19sChIJod9uzqPBwjsRj0_mtF7jrZc?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "extracted_at": "2026-10-26T08:23:51.963463"
+    },
+    {
+      "rank": 2,
+      "spot": "Vohuman Cafe",
+      "category": "restaurants",
+      "location": "Pune",
+      "mention_count": 2,
+      "trend_score": 82,
+      "sources": [
+        "google_maps",
+        "reddit"
+      ],
+      "sample_context": "Google Maps place: Vohuman Cafe - Millenium Star, Chatrapati Shahu Maharaj Rd, near Ruby Hall, Sangamvadi, Pune, Maharashtra 411001 | 4.3 | 15329 (https://www.google.com/maps/place/Vohuman+Cafe/data=!4m7!3m6!1s0x3bc2c0580f2b091d:0x17824b3c0a333279!8m2!3d18.5325972!4d73.8768405!16s%2Fg%2F1yfprvc1p!19sChIJHQkrD1jAwjsReTIzCjxLghc?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "extracted_at": "2026-10-26T08:23:51.963463"
+    },
+    {
+      "rank": 3,
+      "spot": "ZENZI Restaurant Cafe",
+      "category": "restaurants",
+      "location": "Pune",
+      "mention_count": 1,
+      "trend_score": 81,
+      "sources": [
+        "google_maps"
+      ],
+      "sample_context": "Google Maps place: ZENZI Restaurant Cafe - Dhole Patil Road,Next To Hotel Quality Inn Mint, behind Desai House, Pune, Maharashtra 411001 | 5.0 | 1119 (https://www.google.com/maps/place/ZENZI+Restaurant+Cafe/data=!4m7!3m6!1s0x3bc2c1f483072a41:0x1bfda927ae5b2fc3!8m2!3d18.5356005!4d73.8749616!16s%2Fg%2F11r3l78dwr!19sChIJQSoHg_TBwjsRwy9briep_Rs?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "extracted_at": "2026-10-26T08:23:51.963463"
+    },
+    {
+      "rank": 4,
+      "spot": "Savya Rasa",
+      "category": "restaurants",
+      "location": "Pune",
+      "mention_count": 1,
+      "trend_score": 81,
+      "sources": [
+        "google_maps"
+      ],
+      "sample_context": "Google Maps place: Savya Rasa - Gera Serenity Building, CTS No. 15, near Starbucks Cafe, Koregaon Park, Pune, Maharashtra 411001 | 4.5 | 4116 (https://www.google.com/maps/place/Savya+Rasa/data=!4m7!3m6!1s0x3bc2c0fddaed0f03:0x12deb40aec3cac92!8m2!3d18.5388527!4d73.8866766!16s%2Fg%2F11bwgw690p!19sChIJAw_t2v3AwjsRkqw87Aq03hI?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "extracted_at": "2026-10-26T08:23:51.963463"
+    },
+    {
+      "rank": 5,
+      "spot": "Vaishali Restaurant",
+      "category": "restaurants",
+      "location": "Pune",
+      "mention_count": 1,
+      "trend_score": 81,
+      "sources": [
+        "google_maps"
+      ],
+      "sample_context": "Google Maps place: Vaishali Restaurant - 1218/1, Ferguson College Rd, Ganeshwadi, Shivajinagar, Pune, Maharashtra 411004 | 4.3 | 18729 (https://www.google.com/maps/place/Vaishali+Restaurant/data=!4m7!3m6!1s0x3bc2bf0f2dfc1f77:0x91569070e0816020!8m2!3d18.5208789!4d73.841237!16s%2Fg%2F11j10vz1k5!19sChIJdx_8LQ-_wjsRIGCB4HCQVpE?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "extracted_at": "2026-10-26T08:23:51.963463"
+    },
+    {
+      "rank": 6,
+      "spot": "Sukanta Thali",
+      "category": "restaurants",
+      "location": "Pune",
+      "mention_count": 1,
+      "trend_score": 81,
+      "sources": [
+        "google_maps"
+      ],
+      "sample_context": "Google Maps place: Sukanta Thali - K. Ramchandra Sonaba Karpe Rd, Pulachi Wadi, Deccan Gymkhana, Pune, Maharashtra 411004 | 4.1 | 21702 (https://www.google.com/maps/place/Sukanta+Thali/@18.5168369,73.8441892,17z/data=!3m1!4b1!4m6!3m5!1s0x3bc2c07780ed2ca7:0x4fc848b31ccbab4e!8m2!3d18.5168369!4d73.8441892!16s%2Fg%2F1tgy_0t4?authuser=0&hl=en&entry=ttu&g_ep=EgoyMDI2MTAyMC4wIKXMDSoASAFQAw%3D%3D)",
+      "extracted_at": "2026-10-26T08:23:51.963463"
+    },
+    {
+      "rank": 7,
+      "spot": "George Restaurant",
+      "category": "restaurants",
+      "location": "Pune",
+      "mention_count": 1,
+      "trend_score": 81,
+      "sources": [
+        "google_maps"
+      ],
+      "sample_context": "Google Maps place: George Restaurant - 2436, General Thimayya Road, East St, Camp, Pune, Maharashtra 411001 | 4.1 | 17596 (https://www.google.com/maps/place/George+Restaurant/data=!4m7!3m6!1s0x3bc2c04fa7f55113:0x71f5938ce54115b4!8m2!3d18.5174086!4d73.8793602!16s%2Fg%2F1tj87wpf!19sChIJE1H1p0_AwjsRtBVB5YyT9XE?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "extracted_at": "2026-10-26T08:23:51.963463"
+    },
+    {
+      "rank": 8,
+      "spot": "Nusara Restaurant",
+      "category": "restaurants",
+      "location": "Pune",
+      "mention_count": 1,
+      "trend_score": 80,
+      "sources": [
+        "google_maps"
+      ],
+      "sample_context": "Google Maps place: Nusara Restaurant - 4.6 | 1739 (https://www.google.com/maps/place/Nusara+Restaurant/data=!4m7!3m6!1s0x3bc2c0812c3623cb:0xa9fbc62677c3d33d!8m2!3d18.5204641!4d73.843538!16s%2Fg%2F11byxh2lr3!19sChIJyyM2LIHAwjsRPdPDdybG-6k?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "extracted_at": "2026-10-26T08:23:51.963463"
+    },
+    {
+      "rank": 9,
+      "spot": "The Mills",
+      "category": "restaurants",
+      "location": "Pune",
+      "mention_count": 1,
+      "trend_score": 80,
+      "sources": [
+        "google_maps"
+      ],
+      "sample_context": "Google Maps place: The Mills - 5, Raja Bahadur Mill Rd, Behind Hotel Grand Sheraton, Sangamvadi, Pune, Maharashtra 411001 | 4.5 | 1373 (https://www.google.com/maps/place/The+Mills/data=!4m7!3m6!1s0x3bc2c109dadf6efd:0x95155f605ce5a6d8!8m2!3d18.5320614!4d73.8708819!16s%2Fg%2F11fl_nt0pz!19sChIJ_W7f2gnBwjsR2KblXGBfFZU?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "extracted_at": "2026-10-26T08:23:51.963463"
+    },
+    {
+      "rank": 10,
+      "spot": "Shabree Restaurant",
+      "category": "restaurants",
+      "location": "Pune",
+      "mention_count": 1,
+      "trend_score": 80,
+      "sources": [
+        "google_maps"
+      ],
+      "sample_context": "Google Maps place: Shabree Restaurant-Pune - 1199, 1A, behind Tukaram Paduka Temple, Shivajinagar, Pune, Maharashtra 411004 | 4.2 | 5309 (https://www.google.com/maps/place/Shabree+Restaurant-Pune/data=!4m7!3m6!1s0x3bc2bf809ebc9bdf:0x6070b950ffd406ab!8m2!3d18.5245066!4d73.8416289!16s%2Fg%2F11gfjbj7l1!19sChIJ35u8noC_wjsRqwbU_1C5cGA?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "extracted_at": "2026-10-26T08:23:51.963463"
+    },
+    {
+      "rank": 11,
+      "spot": "Spice Kitchen",
+      "category": "restaurants",
+      "location": "Pune",
+      "mention_count": 1,
+      "trend_score": 80,
+      "sources": [
+        "google_maps"
+      ],
+      "sample_context": "Google Maps place: Spice Kitchen - Lobby Level, West JW Marriott, Senapati Bapat Rd, Laxmi Society, Model Colony, Shivajinagar, Pune, Maharashtra 411016 | 4.4 | 3291 (https://www.google.com/maps/place/Spice+Kitchen/data=!4m7!3m6!1s0x3bc2bf7750b6353f:0xa46d9a759a66e680!8m2!3d18.5320462!4d73.8296485!16s%2Fg%2F1hd_n08qz!19sChIJPzW2UHe_wjsRgOZmmnWabaQ?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "extracted_at": "2026-10-26T08:23:51.963463"
+    },
+    {
+      "rank": 12,
+      "spot": "High Garden",
+      "category": "restaurants",
+      "location": "Pune",
+      "mention_count": 1,
+      "trend_score": 79,
+      "sources": [
+        "google_maps"
+      ],
+      "sample_context": "Google Maps place: High Garden - 8th Floor, Next Gen Avenue, Senapati Bapat Rd, near Icc Trade Tower, Bahiratwadi, Shivajinagar, Pune, Maharashtra 411016 | 4.4 | 1464 (https://www.google.com/maps/place/High+Garden/data=!4m7!3m6!1s0x3bc2bf02dc73734f:0x1e183e4f3b994c51!8m2!3d18.5346922!4d73.8279414!16s%2Fg%2F11qfr9h5kd!19sChIJT3Nz3AK_wjsRUUyZO08-GB4?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "extracted_at": "2026-10-26T08:23:51.963463"
+    },
+    {
+      "rank": 13,
+      "spot": "Coriander Kitchen",
+      "category": "restaurants",
+      "location": "Pune",
+      "mention_count": 1,
+      "trend_score": 78,
+      "sources": [
+        "google_maps"
+      ],
+      "sample_context": "Google Maps place: Coriander Kitchen - 4.3 | 868 (https://www.google.com/maps/place/Coriander+Kitchen/data=!4m7!3m6!1s0x3bc2c0f92a9e79d1:0xb93b509be1d64d57!8m2!3d18.5351!4d73.883051!16s%2Fg%2F11c13_rr5b!19sChIJ0XmeKvnAwjsRV03W4ZtQO7k?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "extracted_at": "2026-10-26T08:23:51.963463"
+    },
+    {
+      "rank": 14,
+      "spot": "Oxford Golf Resort",
+      "category": "restaurants",
+      "location": "Pune",
+      "mention_count": 5,
+      "trend_score": 52,
+      "sources": [
+        "facebook"
+      ],
+      "sample_context": "Oxford Golf Resort Pune August 20 · Some meals are remembered long after the last bite. At Oxford Golf Resort, dining is...",
+      "extracted_at": "2026-10-26T08:23:51.963463"
+    },
+    {
+      "rank": 15,
+      "spot": "Shree Sai Krupa Restaurant",
+      "category": "restaurants",
+      "location": "Pune",
+      "mention_count": 2,
+      "trend_score": 52,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "20km दूरून परत आलोय फक्त या authentic taste साठी! 🤤🔥\nCreamy Tandoori Chicken पासून Chicken Biryani, Caramel Pudding & re...",
+      "extracted_at": "2026-10-26T08:23:51.963463"
+    },
+    {
+      "rank": 16,
+      "spot": "Pan Asian Cafe",
+      "category": "restaurants",
+      "location": "Pune",
+      "mention_count": 4,
+      "trend_score": 50,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "Karve Nagar’s first authentic Pan Asian café!\n@uukii.cafe is serving the kind of food that keeps you planning your next...",
+      "extracted_at": "2026-10-26T08:23:51.963463"
+    },
+    {
+      "rank": 17,
+      "spot": "Camp Burger King",
+      "category": "restaurants",
+      "location": "Pune",
+      "mention_count": 1,
+      "trend_score": 50,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "🍔 Have you tried Camp Burger King Pune’s newly launched Papa Shaps Burger yet? 👀\n\nPriced at just ₹160, this burger comes...",
+      "extracted_at": "2026-10-26T08:23:51.963463"
+    },
+    {
+      "rank": 18,
+      "spot": "Aesthetic Pure Veg Restaurant",
+      "category": "restaurants",
+      "location": "Pune",
+      "mention_count": 1,
+      "trend_score": 50,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "Pune City’s Most aesthetic pure veg & Jain restaurant is serving an unlimited on-table buffet for just ₹549/- 🤍\n\nLocatio...",
+      "extracted_at": "2026-10-26T08:23:51.963463"
+    },
+    {
+      "rank": 19,
+      "spot": "Cafe Hopping",
+      "category": "restaurants",
+      "location": "Pune",
+      "mention_count": 3,
+      "trend_score": 48,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "Cafe in the middle of a forest in Pune🌿\n\n#pune #punecafe #punefood #punerestaurants #puneplaces \n\n(Hidden Cafe in Pune,...",
+      "extracted_at": "2026-10-26T08:23:51.963463"
+    },
+    {
+      "rank": 20,
+      "spot": "Basari Hotel Hadapsar",
+      "category": "restaurants",
+      "location": "Pune",
+      "mention_count": 3,
+      "trend_score": 48,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "Unlimited बासुंदी थाळी 😍\n@basari_pure_veg_and_snacs \n\nFor Contact - ‪9096772307‬\n\nUnlimited Thali only ₹250/- \n\nFollow @...",
+      "extracted_at": "2026-10-26T08:23:51.963463"
+    },
+    {
+      "rank": 21,
+      "spot": "T3 Cafe, Bavdhan",
+      "category": "restaurants",
+      "location": "Pune",
+      "mention_count": 3,
+      "trend_score": 48,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "I’ve found my go-to spot for Indori food in Pune! 🥹 The food, the warmth, and the sweetest staff — everything makes you...",
+      "extracted_at": "2026-10-26T08:23:51.963463"
+    },
+    {
+      "rank": 22,
+      "spot": "Restaurants Café Job",
+      "category": "restaurants",
+      "location": "Pune",
+      "mention_count": 2,
+      "trend_score": 47,
+      "sources": [
+        "facebook"
+      ],
+      "sample_context": "Facebook page: Restaurants Café Job Pune (https://www.facebook.com/people/Restaurants-Caf%C3%A9-Job-Pune/pfbid03532DDLsMWiCzvrkzk9Z417vk6tdSu3M1ivN15oqywhehA2HkPyS6bnek4DoBDAsal)",
+      "extracted_at": "2026-10-26T08:23:51.963463"
+    },
+    {
+      "rank": 23,
+      "spot": "Royal Theme Restaurant",
+      "category": "restaurants",
+      "location": "Pune",
+      "mention_count": 2,
+      "trend_score": 47,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "This fort-themed restaurant in Pune deserves a spot on your must-visit list! 👑\n\n📍Fort by Sahara, Wakad\n\n#punefoodie #pun...",
+      "extracted_at": "2026-10-26T08:23:51.963463"
+    },
+    {
+      "rank": 24,
+      "spot": "Hotel Central Park",
+      "category": "restaurants",
+      "location": "Pune",
+      "mention_count": 2,
+      "trend_score": 47,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "Caption 🍽️🔥\n\nअस्सल महाराष्ट्रीयन चव, रॉयल Ambiance आणि Comfortable Seating… सगळं काही एका ठिकाणी! 😍❤️\n\n🌶️ Masswadi Thali...",
+      "extracted_at": "2026-10-26T08:23:51.963463"
+    },
+    {
+      "rank": 25,
+      "spot": "The Pahadi Bistro",
+      "category": "restaurants",
+      "location": "Pune",
+      "mention_count": 2,
+      "trend_score": 47,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "🏔️ Craving authentic Nepali food in Pune?\n\nThe Pahadi Bistro is serving some amazing Nepali flavours that you shouldn’t...",
+      "extracted_at": "2026-10-26T08:23:51.963463"
+    },
+    {
+      "rank": 26,
+      "spot": "Train-Themed Restaurant",
+      "category": "restaurants",
+      "location": "Pune",
+      "mention_count": 2,
+      "trend_score": 47,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "POV: Your dinner comes with a train journey 🚂😍\nMaharashtra’s 1st Train-Themed Restaurant, right here in Pune! ✨\nWould yo...",
+      "extracted_at": "2026-10-26T08:23:51.963463"
+    },
+    {
+      "rank": 27,
+      "spot": "Karve Nagar Food",
+      "category": "restaurants",
+      "location": "Pune",
+      "mention_count": 2,
+      "trend_score": 47,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "Karve Nagar’s first authentic Pan Asian café!\n@uukii.cafe is serving the kind of food that keeps you planning your next...",
+      "extracted_at": "2026-10-26T08:23:51.963463"
+    },
+    {
+      "rank": 28,
+      "spot": "Hotel Sahil Sadashiv Peth",
+      "category": "restaurants",
+      "location": "Pune",
+      "mention_count": 2,
+      "trend_score": 47,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "🔥 Sadashiv Peth मधल्या Chicken Lovers साठी फक्त 3 दिवस!\n\n₹260 ची Chicken Kombdi-Vade Thali 🍗\nसोबत Bombil Fry Starter FRE...",
+      "extracted_at": "2026-10-26T08:23:51.963463"
+    },
+    {
+      "rank": 29,
+      "spot": "Karve Nagar Restaurants",
+      "category": "restaurants",
+      "location": "Pune",
+      "mention_count": 2,
+      "trend_score": 47,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "पुण्यातला हा वाढीव South Indian Spot तुम्ही ट्राय केलाय का? 😋🔥\n\nSouth Indian Food, South Indian Food Pune, Best South In...",
+      "extracted_at": "2026-10-26T08:23:51.963463"
+    },
+    {
+      "rank": 30,
+      "spot": "Quresh Qabila Restaurant",
+      "category": "restaurants",
+      "location": "Pune",
+      "mention_count": 2,
+      "trend_score": 47,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "Ep: 4 of exploring Pune food \n\nFinally found Bombay falooda in Pune😋😍\n\n@faloodae \n⏰1 pm- 1 am\n\nCheck highlights for menu...",
+      "extracted_at": "2026-10-26T08:23:51.963463"
+    },
+    {
+      "rank": 31,
+      "spot": "Hotel Shetkari",
+      "category": "restaurants",
+      "location": "Pune",
+      "mention_count": 2,
+      "trend_score": 47,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "Must Try Mutton Thali in Pune 😋 \n\n📌 Hotel Shetkari wada Velu Phata Khedshivapur Pune \n\nNon Veg Restaurant in Khed Shivap...",
+      "extracted_at": "2026-10-26T08:23:51.963463"
+    },
+    {
+      "rank": 32,
+      "spot": "Niramaya Veg Restaurant",
+      "category": "restaurants",
+      "location": "Pune",
+      "mention_count": 2,
+      "trend_score": 47,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "Dinner Buffet 599+ – A delightful spread of flavors paired with relaxing vibes and stylish interiors.\n\nFrom sizzling sta...",
+      "extracted_at": "2026-10-26T08:23:51.963463"
+    },
+    {
+      "rank": 33,
+      "spot": "West High Court Road, Civil Lines",
+      "category": "restaurants",
+      "location": "Pune",
+      "mention_count": 2,
+      "trend_score": 47,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "Purity Meets Brilliance!!\n\n📞 Call Now & Reserve Your Table: 7767002111 | 7767003444\n\n📍 Visit Us:\nMTDC Building, MLA Host...",
+      "extracted_at": "2026-10-26T08:23:51.963463"
+    },
+    {
+      "rank": 34,
+      "spot": "Piquant Restaurant",
+      "category": "restaurants",
+      "location": "Pune",
+      "mention_count": 2,
+      "trend_score": 47,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "BREAKING NEWS: The rumours are true! \n\nYou heard it here first—we are officially launching our Unlimited Buffet at Piqua...",
+      "extracted_at": "2026-10-26T08:23:51.963463"
+    },
+    {
+      "rank": 35,
+      "spot": "Palm Club",
+      "category": "restaurants",
+      "location": "Pune",
+      "mention_count": 2,
+      "trend_score": 47,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "Thane’s favorite spread has finally returned to its home. 🥘✨\n\nWhether it’s a long, leisurely lunch or a soulful dinner w...",
+      "extracted_at": "2026-10-26T08:23:51.963463"
+    },
+    {
+      "rank": 36,
+      "spot": "Vaibhav Hotel Saswad",
+      "category": "restaurants",
+      "location": "Pune",
+      "mention_count": 2,
+      "trend_score": 47,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "Come hungry. Leave happy.\n\nUnlimited welcome drinks. Unlimited starters. Unlimited mains. Unlimited desserts.\nPure veg i...",
+      "extracted_at": "2026-10-26T08:23:51.963463"
+    },
+    {
+      "rank": 37,
+      "spot": "Kitchen Team",
+      "category": "restaurants",
+      "location": "Pune",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "Namaskar Punekars! A huge thank you to everyone who commented on my last post. The response was incredible and made us even more excited to bring this café to life. As we're getting closer to opening, we're now looking for the people who'll help build it from day one. We're hiring: **Baristas** **Kitchen Team (Chef / Commis)** **Guest Experience Associates** This is a startup, so we're not looking for years of experience. Passion, curiosity, a positive attitude, and a willingness to learn matter far more than a polished résumé. Freshers and interns are absolutely welcome. We're looking for people who want to take ownership, grow with us, and help create a space where people genuinely enjoy spending time. If you're excited about specialty coffee, hospitality, and being part of building something from the ground up, we'd love to hear from you. If this sounds like someone you know, please t",
+      "extracted_at": "2026-10-26T08:23:51.963463"
+    },
+    {
+      "rank": 38,
+      "spot": "Baristas",
+      "category": "restaurants",
+      "location": "Pune",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "Namaskar Punekars! A huge thank you to everyone who commented on my last post. The response was incredible and made us even more excited to bring this café to life. As we're getting closer to opening, we're now looking for the people who'll help build it from day one. We're hiring: **Baristas** **Kitchen Team (Chef / Commis)** **Guest Experience Associates** This is a startup, so we're not looking for years of experience. Passion, curiosity, a positive attitude, and a willingness to learn matter far more than a polished résumé. Freshers and interns are absolutely welcome. We're looking for people who want to take ownership, grow with us, and help create a space where people genuinely enjoy spending time. If you're excited about specialty coffee, hospitality, and being part of building something from the ground up, we'd love to hear from you. If this sounds like someone you know, please t",
+      "extracted_at": "2026-10-26T08:23:51.963463"
+    },
+    {
+      "rank": 39,
+      "spot": "Egg Mayo Mustard",
+      "category": "restaurants",
+      "location": "Pune",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "It has to be Egg Mayo Mustard sauce Garlic sauce and some veg oil is what i feel",
+      "extracted_at": "2026-10-26T08:23:51.963463"
+    },
+    {
+      "rank": 40,
+      "spot": "Narrative",
+      "category": "restaurants",
+      "location": "Pune",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "I think they do. Both of them serve good food. Narrative is more chill, is less crowded, and has great ambiance. If you don't like Foo, you can go to Doolally, which is right across from it.",
+      "extracted_at": "2026-10-26T08:23:51.963463"
+    },
+    {
+      "rank": 41,
+      "spot": "Irish",
+      "category": "restaurants",
+      "location": "Pune",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "We went to Irish hotel in phoenix mall. Let me know if you want something near balewadi high street also",
+      "extracted_at": "2026-10-26T08:23:51.963463"
+    },
+    {
+      "rank": 42,
+      "spot": "Kairili Cafe",
+      "category": "restaurants",
+      "location": "Pune",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "instagram_ocr_llm"
+      ],
+      "sample_context": "kairili cafe",
+      "extracted_at": "2026-10-26T08:23:51.963463"
+    },
+    {
+      "rank": 43,
+      "spot": "Chicken Lover",
+      "category": "restaurants",
+      "location": "Pune",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "instagram_ocr_llm"
+      ],
+      "sample_context": "Chicken lover",
+      "extracted_at": "2026-10-26T08:23:51.963463"
+    },
+    {
+      "rank": 44,
+      "spot": "Krizanto Piman Nagar",
+      "category": "restaurants",
+      "location": "Pune",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "instagram_ocr_llm"
+      ],
+      "sample_context": "Krizanto Piman Nagar Pune",
+      "extracted_at": "2026-10-26T08:23:51.963463"
+    },
+    {
+      "rank": 45,
+      "spot": "Awadh Restaurants",
+      "category": "restaurants",
+      "location": "Pune",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "facebook"
+      ],
+      "sample_context": "Facebook page: Awadh Restaurants Pune (https://www.facebook.com/people/Awadh-Restaurants-Pune/pfbid0LQqJ8mqHSaeXCkX3WUvT37pvX8zaPXGchkZQ5GWkwJnnkYqn7CLT7FqHSqgU36Bbl)",
+      "extracted_at": "2026-10-26T08:23:51.963463"
+    },
+    {
+      "rank": 46,
+      "spot": "Utsav Restaurants",
+      "category": "restaurants",
+      "location": "Pune",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "facebook"
+      ],
+      "sample_context": "Facebook page: Utsav Restaurants Pune (https://www.facebook.com/utsav.restaurantspune)",
+      "extracted_at": "2026-10-26T08:23:51.963463"
+    },
+    {
+      "rank": 47,
+      "spot": "Annapurna Restaurants",
+      "category": "restaurants",
+      "location": "Pune",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "facebook"
+      ],
+      "sample_context": "Facebook page: Annapurna Restaurants (https://www.facebook.com/people/Annapurna-Restaurants/pfbid02kNrm17CaJJCgXznFeLLV63Nj6o2CnxoCwhv3kdGb1aVY5ZrPqxBXGcorZW2BCZdkl)",
+      "extracted_at": "2026-10-26T08:23:51.963463"
+    },
+    {
+      "rank": 48,
+      "spot": "Rajwada Restaurant Punvile",
+      "category": "restaurants",
+      "location": "Pune",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "facebook"
+      ],
+      "sample_context": "Facebook page: Rajwada Restaurant Pune punvile (https://www.facebook.com/rajwada.restaurant.pune.punvile)",
+      "extracted_at": "2026-10-26T08:23:51.963463"
+    },
+    {
+      "rank": 49,
+      "spot": "Ashapuri Restaurants",
+      "category": "restaurants",
+      "location": "Pune",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "facebook"
+      ],
+      "sample_context": "Facebook page: Ashapuri Restaurants (https://www.facebook.com/ashapuri.restaurants)",
+      "extracted_at": "2026-10-26T08:23:51.963463"
+    },
+    {
+      "rank": 50,
+      "spot": "Parampara Restaurants",
+      "category": "restaurants",
+      "location": "Pune",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "facebook"
+      ],
+      "sample_context": "Facebook page: Parampara Restaurants (https://www.facebook.com/people/Parampara-Restaurants/pfbid02CLRupJskEWN2xAjRYEPNTLgKUdn527ybeQZExTJWEWVQRK37LAqSCnk2Yt6MofTul)",
+      "extracted_at": "2026-10-26T08:23:51.963463"
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "category": "restaurants",
+  "location": "pune",
+  "sources": [
+    "instagram",
+    "facebook",
+    "google_maps"
+  ],
+  "scraped_at": "2026-10-21T17:07:16.702569",
+  "total_spots": 6,
+  "spots": [
+    {
+      "rank": 1,
+      "spot": "Resto Bar",
+      "category": "restaurants",
+      "location": "pune",
+      "mention_count": 4,
+      "trend_score": 72,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "Perfectly grilled…Perfectly plated!🍽️\n.\n.\n.\n\n[ Best Resto Bar, Tandoor Food, Pune Food, Kwality ]\n\n#PuneFoodies #Kwality...",
+      "extracted_at": "2026-10-21T17:07:16.605650"
+    },
+    {
+      "rank": 2,
+      "spot": "Shree Sai Krupa Restaurant",
+      "category": "restaurants",
+      "location": "pune",
+      "mention_count": 2,
+      "trend_score": 66,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "20km दूरून परत आलोय फक्त या authentic taste साठी! 🤤🔥\nCreamy Tandoori Chicken पासून Chicken Biryani, Caramel Pudding & re...",
+      "extracted_at": "2026-10-21T17:07:16.605650"
+    },
+    {
+      "rank": 3,
+      "spot": "Biz Park",
+      "category": "restaurants",
+      "location": "pune",
+      "mention_count": 2,
+      "trend_score": 66,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "If you’re a South Indian food lover, you should definitely check out this new spot in Viman Nagar! We recently visited B...",
+      "extracted_at": "2026-10-21T17:07:16.605650"
+    },
+    {
+      "rank": 4,
+      "spot": "Koregaon Park Walked",
+      "category": "restaurants",
+      "location": "pune",
+      "mention_count": 1,
+      "trend_score": 63,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "Lunch at Bastian, The Westin Pune, Koregaon Park\n\nWalked in without a reservation on a weekday — no cover charge and the...",
+      "extracted_at": "2026-10-21T17:07:16.605650"
+    },
+    {
+      "rank": 5,
+      "spot": "City Point Choupati",
+      "category": "restaurants",
+      "location": "pune",
+      "mention_count": 1,
+      "trend_score": 63,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "Sangali Special भेळपुरी In Pune 😍\n\n📍Sangali oli bhel, City Point Choupati,\nBhekrainagar, Hadapsar \n\nFollow @pune.metro.c...",
+      "extracted_at": "2026-10-21T17:07:16.605650"
+    },
+    {
+      "rank": 6,
+      "spot": "Aesthetic Pure Veg Restaurant",
+      "category": "restaurants",
+      "location": "pune",
+      "mention_count": 1,
+      "trend_score": 63,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "Pune City’s Most aesthetic pure veg & Jain restaurant is serving an unlimited on-table buffet for just ₹549/- 🤍\n\nLocatio...",
+      "extracted_at": "2026-10-21T17:07:16.605650"
+    }
+  ]
+}

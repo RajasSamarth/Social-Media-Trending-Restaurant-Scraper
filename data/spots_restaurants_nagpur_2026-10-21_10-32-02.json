@@ -1,0 +1,10 @@
+{
+  "category": "restaurants",
+  "location": "Nagpur",
+  "sources": [
+    "google_maps"
+  ],
+  "scraped_at": "2026-10-21T10:32:02.302610",
+  "total_spots": 0,
+  "spots": []
+}

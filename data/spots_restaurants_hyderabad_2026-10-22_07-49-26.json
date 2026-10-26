@@ -1,0 +1,366 @@
+{
+  "category": "restaurants",
+  "location": "Hyderabad",
+  "sources": [
+    "instagram",
+    "facebook",
+    "google_maps",
+    "google",
+    "venues"
+  ],
+  "scraped_at": "2026-10-22T07:49:26.796156",
+  "total_spots": 27,
+  "spots": [
+    {
+      "rank": 1,
+      "spot": "Angaara5 Restaurant",
+      "category": "restaurants",
+      "location": "Hyderabad",
+      "mention_count": 1,
+      "trend_score": 84,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Angaara5 Restaurant (Restaurant) located in Hyderabad",
+      "extracted_at": "2026-10-22T07:49:26.790351"
+    },
+    {
+      "rank": 2,
+      "spot": "Hotel Aadab",
+      "category": "restaurants",
+      "location": "Hyderabad",
+      "mention_count": 1,
+      "trend_score": 84,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Hotel Aadab (Restaurant) located in Hyderabad",
+      "extracted_at": "2026-10-22T07:49:26.790351"
+    },
+    {
+      "rank": 3,
+      "spot": "Hotel Shezan",
+      "category": "restaurants",
+      "location": "Hyderabad",
+      "mention_count": 1,
+      "trend_score": 84,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Hotel Shezan (Restaurant) located in Hyderabad",
+      "extracted_at": "2026-10-22T07:49:26.790351"
+    },
+    {
+      "rank": 4,
+      "spot": "Afgan Darbar Resturant",
+      "category": "restaurants",
+      "location": "Hyderabad",
+      "mention_count": 1,
+      "trend_score": 84,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Afgan Darbar Resturant (Restaurant) located in Hyderabad",
+      "extracted_at": "2026-10-22T07:49:26.790351"
+    },
+    {
+      "rank": 5,
+      "spot": "Taj Mahal Hotel",
+      "category": "restaurants",
+      "location": "Hyderabad",
+      "mention_count": 1,
+      "trend_score": 84,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Taj Mahal Hotel (Restaurant) located in Hyderabad",
+      "extracted_at": "2026-10-22T07:49:26.790351"
+    },
+    {
+      "rank": 6,
+      "spot": "Haritha Restaurant",
+      "category": "restaurants",
+      "location": "Hyderabad",
+      "mention_count": 1,
+      "trend_score": 84,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Haritha Restaurant (Restaurant) located in Hyderabad",
+      "extracted_at": "2026-10-22T07:49:26.790351"
+    },
+    {
+      "rank": 7,
+      "spot": "Hotel Fishland",
+      "category": "restaurants",
+      "location": "Hyderabad",
+      "mention_count": 1,
+      "trend_score": 84,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Hotel Fishland (Restaurant) located in Hyderabad",
+      "extracted_at": "2026-10-22T07:49:26.790351"
+    },
+    {
+      "rank": 8,
+      "spot": "Hotel Panchsheel Pakwaan",
+      "category": "restaurants",
+      "location": "Hyderabad",
+      "mention_count": 1,
+      "trend_score": 84,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Hotel Panchsheel Pakwaan (Restaurant) located in Hyderabad",
+      "extracted_at": "2026-10-22T07:49:26.790351"
+    },
+    {
+      "rank": 9,
+      "spot": "Hotel Sukha Sagara",
+      "category": "restaurants",
+      "location": "Hyderabad",
+      "mention_count": 1,
+      "trend_score": 84,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Hotel Sukha Sagara (Restaurant) located in Hyderabad",
+      "extracted_at": "2026-10-22T07:49:26.790351"
+    },
+    {
+      "rank": 10,
+      "spot": "Santhosh Dhaba",
+      "category": "restaurants",
+      "location": "Hyderabad",
+      "mention_count": 1,
+      "trend_score": 84,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Santhosh Dhaba (Restaurant) located in Hyderabad",
+      "extracted_at": "2026-10-22T07:49:26.790351"
+    },
+    {
+      "rank": 11,
+      "spot": "Deccan Orchid Restaurant",
+      "category": "restaurants",
+      "location": "Hyderabad",
+      "mention_count": 1,
+      "trend_score": 84,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Deccan Orchid Restaurant (Restaurant) located in Hyderabad",
+      "extracted_at": "2026-10-22T07:49:26.790351"
+    },
+    {
+      "rank": 12,
+      "spot": "Hotel Kamat",
+      "category": "restaurants",
+      "location": "Hyderabad",
+      "mention_count": 1,
+      "trend_score": 84,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Hotel Kamat (Restaurant) located in Hyderabad",
+      "extracted_at": "2026-10-22T07:49:26.790351"
+    },
+    {
+      "rank": 13,
+      "spot": "Himalaya Cafe",
+      "category": "restaurants",
+      "location": "Hyderabad",
+      "mention_count": 1,
+      "trend_score": 84,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Himalaya Cafe (Cafe) located in Hyderabad",
+      "extracted_at": "2026-10-22T07:49:26.790351"
+    },
+    {
+      "rank": 14,
+      "spot": "Marjan Hotel",
+      "category": "restaurants",
+      "location": "Hyderabad",
+      "mention_count": 1,
+      "trend_score": 84,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Marjan hotel (Cafe) located in Hyderabad",
+      "extracted_at": "2026-10-22T07:49:26.790351"
+    },
+    {
+      "rank": 15,
+      "spot": "Nilofer Cafe",
+      "category": "restaurants",
+      "location": "Hyderabad",
+      "mention_count": 1,
+      "trend_score": 84,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Nilofer Cafe (Cafe) located in Hyderabad",
+      "extracted_at": "2026-10-22T07:49:26.790351"
+    },
+    {
+      "rank": 16,
+      "spot": "Sitara Cafe",
+      "category": "restaurants",
+      "location": "Hyderabad",
+      "mention_count": 1,
+      "trend_score": 84,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Sitara Cafe (Cafe) located in Hyderabad",
+      "extracted_at": "2026-10-22T07:49:26.790351"
+    },
+    {
+      "rank": 17,
+      "spot": "Public Garden Road",
+      "category": "restaurants",
+      "location": "Hyderabad",
+      "mention_count": 1,
+      "trend_score": 84,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Public Garden Road (Cafe) located in Hyderabad",
+      "extracted_at": "2026-10-22T07:49:26.790351"
+    },
+    {
+      "rank": 18,
+      "spot": "Zam Zam Cafe",
+      "category": "restaurants",
+      "location": "Hyderabad",
+      "mention_count": 1,
+      "trend_score": 84,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Zam Zam Cafe (Cafe) located in Hyderabad",
+      "extracted_at": "2026-10-22T07:49:26.790351"
+    },
+    {
+      "rank": 19,
+      "spot": "Lucky Hotel",
+      "category": "restaurants",
+      "location": "Hyderabad",
+      "mention_count": 1,
+      "trend_score": 84,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Lucky Hotel (Cafe) located in Hyderabad",
+      "extracted_at": "2026-10-22T07:49:26.790351"
+    },
+    {
+      "rank": 20,
+      "spot": "Cafe 555",
+      "category": "restaurants",
+      "location": "Hyderabad",
+      "mention_count": 1,
+      "trend_score": 84,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Cafe 555 (Cafe) located in Hyderabad",
+      "extracted_at": "2026-10-22T07:49:26.790351"
+    },
+    {
+      "rank": 21,
+      "spot": "Hotel Astoria",
+      "category": "restaurants",
+      "location": "Hyderabad",
+      "mention_count": 1,
+      "trend_score": 84,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Hotel Astoria (Cafe) located in Hyderabad",
+      "extracted_at": "2026-10-22T07:49:26.790351"
+    },
+    {
+      "rank": 22,
+      "spot": "Coronation Cafe",
+      "category": "restaurants",
+      "location": "Hyderabad",
+      "mention_count": 1,
+      "trend_score": 84,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Coronation Cafe (Cafe) located in Hyderabad",
+      "extracted_at": "2026-10-22T07:49:26.790351"
+    },
+    {
+      "rank": 23,
+      "spot": "Cafe Ice Magic",
+      "category": "restaurants",
+      "location": "Hyderabad",
+      "mention_count": 1,
+      "trend_score": 84,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Cafe Ice Magic (Cafe) located in Hyderabad",
+      "extracted_at": "2026-10-22T07:49:26.790351"
+    },
+    {
+      "rank": 24,
+      "spot": "Adarsh Cafe",
+      "category": "restaurants",
+      "location": "Hyderabad",
+      "mention_count": 1,
+      "trend_score": 84,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Adarsh Cafe (Cafe) located in Hyderabad",
+      "extracted_at": "2026-10-22T07:49:26.790351"
+    },
+    {
+      "rank": 25,
+      "spot": "Sarvi Hotel",
+      "category": "restaurants",
+      "location": "Hyderabad",
+      "mention_count": 1,
+      "trend_score": 84,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Sarvi Hotel (Cafe) located in Hyderabad",
+      "extracted_at": "2026-10-22T07:49:26.790351"
+    },
+    {
+      "rank": 26,
+      "spot": "Cafe Coffee Day",
+      "category": "restaurants",
+      "location": "Hyderabad",
+      "mention_count": 1,
+      "trend_score": 84,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Cafe Coffee Day (Cafe) located in Hyderabad",
+      "extracted_at": "2026-10-22T07:49:26.790351"
+    },
+    {
+      "rank": 27,
+      "spot": "Cafe Sarvi",
+      "category": "restaurants",
+      "location": "Hyderabad",
+      "mention_count": 1,
+      "trend_score": 84,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Cafe Sarvi (Cafe) located in Hyderabad",
+      "extracted_at": "2026-10-22T07:49:26.790351"
+    }
+  ]
+}

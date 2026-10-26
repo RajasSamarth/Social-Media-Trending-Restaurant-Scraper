@@ -1,0 +1,958 @@
+{
+  "category": "restaurants",
+  "location": "Gurugram",
+  "sources": [
+    "instagram",
+    "facebook",
+    "google_maps",
+    "google"
+  ],
+  "scraped_at": "2026-10-22_09-39-47",
+  "count": 112,
+  "records": [
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Gurugram",
+      "query": "best restaurants in gurugram",
+      "rank": 1,
+      "value": 100,
+      "scraped_at": "2026-10-22T09:19:44.245055"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Gurugram",
+      "query": "best restaurants in gurugram for lunch",
+      "rank": 2,
+      "value": 95,
+      "scraped_at": "2026-10-22T09:19:44.245055"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Gurugram",
+      "query": "best restaurants in gurugram for dinner",
+      "rank": 3,
+      "value": 90,
+      "scraped_at": "2026-10-22T09:19:44.245055"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Gurugram",
+      "query": "best restaurants in gurugram haryana",
+      "rank": 4,
+      "value": 85,
+      "scraped_at": "2026-10-22T09:19:44.245055"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Gurugram",
+      "query": "best restaurants in gurugram haryana india",
+      "rank": 5,
+      "value": 80,
+      "scraped_at": "2026-10-22T09:19:44.245055"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Gurugram",
+      "query": "best restaurants in gurugram for couples",
+      "rank": 6,
+      "value": 75,
+      "scraped_at": "2026-10-22T09:19:44.245055"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Gurugram",
+      "query": "best restaurants in gurugram near me",
+      "rank": 7,
+      "value": 70,
+      "scraped_at": "2026-10-22T09:19:44.245055"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Gurugram",
+      "query": "best restaurants in gurugram reddit",
+      "rank": 8,
+      "value": 65,
+      "scraped_at": "2026-10-22T09:19:44.245055"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Gurugram",
+      "query": "best food in gurugram",
+      "rank": 9,
+      "value": 60,
+      "scraped_at": "2026-10-22T09:19:44.245055"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Gurugram",
+      "query": "good restaurants in gurugram",
+      "rank": 10,
+      "value": 55,
+      "scraped_at": "2026-10-22T09:19:44.245055"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Gurugram",
+      "query": "famous restaurants in gurugram",
+      "rank": 1,
+      "value": 100,
+      "scraped_at": "2026-10-22T09:19:44.622581"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Gurugram",
+      "query": "best restaurants in gurugram",
+      "rank": 2,
+      "value": 95,
+      "scraped_at": "2026-10-22T09:19:44.622581"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Gurugram",
+      "query": "best restaurants in gurugram for dinner",
+      "rank": 3,
+      "value": 90,
+      "scraped_at": "2026-10-22T09:19:44.622581"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Gurugram",
+      "query": "top restaurants in gurugram",
+      "rank": 4,
+      "value": 85,
+      "scraped_at": "2026-10-22T09:19:44.622581"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Gurugram",
+      "query": "best restaurants in gurugram haryana",
+      "rank": 5,
+      "value": 80,
+      "scraped_at": "2026-10-22T09:19:44.622581"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Gurugram",
+      "query": "best restaurants in gurugram for lunch",
+      "rank": 6,
+      "value": 75,
+      "scraped_at": "2026-10-22T09:19:44.622581"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Gurugram",
+      "query": "best restaurants in gurugram haryana india",
+      "rank": 7,
+      "value": 70,
+      "scraped_at": "2026-10-22T09:19:44.622581"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Gurugram",
+      "query": "famous places to eat in gurugram",
+      "rank": 8,
+      "value": 65,
+      "scraped_at": "2026-10-22T09:19:44.622581"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Gurugram",
+      "query": "best restaurants in gurugram for couples",
+      "rank": 9,
+      "value": 60,
+      "scraped_at": "2026-10-22T09:19:44.622581"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Gurugram",
+      "query": "popular restaurants in gurugram",
+      "rank": 10,
+      "value": 55,
+      "scraped_at": "2026-10-22T09:19:44.622581"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Gurugram",
+      "query": "top restaurants in gurugram",
+      "rank": 1,
+      "value": 100,
+      "scraped_at": "2026-10-22T09:19:45.002775"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Gurugram",
+      "query": "best restaurants in gurugram",
+      "rank": 2,
+      "value": 95,
+      "scraped_at": "2026-10-22T09:19:45.002775"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Gurugram",
+      "query": "good restaurants in gurugram",
+      "rank": 3,
+      "value": 90,
+      "scraped_at": "2026-10-22T09:19:45.002775"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Gurugram",
+      "query": "best restaurants in gurugram for dinner",
+      "rank": 4,
+      "value": 85,
+      "scraped_at": "2026-10-22T09:19:45.002775"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Gurugram",
+      "query": "fine dining restaurants in gurugram",
+      "rank": 5,
+      "value": 80,
+      "scraped_at": "2026-10-22T09:19:45.002775"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Gurugram",
+      "query": "best restaurants in gurugram haryana",
+      "rank": 6,
+      "value": 75,
+      "scraped_at": "2026-10-22T09:19:45.003292"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Gurugram",
+      "query": "best restaurants in gurugram for lunch",
+      "rank": 7,
+      "value": 70,
+      "scraped_at": "2026-10-22T09:19:45.003292"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Gurugram",
+      "query": "best restaurants in gurugram haryana india",
+      "rank": 8,
+      "value": 65,
+      "scraped_at": "2026-10-22T09:19:45.003292"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Gurugram",
+      "query": "best restaurants in gurugram for couples",
+      "rank": 9,
+      "value": 60,
+      "scraped_at": "2026-10-22T09:19:45.003292"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Gurugram",
+      "query": "best restaurants in gurugram near me",
+      "rank": 10,
+      "value": 55,
+      "scraped_at": "2026-10-22T09:19:45.003292"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "must visit restaurants in Gurugram",
+      "query": "must visit restaurants in gurugram",
+      "rank": 1,
+      "value": 100,
+      "scraped_at": "2026-10-22T09:19:45.455248"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "must visit restaurants in Gurugram",
+      "query": "must try restaurants in gurugram",
+      "rank": 2,
+      "value": 95,
+      "scraped_at": "2026-10-22T09:19:45.455248"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "must visit restaurants in Gurugram",
+      "query": "must try restaurants in gurgaon reddit",
+      "rank": 3,
+      "value": 90,
+      "scraped_at": "2026-10-22T09:19:45.455248"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Gurugram",
+      "query": "best restaurants in gurugram",
+      "rank": 1,
+      "value": 100,
+      "scraped_at": "2026-10-22T09:19:45.894879"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Gurugram",
+      "query": "best restaurants in gurugram for dinner",
+      "rank": 2,
+      "value": 95,
+      "scraped_at": "2026-10-22T09:19:45.894879"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Gurugram",
+      "query": "top restaurants in gurugram",
+      "rank": 3,
+      "value": 90,
+      "scraped_at": "2026-10-22T09:19:45.894879"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Gurugram",
+      "query": "famous restaurants in gurugram",
+      "rank": 4,
+      "value": 85,
+      "scraped_at": "2026-10-22T09:19:45.894879"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Gurugram",
+      "query": "best restaurants in gurugram haryana",
+      "rank": 5,
+      "value": 80,
+      "scraped_at": "2026-10-22T09:19:45.894879"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Gurugram",
+      "query": "best restaurants in gurugram for lunch",
+      "rank": 6,
+      "value": 75,
+      "scraped_at": "2026-10-22T09:19:45.894879"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Gurugram",
+      "query": "popular restaurants in gurgaon",
+      "rank": 7,
+      "value": 70,
+      "scraped_at": "2026-10-22T09:19:45.894879"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Gurugram",
+      "query": "top 10 restaurants in gurugram",
+      "rank": 8,
+      "value": 65,
+      "scraped_at": "2026-10-22T09:19:45.894879"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Gurugram",
+      "query": "best veg restaurants in gurugram",
+      "rank": 9,
+      "value": 60,
+      "scraped_at": "2026-10-22T09:19:45.894879"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Gurugram",
+      "query": "best italian restaurants in gurugram",
+      "rank": 10,
+      "value": 55,
+      "scraped_at": "2026-10-22T09:19:45.894879"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "trending restaurants in Gurugram",
+      "query": "popular restaurants in gurugram",
+      "rank": 1,
+      "value": 100,
+      "scraped_at": "2026-10-22T09:19:46.319964"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "trending restaurants in Gurugram",
+      "query": "trending restaurants in gurgaon",
+      "rank": 2,
+      "value": 95,
+      "scraped_at": "2026-10-22T09:19:46.319964"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "trending restaurants in Gurugram",
+      "query": "trending restaurants in delhi",
+      "rank": 3,
+      "value": 90,
+      "scraped_at": "2026-10-22T09:19:46.319964"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "trending restaurants in Gurugram",
+      "query": "trending restaurants in pune",
+      "rank": 4,
+      "value": 85,
+      "scraped_at": "2026-10-22T09:19:46.319964"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "trending restaurants in Gurugram",
+      "query": "restaurants in gr",
+      "rank": 5,
+      "value": 80,
+      "scraped_at": "2026-10-22T09:19:46.319964"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "gurugramrestaurants",
+      "text": "Contact Uploading & Non-Users",
+      "tag_description": "",
+      "scraped_at": "2026-10-22T09:20:01.358270"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "gurugramfoodie",
+      "text": "Contact Uploading & Non-Users",
+      "tag_description": "",
+      "scraped_at": "2026-10-22T09:20:21.387178"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "gurugrameats",
+      "text": "sakhuaahotel's profile picture",
+      "tag_description": "Watch short videos about gurugrameats from people around the world.",
+      "scraped_at": "2026-10-22T09:20:42.765817"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "gurugrameats",
+      "text": "A name loved for its rich flavours and comforting meals has arrived at a new destination. \n\nAman Chicken is now open at M3M IFC, serving its signature preparations that never miss the mark.\n\nDrop in for a satisfying lunch, an after-work meal, or a relaxed dinner plan.\nVisit today and savour flavours you already love, now closer than ever.\n\n#NowOpen #AmanChicken #M3MIFC #GurugramEats #FoodAtIFC\n\n(Aman Chicken, M3M IFC, Gurugram dining, comfort food, signature flavours, mall dining)",
+      "tag_description": "Watch short videos about gurugrameats from people around the world.",
+      "scraped_at": "2026-10-22T09:20:42.765817"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "gurugrameats",
+      "text": "m3m_ifc_official's profile picture",
+      "tag_description": "Watch short videos about gurugrameats from people around the world.",
+      "scraped_at": "2026-10-22T09:20:42.765817"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "gurugrameats",
+      "text": "Tulsi is finally here 🌿\nA thoughtfully curated 100% pure vegetarian restaurant with a proper Jain menu, now open at Elan Epic Mall, Tulip Chowk, Sector 70, Gurugram 🙏\n\nFrom complimentary cheese dhokla to flavour-packed starters, comfort-rich mains, refreshing regional drinks, and a soulful dessert — every dish at Tulsi celebrates pure veg dining done right.\n\nCalm vibes, authentic flavours, and a menu designed for mindful eating 💚\n\n📍 Tulsi – Elan Epic Mall, Tulip Chowk, Sector 70, Gurugram\n🏷️ @tulsi_elan_epic \n\n👉 Follow me for more curated food finds & honest recommendations 🍽️✨\n\n#TulsiRestaurant #PureVegGurugram #JainFoodFriendly\n#GurugramEats #ElanEpicMall\n\n[Tulsi Elan Epic Mall, pure veg restaurant in Gurugram, Jain menu restaurant Sector 70, Elan Epic Mall food, family dining Gurugram]",
+      "tag_description": "Watch short videos about gurugrameats from people around the world.",
+      "scraped_at": "2026-10-22T09:20:42.765817"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "gurugrameats",
+      "text": "foodie_gagzy's profile picture",
+      "tag_description": "Watch short videos about gurugrameats from people around the world.",
+      "scraped_at": "2026-10-22T09:20:42.765817"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "gurugrameats",
+      "text": "An elegant culinary escape for vegetarian food lovers — Tulsi, India Reimagined Pure Vegetarian at Elan Epic Mall, Gurugram, beautifully blends traditional Indian flavours with a refined, modern touch. 🌿✨\n\nFrom its soulful ambience to the thoughtfully curated menu by Chef Manoj Rai, every element reflects luxury, warmth, and authenticity — making it a must-visit for those who appreciate premium vegetarian dining.\n\n#TulsiExperience #PureVegetarianLuxury #GurugramEats #VegetarianDining #TulsiElanEpic #FoodLoversIndia #ModernIndianCuisine #FineDiningGurgaon #VegetarianHeaven #GurgaonFoodies\n\n[Tulsi India Reimagined, best vegetarian restaurant Gurgaon, fine dining vegetarian Gurgaon, Elan Epic Mall restaurants, Chef Manoj Rai, vegetarian fine dining India, modern Indian vegetarian cuisine, lux",
+      "tag_description": "Watch short videos about gurugrameats from people around the world.",
+      "scraped_at": "2026-10-22T09:20:42.765817"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "gurugrameats",
+      "text": "theghumakadbuddys's profile picture",
+      "tag_description": "Watch short videos about gurugrameats from people around the world.",
+      "scraped_at": "2026-10-22T09:20:42.765817"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "gurugrameats",
+      "text": "Singh Sahib, M3M Avenue, Gurugram\nSome meals stay with you—not just for flavour, but for how they make you feel.\nOur recent meal at Singh Sahib felt exactly like that.\n\nInspired by the power of the Maharajas and the finesse of the Nawabs, this is North Indian food that balances richness with restraint. The flavours are bold yet refined, indulgent yet thoughtful—each dish carrying echoes of royal kitchens, without feeling dated or heavy.\nWhat stands out is the experience. The ambience leans regal without being overdone, the plating feels intentional, and the food speaks for itself—comforting, familiar, but elevated. Singh Sahib doesn’t shout royalty; it wears it with quiet confidence.\n\nThis is the kind of place where you slow down, savour every bite, and let heritage do the talking.\n\nA meal",
+      "tag_description": "Watch short videos about gurugrameats from people around the world.",
+      "scraped_at": "2026-10-22T09:20:42.765817"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "gurugrameats",
+      "text": "namasteyculture's profile picture",
+      "tag_description": "Watch short videos about gurugrameats from people around the world.",
+      "scraped_at": "2026-10-22T09:20:42.765817"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "gurugrameats",
+      "text": "Discover the true taste of South India in Gurugram! 🌿✨\nFrom comforting classics to rich, flavourful specialties  @kanjivaraam is serving an experience that feels warm, authentic and absolutely unforgettable. 🍽️\n\n📍 Near M3M Golf Estate, Sector-65, Gurugram\n🥗 Pure-Veg • Premium • South Indian Dining\n\nBe part of the city’s newest dining buzz! 🔥\n📞 Reservations: +91 92052 93222\n\n#Kanjivaraam #GurugramEats #SouthIndianFood #NowServing",
+      "tag_description": "Watch short videos about gurugrameats from people around the world.",
+      "scraped_at": "2026-10-22T09:20:42.765817"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "gurugrameats",
+      "text": "whatsupgurgaon's profile picture",
+      "tag_description": "Watch short videos about gurugrameats from people around the world.",
+      "scraped_at": "2026-10-22T09:20:42.765817"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "gurugrameats",
+      "text": "Gurugram foodies, listen up! \n\n Ready for a Punjabi food explosion in Gurugram?  Hit up this spot for kulche with chana that'll transport you straight to the streets of Amritsar!  Soya Malai Chaap and Stuffed Mushroom Tikka? Game strong!  And if you're craving something crispy, Assorted Pakoda is your jam! 🍴 Punjabi Thali = Paisa Vasool alert! 💸 Pair it with a Cranberry Iced Cooler or Hazelnut Frappe. Clean vibes, delicious food, and staff that'll make you feel like family!  #PunjabiFood #GurugramEats #FoodieFun #foodzaggy",
+      "tag_description": "Watch short videos about gurugrameats from people around the world.",
+      "scraped_at": "2026-10-22T09:20:42.765817"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "gurugrameats",
+      "text": "foodzaggy's profile picture",
+      "tag_description": "Watch short videos about gurugrameats from people around the world.",
+      "scraped_at": "2026-10-22T09:20:42.765817"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "gurugrameats",
+      "text": "The authentic flavours of the South have found a new address. \nFrom soft idlis to crispy vadas and comforting south indian dishes, Kokum is now open at📍M3M 65th Avenue.\n\nDrop by for a meal that feels like home.\n\n#NowOpen #KokumAt65th #SouthIndianFlavours #FoodAtM3M65thAvenue\n\n(South Indian food, new restaurant, mall dining, comfort food, Gurugram eats)",
+      "tag_description": "Watch short videos about gurugrameats from people around the world.",
+      "scraped_at": "2026-10-22T09:20:42.765817"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "gurugrameats",
+      "text": "m3m_65thavenue_official's profile picture",
+      "tag_description": "Watch short videos about gurugrameats from people around the world.",
+      "scraped_at": "2026-10-22T09:20:42.765817"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "gurugrameats",
+      "text": "Visited KB2 Restaurant and tried their Chinese — hands down the best part of my meal 🥢✨\nLoved the flavours and the overall vibe.\nThey also offer a wide range of cuisines, so it’s perfect for everyone.\n\n📍 Ground Floor B, Tower-B, Unitech Cyber Park, Unit No. 10, Sector 39, Gurugram, Haryana 122003\n\n#KB2Restaurant #GurugramEats #CafeHopping #FoodieLife #ChineseFoodLover",
+      "tag_description": "Watch short videos about gurugrameats from people around the world.",
+      "scraped_at": "2026-10-22T09:20:42.765817"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "gurugrameats",
+      "text": "ayushgupta8018's profile picture",
+      "tag_description": "Watch short videos about gurugrameats from people around the world.",
+      "scraped_at": "2026-10-22T09:20:42.765817"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "gurugrameats",
+      "text": "Good food, warm lights, live music, and a winter menu that felt like home. Cyberhub evenings don’t get better than this. 🫶🏻\n📌 Save this spot for cozy winter dinners.\n\n[best North Indian food in CyberHub, best North Indian food in Gurugram, North Indian food in Gurgaon, must visit restaurant in CyberHub] #northindianfoodincyberhub #northindianfood #gurugrameats #instaepicure",
+      "tag_description": "Watch short videos about gurugrameats from people around the world.",
+      "scraped_at": "2026-10-22T09:20:42.765817"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "gurugrameats",
+      "text": "instaepicure's profile picture",
+      "tag_description": "Watch short videos about gurugrameats from people around the world.",
+      "scraped_at": "2026-10-22T09:20:42.765817"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "gurugrameats",
+      "text": "When food is pure, flavours speak louder 🤍\n100% Veg | No Onion | No Garlic\nA blessing for conscious eating in Gurugram 🌱\n\n#pureveg #foodie #food #satvikfood #vegetariandelight \n\nGurugramEats, GurgaonFoodies, GurgaonVeg, GurugramFoodGuide, GurgaonRestaurants, VegFoodLovers, HealthyEating, MindfulEating, IndianVegFood, FoodWithValues, InstaFoodIndia\nReelsIndia, VegOnly",
+      "tag_description": "Watch short videos about gurugrameats from people around the world.",
+      "scraped_at": "2026-10-22T09:20:42.765817"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "gurugrameats",
+      "text": "evaritika's profile picture",
+      "tag_description": "Watch short videos about gurugrameats from people around the world.",
+      "scraped_at": "2026-10-22T09:20:42.765817"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "gurugrameats",
+      "text": "#CTFinds Best Salad In Gurugram \n\nIn this episode of CT Finds, I explore 3 spots in Gurugram serving up fresh, flavorful salads 🥗. From the green toss at Pastiche to the Som Tom Thai at The Monk — and my personal fave, the creamy beetroot salad at Kiyoki — these places prove healthy eating doesn’t have to be boring.\n\n#CTFinds #GurugramEats #HealthyEats #SaladLove #CleanEating #GurgaonFoodie #FreshFlavors #HealthyCravings #FoodieFinds #SaladTrail",
+      "tag_description": "Watch short videos about gurugrameats from people around the world.",
+      "scraped_at": "2026-10-22T09:20:42.765817"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "gurugrameats",
+      "text": "curly.tales's profile picture",
+      "tag_description": "Watch short videos about gurugrameats from people around the world.",
+      "scraped_at": "2026-10-22T09:20:42.765817"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "gurugrameats",
+      "text": "Straight from Singapore to India 🇸🇬➡️🇮🇳✨\nThe famous Thai favourite — @sanookkitchen_india is now OPEN on Reach 3 Road, Gurugram 🌶️🍜\nAuthentic Thai flavours, global love, and all the hype—now closer than ever.\n#sanookkitchen #singaporefamous #thaifoodlovers #nowopeninindia #gurugrameats #reach3roads #globalflavours #foodiebuzz",
+      "tag_description": "Watch short videos about gurugrameats from people around the world.",
+      "scraped_at": "2026-10-22T09:20:42.765817"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "gurugrameats",
+      "text": "starving_stories's profile picture",
+      "tag_description": "Watch short videos about gurugrameats from people around the world.",
+      "scraped_at": "2026-10-22T09:20:42.765817"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "gurugrameats",
+      "text": "Found this newly opened cafe  in Sector 51, Gurugram – The Shrijee Cafe! \n\nIndulge in amazing food with Authentic Desi vibes that will transport your taste buds to heaven😍\nA must-visit spot for all food enthusiasts and cafe lovers❣️🤩\n\n#ShrijeeCafe #GurugramEats #DesiVibes #FoodieFinds #CafeCulture #Sector51 #FoodLovers #TasteOfIndia #CafeHopping #gurugramdiaries #instagram #instagramreels",
+      "tag_description": "Watch short videos about gurugrameats from people around the world.",
+      "scraped_at": "2026-10-22T09:20:42.765817"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "gurugrameats",
+      "text": "anisha_raichand's profile picture",
+      "tag_description": "Watch short videos about gurugrameats from people around the world.",
+      "scraped_at": "2026-10-22T09:20:42.765817"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "gurugrameats",
+      "text": "Where elegant interiors meet unforgettable flavours ✨\nSaahib isn’t just a place to eat — it’s a place to experience food, ambience, and moments worth revisiting.\n📞 Reservations & Orders: +91 92050 60258\n\n#Saahib #SaahibExperience #InteriorAndFood #RestaurantInteriors #FoodMeetsDesign FineDineVibes GurgaonFood GurugramEats FoodLovers RestaurantReel AestheticSpaces DiningExperience GoodFoodGoodVibes FoodAndAmbience",
+      "tag_description": "Watch short videos about gurugrameats from people around the world.",
+      "scraped_at": "2026-10-22T09:20:42.765817"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "gurugrameats",
+      "text": "saahibs.kitchen's profile picture",
+      "tag_description": "Watch short videos about gurugrameats from people around the world.",
+      "scraped_at": "2026-10-22T09:20:42.765817"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "gurugrameats",
+      "text": "Ever wondered what goes on behind the scenes at The Kachori Story? From fresh prep to perfect packing, every order is sealed with care and a whole lot of love! ❤️✨ #BehindTheKachori #FreshlyPacked #SealedWithCare #KachoriStory\n\nVisit now at:\n\n📍GF SHOP NO 15 SAPPHIRE SECTOR 83, Gurugram, -122002\n\n📍AIPL, Business Club, Sector 62, Gurugram\n\n📍 GF-183, Vyapar Kendra Rd, Block C, Sushant Lok Phase I, Sector 43, Gurugram\n \n📍GROUND FLOOR, DSS-148, Huda Market, Sector 46, Gurugram, Haryana 122003\n\nOr Order Online from Zomato or Swiggy \n\n#foodlovers #Rajasthanifood #Gurugram #GurugramEats #TasteOfIndia #FlavorsOfKachori #FoodBreak \n\nRajasthani food, food lovers, traditional dishes, authentic taste , kachori in gurugram,best food in gurgaon",
+      "tag_description": "Watch short videos about gurugrameats from people around the world.",
+      "scraped_at": "2026-10-22T09:20:42.765817"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "gurugramfood",
+      "text": "Steam, savour, repeat. The Dimsum Festival at YouMee is serving pure happiness. 🥟 \n📍Second floor, Airia Mall, Gurugram\n\n[airia mall, youmee, dimsum festival, asian cuisine, foodie heaven, mall dining, gurugram food, family outing, weekend plans, food festival, gourmet experience, mall restaurants, food lovers, dimsum lovers, culinary delight]",
+      "tag_description": "Watch short videos about gurugramfood from people around the world.",
+      "scraped_at": "2026-10-22T09:34:46.849141"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "gurugramfood",
+      "text": "airiamall's profile picture",
+      "tag_description": "Watch short videos about gurugramfood from people around the world.",
+      "scraped_at": "2026-10-22T09:34:46.849141"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "gurugramfood",
+      "text": "POV: You’re about to fall in love… spoon first. 🥄💖\n\n[Gurgaon Cafe, Gurgaon Cafes, Gurugram Cafe, Gurugram Cafes, Hidden Gems Gurgaon, Hidden Gems Gurugram, Hidden Spots, Gurgaon, Gurugram, Gurgaon Foodie, Gurugram Foodie, Gurgaon Food, Gurugram Food ]",
+      "tag_description": "Watch short videos about gurugramfood from people around the world.",
+      "scraped_at": "2026-10-22T09:34:46.849141"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "gurugramfood",
+      "text": "_caffebellaitalia_'s profile picture",
+      "tag_description": "Watch short videos about gurugramfood from people around the world.",
+      "scraped_at": "2026-10-22T09:34:46.849141"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "gurugramfood",
+      "text": "Where North Indian classics, take a delicious detour around Delhi - with a stylish Gurgaon stop!🥘\n𝐅𝐨𝐫 𝐑𝐞𝐬𝐞𝐫𝐯𝐚𝐭𝐢𝐨𝐧𝐬 : 9311283396, 9311283397\n\n[Gurgaon food, Gurgaon restaurants, modern Indian dining, gurugram cafe, gurugram restaurants, gurugram North Indian food, new restaurant in Gurgaon, gurugram food, Gurgaon food ]\n\n#ModernIndianCuisine \n#ChaatButMakeItGourmet #FoodWithFlair #PlatedElegance #IndianFoodReimagined #centraldelights #centraldelhi #minar #bhappedahotel",
+      "tag_description": "Watch short videos about gurugramfood from people around the world.",
+      "scraped_at": "2026-10-22T09:34:46.849141"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "gurugramfood",
+      "text": "centraldelhibyminar's profile picture",
+      "tag_description": "Watch short videos about gurugramfood from people around the world.",
+      "scraped_at": "2026-10-22T09:34:46.849141"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "gurugramfood",
+      "text": "Hidden Gems in Gurugram Episode-15\n📍Grills, Sector-23 Market, Gurgaon\n\nThey have one more outlet in Janak Puri District Centre and now they have opened up here with a lot of things on their menu. \n\nStarting from their steamed chicken momos which are their best sellers and handmade everyday. \nThey were so juicy that you are missing out if you haven’t had those. And their Malai Chaap was so creamy and very well balanced in flavours.\n\nOne thing that you should not miss here is their Kathi Kebab with Rumali Roti which is so tasty that the flavours will burst in your mouth.\n\nSo if you live near sector 23 market or planning to go anytime soon then you should definitely go to Grills and try their food <3\n\n#momos #malaichaap #chickentikka #chickenmomos #gurugram #gurgaon #gurgaonfoodie #gurugramfo",
+      "tag_description": "Watch short videos about gurugramfood from people around the world.",
+      "scraped_at": "2026-10-22T09:34:46.849141"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "gurugramfood",
+      "text": "foodbyjahnvi's profile picture",
+      "tag_description": "Watch short videos about gurugramfood from people around the world.",
+      "scraped_at": "2026-10-22T09:34:46.849141"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "gurugramfood",
+      "text": "@novy_ggn is all over Instagram, especially for how the Fri nights there look like, but I think I went in to just enjoy the food! \n\nif you’re here, don’t forget to try their Delhi Bombay Momo & Chicken Supreme, if a grilled chicken breast makes you happy <3 \n\nand the best part: \n\nif you like tiramisu & kunafa equally, then the pistachio tiramisu slice here is all you will ever need :)🫶\n\n[new in gurugram, newly opened in gurugaon, gurugaon finds, gurugram food, gurgaon food, modern indian, gurugaon restaurants, kunafa, tiramisu]",
+      "tag_description": "Watch short videos about gurugramfood from people around the world.",
+      "scraped_at": "2026-10-22T09:34:46.849141"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "gurugramfood",
+      "text": "siffatkaurarora's profile picture",
+      "tag_description": "Watch short videos about gurugramfood from people around the world.",
+      "scraped_at": "2026-10-22T09:34:46.849141"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "gurugramfood",
+      "text": "Mini Majnu Ka Tila in Gurgaon @nomisso_ \nWai wai Laphing, Thukpa, Jhol Momo and so many more Authentic Tibetan Food in Gurgaon 😌😋\n\n#laphing #waiwailaphing #jholmomo #thukpa #momos #momolover #chickenmomos #tibetanfood #gurgaonfood #gurugramfood #gurgaon #gurugram #gurgaonfoodie #gurugramfoodie \n\n[Tibetan Food in Gurgaon, Jhol Momo in Gurgaon, Thukpa in Gurgaon, Laphing in Gurgaon, Wai Wai Laphing in Gurgaon, Dimsums in Gurgaon, Momos in Gurgaon, Nepali Momos in Gurgaon, Tibetan Food in Gurugram, Jhol Momos, Thukpa, Laphing, Wai Wai Laphing, Momos, Momos Lovers, Momos in Gurgaon, Best Momos in Gurgaon, Gurgaon Food, Gurugram Food]",
+      "tag_description": "Watch short videos about gurugramfood from people around the world.",
+      "scraped_at": "2026-10-22T09:34:46.849141"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "gurugramfood",
+      "text": "The best Supper Club in town with @toontooniguha 🫶💛\n\n#supperclub #supperclubgurgaon #gurgaon #gurgaonfood #gurgaonfoodie \n\n[Supper Club Near me, Supper Club in Gurgaon, Supper Club in Delhi NCR, Supper Club in Gurugram, Best Supper Club, Bengali Supper Club, Get off the grid, Bengali Food, Gurgaon, Gurgaon Food, Gurgaon Blog, Experiences in Gurgaon, Gurgaon Blogger, Gurugram, Gurugram Food, Gurugram Blog, Experiences in Gurugram, Weekend Getaway]",
+      "tag_description": "Watch short videos about gurugramfood from people around the world.",
+      "scraped_at": "2026-10-22T09:34:46.849141"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "gurugramfood",
+      "text": "Did you know that removing Caffeine from your diet can reduce your will to live?🙂‍↔️\n\n#coffee #coffeelover #coffeeislife #gurgaoncafe #gurgaon \n\n[Coffee, Coffee is life, Coffee Lover, Gurgaon Cafe, Gurugram Cafe, Gurgaon Food, Gurugram Food, Coffee, Coffee lovers, Desserts, European Food, European Food in Gurgaon, Gurgaon Foodies]",
+      "tag_description": "Watch short videos about gurugramfood from people around the world.",
+      "scraped_at": "2026-10-22T09:34:46.849141"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "gurugramfood",
+      "text": "bricknbeancafekitchen's profile picture",
+      "tag_description": "Watch short videos about gurugramfood from people around the world.",
+      "scraped_at": "2026-10-22T09:34:46.849141"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "gurugramfood",
+      "text": "Corporate Baddies of Gurgaon, this one is for your Comfort Craving call✨ @pinkadrak is the best place to eat when it comes to freshly prepared food with the best ingredients.\n\nThis is what I tried and how it tasted- \n- Crispy Paneer Sticks, something that I absolutely love, perfect evening or movie snack😋\n- Adrak Elaichi Chai, this is literally the best, my parents loved it and you should try it too✨\n- Masala Idli and Homestyle Aloo Cheese Sandwich, this was so nostalgic like our tiffins in schooltime and even the taste was so good that I am craving while typing this caption🤤\n- Chilli Paneer Bowl with Hakka Noodles, loved the flavours, No MSG, No flavour enhancers but still tasted really good 👍 \n- Berry Shake, my favourite and trust me you will get addicted to it🙈\n\nThis isn’t just for Corp",
+      "tag_description": "Watch short videos about gurugramfood from people around the world.",
+      "scraped_at": "2026-10-22T09:34:46.849141"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "gurugramfood",
+      "text": "Juiciest Momos🥟in Gurgaon at @chimneysizzlers 😋\n\nNot your regular Chinese or Momo Spot, this is📍Chimney Sizzlers in Miracle Mile, Gurgaon and you should not miss their Chicken Momos, literally one of the best momos 🥟🤤\n\n#momos #momoslover #momosingurgaon #momosingurugram #chickenmomos #chickenmomo #gurgaonfood #gurugramfood #gurgaonfoodie #gurugramfoodie #chinesefood #chillichicken #chowmein #fy #fypage #fypreelsシ゚viralシ \n\n[Momos, Momos Lover, Chicken Momos, Pan Fried Momos, Juiciest Momos, Best Momos, Momos in Gurgaon, Momos in Gurugram, Chilli Chicken, Chowmein, Chinese Food, Gurgaon, Gurugram, Gurgaon Food, Gurugram Food]",
+      "tag_description": "Watch short videos about gurugramfood from people around the world.",
+      "scraped_at": "2026-10-22T09:34:46.849141"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "gurugramfood",
+      "text": "Me: Orders a Salad with Black Coffee ☕️🥗\nAlso me: \n\n#tiramisu #dessert #gurgaonfood #gurgaoncafe #europeanfood \n\n[Tiramisu, Dessert, Dessert Lovers, Gurgaon Cafe, Gurugram Cafe, Gurgaon Food, Gurugram Food, Coffee, Coffee lovers, Desserts, European Food, European Food in Gurgaon, Gurgaon Foodies]",
+      "tag_description": "Watch short videos about gurugramfood from people around the world.",
+      "scraped_at": "2026-10-22T09:34:46.849141"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "gurugramfood",
+      "text": "Mini Majnu Ka Tila in Gurgaon 📍Nomisso, Highstreet 52, Sector-52\nWai wai Laphing, Thukpa, Jhol Momo and so many more Authentic Tibetan Food in Gurgaon 😌😋\n\n#laphing #waiwailaphing #jholmomo #thukpa #momos #momolover #chickenmomos #tibetanfood #gurgaonfood #gurugramfood #gurgaon #gurugram #gurgaonfoodie #gurugramfoodie \n\n[Tibetan Food in Gurgaon, Jhol Momo in Gurgaon, Thukpa in Gurgaon, Laphing in Gurgaon, Wai Wai Laphing in Gurgaon, Dimsums in Gurgaon, Momos in Gurgaon, Nepali Momos in Gurgaon, Tibetan Food in Gurugram, Jhol Momos, Thukpa, Laphing, Wai Wai Laphing, Momos, Momos Lovers, Momos in Gurgaon, Best Momos in Gurgaon, Gurgaon Food, Gurugram Food]",
+      "tag_description": "Watch short videos about gurugramfood from people around the world.",
+      "scraped_at": "2026-10-22T09:34:46.849141"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "gurugramfood",
+      "text": "This and no one reminding me of calories🤌😌\n\n#gurgaoncafe #europeanfood #gurgaonfood #foryou #explore \n\n[Gurgaon Cafe, Gurugram Cafe, Gurgaon Food, Gurugram Food, Coffee, Coffee lovers, Desserts, European Food, European Food in Gurgaon, Gurgaon Foodies, For you, Explore]",
+      "tag_description": "Watch short videos about gurugramfood from people around the world.",
+      "scraped_at": "2026-10-22T09:34:46.849141"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "gurugramfood",
+      "text": "Gurgaon just got a new fine-dine gem and trust me, North Indian food lovers, this place is worth your visit💫\nThis is @theimperialspice.gurgaon \n\nWe started with the drinks; their Twist at the Imperial Spice a cranberry-mojito take, super refreshing🤤\nThen this Mango Julius, mango + vanilla ice cream — I wasn’t expecting it to be THIS good. But my favourite? The Kiwi Slush 🥝 Imagine a chuski turned into a mojito-style slushy. Absolute heaven.\n\nThey don’t just serve North Indian , they also have Continental and Asian that actually surprise you.\nThe chicken dimsums were juicy and flavourful, and the prawn tempuras with their sweet-spicy sauce were chef’s kiss.🤌🤌\n\nThen came the Indian starters; The Hyderabadi paneer tikka was incredibly soft, almost melt-in-mouth. And the Harissa chicken tikka?",
+      "tag_description": "Watch short videos about gurugramfood from people around the world.",
+      "scraped_at": "2026-10-22T09:34:46.849141"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "gurugramfood",
+      "text": "Do you like Matcha or Coffee more? \nLet us know on the poll👇\n\n#coffee #matcha #trend #trending #trendingreels \n\n[Coffee, Coffee Lovers, Matcha, Matcha Lovers, Trend, Trending, Trending Reels,Gurgaon Cafe, Gurugram Cafe, Gurgaon Food, Gurugram Food, Coffee, Coffee lovers, Desserts, European Food, European Food in Gurgaon, Gurgaon Foodies]",
+      "tag_description": "Watch short videos about gurugramfood from people around the world.",
+      "scraped_at": "2026-10-22T09:34:46.849141"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "gurugramfood",
+      "text": "@blackjack_india has launched these Crazy Mozzarella sticks that you need to try right now 🙌\n\nI thought these Blackjack Mozzarella Sticks are an until I tried it myself. So Blackjack in Galleria market is like my go-to place for Cheesy Fries 🍟 and Thick Shakes, and the vibe of this place is a 10 on 10. So if they have launched something new I had to give it a try🙌🤌\n\nThese mozzarella sticks are served with Arrabbiata sauce and just look at the cheese pull. The taste was definitely a 10 on 10 even the outer covering was so flavourful. Blackjack was the first place to launch Cheesy fries in Delhi and their Justin Bieber fries are the best 💯 \n\nEven the pizza here was so cheesy and tasty. And my favourite drink from Blackjack is their Chocolate Manhattan Fudge thick shake which is a must try! S",
+      "tag_description": "Watch short videos about gurugramfood from people around the world.",
+      "scraped_at": "2026-10-22T09:34:46.849141"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "gurugramfood",
+      "text": "Why is everyone so against sugar?\nWho was there for you when everything was wrong?\nIt wasn’t lettuce😪\n\n#coffee #dessert #europeanfood #gurgaoncafe #gurgaon \n\n[Coffee, Dessert, Dessert Lovers, Coffee Lovers, Gurgaon Cafe, Gurugram Cafe, Gurgaon Food, Gurugram Food, Coffee, Coffee lovers, Desserts, European Food, European Food in Gurgaon, Gurgaon Foodies]",
+      "tag_description": "Watch short videos about gurugramfood from people around the world.",
+      "scraped_at": "2026-10-22T09:34:46.849141"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "gurugramfood",
+      "text": "These 3 Breakfast spot in Sadar Bazar, Gurgaon are the OGs. But what’s the reality according to you? Let me know in the comments👇\n\n#cholebhature #kachori #bedmipuri #paneerpakoda #cholekulche #gulabjamun #gurgaonfood #gurugramfood #gurgaonfoodie #gurugramfoodie #gurgaonblogger #gurugramblogger #sadarbazar \n\n[Chole Bhature, Chole Bhature in Gurgaon, Kachori, Kachori in Gurgaon, Bedmi Puri, Bedmi Puri in Gurgaon, Chole Kulche, Chole Kulche in Gurgaon, Gulab Jamun, Breakfast in Gurgaon, Gurgaon Food, Gurugram Food]",
+      "tag_description": "Watch short videos about gurugramfood from people around the world.",
+      "scraped_at": "2026-10-22T09:34:46.849141"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "gurugramfood",
+      "text": "Gurgaon people, I think you’ve officially found a new South Indian spot to obsess over.\n\nThis is Bisy, and their menu is inspired by Bangalore-style food. It’s Gen Z–owned, and you can clearly feel that energy in the ambience and their cool merchandise corner.\n\nI honestly didn’t expect a South Indian place to serve such good hot chocolate and a filter coffee affogato, but here we are.\n\nHere’s what I tried and how it tasted.\n\nStarting with their special dosa, super crispy and exactly how a dosa should be, even after it cools down.\nThen came the Mulbagal Dosa a Bangalore specialty. Soft on the inside, crispy on the outside. Straight up 10 on 10.\n\nNext were the Mangalorean buns, and I genuinely did not want to stop eating them.\nThey were that good.\n\nOf course, I had to try the ghee roast That",
+      "tag_description": "Watch short videos about gurugramfood from people around the world.",
+      "scraped_at": "2026-10-22T09:34:46.849141"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "gurugramfood",
+      "text": "Therapy is expensive, our Cheesecake is not😌\n\n#cheesecake #dessert #dessertlovers #gurgaon #gurugram \n\n[Cheesecake, Blueberry Cheesecake, Strawberry Cheesecake, Dessert, Dessert Lover, Gurgaon Cafe, Gurugram Cafe, Gurgaon Food, Gurugram Food, Coffee, Coffee lovers, Desserts, European Food, European Food in Gurgaon, Gurgaon Foodies]",
+      "tag_description": "Watch short videos about gurugramfood from people around the world.",
+      "scraped_at": "2026-10-22T09:34:46.849141"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "gurugramfood",
+      "text": "Best Family Restaurant in Old Gurgaon @punjabidhani \n\nIf you are looking for the best family restaurant in Gurgaon then this video is for you. They have one of the best Butter Chicken in Gurgaon and their Chicken Rara is absolutely amazing.\n\nOh and the starters get a 10/10, the drinks were perfect to go with the food. You can also find some reviews from their regular customers. This is what we ordered:-\n✨Starters- Chicken tikka in Iron, Afghani Chicken, Chilli Chicken, Tiranga Paneer Tikka, Hara Bhara Kebab and Tandoori Motiyana Aloo\n✨Drinks- Blue Lagoon, Pineapple Punch, Rose Mojito and Blue Lemon\n✨Main Course- Butter Chicken, Kadhai Paneer, Palak Paneer, Dal Makhni and Bread Basket \n✨Desserts- Gulab Jamun, Kulfi\n\n✅They also have a party place which you can book for functions like Engagem",
+      "tag_description": "Watch short videos about gurugramfood from people around the world.",
+      "scraped_at": "2026-10-22T09:34:46.849141"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "gurugramfood",
+      "text": "Mini Rajasthan in Gurgaon with live music and Rajasthani interiors @ranisanrajasaggn \n\n#rajasthan #rajasthani #rajasthanifood #rajasthanithali #gurugram #gurgaon #gurgaonfoodie #gurugramfoodie #gurgaonblogger #gurgaonfood #gurugramblogger #gurugramfoodies #gurugramfood #gurugramdiaries #gurugramcity #gurgaoncity\n\n[Rajasthani Food in Gurgaon, Rajasthani Food in Gurugram, Rajasthani Food, Rajasthani Cuisine, Rajasthani Food near me, Rajasthani Thali, Authentic Rajasthani Food, Gurgaon, Gurugram, Gurgaon Food, Gurugram Food, Gurgaon Foodie, Gurugram Foodie, Gurgaon Foodies, Gurugram Foodies, Yummy Food, Indian Food, Indian foodie]",
+      "tag_description": "Watch short videos about gurugramfood from people around the world.",
+      "scraped_at": "2026-10-22T09:34:46.849141"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "gurugramfood",
+      "text": "Most Hidden Spot in Gurgaon with feels like Italy and with Private Dining Cabins🤩\n\n📍Caffe Bella Italia @caffebellaitaliagurgaon Gwal Pahari Road, Gurgaon \n\nLet me take you to the most hidden spot in Gurgaon which feels like you have entered Italy. And the drinks, food and deserts here are amazing. And they are one of the first cafes on Gwalpahari Road to have private dining cabins. This is Cafe Bella Italia on Gwalpahari Road just a few kilometers away from Golf Course road.\n\nNow let's get to tasting. I ordered their tomato brisket which had a really nice pesto flavour. This gets an 11 on 10. I also had their mixos pasta and margarita pizza and they were actually really good really authentic flavours.\nFor the drinks I ordered their Hakuna Matata which had an orange juice and watermelon moi",
+      "tag_description": "Watch short videos about gurugramfood from people around the world.",
+      "scraped_at": "2026-10-22T09:34:46.849141"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "gurugramfood",
+      "text": "@bangbangmomos bring the authentic taste of Nepalese momos to your homes in Gurgaon🥟😋\n\nThese are one of the best and juiciest Momos I have had in Gurgaon. And the best part, you can choose your own fillings and style of cooking. This is Bang Bang Momo, a Nepalese Momo brand and I ordered 4 different types of momos and they come with so many dips. \n\nStarting with my favorite Jhol momos, this was so good, so flavorful and so comforting, literally a 10 on 10. Moving on to these Pan Fried Chicken Momos, they are literally the perfect snacks for evening or midnight. Lastly, the classic Nepalese chicken momos with wheat covering and you can clearly see how juicy this was. I give this an 11 on 10. And this beetroot and feta cheese momos were surprisingly really really good✨\n\nI definitely recommen",
+      "tag_description": "Watch short videos about gurugramfood from people around the world.",
+      "scraped_at": "2026-10-22T09:34:46.849141"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bestrestaurantsgurugram",
+      "text": "Contact Uploading & Non-Users",
+      "tag_description": "",
+      "scraped_at": "2026-10-22T09:39:06.822701"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "gurugramdining",
+      "text": "Contact Uploading & Non-Users",
+      "tag_description": "",
+      "scraped_at": "2026-10-22T09:39:31.334782"
+    }
+  ]
+}

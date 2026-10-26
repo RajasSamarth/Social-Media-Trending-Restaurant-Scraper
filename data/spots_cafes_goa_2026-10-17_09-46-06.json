@@ -1,0 +1,623 @@
+{
+  "category": "cafes",
+  "location": "Goa",
+  "sources": [
+    "venues",
+    "google"
+  ],
+  "scraped_at": "2026-10-17T09:46:06.183778",
+  "total_spots": 47,
+  "spots": [
+    {
+      "rank": 1,
+      "spot": "Sangela Restaurant",
+      "category": "cafes",
+      "location": "Goa",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Sangela Restaurant (Restaurant) located in Goa",
+      "extracted_at": "2026-10-17T09:46:06.181608"
+    },
+    {
+      "rank": 2,
+      "spot": "Bollywood Cafe Bar & Restaurant",
+      "category": "cafes",
+      "location": "Goa",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Bollywood Cafe Bar & Restaurant (Restaurant) located in Goa",
+      "extracted_at": "2026-10-17T09:46:06.181608"
+    },
+    {
+      "rank": 3,
+      "spot": "Shilpa Restaurant",
+      "category": "cafes",
+      "location": "Goa",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Shilpa Restaurant (Restaurant) located in Goa",
+      "extracted_at": "2026-10-17T09:46:06.181608"
+    },
+    {
+      "rank": 4,
+      "spot": "Flora Family Restaurant & Pub",
+      "category": "cafes",
+      "location": "Goa",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Flora Family Restaurant & Pub (Restaurant) located in Goa",
+      "extracted_at": "2026-10-17T09:46:06.181608"
+    },
+    {
+      "rank": 5,
+      "spot": "Damodar",
+      "category": "cafes",
+      "location": "Goa",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Damodar (Restaurant) located in Goa",
+      "extracted_at": "2026-10-17T09:46:06.181608"
+    },
+    {
+      "rank": 6,
+      "spot": "Azavedo Bar & Restaurant",
+      "category": "cafes",
+      "location": "Goa",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Azavedo Bar & Restaurant (Restaurant) located in Goa",
+      "extracted_at": "2026-10-17T09:46:06.181608"
+    },
+    {
+      "rank": 7,
+      "spot": "Preeti Milena Udpi Resturant",
+      "category": "cafes",
+      "location": "Goa",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Preeti Milena Udpi Resturant (Restaurant) located in Goa",
+      "extracted_at": "2026-10-17T09:46:06.181608"
+    },
+    {
+      "rank": 8,
+      "spot": "Rowena",
+      "category": "cafes",
+      "location": "Goa",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Rowena (Restaurant) located in Goa",
+      "extracted_at": "2026-10-17T09:46:06.181608"
+    },
+    {
+      "rank": 9,
+      "spot": "Girish Family Restaurant & Bar",
+      "category": "cafes",
+      "location": "Goa",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Girish Family Restaurant & Bar (Restaurant) located in Goa",
+      "extracted_at": "2026-10-17T09:46:06.181608"
+    },
+    {
+      "rank": 10,
+      "spot": "Chicken Planet",
+      "category": "cafes",
+      "location": "Goa",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Chicken Planet (Restaurant) located in Goa",
+      "extracted_at": "2026-10-17T09:46:06.181608"
+    },
+    {
+      "rank": 11,
+      "spot": "Shree Chaitanya Veg Treat",
+      "category": "cafes",
+      "location": "Goa",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Shree Chaitanya Veg Treat (Restaurant) located in Goa",
+      "extracted_at": "2026-10-17T09:46:06.181608"
+    },
+    {
+      "rank": 12,
+      "spot": "Wild West Bar N Restaurant",
+      "category": "cafes",
+      "location": "Goa",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Wild West Bar n Restaurant (Restaurant) located in Goa",
+      "extracted_at": "2026-10-17T09:46:06.181608"
+    },
+    {
+      "rank": 13,
+      "spot": "Joshua",
+      "category": "cafes",
+      "location": "Goa",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Joshua (Restaurant) located in Goa",
+      "extracted_at": "2026-10-17T09:46:06.181608"
+    },
+    {
+      "rank": 14,
+      "spot": "Laxmi",
+      "category": "cafes",
+      "location": "Goa",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Laxmi (Restaurant) located in Goa",
+      "extracted_at": "2026-10-17T09:46:06.181608"
+    },
+    {
+      "rank": 15,
+      "spot": "Royal Roses",
+      "category": "cafes",
+      "location": "Goa",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Royal Roses (Restaurant) located in Goa",
+      "extracted_at": "2026-10-17T09:46:06.181608"
+    },
+    {
+      "rank": 16,
+      "spot": "Udupi Restaurant",
+      "category": "cafes",
+      "location": "Goa",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Udupi Restaurant (Restaurant) located in Goa",
+      "extracted_at": "2026-10-17T09:46:06.181608"
+    },
+    {
+      "rank": 17,
+      "spot": "Joja Corner",
+      "category": "cafes",
+      "location": "Goa",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Joja Corner (Restaurant) located in Goa",
+      "extracted_at": "2026-10-17T09:46:06.181608"
+    },
+    {
+      "rank": 18,
+      "spot": "The World Famous Decades Bar, Agar Vaddo",
+      "category": "cafes",
+      "location": "Goa",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: The World Famous Decades Bar, Agar Vaddo (Restaurant) located in Goa",
+      "extracted_at": "2026-10-17T09:46:06.181608"
+    },
+    {
+      "rank": 19,
+      "spot": "Chandra Cafe",
+      "category": "cafes",
+      "location": "Goa",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Chandra cafe (Cafe) located in Goa",
+      "extracted_at": "2026-10-17T09:46:06.181608"
+    },
+    {
+      "rank": 20,
+      "spot": "Mandar",
+      "category": "cafes",
+      "location": "Goa",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Mandar (Cafe) located in Goa",
+      "extracted_at": "2026-10-17T09:46:06.181608"
+    },
+    {
+      "rank": 21,
+      "spot": "Himalaya",
+      "category": "cafes",
+      "location": "Goa",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Himalaya (Cafe) located in Goa",
+      "extracted_at": "2026-10-17T09:46:06.181608"
+    },
+    {
+      "rank": 22,
+      "spot": "Shree Santosh Family Dhaba",
+      "category": "cafes",
+      "location": "Goa",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Shree Santosh Family Dhaba (Restaurant) located in Goa",
+      "extracted_at": "2026-10-17T09:46:06.181608"
+    },
+    {
+      "rank": 23,
+      "spot": "Satkar Dhaba",
+      "category": "cafes",
+      "location": "Goa",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Satkar dhaba (Restaurant) located in Goa",
+      "extracted_at": "2026-10-17T09:46:06.181608"
+    },
+    {
+      "rank": 24,
+      "spot": "Punjabi Dhaba",
+      "category": "cafes",
+      "location": "Goa",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Punjabi dhaba (Restaurant) located in Goa",
+      "extracted_at": "2026-10-17T09:46:06.181608"
+    },
+    {
+      "rank": 25,
+      "spot": "Roadside Dhaba",
+      "category": "cafes",
+      "location": "Goa",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Roadside dhaba (Cafe) located in Goa",
+      "extracted_at": "2026-10-17T09:46:06.181608"
+    },
+    {
+      "rank": 26,
+      "spot": "Urban Dhaba",
+      "category": "cafes",
+      "location": "Goa",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Urban dhaba (Fast Food) located in Goa",
+      "extracted_at": "2026-10-17T09:46:06.181608"
+    },
+    {
+      "rank": 27,
+      "spot": "Dhaba@Gox",
+      "category": "cafes",
+      "location": "Goa",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Dhaba@GOX (Restaurant) located in Goa",
+      "extracted_at": "2026-10-17T09:46:06.181608"
+    },
+    {
+      "rank": 28,
+      "spot": "Happy Punjab Dhaba Bar And Restaurant",
+      "category": "cafes",
+      "location": "Goa",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Happy Punjab Dhaba Bar and Restaurant (Restaurant) located in Goa",
+      "extracted_at": "2026-10-17T09:46:06.181608"
+    },
+    {
+      "rank": 29,
+      "spot": "Dhaba @ Gox",
+      "category": "cafes",
+      "location": "Goa",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Dhaba @ GOX (Restaurant) located in Goa",
+      "extracted_at": "2026-10-17T09:46:06.181608"
+    },
+    {
+      "rank": 30,
+      "spot": "Rajasthani Restaurant & Dhaba",
+      "category": "cafes",
+      "location": "Goa",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Rajasthani Restaurant & Dhaba (Restaurant) located in Goa",
+      "extracted_at": "2026-10-17T09:46:06.181608"
+    },
+    {
+      "rank": 31,
+      "spot": "Bangalore Bakery",
+      "category": "cafes",
+      "location": "Goa",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Bangalore bakery (Bakery) located in Goa",
+      "extracted_at": "2026-10-17T09:46:06.181608"
+    },
+    {
+      "rank": 32,
+      "spot": "Milu",
+      "category": "cafes",
+      "location": "Goa",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Milu (Bakery) located in Goa",
+      "extracted_at": "2026-10-17T09:46:06.181608"
+    },
+    {
+      "rank": 33,
+      "spot": "Vailankanni Bakery",
+      "category": "cafes",
+      "location": "Goa",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Vailankanni Bakery (Bakery) located in Goa",
+      "extracted_at": "2026-10-17T09:46:06.181608"
+    },
+    {
+      "rank": 34,
+      "spot": "Must Go Cafes",
+      "category": "cafes",
+      "location": "Goa",
+      "mention_count": 1,
+      "trend_score": 81,
+      "sources": [
+        "google_trends"
+      ],
+      "sample_context": "must go cafes in goa",
+      "extracted_at": "2026-10-17T09:46:06.181608"
+    },
+    {
+      "rank": 35,
+      "spot": "10 Cafes",
+      "category": "cafes",
+      "location": "Goa",
+      "mention_count": 1,
+      "trend_score": 75,
+      "sources": [
+        "google_trends"
+      ],
+      "sample_context": "top 10 cafes in goa",
+      "extracted_at": "2026-10-17T09:46:06.181608"
+    },
+    {
+      "rank": 36,
+      "spot": "Most Popular Cafes",
+      "category": "cafes",
+      "location": "Goa",
+      "mention_count": 1,
+      "trend_score": 75,
+      "sources": [
+        "google_trends"
+      ],
+      "sample_context": "most popular cafes in goa",
+      "extracted_at": "2026-10-17T09:46:06.181608"
+    },
+    {
+      "rank": 37,
+      "spot": "Cool Cafes",
+      "category": "cafes",
+      "location": "Goa",
+      "mention_count": 1,
+      "trend_score": 69,
+      "sources": [
+        "google_trends"
+      ],
+      "sample_context": "cool cafes in goa",
+      "extracted_at": "2026-10-17T09:46:06.181608"
+    },
+    {
+      "rank": 38,
+      "spot": "Cafes And Restaurants",
+      "category": "cafes",
+      "location": "Goa",
+      "mention_count": 1,
+      "trend_score": 69,
+      "sources": [
+        "google_trends"
+      ],
+      "sample_context": "must visit cafes and restaurants in goa",
+      "extracted_at": "2026-10-17T09:46:06.181608"
+    },
+    {
+      "rank": 39,
+      "spot": "10 Cafes In With A View",
+      "category": "cafes",
+      "location": "Goa",
+      "mention_count": 1,
+      "trend_score": 69,
+      "sources": [
+        "google_trends"
+      ],
+      "sample_context": "top 10 cafes in goa with a view",
+      "extracted_at": "2026-10-17T09:46:06.181608"
+    },
+    {
+      "rank": 40,
+      "spot": "Trending Restaurants",
+      "category": "cafes",
+      "location": "Goa",
+      "mention_count": 1,
+      "trend_score": 69,
+      "sources": [
+        "google_trends"
+      ],
+      "sample_context": "top trending restaurants in goa",
+      "extracted_at": "2026-10-17T09:46:06.181608"
+    },
+    {
+      "rank": 41,
+      "spot": "Cafés",
+      "category": "cafes",
+      "location": "Goa",
+      "mention_count": 1,
+      "trend_score": 63,
+      "sources": [
+        "web_trends"
+      ],
+      "sample_context": "Best Cafés in Goa , India: Find Tripadvisor traveller reviews of Goa Cafés and search by price, location, and more....",
+      "extracted_at": "2026-10-17T09:46:06.181608"
+    },
+    {
+      "rank": 42,
+      "spot": "Palolem",
+      "category": "cafes",
+      "location": "Goa",
+      "mention_count": 1,
+      "trend_score": 63,
+      "sources": [
+        "web_trends"
+      ],
+      "sample_context": "An open-air cafe built like a shack to reflect the real Goan essence, Cafe Inn is one of the best cafes in Goa for hangi...",
+      "extracted_at": "2026-10-17T09:46:06.181608"
+    },
+    {
+      "rank": 43,
+      "spot": "Cafe Inn",
+      "category": "cafes",
+      "location": "Goa",
+      "mention_count": 1,
+      "trend_score": 63,
+      "sources": [
+        "web_trends"
+      ],
+      "sample_context": "An open-air cafe built like a shack to reflect the real Goan essence, Cafe Inn is one of the best cafes in Goa for hangi...",
+      "extracted_at": "2026-10-17T09:46:06.181608"
+    },
+    {
+      "rank": 44,
+      "spot": "Anjuna",
+      "category": "cafes",
+      "location": "Goa",
+      "mention_count": 1,
+      "trend_score": 63,
+      "sources": [
+        "web_trends"
+      ],
+      "sample_context": "The best cafes in Goa for 2026 — Assagao brunch, Anjuna coffee, digital-nomad spots & hidden South Goa gems. Full guide...",
+      "extracted_at": "2026-10-17T09:46:06.181608"
+    },
+    {
+      "rank": 45,
+      "spot": "The Ultimate Cafe Guide",
+      "category": "cafes",
+      "location": "Goa",
+      "mention_count": 1,
+      "trend_score": 63,
+      "sources": [
+        "web_trends"
+      ],
+      "sample_context": "Top 5 Cafes in Goa - The Ultimate Cafe Guide for Food Lovers Goa is much more than beaches, nightlife, and water sports....",
+      "extracted_at": "2026-10-17T09:46:06.181608"
+    },
+    {
+      "rank": 46,
+      "spot": "Food Lovers",
+      "category": "cafes",
+      "location": "Goa",
+      "mention_count": 1,
+      "trend_score": 63,
+      "sources": [
+        "web_trends"
+      ],
+      "sample_context": "Top 5 Cafes in Goa - The Ultimate Cafe Guide for Food Lovers Goa is much more than beaches, nightlife, and water sports....",
+      "extracted_at": "2026-10-17T09:46:06.181608"
+    },
+    {
+      "rank": 47,
+      "spot": "Travelbeloved.In/17-Best-Cafes-In--For-Amazing-Experiences",
+      "category": "cafes",
+      "location": "Goa",
+      "mention_count": 1,
+      "trend_score": 63,
+      "sources": [
+        "web_trends"
+      ],
+      "sample_context": "travelbeloved.in/17-best-cafes-in-goa-for-amazing-experiences/...",
+      "extracted_at": "2026-10-17T09:46:06.181608"
+    }
+  ]
+}

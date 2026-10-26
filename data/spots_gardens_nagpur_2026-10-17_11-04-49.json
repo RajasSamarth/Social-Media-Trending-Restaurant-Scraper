@@ -1,0 +1,663 @@
+{
+  "category": "gardens",
+  "location": "Nagpur",
+  "sources": [
+    "venues",
+    "google"
+  ],
+  "scraped_at": "2026-10-17T11:04:49.509134",
+  "total_spots": 50,
+  "spots": [
+    {
+      "rank": 1,
+      "spot": "Nit Garden",
+      "category": "gardens",
+      "location": "Nagpur",
+      "mention_count": 3,
+      "trend_score": 87,
+      "sources": [
+        "web_trends",
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: NIT Garden (Park) located in Nagpur",
+      "extracted_at": "2026-10-17T11:04:49.505251"
+    },
+    {
+      "rank": 2,
+      "spot": "Satpuda Botanical Garden",
+      "category": "gardens",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Satpuda Botanical Garden (Park) located in Nagpur",
+      "extracted_at": "2026-10-17T11:04:49.505251"
+    },
+    {
+      "rank": 3,
+      "spot": "Ambazari Garden",
+      "category": "gardens",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Ambazari Garden (Park) located in Nagpur",
+      "extracted_at": "2026-10-17T11:04:49.505251"
+    },
+    {
+      "rank": 4,
+      "spot": "Telankhedi Garden",
+      "category": "gardens",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Telankhedi Garden (Park) located in Nagpur",
+      "extracted_at": "2026-10-17T11:04:49.505251"
+    },
+    {
+      "rank": 5,
+      "spot": "Seminary Hills",
+      "category": "gardens",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Seminary Hills (Park) located in Nagpur",
+      "extracted_at": "2026-10-17T11:04:49.505251"
+    },
+    {
+      "rank": 6,
+      "spot": "Krazy Castle Amusement Park",
+      "category": "gardens",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Krazy Castle Amusement Park (Park) located in Nagpur",
+      "extracted_at": "2026-10-17T11:04:49.505251"
+    },
+    {
+      "rank": 7,
+      "spot": "Krazy Casle Amusement Park",
+      "category": "gardens",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Krazy Casle amusement Park (Park) located in Nagpur",
+      "extracted_at": "2026-10-17T11:04:49.505251"
+    },
+    {
+      "rank": 8,
+      "spot": "Azad Hind Nagar Ground",
+      "category": "gardens",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Azad Hind Nagar Ground (Park) located in Nagpur",
+      "extracted_at": "2026-10-17T11:04:49.505251"
+    },
+    {
+      "rank": 9,
+      "spot": "Buddha Murti Park",
+      "category": "gardens",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Buddha Murti Park (Park) located in Nagpur",
+      "extracted_at": "2026-10-17T11:04:49.505251"
+    },
+    {
+      "rank": 10,
+      "spot": "Ravi Nagar Park",
+      "category": "gardens",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Ravi nagar park (Park) located in Nagpur",
+      "extracted_at": "2026-10-17T11:04:49.505251"
+    },
+    {
+      "rank": 11,
+      "spot": "Shivaji Nagar Park",
+      "category": "gardens",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Shivaji Nagar Park (Park) located in Nagpur",
+      "extracted_at": "2026-10-17T11:04:49.505251"
+    },
+    {
+      "rank": 12,
+      "spot": "Sunrise Park",
+      "category": "gardens",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Sunrise Park (Park) located in Nagpur",
+      "extracted_at": "2026-10-17T11:04:49.505251"
+    },
+    {
+      "rank": 13,
+      "spot": "Digdoh",
+      "category": "gardens",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Digdoh (Park) located in Nagpur",
+      "extracted_at": "2026-10-17T11:04:49.505251"
+    },
+    {
+      "rank": 14,
+      "spot": "Joggers Park",
+      "category": "gardens",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Joggers Park (Park) located in Nagpur",
+      "extracted_at": "2026-10-17T11:04:49.505251"
+    },
+    {
+      "rank": 15,
+      "spot": "Vnit Main Gate Garden",
+      "category": "gardens",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: VNIT Main Gate Garden (Park) located in Nagpur",
+      "extracted_at": "2026-10-17T11:04:49.505251"
+    },
+    {
+      "rank": 16,
+      "spot": "Trikoni Park",
+      "category": "gardens",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Trikoni Park (Park) located in Nagpur",
+      "extracted_at": "2026-10-17T11:04:49.505251"
+    },
+    {
+      "rank": 17,
+      "spot": "Vnit Parking Garden",
+      "category": "gardens",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: VNIT Parking Garden (Park) located in Nagpur",
+      "extracted_at": "2026-10-17T11:04:49.505251"
+    },
+    {
+      "rank": 18,
+      "spot": "Khare Town Park",
+      "category": "gardens",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Khare Town Park (Park) located in Nagpur",
+      "extracted_at": "2026-10-17T11:04:49.505251"
+    },
+    {
+      "rank": 19,
+      "spot": "Maharashtra Remote Sensing Application Center (Mrsac",
+      "category": "gardens",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Maharashtra Remote Sensing Application Center (MRSAC (Park) located in Nagpur",
+      "extracted_at": "2026-10-17T11:04:49.505251"
+    },
+    {
+      "rank": 20,
+      "spot": "Shankar Nagar Park",
+      "category": "gardens",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Shankar Nagar Park (Park) located in Nagpur",
+      "extracted_at": "2026-10-17T11:04:49.505251"
+    },
+    {
+      "rank": 21,
+      "spot": "Shb Society Garden",
+      "category": "gardens",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: SHB Society Garden (Garden) located in Nagpur",
+      "extracted_at": "2026-10-17T11:04:49.505251"
+    },
+    {
+      "rank": 22,
+      "spot": "Green Gym",
+      "category": "gardens",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Green GYM (Garden) located in Nagpur",
+      "extracted_at": "2026-10-17T11:04:49.505251"
+    },
+    {
+      "rank": 23,
+      "spot": "Little Woods",
+      "category": "gardens",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Little Woods (Garden) located in Nagpur",
+      "extracted_at": "2026-10-17T11:04:49.505251"
+    },
+    {
+      "rank": 24,
+      "spot": "Main Lawn",
+      "category": "gardens",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Main Lawn (Garden) located in Nagpur",
+      "extracted_at": "2026-10-17T11:04:49.505251"
+    },
+    {
+      "rank": 25,
+      "spot": "Trimurti Nagar Garden",
+      "category": "gardens",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Trimurti Nagar Garden (Garden) located in Nagpur",
+      "extracted_at": "2026-10-17T11:04:49.505251"
+    },
+    {
+      "rank": 26,
+      "spot": "Ramdeobaba Mandir Garden",
+      "category": "gardens",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Ramdeobaba mandir garden (Garden) located in Nagpur",
+      "extracted_at": "2026-10-17T11:04:49.505251"
+    },
+    {
+      "rank": 27,
+      "spot": "Rcoem Office Garden",
+      "category": "gardens",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: RCOEM office garden (Garden) located in Nagpur",
+      "extracted_at": "2026-10-17T11:04:49.505251"
+    },
+    {
+      "rank": 28,
+      "spot": "Bhojraj Lawns",
+      "category": "gardens",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Bhojraj Lawns (Garden) located in Nagpur",
+      "extracted_at": "2026-10-17T11:04:49.505251"
+    },
+    {
+      "rank": 29,
+      "spot": "High Court Garden",
+      "category": "gardens",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: High Court Garden (Garden) located in Nagpur",
+      "extracted_at": "2026-10-17T11:04:49.505251"
+    },
+    {
+      "rank": 30,
+      "spot": "Gpo Garden Park",
+      "category": "gardens",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: GPO Garden Park (Garden) located in Nagpur",
+      "extracted_at": "2026-10-17T11:04:49.505251"
+    },
+    {
+      "rank": 31,
+      "spot": "Motibhag Garden",
+      "category": "gardens",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: motibhag garden (Garden) located in Nagpur",
+      "extracted_at": "2026-10-17T11:04:49.505251"
+    },
+    {
+      "rank": 32,
+      "spot": "Old Garden",
+      "category": "gardens",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Old Garden (Garden) located in Nagpur",
+      "extracted_at": "2026-10-17T11:04:49.505251"
+    },
+    {
+      "rank": 33,
+      "spot": "Chandramani Nagar Garden",
+      "category": "gardens",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Chandramani Nagar Garden (Garden) located in Nagpur",
+      "extracted_at": "2026-10-17T11:04:49.505251"
+    },
+    {
+      "rank": 34,
+      "spot": "Shashti Nagar Nit Garden",
+      "category": "gardens",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Shashti Nagar NIT Garden (Garden) located in Nagpur",
+      "extracted_at": "2026-10-17T11:04:49.505251"
+    },
+    {
+      "rank": 35,
+      "spot": "Eco Park",
+      "category": "gardens",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Eco park (Garden) located in Nagpur",
+      "extracted_at": "2026-10-17T11:04:49.505251"
+    },
+    {
+      "rank": 36,
+      "spot": "List Of Tourist Attractions In Jabalpur",
+      "category": "gardens",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 88,
+      "sources": [
+        "wikipedia_sights"
+      ],
+      "sample_context": "Prominent attraction: List of tourist attractions in Jabalpur in Nagpur. important tourist destinations in Madhya Pradesh and Central India, known for the famous Marble Rocks, various picturesq",
+      "extracted_at": "2026-10-17T11:04:49.505251"
+    },
+    {
+      "rank": 37,
+      "spot": "Tourism In Maharashtra",
+      "category": "gardens",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 88,
+      "sources": [
+        "wikipedia_sights"
+      ],
+      "sample_context": "Prominent attraction: Tourism in Maharashtra in Nagpur. National Parks/Wildlife Sanctuaries surrounding Nagpur. All of these sanctuaries have Tiger as their major attractions. ",
+      "extracted_at": "2026-10-17T11:04:49.505251"
+    },
+    {
+      "rank": 38,
+      "spot": "Netarhat",
+      "category": "gardens",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 88,
+      "sources": [
+        "wikipedia_sights"
+      ],
+      "sample_context": "Prominent attraction: Netarhat in Nagpur. with thick forest. Located in the Pat region of the Chota Nagpur Plateau, Netarhat plateau is about 4 miles (6.4 km) lon",
+      "extracted_at": "2026-10-17T11:04:49.505251"
+    },
+    {
+      "rank": 39,
+      "spot": "Ambazari Lake",
+      "category": "gardens",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 88,
+      "sources": [
+        "wikipedia_sights"
+      ],
+      "sample_context": "Prominent attraction: Ambazari Lake in Nagpur. green gym. This is one of the famous tourist attractions of Nagpur. In a fast-developing Nagpur, communities are in dire",
+      "extracted_at": "2026-10-17T11:04:49.505251"
+    },
+    {
+      "rank": 40,
+      "spot": "Khindsi Lake",
+      "category": "gardens",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 88,
+      "sources": [
+        "wikipedia_sights"
+      ],
+      "sample_context": "Prominent attraction: Khindsi Lake in Nagpur. lake near the city of Ramtek in the Nagpur district of India. The lake offers boating activities, watersports, restauran",
+      "extracted_at": "2026-10-17T11:04:49.505251"
+    },
+    {
+      "rank": 41,
+      "spot": "Futala Lake",
+      "category": "gardens",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 88,
+      "sources": [
+        "wikipedia_sights"
+      ],
+      "sample_context": "Prominent attraction: Futala Lake in Nagpur. Futala Lake is a lake in Nagpur in the Indian state of Maharashtra. The lake covers 60 acres (24 ha). Built by the Bhosl",
+      "extracted_at": "2026-10-17T11:04:49.505251"
+    },
+    {
+      "rank": 42,
+      "spot": "List Of Water Parks In Asia",
+      "category": "gardens",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 88,
+      "sources": [
+        "wikipedia_sights"
+      ],
+      "sample_context": "Prominent attraction: List of water parks in Asia in Nagpur. following is a list of water parks in Asia sorted by region. Kabul Water Park, Kabul The Lost Paradise Of Dilmun Water P",
+      "extracted_at": "2026-10-17T11:04:49.505251"
+    },
+    {
+      "rank": 43,
+      "spot": "Gorewada Zoo",
+      "category": "gardens",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 88,
+      "sources": [
+        "wikipedia_sights"
+      ],
+      "sample_context": "Prominent attraction: Gorewada Zoo in Nagpur. Thackeray Gorewada International Zoological Park, known earlier as the Gorewada Zoo, is a zoo in the Nagpur district of ",
+      "extracted_at": "2026-10-17T11:04:49.505251"
+    },
+    {
+      "rank": 44,
+      "spot": "Maharajbagh Zoo",
+      "category": "gardens",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 88,
+      "sources": [
+        "wikipedia_sights"
+      ],
+      "sample_context": "Prominent attraction: Maharajbagh Zoo in Nagpur. the central zoo of Nagpur, India. The zoo is located in the heart of the city and has been built on the garden of the Bh",
+      "extracted_at": "2026-10-17T11:04:49.505251"
+    },
+    {
+      "rank": 45,
+      "spot": "Seoni, Madhya Pradesh",
+      "category": "gardens",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 88,
+      "sources": [
+        "wikipedia_sights"
+      ],
+      "sample_context": "Prominent attraction: Seoni, Madhya Pradesh in Nagpur. river Godavari, originates. Seoni is reachable by train and road. Major adjacent cities are Nagpur and Jabalpur. The Nat",
+      "extracted_at": "2026-10-17T11:04:49.505251"
+    },
+    {
+      "rank": 46,
+      "spot": "Raman Science Centre",
+      "category": "gardens",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 88,
+      "sources": [
+        "wikipedia_sights"
+      ],
+      "sample_context": "Prominent attraction: Raman Science Centre in Nagpur. The Raman Science Centre and Raman Planetarium Complex at Nagpur is an interactive science centre affiliated with Mumbai",
+      "extracted_at": "2026-10-17T11:04:49.505251"
+    },
+    {
+      "rank": 47,
+      "spot": "Jamshedpur",
+      "category": "gardens",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 88,
+      "sources": [
+        "wikipedia_sights"
+      ],
+      "sample_context": "Prominent attraction: Jamshedpur in Nagpur.  &quot;Jamshedpur – More details – Tourist Destinations in India – Lakes, Waterfalls, Beaches, Monuments, Museums and pa",
+      "extracted_at": "2026-10-17T11:04:49.505251"
+    },
+    {
+      "rank": 48,
+      "spot": "Gautam Budha Wildlife Sanctuary",
+      "category": "gardens",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 88,
+      "sources": [
+        "wikipedia_sights"
+      ],
+      "sample_context": "Prominent attraction: Gautam Budha Wildlife Sanctuary in Nagpur. forests and Chota Nagpur dry deciduous forests ecoregions. Plant communities include dry and moist sal (Shorea robusta) ",
+      "extracted_at": "2026-10-17T11:04:49.505251"
+    },
+    {
+      "rank": 49,
+      "spot": "Gorewada Lake",
+      "category": "gardens",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 88,
+      "sources": [
+        "wikipedia_sights"
+      ],
+      "sample_context": "Prominent attraction: Gorewada Lake in Nagpur. water body in northwestern Nagpur. It is formed by 2,350 feet long dam wall. Gorewada Lake was developed by the Waterwor",
+      "extracted_at": "2026-10-17T11:04:49.505251"
+    },
+    {
+      "rank": 50,
+      "spot": "The Japanese Rose Garden",
+      "category": "gardens",
+      "location": "Nagpur",
+      "mention_count": 1,
+      "trend_score": 63,
+      "sources": [
+        "web_trends"
+      ],
+      "sample_context": "The Japanese Rose Garden , located in the Civil Lines area of Nagpur , is a serene and picturesque floral oasis. The gar...",
+      "extracted_at": "2026-10-17T11:04:49.505251"
+    }
+  ]
+}

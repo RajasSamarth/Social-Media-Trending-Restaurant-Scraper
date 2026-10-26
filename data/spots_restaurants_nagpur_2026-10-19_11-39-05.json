@@ -1,0 +1,156 @@
+{
+  "category": "restaurants",
+  "location": "Nagpur",
+  "sources": [
+    "instagram",
+    "facebook",
+    "google"
+  ],
+  "scraped_at": "2026-10-19T11:39:05.392749",
+  "total_spots": 11,
+  "spots": [
+    {
+      "rank": 1,
+      "spot": "Abdullah Hotel",
+      "category": "restaurants",
+      "location": "Nagpur",
+      "mention_count": 3,
+      "trend_score": 69,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "Abdullah Hotel = a full-on feast for non-veg lovers! 🔥🍗\n\nFrom Chicken Kali Mirch, Chicken Panko, Hyderabadi Tikka, Tando...",
+      "extracted_at": "2026-10-19T11:39:05.386992"
+    },
+    {
+      "rank": 2,
+      "spot": "Hotel Hayat",
+      "category": "restaurants",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 66,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "Hotel Hayat Teka – Taste Bhi, Ambiance Bhi! ❤️\n\n📞 For Table Booking & Details call: 8788065259\n\n📍 Hotel Hayat Restaurant...",
+      "extracted_at": "2026-10-19T11:39:05.386992"
+    },
+    {
+      "rank": 3,
+      "spot": "Hotel Hayat Teka",
+      "category": "restaurants",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 66,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "Hotel Hayat Teka – Taste Bhi, Ambiance Bhi! ❤️\n\n📞 For Table Booking & Details call: 8788065259\n\n📍 Hotel Hayat Restaurant...",
+      "extracted_at": "2026-10-19T11:39:05.386992"
+    },
+    {
+      "rank": 4,
+      "spot": "Garden Restaurant",
+      "category": "restaurants",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 66,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "Your next go-to place in Nagpur ✨🤍\n.\n.\n#nagpur #explore #trending #nagpurfood #weekendlife\n.\n[ Nagpur, Nagpur City, Nagp...",
+      "extracted_at": "2026-10-19T11:39:05.386992"
+    },
+    {
+      "rank": 5,
+      "spot": "Hotel Hayat Restaurant",
+      "category": "restaurants",
+      "location": "Nagpur",
+      "mention_count": 1,
+      "trend_score": 63,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "Hotel Hayat Teka – Taste Bhi, Ambiance Bhi! ❤️\n\n📞 For Table Booking & Details call: 8788065259\n\n📍 Hotel Hayat Restaurant...",
+      "extracted_at": "2026-10-19T11:39:05.386992"
+    },
+    {
+      "rank": 6,
+      "spot": "Teka Restaurant",
+      "category": "restaurants",
+      "location": "Nagpur",
+      "mention_count": 1,
+      "trend_score": 63,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "Hotel Hayat Teka – Taste Bhi, Ambiance Bhi! ❤️\n\n📞 For Table Booking & Details call: 8788065259\n\n📍 Hotel Hayat Restaurant...",
+      "extracted_at": "2026-10-19T11:39:05.386992"
+    },
+    {
+      "rank": 7,
+      "spot": "Cafe & Restro",
+      "category": "restaurants",
+      "location": "Nagpur",
+      "mention_count": 1,
+      "trend_score": 63,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "📌 Now Enjoy Unlimited Pure Vegetarian Buffet meals at just 280/- PP \n\nLa Feria has recently introduced buffet meals in t...",
+      "extracted_at": "2026-10-19T11:39:05.386992"
+    },
+    {
+      "rank": 8,
+      "spot": "Bars, Dinning",
+      "category": "restaurants",
+      "location": "Nagpur",
+      "mention_count": 1,
+      "trend_score": 63,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "Kasbaa Hill 🌿✨\nHilltop vibes, good food, live music & city views 🌃 \n17 km from Zero Mile on Amravati Road,Nagpur\n\nWhat t...",
+      "extracted_at": "2026-10-19T11:39:05.386992"
+    },
+    {
+      "rank": 9,
+      "spot": "Rooftop Cafes",
+      "category": "restaurants",
+      "location": "Nagpur",
+      "mention_count": 1,
+      "trend_score": 63,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "Kasbaa Hill 🌿✨\nHilltop vibes, good food, live music & city views 🌃 \n17 km from Zero Mile on Amravati Road,Nagpur\n\nWhat t...",
+      "extracted_at": "2026-10-19T11:39:05.386992"
+    },
+    {
+      "rank": 10,
+      "spot": "Dinner Restaurants And Search By Price",
+      "category": "restaurants",
+      "location": "Nagpur",
+      "mention_count": 1,
+      "trend_score": 63,
+      "sources": [
+        "web_trends"
+      ],
+      "sample_context": "Best Dinner Restaurants in Nagpur , Nagpur District: Find Tripadvisor traveler reviews of THE BEST Nagpur Dinner Restaur...",
+      "extracted_at": "2026-10-19T11:39:05.386992"
+    },
+    {
+      "rank": 11,
+      "spot": "The Best Dinner Restaurants",
+      "category": "restaurants",
+      "location": "Nagpur",
+      "mention_count": 1,
+      "trend_score": 63,
+      "sources": [
+        "web_trends"
+      ],
+      "sample_context": "Best Dinner Restaurants in Nagpur , Nagpur District: Find Tripadvisor traveler reviews of THE BEST Nagpur Dinner Restaur...",
+      "extracted_at": "2026-10-19T11:39:05.386992"
+    }
+  ]
+}

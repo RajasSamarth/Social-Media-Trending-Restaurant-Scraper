@@ -1,0 +1,133 @@
+{
+  "google_trends": {
+    "keywords": [
+      "best restaurants in {location}",
+      "top cafes in {location}",
+      "famous food places {location}",
+      "must visit restaurants {location}",
+      "popular dining {location}",
+      "best street food {location}",
+      "top fine dining {location}",
+      "best cafes {location} 2026",
+      "famous dhabas {location}",
+      "best biryani {location}"
+    ],
+    "geo": "",
+    "timeframe": "now 7-d",
+    "category": 0
+  },
+  "instagram": {
+    "hashtags": [
+      "{location}restaurants",
+      "{location}foodie",
+      "{location}food",
+      "{location}cafes",
+      "{location}dining",
+      "{location}streetfood",
+      "{location}foodblogger",
+      "{location}restaurant",
+      "{location}gourmet",
+      "{location}foodie"
+    ],
+    "max_posts_per_hashtag": 30,
+    "use_ocr": true,
+    "ocr_max_posts": 5,
+    "ocr_frames": 5,
+    "use_whisper": true,
+    "whisper_model": "base",
+    "whisper_language": null,
+    "cookies_file": null,
+    "debug": false
+  },
+  "llm": {
+    "enabled": true,
+    "provider": "openai_compatible",
+    "model": "openai/gpt-oss-20b",
+    "api_key": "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",
+    "base_url": "https://api.groq.com/openai/v1",
+    "max_candidates": 10,
+    "temperature": 0.1,
+    "timeout_sec": 30
+  },
+  "facebook": {
+    "search_queries": [
+      "best restaurants in {location}",
+      "top cafes in {location}",
+      "famous food places {location}",
+      "must visit restaurants {location}",
+      "popular dining {location}",
+      "best street food {location}",
+      "top fine dining {location}",
+      "famous dhabas {location}",
+      "best biryani {location}",
+      "{location} food recommendations"
+    ],
+    "max_posts_per_query": 20,
+    "max_hashtags": 6,
+    "max_directory_queries": 4,
+    "scrolls": 4,
+    "headless": true,
+    "locale": "en_US",
+    "storage_state": null,
+    "enrich_pages": false,
+    "max_page_enrich": 5,
+    "max_post_age_days": 14
+  },
+  "reddit": {
+    "enabled": true,
+    "backend": "arctic",
+    "arctic_base": "https://arctic-shift.photon-reddit.com/api",
+    "subreddits_extra": [],
+    "post_windows_days": [0, 30, 90, 180, 365],
+    "posts_per_page": 100,
+    "max_post_age_days": 730,
+    "max_queries": 1,
+    "max_comment_threads": 5,
+    "comments_per_thread": 100,
+    "max_posts_per_query": 25,
+    "request_delay_sec": 3.0,
+    "retry_backoff_sec": 6.0,
+    "run_timeout_sec": 150.0,
+    "cache_ttl_hours": 24.0,
+    "max_http_requests": 12,
+    "time_filter": "year",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+    "note": "Primary backend is the Arctic Shift Reddit archive API (no auth): recent posts per subreddit + per-thread comments, where venues are named. Falls back to Reddit search/top/comment RSS. No PRAW, no Playwright, no external search engine."
+  },
+
+  "nlp": {
+    "min_place_frequency": 2,
+    "top_n_places": 50,
+    "require_verified_for_top": false,
+    "cross_source_bonus": true,
+    "rating_boost": true
+  },
+  "accuracy": {
+    "min_sources_for_ranking": 1,
+    "single_social_penalty": true,
+    "verified_source_bonus": 10,
+    "cross_source_consensus_bonus": 20
+  },
+  "output": {
+    "data_dir": "data",
+    "json_filename": "places_{date}.json",
+    "csv_filename": "places_all.csv"
+  },
+  "rate_limits": {
+    "delay_between_requests_sec": 3,
+    "delay_between_scrapers_sec": 10
+  },
+  "google_maps": {
+    "max_results": 25,
+    "enabled": true,
+    "headless": true,
+    "user_data_dir": null,
+    "timeout_sec": 0,
+    "note": "Browser-based Google Maps scraper via Playwright/Scrapy. timeout_sec=0 auto-scales from max_results (240s minimum). Set headless=false on desktop Windows if you want a visible window."
+  },
+  "reference_files": {
+    "global": "data/ref_restaurant_names.csv",
+    "location_pattern": "data/ref_{location}_restaurant_names.csv",
+    "auto_load_location_specific": true
+  }
+}

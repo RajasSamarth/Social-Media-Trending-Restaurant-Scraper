@@ -1,0 +1,388 @@
+{
+  "category": "cafes",
+  "location": "Goa",
+  "sources": [
+    "google"
+  ],
+  "scraped_at": "2026-10-17T08:39:06.204443",
+  "total_spots": 29,
+  "spots": [
+    {
+      "rank": 1,
+      "spot": "Restaurants",
+      "category": "cafes",
+      "location": "Goa",
+      "mention_count": 6,
+      "trend_score": 94,
+      "sources": [
+        "google_trends"
+      ],
+      "sample_context": "famous restaurants in goa",
+      "extracted_at": "2026-10-17T08:39:06.202112"
+    },
+    {
+      "rank": 2,
+      "spot": "India",
+      "category": "cafes",
+      "location": "Goa",
+      "mention_count": 3,
+      "trend_score": 82,
+      "sources": [
+        "web_trends"
+      ],
+      "sample_context": "Best Cafés in Goa , India: Find Tripadvisor traveller reviews of Goa Cafés and search by price, location, and more....",
+      "extracted_at": "2026-10-17T08:39:06.202112"
+    },
+    {
+      "rank": 3,
+      "spot": "Cafe In  South",
+      "category": "cafes",
+      "location": "Goa",
+      "mention_count": 2,
+      "trend_score": 78,
+      "sources": [
+        "google_trends"
+      ],
+      "sample_context": "famous cafe in goa south",
+      "extracted_at": "2026-10-17T08:39:06.202112"
+    },
+    {
+      "rank": 4,
+      "spot": "Sunset",
+      "category": "cafes",
+      "location": "Goa",
+      "mention_count": 2,
+      "trend_score": 78,
+      "sources": [
+        "google_trends"
+      ],
+      "sample_context": "best cafes in goa for sunset",
+      "extracted_at": "2026-10-17T08:39:06.202112"
+    },
+    {
+      "rank": 5,
+      "spot": "Restaurants In South",
+      "category": "cafes",
+      "location": "Goa",
+      "mention_count": 2,
+      "trend_score": 78,
+      "sources": [
+        "google_trends"
+      ],
+      "sample_context": "must visit restaurants in south goa",
+      "extracted_at": "2026-10-17T08:39:06.202112"
+    },
+    {
+      "rank": 6,
+      "spot": "North And South",
+      "category": "cafes",
+      "location": "Goa",
+      "mention_count": 2,
+      "trend_score": 78,
+      "sources": [
+        "web_trends"
+      ],
+      "sample_context": "Our honest, first-hand pick of the 15 best cafes in Goa , from work-friendly hideouts and sea-view brunch spots to speci...",
+      "extracted_at": "2026-10-17T08:39:06.202112"
+    },
+    {
+      "rank": 7,
+      "spot": "Cafe In  Near Beach",
+      "category": "cafes",
+      "location": "Goa",
+      "mention_count": 1,
+      "trend_score": 74,
+      "sources": [
+        "google_trends"
+      ],
+      "sample_context": "famous cafe in goa near beach",
+      "extracted_at": "2026-10-17T08:39:06.202112"
+    },
+    {
+      "rank": 8,
+      "spot": "Cafe In  Panjim",
+      "category": "cafes",
+      "location": "Goa",
+      "mention_count": 1,
+      "trend_score": 74,
+      "sources": [
+        "google_trends"
+      ],
+      "sample_context": "famous cafe in goa panjim",
+      "extracted_at": "2026-10-17T08:39:06.202112"
+    },
+    {
+      "rank": 9,
+      "spot": "Must Go",
+      "category": "cafes",
+      "location": "Goa",
+      "mention_count": 1,
+      "trend_score": 74,
+      "sources": [
+        "google_trends"
+      ],
+      "sample_context": "must go cafes in goa",
+      "extracted_at": "2026-10-17T08:39:06.202112"
+    },
+    {
+      "rank": 10,
+      "spot": "Cafe In",
+      "category": "cafes",
+      "location": "Goa",
+      "mention_count": 1,
+      "trend_score": 74,
+      "sources": [
+        "google_trends"
+      ],
+      "sample_context": "famous cafe in goa near me",
+      "extracted_at": "2026-10-17T08:39:06.202112"
+    },
+    {
+      "rank": 11,
+      "spot": "Restaurants In",
+      "category": "cafes",
+      "location": "Goa",
+      "mention_count": 1,
+      "trend_score": 74,
+      "sources": [
+        "google_trends"
+      ],
+      "sample_context": "must visit restaurants in goa 2026",
+      "extracted_at": "2026-10-17T08:39:06.202112"
+    },
+    {
+      "rank": 12,
+      "spot": "Restaurants In  North",
+      "category": "cafes",
+      "location": "Goa",
+      "mention_count": 1,
+      "trend_score": 74,
+      "sources": [
+        "google_trends"
+      ],
+      "sample_context": "top restaurants in goa north",
+      "extracted_at": "2026-10-17T08:39:06.202112"
+    },
+    {
+      "rank": 13,
+      "spot": "A View",
+      "category": "cafes",
+      "location": "Goa",
+      "mention_count": 1,
+      "trend_score": 74,
+      "sources": [
+        "google_trends"
+      ],
+      "sample_context": "best cafes in goa with a view",
+      "extracted_at": "2026-10-17T08:39:06.202112"
+    },
+    {
+      "rank": 14,
+      "spot": "Cool",
+      "category": "cafes",
+      "location": "Goa",
+      "mention_count": 1,
+      "trend_score": 74,
+      "sources": [
+        "google_trends"
+      ],
+      "sample_context": "cool cafes in goa",
+      "extracted_at": "2026-10-17T08:39:06.202112"
+    },
+    {
+      "rank": 15,
+      "spot": "10  In  With A View",
+      "category": "cafes",
+      "location": "Goa",
+      "mention_count": 1,
+      "trend_score": 74,
+      "sources": [
+        "google_trends"
+      ],
+      "sample_context": "top 10 cafes in goa with a view",
+      "extracted_at": "2026-10-17T08:39:06.202112"
+    },
+    {
+      "rank": 16,
+      "spot": "Trending Restaurants",
+      "category": "cafes",
+      "location": "Goa",
+      "mention_count": 1,
+      "trend_score": 74,
+      "sources": [
+        "google_trends"
+      ],
+      "sample_context": "top trending restaurants in goa",
+      "extracted_at": "2026-10-17T08:39:06.202112"
+    },
+    {
+      "rank": 17,
+      "spot": "Beach",
+      "category": "cafes",
+      "location": "Goa",
+      "mention_count": 1,
+      "trend_score": 74,
+      "sources": [
+        "google_trends"
+      ],
+      "sample_context": "best cafes in goa near beach",
+      "extracted_at": "2026-10-17T08:39:06.202112"
+    },
+    {
+      "rank": 18,
+      "spot": "Restaurants In North",
+      "category": "cafes",
+      "location": "Goa",
+      "mention_count": 1,
+      "trend_score": 74,
+      "sources": [
+        "google_trends"
+      ],
+      "sample_context": "trending restaurants in north goa",
+      "extracted_at": "2026-10-17T08:39:06.202112"
+    },
+    {
+      "rank": 19,
+      "spot": "Cafés",
+      "category": "cafes",
+      "location": "Goa",
+      "mention_count": 1,
+      "trend_score": 74,
+      "sources": [
+        "web_trends"
+      ],
+      "sample_context": "Best Cafés in Goa , India: Find Tripadvisor traveller reviews of Goa Cafés and search by price, location, and more....",
+      "extracted_at": "2026-10-17T08:39:06.202112"
+    },
+    {
+      "rank": 20,
+      "spot": "Find Tripadvisor",
+      "category": "cafes",
+      "location": "Goa",
+      "mention_count": 1,
+      "trend_score": 74,
+      "sources": [
+        "web_trends"
+      ],
+      "sample_context": "Best Cafés in Goa , India: Find Tripadvisor traveller reviews of Goa Cafés and search by price, location, and more....",
+      "extracted_at": "2026-10-17T08:39:06.202112"
+    },
+    {
+      "rank": 21,
+      "spot": "Palolem",
+      "category": "cafes",
+      "location": "Goa",
+      "mention_count": 1,
+      "trend_score": 74,
+      "sources": [
+        "web_trends"
+      ],
+      "sample_context": "An open-air cafe built like a shack to reflect the real Goan essence, Cafe Inn is one of the best cafes in Goa for hangi...",
+      "extracted_at": "2026-10-17T08:39:06.202112"
+    },
+    {
+      "rank": 22,
+      "spot": "Cafe Inn",
+      "category": "cafes",
+      "location": "Goa",
+      "mention_count": 1,
+      "trend_score": 74,
+      "sources": [
+        "web_trends"
+      ],
+      "sample_context": "An open-air cafe built like a shack to reflect the real Goan essence, Cafe Inn is one of the best cafes in Goa for hangi...",
+      "extracted_at": "2026-10-17T08:39:06.202112"
+    },
+    {
+      "rank": 23,
+      "spot": "Anjuna",
+      "category": "cafes",
+      "location": "Goa",
+      "mention_count": 1,
+      "trend_score": 74,
+      "sources": [
+        "web_trends"
+      ],
+      "sample_context": "The best cafes in Goa for 2026 — Assagao brunch, Anjuna coffee, digital-nomad spots & hidden South Goa gems. Full guide...",
+      "extracted_at": "2026-10-17T08:39:06.202112"
+    },
+    {
+      "rank": 24,
+      "spot": ".&Nbsp",
+      "category": "cafes",
+      "location": "Goa",
+      "mention_count": 1,
+      "trend_score": 74,
+      "sources": [
+        "web_trends"
+      ],
+      "sample_context": "What's Goa without its lovely cafes with lazy dogs and warm cakes? Now whether you're on the hunt for an all-day breakfa...",
+      "extracted_at": "2026-10-17T08:39:06.202112"
+    },
+    {
+      "rank": 25,
+      "spot": "Ultimate Cafe Guide",
+      "category": "cafes",
+      "location": "Goa",
+      "mention_count": 1,
+      "trend_score": 74,
+      "sources": [
+        "web_trends"
+      ],
+      "sample_context": "Top 5 Cafes in Goa - The Ultimate Cafe Guide for Food Lovers Goa is much more than beaches, nightlife, and water sports....",
+      "extracted_at": "2026-10-17T08:39:06.202112"
+    },
+    {
+      "rank": 26,
+      "spot": "Food Lovers",
+      "category": "cafes",
+      "location": "Goa",
+      "mention_count": 1,
+      "trend_score": 74,
+      "sources": [
+        "web_trends"
+      ],
+      "sample_context": "Top 5 Cafes in Goa - The Ultimate Cafe Guide for Food Lovers Goa is much more than beaches, nightlife, and water sports....",
+      "extracted_at": "2026-10-17T08:39:06.202112"
+    },
+    {
+      "rank": 27,
+      "spot": "Traveltriangle.Com/Blog/Best--In",
+      "category": "cafes",
+      "location": "Goa",
+      "mention_count": 1,
+      "trend_score": 74,
+      "sources": [
+        "web_trends"
+      ],
+      "sample_context": "traveltriangle.com/blog/best-cafes-in-goa/...",
+      "extracted_at": "2026-10-17T08:39:06.202112"
+    },
+    {
+      "rank": 28,
+      "spot": "Goatravelheaven.In/Best--In",
+      "category": "cafes",
+      "location": "Goa",
+      "mention_count": 1,
+      "trend_score": 74,
+      "sources": [
+        "web_trends"
+      ],
+      "sample_context": "goatravelheaven.in/best-cafes-in-goa/...",
+      "extracted_at": "2026-10-17T08:39:06.202112"
+    },
+    {
+      "rank": 29,
+      "spot": "Lbb.In//Best--In",
+      "category": "cafes",
+      "location": "Goa",
+      "mention_count": 1,
+      "trend_score": 74,
+      "sources": [
+        "web_trends"
+      ],
+      "sample_context": "lbb.in/goa/best-cafes-in-goa/...",
+      "extracted_at": "2026-10-17T08:39:06.202112"
+    }
+  ]
+}

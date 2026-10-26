@@ -1,0 +1,16 @@
+rank,spot,category,location,trend_score,mention_count,sources,sample_context,extracted_at
+1,Cafe Kono Annapurna,restaurants,Indore,88,2,verified_poi,Verified venue: Cafe Kono Annapurna (Cafe) located in Indore,2026-10-22T13:04:29.510247
+2,Primus Lounge,restaurants,Indore,84,1,verified_poi,Verified venue: Primus Lounge (Restaurant) located in Indore,2026-10-22T13:04:29.510247
+3,Desi Tadka Restaurant,restaurants,Indore,84,1,verified_poi,Verified venue: Desi Tadka Restaurant (Restaurant) located in Indore,2026-10-22T13:04:29.510247
+4,Saifee Hotel,restaurants,Indore,84,1,verified_poi,Verified venue: Saifee Hotel (Restaurant) located in Indore,2026-10-22T13:04:29.510247
+5,Saifee Restaurant,restaurants,Indore,84,1,verified_poi,Verified venue: Saifee Restaurant (Restaurant) located in Indore,2026-10-22T13:04:29.510247
+6,Pishori Dhaba,restaurants,Indore,84,1,verified_poi,Verified venue: Pishori Dhaba (Restaurant) located in Indore,2026-10-22T13:04:29.510247
+7,Neelkamal Restaurant,restaurants,Indore,84,1,verified_poi,Verified venue: Neelkamal restaurant (Restaurant) located in Indore,2026-10-22T13:04:29.510247
+8,Apna Punjabi Dhaba,restaurants,Indore,84,1,verified_poi,Verified venue: Apna Punjabi Dhaba (Restaurant) located in Indore,2026-10-22T13:04:29.510247
+9,Satkar Pure Veg Punjabi Dhaba,restaurants,Indore,84,1,verified_poi,Verified venue: Satkar Pure Veg Punjabi Dhaba (Restaurant) located in Indore,2026-10-22T13:04:29.510247
+10,Mayur Dhaba,restaurants,Indore,84,1,verified_poi,Verified venue: Mayur Dhaba (Restaurant) located in Indore,2026-10-22T13:04:29.510247
+11,Cafe Coffee Day,restaurants,Indore,84,1,verified_poi,Verified venue: Cafe Coffee Day (Cafe) located in Indore,2026-10-22T13:04:29.510247
+12,Cafe Kava,restaurants,Indore,84,1,verified_poi,Verified venue: Cafe kava (Cafe) located in Indore,2026-10-22T13:04:29.510247
+13,Dev Darbar,restaurants,Indore,84,1,verified_poi,Verified venue: Dev Darbar (Cafe) located in Indore,2026-10-22T13:04:29.510247
+14,Rang Cafe,restaurants,Indore,84,1,verified_poi,Verified venue: Rang Cafe (Cafe) located in Indore,2026-10-22T13:04:29.510247
+15,Nehru Stadium Internal Path,restaurants,Indore,84,1,verified_poi,Verified venue: Nehru Stadium Internal Path (Cafe) located in Indore,2026-10-22T13:04:29.510247

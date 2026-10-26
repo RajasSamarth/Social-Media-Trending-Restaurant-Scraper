@@ -1,0 +1,666 @@
+{
+  "category": "restaurants",
+  "location": "pune",
+  "sources": [
+    "instagram",
+    "facebook",
+    "google_maps",
+    "google",
+    "venues"
+  ],
+  "scraped_at": "2026-10-21T16:36:55.992016",
+  "total_spots": 50,
+  "spots": [
+    {
+      "rank": 1,
+      "spot": "Restaurants",
+      "category": "restaurants",
+      "location": "pune",
+      "mention_count": 14,
+      "trend_score": 99,
+      "sources": [
+        "verified_poi",
+        "instagram"
+      ],
+      "sample_context": "✨ This rooftop deserves a spot on your Pune bucket list! 🌆🍽️\n\nGolden city views, dreamy boho vibes, delicious multi-cuis...",
+      "extracted_at": "2026-10-21T16:36:55.909858"
+    },
+    {
+      "rank": 2,
+      "spot": "Golden Crown {Family Restaurant And Bar",
+      "category": "restaurants",
+      "location": "pune",
+      "mention_count": 4,
+      "trend_score": 96,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Golden Crown {family restaurant and bar (Restaurant) located in pune",
+      "extracted_at": "2026-10-21T16:36:55.909858"
+    },
+    {
+      "rank": 3,
+      "spot": "Vithu Mauli Dhaba",
+      "category": "restaurants",
+      "location": "pune",
+      "mention_count": 4,
+      "trend_score": 96,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Vithu Mauli Dhaba (Hotel) located in pune",
+      "extracted_at": "2026-10-21T16:36:55.909858"
+    },
+    {
+      "rank": 4,
+      "spot": "Red Rose Coffee",
+      "category": "restaurants",
+      "location": "pune",
+      "mention_count": 4,
+      "trend_score": 96,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Red rose coffee (Cafe) located in pune",
+      "extracted_at": "2026-10-21T16:36:55.909858"
+    },
+    {
+      "rank": 5,
+      "spot": "Rice Bowl : The Perfect Chinese",
+      "category": "restaurants",
+      "location": "pune",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Rice Bowl : The Perfect Chinese (Restaurant) located in pune",
+      "extracted_at": "2026-10-21T16:36:55.909858"
+    },
+    {
+      "rank": 6,
+      "spot": "The Thali Bistro",
+      "category": "restaurants",
+      "location": "pune",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: The Thali Bistro (Restaurant) located in pune",
+      "extracted_at": "2026-10-21T16:36:55.909858"
+    },
+    {
+      "rank": 7,
+      "spot": "Happy Momos",
+      "category": "restaurants",
+      "location": "pune",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Happy Momos (Restaurant) located in pune",
+      "extracted_at": "2026-10-21T16:36:55.909858"
+    },
+    {
+      "rank": 8,
+      "spot": "Hotel11",
+      "category": "restaurants",
+      "location": "pune",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: hotel11 (Restaurant) located in pune",
+      "extracted_at": "2026-10-21T16:36:55.909858"
+    },
+    {
+      "rank": 9,
+      "spot": "Fry Pan",
+      "category": "restaurants",
+      "location": "pune",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Fry Pan (Restaurant) located in pune",
+      "extracted_at": "2026-10-21T16:36:55.909858"
+    },
+    {
+      "rank": 10,
+      "spot": "Hotel Palkhi",
+      "category": "restaurants",
+      "location": "pune",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Hotel Palkhi (Restaurant) located in pune",
+      "extracted_at": "2026-10-21T16:36:55.909858"
+    },
+    {
+      "rank": 11,
+      "spot": "Naadbrahma Idli",
+      "category": "restaurants",
+      "location": "pune",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Naadbrahma Idli (Restaurant) located in pune",
+      "extracted_at": "2026-10-21T16:36:55.909858"
+    },
+    {
+      "rank": 12,
+      "spot": "Masters Biryani N Grill",
+      "category": "restaurants",
+      "location": "pune",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Masters Biryani n Grill (Restaurant) located in pune",
+      "extracted_at": "2026-10-21T16:36:55.909858"
+    },
+    {
+      "rank": 13,
+      "spot": "Waah! Indore",
+      "category": "restaurants",
+      "location": "pune",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Waah! Indore (Restaurant) located in pune",
+      "extracted_at": "2026-10-21T16:36:55.909858"
+    },
+    {
+      "rank": 14,
+      "spot": "Atithi",
+      "category": "restaurants",
+      "location": "pune",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Atithi (Restaurant) located in pune",
+      "extracted_at": "2026-10-21T16:36:55.909858"
+    },
+    {
+      "rank": 15,
+      "spot": "Haldirams",
+      "category": "restaurants",
+      "location": "pune",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Haldirams (Restaurant) located in pune",
+      "extracted_at": "2026-10-21T16:36:55.909858"
+    },
+    {
+      "rank": 16,
+      "spot": "Girija Veg",
+      "category": "restaurants",
+      "location": "pune",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Girija Veg (Restaurant) located in pune",
+      "extracted_at": "2026-10-21T16:36:55.909858"
+    },
+    {
+      "rank": 17,
+      "spot": "Bismillah Caterers Biryani",
+      "category": "restaurants",
+      "location": "pune",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Bismillah Caterers Biryani (Restaurant) located in pune",
+      "extracted_at": "2026-10-21T16:36:55.909858"
+    },
+    {
+      "rank": 18,
+      "spot": "Chulbul Dhaba",
+      "category": "restaurants",
+      "location": "pune",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Chulbul Dhaba (Restaurant) located in pune",
+      "extracted_at": "2026-10-21T16:36:55.909858"
+    },
+    {
+      "rank": 19,
+      "spot": "Pizza Hut",
+      "category": "restaurants",
+      "location": "pune",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Pizza Hut (Restaurant) located in pune",
+      "extracted_at": "2026-10-21T16:36:55.909858"
+    },
+    {
+      "rank": 20,
+      "spot": "Bharat Garden",
+      "category": "restaurants",
+      "location": "pune",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Bharat Garden (Restaurant) located in pune",
+      "extracted_at": "2026-10-21T16:36:55.909858"
+    },
+    {
+      "rank": 21,
+      "spot": "Open Air Canteen",
+      "category": "restaurants",
+      "location": "pune",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Open Air Canteen (Restaurant) located in pune",
+      "extracted_at": "2026-10-21T16:36:55.909858"
+    },
+    {
+      "rank": 22,
+      "spot": "Sai Chole Bhature",
+      "category": "restaurants",
+      "location": "pune",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Sai Chole Bhature (Restaurant) located in pune",
+      "extracted_at": "2026-10-21T16:36:55.909858"
+    },
+    {
+      "rank": 23,
+      "spot": "The Fisherman'S Wharf",
+      "category": "restaurants",
+      "location": "pune",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: The Fisherman's Wharf (Restaurant) located in pune",
+      "extracted_at": "2026-10-21T16:36:55.909858"
+    },
+    {
+      "rank": 24,
+      "spot": "Goodluck Family Restaurant",
+      "category": "restaurants",
+      "location": "pune",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Goodluck family restaurant (Restaurant) located in pune",
+      "extracted_at": "2026-10-21T16:36:55.909858"
+    },
+    {
+      "rank": 25,
+      "spot": "Roshal Garden",
+      "category": "restaurants",
+      "location": "pune",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Roshal Garden (Restaurant) located in pune",
+      "extracted_at": "2026-10-21T16:36:55.909858"
+    },
+    {
+      "rank": 26,
+      "spot": "Dhaba",
+      "category": "restaurants",
+      "location": "pune",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Dhaba (Hotel) located in pune",
+      "extracted_at": "2026-10-21T16:36:55.909858"
+    },
+    {
+      "rank": 27,
+      "spot": "Singh Saab Da Dhaba",
+      "category": "restaurants",
+      "location": "pune",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Singh Saab Da Dhaba (Restaurant) located in pune",
+      "extracted_at": "2026-10-21T16:36:55.909858"
+    },
+    {
+      "rank": 28,
+      "spot": "Nh37 Dhaba",
+      "category": "restaurants",
+      "location": "pune",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: NH37 DHABA (Restaurant) located in pune",
+      "extracted_at": "2026-10-21T16:36:55.909858"
+    },
+    {
+      "rank": 29,
+      "spot": "Teri Rajput Dairy Sweets And Dhaba",
+      "category": "restaurants",
+      "location": "pune",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Teri Rajput Dairy Sweets and Dhaba (Dairy) located in pune",
+      "extracted_at": "2026-10-21T16:36:55.909858"
+    },
+    {
+      "rank": 30,
+      "spot": "Preet Da Dhaba",
+      "category": "restaurants",
+      "location": "pune",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Preet Da Dhaba (Restaurant) located in pune",
+      "extracted_at": "2026-10-21T16:36:55.909858"
+    },
+    {
+      "rank": 31,
+      "spot": "Dhaba Shaba Indian Veg Bistro",
+      "category": "restaurants",
+      "location": "pune",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Dhaba Shaba Indian Veg Bistro (Restaurant) located in pune",
+      "extracted_at": "2026-10-21T16:36:55.909858"
+    },
+    {
+      "rank": 32,
+      "spot": "Punjabi Dhaba",
+      "category": "restaurants",
+      "location": "pune",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Punjabi Dhaba (Restaurant) located in pune",
+      "extracted_at": "2026-10-21T16:36:55.909858"
+    },
+    {
+      "rank": 33,
+      "spot": "Swami Dhaba",
+      "category": "restaurants",
+      "location": "pune",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Swami Dhaba (Restaurant) located in pune",
+      "extracted_at": "2026-10-21T16:36:55.909858"
+    },
+    {
+      "rank": 34,
+      "spot": "Shree Baba Ramdev Dhaba",
+      "category": "restaurants",
+      "location": "pune",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: shree baba ramdev Dhaba (Yes) located in pune",
+      "extracted_at": "2026-10-21T16:36:55.909858"
+    },
+    {
+      "rank": 35,
+      "spot": "Chaudhary Dhaba {Pure Veg",
+      "category": "restaurants",
+      "location": "pune",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Chaudhary Dhaba {pure veg (Kiosk) located in pune",
+      "extracted_at": "2026-10-21T16:36:55.909858"
+    },
+    {
+      "rank": 36,
+      "spot": "Vaishali Dhaba",
+      "category": "restaurants",
+      "location": "pune",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Vaishali Dhaba (Restaurant) located in pune",
+      "extracted_at": "2026-10-21T16:36:55.909858"
+    },
+    {
+      "rank": 37,
+      "spot": "Maahi Dhaba",
+      "category": "restaurants",
+      "location": "pune",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Maahi Dhaba (Restaurant) located in pune",
+      "extracted_at": "2026-10-21T16:36:55.909858"
+    },
+    {
+      "rank": 38,
+      "spot": "Delight Dhaba And Cafe",
+      "category": "restaurants",
+      "location": "pune",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Delight Dhaba and Cafe (Restaurant) located in pune",
+      "extracted_at": "2026-10-21T16:36:55.909858"
+    },
+    {
+      "rank": 39,
+      "spot": "Bhajan Singh Dhaba",
+      "category": "restaurants",
+      "location": "pune",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Bhajan Singh Dhaba (Restaurant) located in pune",
+      "extracted_at": "2026-10-21T16:36:55.909858"
+    },
+    {
+      "rank": 40,
+      "spot": "Mahi Dhaba",
+      "category": "restaurants",
+      "location": "pune",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Mahi Dhaba (Hotel) located in pune",
+      "extracted_at": "2026-10-21T16:36:55.909858"
+    },
+    {
+      "rank": 41,
+      "spot": "Halli Dhaba",
+      "category": "restaurants",
+      "location": "pune",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Halli Dhaba (Restaurant) located in pune",
+      "extracted_at": "2026-10-21T16:36:55.909858"
+    },
+    {
+      "rank": 42,
+      "spot": "Naseeb Dhaba",
+      "category": "restaurants",
+      "location": "pune",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Naseeb Dhaba (Restaurant) located in pune",
+      "extracted_at": "2026-10-21T16:36:55.909858"
+    },
+    {
+      "rank": 43,
+      "spot": "Sheetal Daa Dhaba",
+      "category": "restaurants",
+      "location": "pune",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Sheetal Daa Dhaba (Restaurant) located in pune",
+      "extracted_at": "2026-10-21T16:36:55.909858"
+    },
+    {
+      "rank": 44,
+      "spot": "Babbi Da Dhaba",
+      "category": "restaurants",
+      "location": "pune",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Babbi Da Dhaba (Restaurant) located in pune",
+      "extracted_at": "2026-10-21T16:36:55.909858"
+    },
+    {
+      "rank": 45,
+      "spot": "Siddhivinayak Snacks & Bhojanalaya",
+      "category": "restaurants",
+      "location": "pune",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Siddhivinayak Snacks & Bhojanalaya (Fast Food) located in pune",
+      "extracted_at": "2026-10-21T16:36:55.909858"
+    },
+    {
+      "rank": 46,
+      "spot": "Vaishnavi Bhojanalay",
+      "category": "restaurants",
+      "location": "pune",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Vaishnavi bhojanalay (Restaurant) located in pune",
+      "extracted_at": "2026-10-21T16:36:55.909858"
+    },
+    {
+      "rank": 47,
+      "spot": "श्री आशा पुरी भोजनालय",
+      "category": "restaurants",
+      "location": "pune",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: श्री आशा पुरी भोजनालय (Restaurant) located in pune",
+      "extracted_at": "2026-10-21T16:36:55.909858"
+    },
+    {
+      "rank": 48,
+      "spot": "साईचरण भोजनालय",
+      "category": "restaurants",
+      "location": "pune",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: साईचरण भोजनालय (Restaurant) located in pune",
+      "extracted_at": "2026-10-21T16:36:55.909858"
+    },
+    {
+      "rank": 49,
+      "spot": "Gajanan",
+      "category": "restaurants",
+      "location": "pune",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Gajanan (Cafe) located in pune",
+      "extracted_at": "2026-10-21T16:36:55.909858"
+    },
+    {
+      "rank": 50,
+      "spot": "Jai Shankar",
+      "category": "restaurants",
+      "location": "pune",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Jai shankar (Cafe) located in pune",
+      "extracted_at": "2026-10-21T16:36:55.909858"
+    }
+  ]
+}

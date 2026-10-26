@@ -1,0 +1,328 @@
+{
+  "category": "parks",
+  "location": "nagpur",
+  "sources": [
+    "google",
+    "instagram",
+    "facebook"
+  ],
+  "scraped_at": "2026-10-17_09-14-14",
+  "count": 35,
+  "records": [
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best parks in nagpur",
+      "query": "best parks in nagpur",
+      "rank": 1,
+      "value": 100,
+      "scraped_at": "2026-10-17T09:14:02.303147"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best parks in nagpur",
+      "query": "best park in nagpur for couples",
+      "rank": 2,
+      "value": 95,
+      "scraped_at": "2026-10-17T09:14:02.303147"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best parks in nagpur",
+      "query": "best park in nagpur for kids",
+      "rank": 3,
+      "value": 90,
+      "scraped_at": "2026-10-17T09:14:02.303147"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best parks in nagpur",
+      "query": "best park in nagpur with price",
+      "rank": 4,
+      "value": 85,
+      "scraped_at": "2026-10-17T09:14:02.303147"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best parks in nagpur",
+      "query": "best park in nagpur for family with price",
+      "rank": 5,
+      "value": 80,
+      "scraped_at": "2026-10-17T09:14:02.303147"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best parks in nagpur",
+      "query": "good parks in nagpur",
+      "rank": 6,
+      "value": 75,
+      "scraped_at": "2026-10-17T09:14:02.303147"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best parks in nagpur",
+      "query": "best water parks in nagpur",
+      "rank": 7,
+      "value": 70,
+      "scraped_at": "2026-10-17T09:14:02.303147"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best parks in nagpur",
+      "query": "best adventure parks in nagpur",
+      "rank": 8,
+      "value": 65,
+      "scraped_at": "2026-10-17T09:14:02.303147"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best parks in nagpur",
+      "query": "best amusement parks in nagpur",
+      "rank": 9,
+      "value": 60,
+      "scraped_at": "2026-10-17T09:14:02.303147"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best parks in nagpur",
+      "query": "best trampoline parks in nagpur",
+      "rank": 10,
+      "value": 55,
+      "scraped_at": "2026-10-17T09:14:02.303147"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous parks in nagpur",
+      "query": "famous parks in nagpur",
+      "rank": 1,
+      "value": 100,
+      "scraped_at": "2026-10-17T09:14:02.685319"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous parks in nagpur",
+      "query": "famous park in nagpur for couples",
+      "rank": 2,
+      "value": 95,
+      "scraped_at": "2026-10-17T09:14:02.685319"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous parks in nagpur",
+      "query": "amusement parks in nagpur",
+      "rank": 3,
+      "value": 90,
+      "scraped_at": "2026-10-17T09:14:02.685319"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous parks in nagpur",
+      "query": "famous water park in nagpur",
+      "rank": 4,
+      "value": 85,
+      "scraped_at": "2026-10-17T09:14:02.685319"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous parks in nagpur",
+      "query": "famous national park in nagpur",
+      "rank": 5,
+      "value": 80,
+      "scraped_at": "2026-10-17T09:14:02.685781"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous parks in nagpur",
+      "query": "best amusement parks in nagpur",
+      "rank": 6,
+      "value": 75,
+      "scraped_at": "2026-10-17T09:14:02.685781"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top parks in nagpur",
+      "query": "best parks in nagpur",
+      "rank": 1,
+      "value": 100,
+      "scraped_at": "2026-10-17T09:14:03.072662"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top parks in nagpur",
+      "query": "top water parks in nagpur",
+      "rank": 2,
+      "value": 95,
+      "scraped_at": "2026-10-17T09:14:03.072662"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top parks in nagpur",
+      "query": "top 10 water parks in nagpur",
+      "rank": 3,
+      "value": 90,
+      "scraped_at": "2026-10-17T09:14:03.072662"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top parks in nagpur",
+      "query": "top 5 water parks in nagpur",
+      "rank": 4,
+      "value": 85,
+      "scraped_at": "2026-10-17T09:14:03.072662"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top parks in nagpur",
+      "query": "best water parks in nagpur",
+      "rank": 5,
+      "value": 80,
+      "scraped_at": "2026-10-17T09:14:03.072662"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top parks in nagpur",
+      "query": "best adventure parks in nagpur",
+      "rank": 6,
+      "value": 75,
+      "scraped_at": "2026-10-17T09:14:03.072662"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top parks in nagpur",
+      "query": "best amusement parks in nagpur",
+      "rank": 7,
+      "value": 70,
+      "scraped_at": "2026-10-17T09:14:03.072662"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top parks in nagpur",
+      "query": "best trampoline parks in nagpur",
+      "rank": 8,
+      "value": 65,
+      "scraped_at": "2026-10-17T09:14:03.072662"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top parks in nagpur",
+      "query": "top 5 water park in nagpur with price",
+      "rank": 9,
+      "value": 60,
+      "scraped_at": "2026-10-17T09:14:03.072662"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top parks in nagpur",
+      "query": "top 10 amusement park in nagpur",
+      "rank": 10,
+      "value": 55,
+      "scraped_at": "2026-10-17T09:14:03.072662"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "must visit parks in nagpur",
+      "query": "must visit places in nagpur",
+      "rank": 1,
+      "value": 100,
+      "scraped_at": "2026-10-17T09:14:03.469112"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "must visit parks in nagpur",
+      "query": "must visit food places in nagpur",
+      "rank": 2,
+      "value": 95,
+      "scraped_at": "2026-10-17T09:14:03.469112"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular parks in nagpur",
+      "query": "best parks in nagpur",
+      "rank": 1,
+      "value": 100,
+      "scraped_at": "2026-10-17T09:14:03.844599"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular parks in nagpur",
+      "query": "famous parks in nagpur",
+      "rank": 2,
+      "value": 95,
+      "scraped_at": "2026-10-17T09:14:03.844599"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular parks in nagpur",
+      "query": "best water parks in nagpur",
+      "rank": 3,
+      "value": 90,
+      "scraped_at": "2026-10-17T09:14:03.844599"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular parks in nagpur",
+      "query": "top water parks in nagpur",
+      "rank": 4,
+      "value": 85,
+      "scraped_at": "2026-10-17T09:14:03.844599"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular parks in nagpur",
+      "query": "best adventure parks in nagpur",
+      "rank": 5,
+      "value": 80,
+      "scraped_at": "2026-10-17T09:14:03.844599"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular parks in nagpur",
+      "query": "best amusement parks in nagpur",
+      "rank": 6,
+      "value": 75,
+      "scraped_at": "2026-10-17T09:14:03.844599"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular parks in nagpur",
+      "query": "best trampoline parks in nagpur",
+      "rank": 7,
+      "value": 70,
+      "scraped_at": "2026-10-17T09:14:03.844599"
+    }
+  ]
+}

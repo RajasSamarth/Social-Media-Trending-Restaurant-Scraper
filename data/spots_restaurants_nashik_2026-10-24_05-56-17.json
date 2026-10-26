@@ -1,0 +1,119 @@
+{
+  "category": "restaurants",
+  "location": "Nashik",
+  "sources": [
+    "instagram",
+    "facebook",
+    "google_maps",
+    "google",
+    "venues"
+  ],
+  "scraped_at": "2026-10-24T05:56:17.571765",
+  "total_spots": 8,
+  "spots": [
+    {
+      "rank": 1,
+      "spot": "Hari Om Dhaba",
+      "category": "restaurants",
+      "location": "Nashik",
+      "mention_count": 1,
+      "trend_score": 69,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Hari Om Dhaba (Restaurant) located in Nashik",
+      "extracted_at": "2026-10-24T05:56:17.565704"
+    },
+    {
+      "rank": 2,
+      "spot": "Kaka Ka Dhaba",
+      "category": "restaurants",
+      "location": "Nashik",
+      "mention_count": 1,
+      "trend_score": 69,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Kaka Ka Dhaba (Restaurant) located in Nashik",
+      "extracted_at": "2026-10-24T05:56:17.565704"
+    },
+    {
+      "rank": 3,
+      "spot": "Haji Darbar",
+      "category": "restaurants",
+      "location": "Nashik",
+      "mention_count": 1,
+      "trend_score": 69,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Haji darbar (Restaurant) located in Nashik",
+      "extracted_at": "2026-10-24T05:56:17.565704"
+    },
+    {
+      "rank": 4,
+      "spot": "Hotel Santosh Café",
+      "category": "restaurants",
+      "location": "Nashik",
+      "mention_count": 1,
+      "trend_score": 69,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Hotel Santosh Café (Restaurant) located in Nashik",
+      "extracted_at": "2026-10-24T05:56:17.565704"
+    },
+    {
+      "rank": 5,
+      "spot": "Cafe Coffee Day",
+      "category": "restaurants",
+      "location": "Nashik",
+      "mention_count": 1,
+      "trend_score": 69,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Cafe Coffee Day (Cafe) located in Nashik",
+      "extracted_at": "2026-10-24T05:56:17.565704"
+    },
+    {
+      "rank": 6,
+      "spot": "Cafe Xpress",
+      "category": "restaurants",
+      "location": "Nashik",
+      "mention_count": 1,
+      "trend_score": 69,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Cafe Xpress (Cafe) located in Nashik",
+      "extracted_at": "2026-10-24T05:56:17.565704"
+    },
+    {
+      "rank": 7,
+      "spot": "Cafe Cremé",
+      "category": "restaurants",
+      "location": "Nashik",
+      "mention_count": 1,
+      "trend_score": 69,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Cafe Cremé (Cafe) located in Nashik",
+      "extracted_at": "2026-10-24T05:56:17.565704"
+    },
+    {
+      "rank": 8,
+      "spot": "Hotel Sonali",
+      "category": "restaurants",
+      "location": "Nashik",
+      "mention_count": 1,
+      "trend_score": 69,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Hotel Sonali (Cafe) located in Nashik",
+      "extracted_at": "2026-10-24T05:56:17.565704"
+    }
+  ]
+}

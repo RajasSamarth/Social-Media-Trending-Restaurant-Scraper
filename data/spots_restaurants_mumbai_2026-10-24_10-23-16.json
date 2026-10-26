@@ -1,0 +1,393 @@
+{
+  "category": "restaurants",
+  "location": "Mumbai",
+  "sources": [
+    "instagram",
+    "facebook",
+    "google_maps",
+    "google",
+    "venues"
+  ],
+  "scraped_at": "2026-10-24T10:23:16.662818",
+  "total_spots": 29,
+  "spots": [
+    {
+      "rank": 1,
+      "spot": "Hitchki",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 1,
+      "trend_score": 86,
+      "sources": [
+        "google_maps"
+      ],
+      "sample_context": "Google Maps place: Hitchki - Fifc Tower, Plot No. C- 54 & 55, Bandra Kurla Complex Rd, G Block BKC, Bandra Kurla Complex, Bandra East, Mumbai, Maharashtra 400098 | 4.3 | 9516 (https://www.google.com/maps/place/Hitchki/data=!4m7!3m6!1s0x3be7c8ec2e893a25:0x8f200694d75bd87f!8m2!3d19.0695185!4d72.8700403!16s%2Fg%2F11fzdml48n!19sChIJJTqJLuzI5zsRf9hb15QGII8?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "extracted_at": "2026-10-24T10:23:16.640229"
+    },
+    {
+      "rank": 2,
+      "spot": "Lotus Cafe",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 1,
+      "trend_score": 80,
+      "sources": [
+        "google_maps"
+      ],
+      "sample_context": "Google Maps place: Lotus Cafe - Jw Marriott, Juhu Tara Rd, Juhu Tara, Juhu, Mumbai, Maharashtra 400049 | 4.6 | 1510 (https://www.google.com/maps/place/Lotus+Cafe/data=!4m7!3m6!1s0x3be7c936896f55bd:0xf340c3b4e1d806f1!8m2!3d19.102037!4d72.825914!16s%2Fg%2F11jqbl9yl9!19sChIJvVVviTbJ5zsR8QbY4bTDQPM?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "extracted_at": "2026-10-24T10:23:16.640229"
+    },
+    {
+      "rank": 3,
+      "spot": "Bagdadi Restaurant",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 1,
+      "trend_score": 80,
+      "sources": [
+        "google_maps"
+      ],
+      "sample_context": "Google Maps place: Bagdadi Restaurant - Inter Continental Hotel, Tulloch Rd, behind The Taj Mahal Palace Hotel, Apollo Bandar, Colaba, Mumbai, Maharashtra 400001 | 4.0 | 10322 (https://www.google.com/maps/place/Bagdadi+Restaurant/data=!4m7!3m6!1s0x3be7d1c13cf23657:0xc232a07282f7088a!8m2!3d18.9228806!4d72.83239!16s%2Fg%2F1v6l5zl9!19sChIJVzbyPMHR5zsRigj3gnKgMsI?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "extracted_at": "2026-10-24T10:23:16.640229"
+    },
+    {
+      "rank": 4,
+      "spot": "Seven Kitchens",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 1,
+      "trend_score": 79,
+      "sources": [
+        "google_maps"
+      ],
+      "sample_context": "Google Maps place: Seven Kitchens - Level 9M, The St. Regis, 462, Senapati Bapat Marg, Lower Parel, Mumbai, Maharashtra 400013 | 4.4 | 1494 (https://www.google.com/maps/place/Seven+Kitchens/data=!4m7!3m6!1s0x3be7cf9cd097cf95:0xc361a2144a7d6c6f!8m2!3d18.9944888!4d72.8246106!16s%2Fg%2F11hgmyxr13!19sChIJlc-X0JzP5zsRb2x9ShSiYcM?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "extracted_at": "2026-10-24T10:23:16.640229"
+    },
+    {
+      "rank": 5,
+      "spot": "Gallery Cafe",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 1,
+      "trend_score": 79,
+      "sources": [
+        "google_maps"
+      ],
+      "sample_context": "Google Maps place: Gallery cafe - Cluster_mumbai Suburban_714, X - 22, MIDC Central Rd, Hanuman Nagar, Andheri East, Mumbai, Maharashtra 400093 | 4.4 | 1106 (https://www.google.com/maps/place/Gallery+cafe/data=!4m7!3m6!1s0x3be7c9f864c3ce85:0x71f52a762b868805!8m2!3d19.1175841!4d72.8647278!16s%2Fg%2F11g4d7g1jx!19sChIJhc7DZPjJ5zsRBYiGK3Yq9XE?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "extracted_at": "2026-10-24T10:23:16.640229"
+    },
+    {
+      "rank": 6,
+      "spot": "George Restaurant, Fort",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 1,
+      "trend_score": 78,
+      "sources": [
+        "google_maps"
+      ],
+      "sample_context": "Google Maps place: George Restaurant, Fort - Hutatma Chowk, 20, Mumbai Samachar Marg, opposite State Bank of India, Kala Ghoda, Fort, Mumbai, Maharashtra 400001 | 4.1 | 1463 (https://www.google.com/maps/place/George+Restaurant,+Fort/@18.9311113,72.8340044,17z/data=!3m1!4b1!4m6!3m5!1s0x3be7d1a1a34425bb:0xb6ff2ecd1f987fad!8m2!3d18.9311113!4d72.8340044!16s%2Fg%2F11j4k6v1t0?authuser=0&hl=en&entry=ttu&g_ep=EgoyMDI2MTAyMC4wIKXMDSoASAFQAw%3D%3D)",
+      "extracted_at": "2026-10-24T10:23:16.640229"
+    },
+    {
+      "rank": 7,
+      "spot": "Pondichery Cafe, Sofitel Hotel",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 2,
+      "trend_score": 76,
+      "sources": [
+        "google_maps",
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Pondichery Cafe, Sofitel Hotel (Cafe) located in Mumbai",
+      "extracted_at": "2026-10-24T10:23:16.640229"
+    },
+    {
+      "rank": 8,
+      "spot": "Cafe Coffee Day Express",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 2,
+      "trend_score": 72,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Cafe Coffee Day Express (Cafe) located in Mumbai",
+      "extracted_at": "2026-10-24T10:23:16.640229"
+    },
+    {
+      "rank": 9,
+      "spot": "Apna Hotel",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 1,
+      "trend_score": 69,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Apna Hotel (Restaurant) located in Mumbai",
+      "extracted_at": "2026-10-24T10:23:16.640229"
+    },
+    {
+      "rank": 10,
+      "spot": "Sangam Hotel",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 1,
+      "trend_score": 69,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Sangam Hotel (Restaurant) located in Mumbai",
+      "extracted_at": "2026-10-24T10:23:16.640229"
+    },
+    {
+      "rank": 11,
+      "spot": "Hotel Shraddha",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 1,
+      "trend_score": 69,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Hotel shraddha (Restaurant) located in Mumbai",
+      "extracted_at": "2026-10-24T10:23:16.640229"
+    },
+    {
+      "rank": 12,
+      "spot": "Saheel Restaurant",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 1,
+      "trend_score": 69,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Saheel Restaurant (Restaurant) located in Mumbai",
+      "extracted_at": "2026-10-24T10:23:16.640229"
+    },
+    {
+      "rank": 13,
+      "spot": "Hanuman Veg Restaurant",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 1,
+      "trend_score": 69,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Hanuman Veg Restaurant (Restaurant) located in Mumbai",
+      "extracted_at": "2026-10-24T10:23:16.640229"
+    },
+    {
+      "rank": 14,
+      "spot": "Cafe Instaa",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 1,
+      "trend_score": 69,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Cafe Instaa (Cafe) located in Mumbai",
+      "extracted_at": "2026-10-24T10:23:16.640229"
+    },
+    {
+      "rank": 15,
+      "spot": "Cafe Terrace At Night",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 1,
+      "trend_score": 69,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Cafe Terrace at Night (Cafe) located in Mumbai",
+      "extracted_at": "2026-10-24T10:23:16.640229"
+    },
+    {
+      "rank": 16,
+      "spot": "Mani'S Cafe",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 1,
+      "trend_score": 69,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Mani's Cafe (Cafe) located in Mumbai",
+      "extracted_at": "2026-10-24T10:23:16.640229"
+    },
+    {
+      "rank": 17,
+      "spot": "Irani Cafe",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 1,
+      "trend_score": 69,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Irani Cafe (Cafe) located in Mumbai",
+      "extracted_at": "2026-10-24T10:23:16.640229"
+    },
+    {
+      "rank": 18,
+      "spot": "Taj Restaurant'S",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 2,
+      "trend_score": 52,
+      "sources": [
+        "facebook"
+      ],
+      "sample_context": "Facebook page: Taj Mumbai Restaurant's (https://www.facebook.com/people/Taj-Mumbai-Restaurants/pfbid02R7Xef9EAUG2GeEET7bwoEhKiA9WBieVrPW5NSZs5ZyEC3ACWTxnCMP9dDMU9Mfbtl)",
+      "extracted_at": "2026-10-24T10:23:16.640229"
+    },
+    {
+      "rank": 19,
+      "spot": "Aroma Restaurants",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 3,
+      "trend_score": 48,
+      "sources": [
+        "facebook"
+      ],
+      "sample_context": "Facebook page: Aroma Restaurants (https://www.facebook.com/people/Aroma-Restaurants/pfbid02mvdPMzg1u5ERYv2kZbAJ44tfFa5YEU7F9aSuCexab567fdKZSGDK2xNLvKhTsYA1l)",
+      "extracted_at": "2026-10-24T10:23:16.640229"
+    },
+    {
+      "rank": 20,
+      "spot": "Restaurantss",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 2,
+      "trend_score": 47,
+      "sources": [
+        "facebook"
+      ],
+      "sample_context": "Facebook page: Restaurantss Mumbai (https://www.facebook.com/rambo.restaurants.7)",
+      "extracted_at": "2026-10-24T10:23:16.640229"
+    },
+    {
+      "rank": 21,
+      "spot": "Restaurants Lloret",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 2,
+      "trend_score": 47,
+      "sources": [
+        "facebook"
+      ],
+      "sample_context": "Facebook page: Mumbai Restaurants Lloret (https://www.facebook.com/people/Mumbai-Restaurants-Lloret/pfbid02bWhLTEzL1wJRotuJPUoEijHAh6y1AAeb7dXVcX5utN65dNf9yzPHNyDYcMqDN1AEl)",
+      "extracted_at": "2026-10-24T10:23:16.640229"
+    },
+    {
+      "rank": 22,
+      "spot": "Gateway Fast Food Family Restaurant",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 2,
+      "trend_score": 47,
+      "sources": [
+        "facebook"
+      ],
+      "sample_context": "Facebook page: Mumbai Gateway Fast Food Family Restaurant (https://www.facebook.com/mumbai.gateway.fast.food.family.restaurant)",
+      "extracted_at": "2026-10-24T10:23:16.640229"
+    },
+    {
+      "rank": 23,
+      "spot": "Darbar Restaurants",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 2,
+      "trend_score": 47,
+      "sources": [
+        "facebook"
+      ],
+      "sample_context": "Facebook page: Mumbai Darbar Restaurants (https://www.facebook.com/people/Mumbai-Darbar-Restaurants/pfbid02CxMotWuPzQCXbp2BuncexnCDG5yiq492ETk4PLpW1jv4p9UJhqK7EDWE1SVuYo18l)",
+      "extracted_at": "2026-10-24T10:23:16.640229"
+    },
+    {
+      "rank": 24,
+      "spot": "Restaurants Pav Bhaji",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "facebook"
+      ],
+      "sample_context": "Facebook page: Restaurants Pav Bhaji (https://www.facebook.com/people/Restaurants-Pav-Bhaji/pfbid03598snDrXpccZRiDtZWBKreQ6WSLmERHrKCkj8BsGDzM5cERB2b32AVopqw9rLyhLl)",
+      "extracted_at": "2026-10-24T10:23:16.640229"
+    },
+    {
+      "rank": 25,
+      "spot": "Nityanand Restaurants Bar",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "facebook"
+      ],
+      "sample_context": "Facebook page: Nityanand Restaurants Bar (https://www.facebook.com/people/Nityanand-Restaurants-Bar/pfbid0cv4N7TAb5pb9nhAVtcUw1pjLjQTeRqr4TEiCDx5VvKi5wbqBtqHRWzpZgAhH2HQpl)",
+      "extracted_at": "2026-10-24T10:23:16.640229"
+    },
+    {
+      "rank": 26,
+      "spot": "Faizans Mughaleaazam Restaurants",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "facebook"
+      ],
+      "sample_context": "Facebook page: Faizans MughaleAazam Restaurants (https://www.facebook.com/people/Faizans-MughaleAazam-Restaurants/61586167485189)",
+      "extracted_at": "2026-10-24T10:23:16.640229"
+    },
+    {
+      "rank": 27,
+      "spot": "Mini Punjab Restaurants Bar",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "facebook"
+      ],
+      "sample_context": "Facebook page: Mini Punjab Restaurants Bar (https://www.facebook.com/people/Mini-Punjab-Restaurants-Bar/pfbid02tfi8cz24EHqsry6EddDEp4W9qUZnXRbVe7At2DckcsaEmu32hYYNfw1yBiP9uZ9Bl)",
+      "extracted_at": "2026-10-24T10:23:16.640229"
+    },
+    {
+      "rank": 28,
+      "spot": "Restaurants Mao",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "facebook"
+      ],
+      "sample_context": "Facebook page: Restaurants Mao (https://www.facebook.com/people/Restaurants-Mao/pfbid02GSqNB2YTM24w4TQXFgTwPMXosipdCTmKhtKYpQRF4aKn5grxyj5uzYr5v7sXesqSl)",
+      "extracted_at": "2026-10-24T10:23:16.640229"
+    },
+    {
+      "rank": 29,
+      "spot": "Maai Restaurants",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "facebook"
+      ],
+      "sample_context": "Facebook page: Maai Restaurants (https://www.facebook.com/people/Maai-Restaurants/pfbid02wWqRRRBHvmLCW9otaZTVELfZaP2BmLyVzcF6Euh5wFS2eD5vexDArx4XiBWLorcvl)",
+      "extracted_at": "2026-10-24T10:23:16.640229"
+    }
+  ]
+}

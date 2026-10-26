@@ -1,0 +1,2542 @@
+{
+  "category": "restaurants",
+  "location": "Mumbai",
+  "sources": [
+    "instagram",
+    "facebook",
+    "reddit",
+    "google_maps",
+    "google"
+  ],
+  "scraped_at": "2026-10-26_07-00-25",
+  "count": 270,
+  "records": [
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Mumbai",
+      "query": "best restaurants in mumbai",
+      "rank": 1,
+      "value": 100,
+      "scraped_at": "2026-10-26T06:46:07.895601"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Mumbai",
+      "query": "best restaurants in mumbai for family dinner",
+      "rank": 2,
+      "value": 95,
+      "scraped_at": "2026-10-26T06:46:07.895601"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Mumbai",
+      "query": "best restaurants in mumbai for dinner",
+      "rank": 3,
+      "value": 90,
+      "scraped_at": "2026-10-26T06:46:07.895601"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Mumbai",
+      "query": "best restaurants in mumbai for couples",
+      "rank": 4,
+      "value": 85,
+      "scraped_at": "2026-10-26T06:46:07.895601"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Mumbai",
+      "query": "best restaurants in mumbai for lunch",
+      "rank": 5,
+      "value": 80,
+      "scraped_at": "2026-10-26T06:46:07.895601"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Mumbai",
+      "query": "best restaurants in mumbai for birthday celebration",
+      "rank": 6,
+      "value": 75,
+      "scraped_at": "2026-10-26T06:46:07.895601"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Mumbai",
+      "query": "best restaurants in mumbai central",
+      "rank": 7,
+      "value": 70,
+      "scraped_at": "2026-10-26T06:46:07.895601"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Mumbai",
+      "query": "best restaurants in mumbai for family",
+      "rank": 8,
+      "value": 65,
+      "scraped_at": "2026-10-26T06:46:07.895601"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Mumbai",
+      "query": "best restaurants in mumbai near me",
+      "rank": 9,
+      "value": 60,
+      "scraped_at": "2026-10-26T06:46:07.895601"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Mumbai",
+      "query": "best restaurants in mumbai goa highway",
+      "rank": 10,
+      "value": 55,
+      "scraped_at": "2026-10-26T06:46:07.895601"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Mumbai",
+      "query": "famous restaurants in mumbai",
+      "rank": 1,
+      "value": 100,
+      "scraped_at": "2026-10-26T06:46:08.269249"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Mumbai",
+      "query": "famous restaurants in mumbai where celebrities go",
+      "rank": 2,
+      "value": 95,
+      "scraped_at": "2026-10-26T06:46:08.269249"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Mumbai",
+      "query": "famous restaurants in mumbai central",
+      "rank": 3,
+      "value": 90,
+      "scraped_at": "2026-10-26T06:46:08.269249"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Mumbai",
+      "query": "famous restaurants in mumbai for dinner",
+      "rank": 4,
+      "value": 85,
+      "scraped_at": "2026-10-26T06:46:08.269249"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Mumbai",
+      "query": "famous restaurants in mumbai bandra",
+      "rank": 5,
+      "value": 80,
+      "scraped_at": "2026-10-26T06:46:08.269249"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Mumbai",
+      "query": "famous restaurants in mumbai near me",
+      "rank": 6,
+      "value": 75,
+      "scraped_at": "2026-10-26T06:46:08.269249"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Mumbai",
+      "query": "famous restaurants in mumbai veg",
+      "rank": 7,
+      "value": 70,
+      "scraped_at": "2026-10-26T06:46:08.269249"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Mumbai",
+      "query": "best restaurants in mumbai",
+      "rank": 8,
+      "value": 65,
+      "scraped_at": "2026-10-26T06:46:08.269249"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Mumbai",
+      "query": "top restaurants in mumbai",
+      "rank": 9,
+      "value": 60,
+      "scraped_at": "2026-10-26T06:46:08.269249"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Mumbai",
+      "query": "famous food in mumbai",
+      "rank": 10,
+      "value": 55,
+      "scraped_at": "2026-10-26T06:46:08.269249"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Mumbai",
+      "query": "top restaurants in mumbai",
+      "rank": 1,
+      "value": 100,
+      "scraped_at": "2026-10-26T06:46:08.657736"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Mumbai",
+      "query": "top restaurants in mumbai for dinner",
+      "rank": 2,
+      "value": 95,
+      "scraped_at": "2026-10-26T06:46:08.657736"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Mumbai",
+      "query": "top restaurants in mumbai for lunch",
+      "rank": 3,
+      "value": 90,
+      "scraped_at": "2026-10-26T06:46:08.657736"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Mumbai",
+      "query": "top restaurants in mumbai with a view",
+      "rank": 4,
+      "value": 85,
+      "scraped_at": "2026-10-26T06:46:08.657736"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Mumbai",
+      "query": "top restaurants in mumbai where celebrities go",
+      "rank": 5,
+      "value": 80,
+      "scraped_at": "2026-10-26T06:46:08.657736"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Mumbai",
+      "query": "top restaurants in mumbai india",
+      "rank": 6,
+      "value": 75,
+      "scraped_at": "2026-10-26T06:46:08.657736"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Mumbai",
+      "query": "top restaurants in mumbai 2025",
+      "rank": 7,
+      "value": 70,
+      "scraped_at": "2026-10-26T06:46:08.657736"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Mumbai",
+      "query": "top restaurants in mumbai bandra",
+      "rank": 8,
+      "value": 65,
+      "scraped_at": "2026-10-26T06:46:08.657736"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Mumbai",
+      "query": "top restaurants in mumbai bkc",
+      "rank": 9,
+      "value": 60,
+      "scraped_at": "2026-10-26T06:46:08.657736"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Mumbai",
+      "query": "top restaurants in mumbai juhu",
+      "rank": 10,
+      "value": 55,
+      "scraped_at": "2026-10-26T06:46:08.657736"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "must visit restaurants in Mumbai",
+      "query": "must visit restaurants in mumbai",
+      "rank": 1,
+      "value": 100,
+      "scraped_at": "2026-10-26T06:46:09.030132"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "must visit restaurants in Mumbai",
+      "query": "must visit eateries in mumbai",
+      "rank": 2,
+      "value": 95,
+      "scraped_at": "2026-10-26T06:46:09.030132"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "must visit restaurants in Mumbai",
+      "query": "must visit restaurants in south mumbai",
+      "rank": 3,
+      "value": 90,
+      "scraped_at": "2026-10-26T06:46:09.030132"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "must visit restaurants in Mumbai",
+      "query": "must visit restaurants in navi mumbai",
+      "rank": 4,
+      "value": 85,
+      "scraped_at": "2026-10-26T06:46:09.030132"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "must visit restaurants in Mumbai",
+      "query": "must visit veg restaurants in mumbai",
+      "rank": 5,
+      "value": 80,
+      "scraped_at": "2026-10-26T06:46:09.030132"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "must visit restaurants in Mumbai",
+      "query": "best must visit restaurants in mumbai",
+      "rank": 6,
+      "value": 75,
+      "scraped_at": "2026-10-26T06:46:09.030132"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "must visit restaurants in Mumbai",
+      "query": "must visit cafes and restaurants in mumbai",
+      "rank": 7,
+      "value": 70,
+      "scraped_at": "2026-10-26T06:46:09.030132"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "must visit restaurants in Mumbai",
+      "query": "top 10 must visit restaurants in mumbai",
+      "rank": 8,
+      "value": 65,
+      "scraped_at": "2026-10-26T06:46:09.030132"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "must visit restaurants in Mumbai",
+      "query": "top rated must visit restaurants in mumbai",
+      "rank": 9,
+      "value": 60,
+      "scraped_at": "2026-10-26T06:46:09.030132"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "must visit restaurants in Mumbai",
+      "query": "must try veg restaurants in mumbai",
+      "rank": 10,
+      "value": 55,
+      "scraped_at": "2026-10-26T06:46:09.030132"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Mumbai",
+      "query": "popular restaurants in mumbai",
+      "rank": 1,
+      "value": 100,
+      "scraped_at": "2026-10-26T06:46:09.430887"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Mumbai",
+      "query": "best restaurants in mumbai",
+      "rank": 2,
+      "value": 95,
+      "scraped_at": "2026-10-26T06:46:09.430887"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Mumbai",
+      "query": "top restaurants in mumbai",
+      "rank": 3,
+      "value": 90,
+      "scraped_at": "2026-10-26T06:46:09.430887"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Mumbai",
+      "query": "famous restaurants in mumbai",
+      "rank": 4,
+      "value": 85,
+      "scraped_at": "2026-10-26T06:46:09.430887"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Mumbai",
+      "query": "best restaurants in mumbai for family dinner",
+      "rank": 5,
+      "value": 80,
+      "scraped_at": "2026-10-26T06:46:09.430887"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Mumbai",
+      "query": "best restaurants in mumbai for dinner",
+      "rank": 6,
+      "value": 75,
+      "scraped_at": "2026-10-26T06:46:09.430887"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Mumbai",
+      "query": "best restaurants in mumbai for couples",
+      "rank": 7,
+      "value": 70,
+      "scraped_at": "2026-10-26T06:46:09.430887"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Mumbai",
+      "query": "best restaurants in mumbai for lunch",
+      "rank": 8,
+      "value": 65,
+      "scraped_at": "2026-10-26T06:46:09.430887"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Mumbai",
+      "query": "top restaurants in mumbai for dinner",
+      "rank": 9,
+      "value": 60,
+      "scraped_at": "2026-10-26T06:46:09.430887"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Mumbai",
+      "query": "best restaurants in mumbai central",
+      "rank": 10,
+      "value": 55,
+      "scraped_at": "2026-10-26T06:46:09.430887"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "trending restaurants in Mumbai",
+      "query": "trending restaurants in mumbai",
+      "rank": 1,
+      "value": 100,
+      "scraped_at": "2026-10-26T06:46:09.797552"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "trending restaurants in Mumbai",
+      "query": "popular restaurants in mumbai",
+      "rank": 2,
+      "value": 95,
+      "scraped_at": "2026-10-26T06:46:09.797552"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "trending restaurants in Mumbai",
+      "query": "trending food in mumbai",
+      "rank": 3,
+      "value": 90,
+      "scraped_at": "2026-10-26T06:46:09.797552"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "trending restaurants in Mumbai",
+      "query": "trending places to eat in mumbai",
+      "rank": 4,
+      "value": 85,
+      "scraped_at": "2026-10-26T06:46:09.797552"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "trending restaurants in Mumbai",
+      "query": "most trending restaurants in mumbai",
+      "rank": 5,
+      "value": 80,
+      "scraped_at": "2026-10-26T06:46:09.797552"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "trending restaurants in Mumbai",
+      "query": "new trending restaurants in mumbai",
+      "rank": 6,
+      "value": 75,
+      "scraped_at": "2026-10-26T06:46:09.797552"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "trending restaurants in Mumbai",
+      "query": "trending restaurants in south mumbai",
+      "rank": 7,
+      "value": 70,
+      "scraped_at": "2026-10-26T06:46:09.797552"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "trending restaurants in Mumbai",
+      "query": "best trending restaurants in mumbai",
+      "rank": 8,
+      "value": 65,
+      "scraped_at": "2026-10-26T06:46:09.797552"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "trending restaurants in Mumbai",
+      "query": "trending restaurants in navi mumbai",
+      "rank": 9,
+      "value": 60,
+      "scraped_at": "2026-10-26T06:46:09.797552"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "trending restaurants in Mumbai",
+      "query": "top 10 trending restaurants in mumbai",
+      "rank": 10,
+      "value": 55,
+      "scraped_at": "2026-10-26T06:46:09.797552"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous restaurants in Mumbai",
+      "text": "Dining in Mumbai , Maharashtra: See 2,06,217 Tripadvisor traveller reviews of 10,109 Mumbai restaurants and search by cuisine, price, location, and more.",
+      "scraped_at": "2026-10-26T06:46:13.212795"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous restaurants in Mumbai",
+      "text": "At the Condé Nast Traveller x District Top Restaurant Awards 2025, Mumbai once again claimed the crown with 13 restaurants in the top 50, including the top three spots. At #1 is The Table, Masque at #2, and Papa's at #3. Find the full list of the best restaurants in India here.",
+      "scraped_at": "2026-10-26T06:46:13.212795"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous restaurants in Mumbai",
+      "text": "Dining in Mumbai , Maharashtra: See 2,06,202 Tripadvisor traveller reviews of 10,109 Mumbai restaurants and search by cuisine, price, location, and more.",
+      "scraped_at": "2026-10-26T06:46:13.212795"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous restaurants in Mumbai",
+      "text": "From Neuma to Bastian, the best restaurants in Mumbai serve up a delectable combination of style and tasty food, making them the perfect spot for some celebrity spotting too.",
+      "scraped_at": "2026-10-26T06:46:13.212795"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous restaurants in Mumbai",
+      "text": "Want a meal to remember? Come to Mumbai ! With as many as 12 restaurants in the top 50, Mumbai beat all other cities at the Condé Nast Traveller's Top Restaurant Awards 2023. Put together, the Mumbai winners form an exciting palette of options: ingredient-forward menus, regional Indian fare served with modern twists, deliciously carby western cuisine, contemporary and classic Japanese fine ...",
+      "scraped_at": "2026-10-26T06:46:13.212795"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous restaurants in Mumbai",
+      "text": "Discover the best restaurants in Mumbai , from fine dining to cool cafes and street food, which mix Indian with international flavours.",
+      "scraped_at": "2026-10-26T06:46:13.212795"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous restaurants in Mumbai",
+      "text": "Discover the top 10 restaurants in Mumbai serving scrumptious dishes and refreshing drinks, combined with the best food offers only through eazydiner.",
+      "scraped_at": "2026-10-26T06:46:13.212795"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous restaurants in Mumbai",
+      "text": "Discover Mumbai's top restaurants that you shouldn't miss. From iconic eateries to hidden gems, enjoy a range of exceptional dining experiences across the city!",
+      "scraped_at": "2026-10-26T06:46:13.212795"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous restaurants in Mumbai",
+      "text": "A guide to Mumbai's best restaurants will incite debate. Mumbaiites will passionately rep their favorite thali place, vada pav stall, and perfect pizza spot, and have an opinion on every new opening—this city has over 20 million people and over 85,000 restaurants , so, yes, there's plenty to talk about, and many places to eat. Mumbai packs in everything. There are tasting menus built ...",
+      "scraped_at": "2026-10-26T06:46:13.212795"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous restaurants in Mumbai",
+      "text": "Best Dining in Mumbai , Maharashtra: See 206,208 Tripadvisor traveller reviews of 10,109 Mumbai restaurants and search by cuisine, price, location, and more.",
+      "scraped_at": "2026-10-26T06:46:13.212795"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous restaurants in Mumbai",
+      "text": "www.tripadvisor.in/Restaurants-g304554-Mumbai_Maharashtra.html",
+      "scraped_at": "2026-10-26T06:46:13.212795"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous restaurants in Mumbai",
+      "text": "www.cntraveller.in/story/the-best-restaurants-in-mumbai-2025-top-restaurant-awards/",
+      "scraped_at": "2026-10-26T06:46:13.212795"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous restaurants in Mumbai",
+      "text": "www.tripadvisor.in/Restaurants-g304554-zfg16556-Mumbai_Maharashtra.html",
+      "scraped_at": "2026-10-26T06:46:13.212795"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous restaurants in Mumbai",
+      "text": "www.architecturaldigest.in/story/10-restaurants-in-mumbai-that-are-celebrity-favourites/",
+      "scraped_at": "2026-10-26T06:46:13.212795"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous restaurants in Mumbai",
+      "text": "www.cntraveller.in/story/these-are-the-12-best-restaurants-in-mumbai-right-now-top-restaurant-awards/",
+      "scraped_at": "2026-10-26T06:46:13.212795"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous restaurants in Mumbai",
+      "text": "roadbook.com/mumbai/city-guide/best-restaurants-mumbai-india/",
+      "scraped_at": "2026-10-26T06:46:13.212795"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous restaurants in Mumbai",
+      "text": "www.eazydiner.com/food-trends/the-flavour-circuit-top-10-restaurants-in-mumbai-redefining-mumbais-food-map",
+      "scraped_at": "2026-10-26T06:46:13.212795"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous restaurants in Mumbai",
+      "text": "lbb.in/all/best-restaurants-mumbai/",
+      "scraped_at": "2026-10-26T06:46:13.212795"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous restaurants in Mumbai",
+      "text": "www.theinfatuation.com/mumbai/guides/best-restaurants-mumbai",
+      "scraped_at": "2026-10-26T06:46:13.212795"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous restaurants in Mumbai",
+      "text": "www.tripadvisor.com.my/Restaurants-g304554-Mumbai_Maharashtra.html",
+      "scraped_at": "2026-10-26T06:46:13.212795"
+    },
+    {
+      "source": "reddit",
+      "text": "My friend and I went to this place in Bandra West for dinner. We ordered Apple chicken in Appetizer it took them almost 30mins to get our order in the meantime. We thought let's place an order for the main course as well, We ordered Tiffin special rice. While having apple chicken i noticed a hair like thing i showed to my friend, we ignored initially thought it would be some thing from spices they added and then I took bite of another piece and same thing hair was there on that piece later when i inspected clearly it turned to be chicken feather hair we reported it to manager initially they were trying Gaslight us with \"oh no, it's not chicken hair it's the chicken muscle nerve\" lmao. The manager later accepted it was chicken feather hair Then the rice came, the quality of rice was not great for the price they are offering for and again as we thought let's finish our meal, we again found",
+      "context": "Don't go to My TIFFIN restaurant in Bandra- worst experience",
+      "permalink": "https://www.reddit.com/r/mumbai/comments/1xfargj/dont_go_to_my_tiffin_restaurant_in_bandra_worst/",
+      "subreddit": "mumbai",
+      "upvotes": 3,
+      "num_comments": 1,
+      "sentiment": -0.24793388429752064,
+      "reddit_post_id": "1xfargj",
+      "spot": "Bandra West",
+      "value": 55
+    },
+    {
+      "spot": "Visited Mumbai's Newest Viral",
+      "source": "reddit",
+      "text": "Soam , swati are authentic food places Rameshwaram cafe. Reserve a table on floor 1 seating Visited Mumbai's Newest Viral Cafe... And Wrote a Song About It ! Best of India travel #travelindia",
+      "context": "Lunch spots in South Bombay",
+      "permalink": "https://www.reddit.com/r/mumbai/comments/1v84wqv/lunch_spots_in_south_bombay/p04einv/",
+      "subreddit": "mumbai",
+      "upvotes": 1,
+      "num_comments": 14,
+      "value": 55,
+      "sentiment": 0.6666666666666666,
+      "reddit_post_id": "1v84wqv",
+      "mention_count": 1
+    },
+    {
+      "spot": "Rameshwaram",
+      "source": "reddit",
+      "text": "Soam , swati are authentic food places Rameshwaram cafe. Reserve a table on floor 1 seating Visited Mumbai's Newest Viral Cafe... And Wrote a Song About It ! Best of India travel #travelindia",
+      "context": "Lunch spots in South Bombay",
+      "permalink": "https://www.reddit.com/r/mumbai/comments/1v84wqv/lunch_spots_in_south_bombay/p04einv/",
+      "subreddit": "mumbai",
+      "upvotes": 1,
+      "num_comments": 14,
+      "value": 55,
+      "sentiment": 0.6666666666666666,
+      "reddit_post_id": "1v84wqv",
+      "mention_count": 1
+    },
+    {
+      "spot": "Sizzlers",
+      "source": "reddit",
+      "text": "spesso 2-3k max but it's pure veg. Sizzlers are good and drinks are fantastic, give it a try",
+      "context": "Lunch spots in South Bombay",
+      "permalink": "https://www.reddit.com/r/mumbai/comments/1v84wqv/lunch_spots_in_south_bombay/p03q4bk/",
+      "subreddit": "mumbai",
+      "upvotes": 1,
+      "num_comments": 14,
+      "value": 55,
+      "sentiment": 0.5555555555555556,
+      "reddit_post_id": "1v84wqv",
+      "mention_count": 1
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "The Bombay Canteen",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: The Bombay Canteen - Unit-1, Process House, S.B. Road, Kamala Mills, Near Radio Mirchi Office Lower, Parel, Mumbai, Maharashtra 400013 | 4.5 | 10987 (https://www.google.com/maps/place/The+Bombay+Canteen/data=!4m7!3m6!1s0x3be7ce8c350898ed:0x664c7200a24a00a9!8m2!3d19.003245!4d72.827576!16s%2Fg%2F11b75jff6j!19sChIJ7ZgINYzO5zsRqQBKogByTGY?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 90,
+      "scraped_at": "2026-10-26T06:47:18.125379+00:00",
+      "address": "Unit-1, Process House, S.B. Road, Kamala Mills, Near Radio Mirchi Office Lower, Parel, Mumbai, Maharashtra 400013",
+      "rating": "4.5",
+      "reviews": "10987",
+      "place_url": "https://www.google.com/maps/place/The+Bombay+Canteen/data=!4m7!3m6!1s0x3be7ce8c350898ed:0x664c7200a24a00a9!8m2!3d19.003245!4d72.827576!16s%2Fg%2F11b75jff6j!19sChIJ7ZgINYzO5zsRqQBKogByTGY?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "",
+      "website": "https://thebombaycanteen.com/",
+      "hours": "",
+      "category": "Modern Indian restaurant",
+      "latitude": 19.003245,
+      "longitude": 72.827576
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "Peshwa Pavilion",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: Peshwa Pavilion - Itc Maratha, International Airport, Chhatrapati Shivaji Maharaj Int'l Airport Rd, Ashok Nagar, Andheri East, Mumbai, Maharashtra 400099 | 4.7 | 3052 (https://www.google.com/maps/place/Peshwa+Pavilion/data=!4m7!3m6!1s0x3be7c846e0e1512f:0xdd51b67c02a795aa!8m2!3d19.1039406!4d72.8696246!16s%2Fg%2F11c60mq83r!19sChIJL1Hh4EbI5zsRqpWnAny2Ud0?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 92,
+      "scraped_at": "2026-10-26T06:47:18.125379+00:00",
+      "address": "Itc Maratha, International Airport, Chhatrapati Shivaji Maharaj Int'l Airport Rd, Ashok Nagar, Andheri East, Mumbai, Maharashtra 400099",
+      "rating": "4.7",
+      "reviews": "3052",
+      "place_url": "https://www.google.com/maps/place/Peshwa+Pavilion/data=!4m7!3m6!1s0x3be7c846e0e1512f:0xdd51b67c02a795aa!8m2!3d19.1039406!4d72.8696246!16s%2Fg%2F11c60mq83r!19sChIJL1Hh4EbI5zsRqpWnAny2Ud0?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "022 2830 3030",
+      "website": "https://www.itchotels.com/in/en/itcmaratha-mumbai?utm_source=google&utm_medium=organic%20Search&utm_term=itcmaratha%20Restaurants&utm_campaign=listing",
+      "hours": "",
+      "category": "Buffet restaurant",
+      "latitude": 19.1039406,
+      "longitude": 72.8696246
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "KOKO",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: KOKO - C Wing, Trade World, Kamala Mills Compound, Ground Floor, Lower Parel, Mumbai, Maharashtra 400013 | 4.6 | 4398 (https://www.google.com/maps/place/KOKO/data=!4m7!3m6!1s0x3be7ceecd4d810c3:0x4baf5e380e9ebd0b!8m2!3d19.0029328!4d72.8282109!16s%2Fg%2F11cnbz3f70!19sChIJwxDY1OzO5zsRC72eDjher0s?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 91,
+      "scraped_at": "2026-10-26T06:47:18.125379+00:00",
+      "address": "C Wing, Trade World, Kamala Mills Compound, Ground Floor, Lower Parel, Mumbai, Maharashtra 400013",
+      "rating": "4.6",
+      "reviews": "4398",
+      "place_url": "https://www.google.com/maps/place/KOKO/data=!4m7!3m6!1s0x3be7ceecd4d810c3:0x4baf5e380e9ebd0b!8m2!3d19.0029328!4d72.8282109!16s%2Fg%2F11cnbz3f70!19sChIJwxDY1OzO5zsRC72eDjher0s?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "077159 63030",
+      "website": "https://www.kokorestaurants.com/",
+      "hours": "",
+      "category": "Asian restaurant",
+      "latitude": 19.0029328,
+      "longitude": 72.8282109
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "Indian Accent Mumbai",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: Indian Accent Mumbai - Jio World Centre, Ground Floor, Nita Mukesh Ambani Cultural Centre, C-64, G Block, Bandra Kurla Complex, Bandra East, Mumbai, Maharashtra 400051 | 4.7 | 2751 (https://www.google.com/maps/place/Indian+Accent+Mumbai/data=!4m7!3m6!1s0x3be7c9607d51ad53:0xeaa53cc22cc84079!8m2!3d19.0652364!4d72.8664515!16s%2Fg%2F11tgc3l9gs!19sChIJU61RfWDJ5zsReUDILMI8peo?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 92,
+      "scraped_at": "2026-10-26T06:47:18.125379+00:00",
+      "address": "Jio World Centre, Ground Floor, Nita Mukesh Ambani Cultural Centre, C-64, G Block, Bandra Kurla Complex, Bandra East, Mumbai, Maharashtra 400051",
+      "rating": "4.7",
+      "reviews": "2751",
+      "place_url": "https://www.google.com/maps/place/Indian+Accent+Mumbai/data=!4m7!3m6!1s0x3be7c9607d51ad53:0xeaa53cc22cc84079!8m2!3d19.0652364!4d72.8664515!16s%2Fg%2F11tgc3l9gs!19sChIJU61RfWDJ5zsReUDILMI8peo?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "022 3525 1500",
+      "website": "https://www.indianaccent.com/mumbai",
+      "hours": "",
+      "category": "Indian restaurant",
+      "latitude": 19.0652364,
+      "longitude": 72.8664515
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "San:Qi",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: San:Qi - 1/136, Dr Elijah Moses Rd, Gandhi Nagar, Upper Worli, Worli, Mumbai, Maharashtra 400018 | 4.5 | 950 (https://www.google.com/maps/place/San:Qi/data=!4m7!3m6!1s0x3be7ce8fb09e4355:0xf63ae17c93780cbc!8m2!3d18.9941913!4d72.8203376!16s%2Fg%2F1tfsfwjg!19sChIJVUOesI_O5zsRvAx4k3zhOvY?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 90,
+      "scraped_at": "2026-10-26T06:47:18.125379+00:00",
+      "address": "1/136, Dr Elijah Moses Rd, Gandhi Nagar, Upper Worli, Worli, Mumbai, Maharashtra 400018",
+      "rating": "4.5",
+      "reviews": "950",
+      "place_url": "https://www.google.com/maps/place/San:Qi/data=!4m7!3m6!1s0x3be7ce8fb09e4355:0xf63ae17c93780cbc!8m2!3d18.9941913!4d72.8203376!16s%2Fg%2F1tfsfwjg!19sChIJVUOesI_O5zsRvAx4k3zhOvY?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "022 6982 8000",
+      "website": "https://www.fourseasons.com/mumbai/dining/restaurants/san_qi/?utm_source=google&utm_medium=organicsearch&utm_campaign=tor-mum-fab-mid-seo-na&utm_content=na-na&utm_term=na",
+      "hours": "",
+      "category": "restaurants",
+      "latitude": 18.9941913,
+      "longitude": 72.8203376
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "Pali Bhavan",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: Pali Bhavan - Cambata Building, 42, Maharshi Karve Rd, opposite Oval Maidan, Churchgate, Mumbai, Maharashtra 400020 | 4.4 | 1941 (https://www.google.com/maps/place/Pali+Bhavan/data=!4m7!3m6!1s0x3be7c914959faa07:0xfc8692373c801a9b!8m2!3d18.9318874!4d72.8278688!16s%2Fg%2F11b6g7rvtt!19sChIJB6qflRTJ5zsRmxqAPDeShvw?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 89,
+      "scraped_at": "2026-10-26T06:47:18.125379+00:00",
+      "address": "Cambata Building, 42, Maharshi Karve Rd, opposite Oval Maidan, Churchgate, Mumbai, Maharashtra 400020",
+      "rating": "4.4",
+      "reviews": "1941",
+      "place_url": "https://www.google.com/maps/place/Pali+Bhavan/data=!4m7!3m6!1s0x3be7c914959faa07:0xfc8692373c801a9b!8m2!3d18.9318874!4d72.8278688!16s%2Fg%2F11b6g7rvtt!19sChIJB6qflRTJ5zsRmxqAPDeShvw?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "084248 73934",
+      "website": "http://www.palibhavan.com/",
+      "hours": "",
+      "category": "Indian restaurant",
+      "latitude": 18.9318874,
+      "longitude": 72.8278688
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "BANDRA BORN",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: BANDRA BORN - Rose Minar, 87, Chapel Rd, Annexe, Reclamation, Bandra West, Mumbai, Maharashtra 400050 | 4.3 | 612 (https://www.google.com/maps/place/BANDRA+BORN/data=!4m7!3m6!1s0x3be7c93af994a663:0x25357c252a027c10!8m2!3d19.0504724!4d72.8269989!16s%2Fg%2F11vb_z4h2_!19sChIJY6aU-TrJ5zsREHwCKiV8NSU?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 88,
+      "scraped_at": "2026-10-26T06:47:18.125379+00:00",
+      "address": "Rose Minar, 87, Chapel Rd, Annexe, Reclamation, Bandra West, Mumbai, Maharashtra 400050",
+      "rating": "4.3",
+      "reviews": "612",
+      "place_url": "https://www.google.com/maps/place/BANDRA+BORN/data=!4m7!3m6!1s0x3be7c93af994a663:0x25357c252a027c10!8m2!3d19.0504724!4d72.8269989!16s%2Fg%2F11vb_z4h2_!19sChIJY6aU-TrJ5zsREHwCKiV8NSU?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "086577 38778",
+      "website": "https://impresario.in/",
+      "hours": "",
+      "category": "Modern Indian restaurant",
+      "latitude": 19.0504724,
+      "longitude": 72.8269989
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "Lotus Cafe",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: Lotus Cafe - Jw Marriott, Juhu Tara Rd, Juhu Tara, Juhu, Mumbai, Maharashtra 400049 | 4.6 | 1510 (https://www.google.com/maps/place/Lotus+Cafe/data=!4m7!3m6!1s0x3be7c936896f55bd:0xf340c3b4e1d806f1!8m2!3d19.102037!4d72.825914!16s%2Fg%2F11jqbl9yl9!19sChIJvVVviTbJ5zsR8QbY4bTDQPM?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 91,
+      "scraped_at": "2026-10-26T06:47:18.125379+00:00",
+      "address": "Jw Marriott, Juhu Tara Rd, Juhu Tara, Juhu, Mumbai, Maharashtra 400049",
+      "rating": "4.6",
+      "reviews": "1510",
+      "place_url": "https://www.google.com/maps/place/Lotus+Cafe/data=!4m7!3m6!1s0x3be7c936896f55bd:0xf340c3b4e1d806f1!8m2!3d19.102037!4d72.825914!16s%2Fg%2F11jqbl9yl9!19sChIJvVVviTbJ5zsR8QbY4bTDQPM?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "022 6693 3344",
+      "website": "https://www.marriott.com/en-us/hotels/bomjw-jw-marriott-mumbai-juhu/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0",
+      "hours": "",
+      "category": "Cafe",
+      "latitude": 19.102037,
+      "longitude": 72.825914
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "Hitchki",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: Hitchki - Fifc Tower, Plot No. C- 54 & 55, Bandra Kurla Complex Rd, G Block BKC, Bandra Kurla Complex, Bandra East, Mumbai, Maharashtra 400098 | 4.3 | 9521 (https://www.google.com/maps/place/Hitchki/data=!4m7!3m6!1s0x3be7c8ec2e893a25:0x8f200694d75bd87f!8m2!3d19.0695185!4d72.8700403!16s%2Fg%2F11fzdml48n!19sChIJJTqJLuzI5zsRf9hb15QGII8?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 88,
+      "scraped_at": "2026-10-26T06:47:18.125379+00:00",
+      "address": "Fifc Tower, Plot No. C- 54 & 55, Bandra Kurla Complex Rd, G Block BKC, Bandra Kurla Complex, Bandra East, Mumbai, Maharashtra 400098",
+      "rating": "4.3",
+      "reviews": "9521",
+      "place_url": "https://www.google.com/maps/place/Hitchki/data=!4m7!3m6!1s0x3be7c8ec2e893a25:0x8f200694d75bd87f!8m2!3d19.0695185!4d72.8700403!16s%2Fg%2F11fzdml48n!19sChIJJTqJLuzI5zsRf9hb15QGII8?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "086559 11384",
+      "website": "https://www.hitchki.co/",
+      "hours": "",
+      "category": "Indian restaurant",
+      "latitude": 19.0695185,
+      "longitude": 72.8700403
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "Saffron",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: Saffron - 6th Floor, Pooja, Jw Marriott Mumbai Juhu, Jw Marriott, Juhu Tara Rd, Juhu Tara, Juhu, Mumbai, Maharashtra 400049 | 4.8 | 1230 (https://www.google.com/maps/place/Saffron/data=!4m7!3m6!1s0x3be7c9953e9d7953:0x2811de8d742661cc!8m2!3d19.1021443!4d72.825933!16s%2Fg%2F1w6_m8x_!19sChIJU3mdPpXJ5zsRzGEmdI3eESg?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 93,
+      "scraped_at": "2026-10-26T06:47:18.125379+00:00",
+      "address": "6th Floor, Pooja, Jw Marriott Mumbai Juhu, Jw Marriott, Juhu Tara Rd, Juhu Tara, Juhu, Mumbai, Maharashtra 400049",
+      "rating": "4.8",
+      "reviews": "1230",
+      "place_url": "https://www.google.com/maps/place/Saffron/data=!4m7!3m6!1s0x3be7c9953e9d7953:0x2811de8d742661cc!8m2!3d19.1021443!4d72.825933!16s%2Fg%2F1w6_m8x_!19sChIJU3mdPpXJ5zsRzGEmdI3eESg?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "022 6693 3344",
+      "website": "https://www.saffronmumbai.in/",
+      "hours": "",
+      "category": "North Indian restaurant",
+      "latitude": 19.1021443,
+      "longitude": 72.825933
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "Shamiana",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: Shamiana - The Taj Mahal Palace Hotel, B K Boman Behram Marg, Apollo Bandar, Colaba, Mumbai, Maharashtra 400001 | 4.4 | 2281 (https://www.google.com/maps/place/Shamiana/data=!4m7!3m6!1s0x3be7d1c0db257b5f:0xf1943ecedc05112!8m2!3d18.9220588!4d72.8330392!16s%2Fg%2F12633_jlq!19sChIJX3sl28DR5zsRElHA7exDGQ8?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 89,
+      "scraped_at": "2026-10-26T06:47:18.125379+00:00",
+      "address": "The Taj Mahal Palace Hotel, B K Boman Behram Marg, Apollo Bandar, Colaba, Mumbai, Maharashtra 400001",
+      "rating": "4.4",
+      "reviews": "2281",
+      "place_url": "https://www.google.com/maps/place/Shamiana/data=!4m7!3m6!1s0x3be7d1c0db257b5f:0xf1943ecedc05112!8m2!3d18.9220588!4d72.8330392!16s%2Fg%2F12633_jlq!19sChIJX3sl28DR5zsRElHA7exDGQ8?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "022 6665 3271",
+      "website": "https://www.tajhotels.com/en-in/hotels/taj-mahal-palace-mumbai/restaurants/shamiana-mumbai-colaba?utm_source=Google&utm_medium=Local&utm_campaign=taj-mahal-palace-mumbai-shamiana",
+      "hours": "",
+      "category": "North Indian restaurant",
+      "latitude": 18.9220588,
+      "longitude": 72.8330392
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "Namak",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: Namak - Hotel Sahara Star, opposite Terminal 1, Navpada, Vile Parle East, Vile Parle, Mumbai, Maharashtra 400099 | 4.7 | 1493 (https://www.google.com/maps/place/Namak/data=!4m7!3m6!1s0x3be7c856a7d54355:0xfbfb5b72c9db17e5!8m2!3d19.0953606!4d72.8541814!16s%2Fg%2F1tf38_mk!19sChIJVUPVp1bI5zsR5RfbyXJb-_s?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 92,
+      "scraped_at": "2026-10-26T06:47:18.125379+00:00",
+      "address": "Hotel Sahara Star, opposite Terminal 1, Navpada, Vile Parle East, Vile Parle, Mumbai, Maharashtra 400099",
+      "rating": "4.7",
+      "reviews": "1493",
+      "place_url": "https://www.google.com/maps/place/Namak/data=!4m7!3m6!1s0x3be7c856a7d54355:0xfbfb5b72c9db17e5!8m2!3d19.0953606!4d72.8541814!16s%2Fg%2F1tf38_mk!19sChIJVUPVp1bI5zsR5RfbyXJb-_s?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "022 3989 5000",
+      "website": "https://www.saharastar.com/dining/namak-indian-specialty.html",
+      "hours": "",
+      "category": "Hyderabadi restaurant",
+      "latitude": 19.0953606,
+      "longitude": 72.8541814
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "JW Cafe",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: JW Cafe - Chhatrapati Shivaji International Airport Area, Navpada, Vile Parle East, Vile Parle, Mumbai, Maharashtra 400099 | 4.6 | 2503 (https://www.google.com/maps/place/JW+Cafe/data=!4m7!3m6!1s0x3be7c86a36d42b69:0x8187ba91406fad6c!8m2!3d19.103168!4d72.877702!16s%2Fg%2F11f46nv100!19sChIJaSvUNmrI5zsRbK1vQJG6h4E?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 91,
+      "scraped_at": "2026-10-26T06:47:18.125379+00:00",
+      "address": "Chhatrapati Shivaji International Airport Area, Navpada, Vile Parle East, Vile Parle, Mumbai, Maharashtra 400099",
+      "rating": "4.6",
+      "reviews": "2503",
+      "place_url": "https://www.google.com/maps/place/JW+Cafe/data=!4m7!3m6!1s0x3be7c86a36d42b69:0x8187ba91406fad6c!8m2!3d19.103168!4d72.877702!16s%2Fg%2F11f46nv100!19sChIJaSvUNmrI5zsRbK1vQJG6h4E?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "077100 09250",
+      "website": "http://www.jwmumbai.com/",
+      "hours": "",
+      "category": "Eclectic restaurant",
+      "latitude": 19.103168,
+      "longitude": 72.877702
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "Fountain Sizzlers",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: Fountain Sizzlers - 57, Mahatma Gandhi Road, opposite HSBC, Kala Ghoda, Fort, Mumbai, Maharashtra 400001 | 4.2 | 3543 (https://www.google.com/maps/place/Fountain+Sizzlers/data=!4m7!3m6!1s0x3be7d1c3044f6e69:0x9d4e983849912790!8m2!3d18.9312574!4d72.8316199!16s%2Fg%2F1tlbh0r7!19sChIJaW5PBMPR5zsRkCeRSTiYTp0?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 88,
+      "scraped_at": "2026-10-26T06:47:18.125379+00:00",
+      "address": "57, Mahatma Gandhi Road, opposite HSBC, Kala Ghoda, Fort, Mumbai, Maharashtra 400001",
+      "rating": "4.2",
+      "reviews": "3543",
+      "place_url": "https://www.google.com/maps/place/Fountain+Sizzlers/data=!4m7!3m6!1s0x3be7d1c3044f6e69:0x9d4e983849912790!8m2!3d18.9312574!4d72.8316199!16s%2Fg%2F1tlbh0r7!19sChIJaW5PBMPR5zsRkCeRSTiYTp0?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "099300 44377",
+      "website": "https://www.fountainhospitality.com/",
+      "hours": "",
+      "category": "Restaurant",
+      "latitude": 18.9312574,
+      "longitude": 72.8316199
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "Mabruk - Mediterranean Restaurant",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: Mabruk - Mediterranean Restaurant - 3VW3+7HG Sahara Star Domestic Airport, Navpada, Vile Parle East, Santacruz East, Mumbai, Maharashtra 400099 | 4.6 | 1426 (https://www.google.com/maps/place/Mabruk+-+Mediterranean+Restaurant/data=!4m7!3m6!1s0x3be7c85af128c1fb:0x2cc538d0c7109b4d!8m2!3d19.0956939!4d72.8539524!16s%2Fg%2F11bzz1563y!19sChIJ-8Eo8VrI5zsRTZsQx9A4xSw?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 91,
+      "scraped_at": "2026-10-26T06:47:18.125379+00:00",
+      "address": "3VW3+7HG Sahara Star Domestic Airport, Navpada, Vile Parle East, Santacruz East, Mumbai, Maharashtra 400099",
+      "rating": "4.6",
+      "reviews": "1426",
+      "place_url": "https://www.google.com/maps/place/Mabruk+-+Mediterranean+Restaurant/data=!4m7!3m6!1s0x3be7c85af128c1fb:0x2cc538d0c7109b4d!8m2!3d19.0956939!4d72.8539524!16s%2Fg%2F11bzz1563y!19sChIJ-8Eo8VrI5zsRTZsQx9A4xSw?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "022 3989 5000",
+      "website": "https://www.saharastar.com/dining/mabruk-mediterranean-restaurant.html",
+      "hours": "",
+      "category": "Lebanese restaurant",
+      "latitude": 19.0956939,
+      "longitude": 72.8539524
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "Baluchi - A Pan Indian Destination",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: Baluchi - A Pan Indian Destination - 4V4G+79V The Lalit Hotel, Sahar Airport Road, Navpada, Marol, Andheri East, Mumbai, Maharashtra 400059 | 4.7 | 1057 (https://www.google.com/maps/place/Baluchi+-+A+Pan+Indian+Destination/data=!4m7!3m6!1s0x3be7c86a851b641b:0x4d013b2cf566b1bf!8m2!3d19.1054985!4d72.8759222!16s%2Fg%2F1tx13vgv!19sChIJG2QbhWrI5zsRv7Fm9Sw7AU0?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 92,
+      "scraped_at": "2026-10-26T06:47:18.125379+00:00",
+      "address": "4V4G+79V The Lalit Hotel, Sahar Airport Road, Navpada, Marol, Andheri East, Mumbai, Maharashtra 400059",
+      "rating": "4.7",
+      "reviews": "1057",
+      "place_url": "https://www.google.com/maps/place/Baluchi+-+A+Pan+Indian+Destination/data=!4m7!3m6!1s0x3be7c86a851b641b:0x4d013b2cf566b1bf!8m2!3d19.1054985!4d72.8759222!16s%2Fg%2F1tx13vgv!19sChIJG2QbhWrI5zsRv7Fm9Sw7AU0?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "022 6104 3142",
+      "website": "http://www.thelalit.com/the-lalit-mumbai/eat-and-drink/baluchi/",
+      "hours": "",
+      "category": "Indian restaurant",
+      "latitude": 19.1054985,
+      "longitude": 72.8759222
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "Samrat",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: Samrat - 19, Jamshedji Tata Road, Churchgate, Mumbai, Maharashtra 400020 | 4.3 | 10944 (https://www.google.com/maps/place/Samrat/data=!4m7!3m6!1s0x3be7d1e80b64f02b:0xc8b364d48fa33c02!8m2!3d18.9305536!4d72.8264762!16s%2Fg%2F1tff1hr9!19sChIJK_BkC-jR5zsRAjyjj9Rks8g?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 88,
+      "scraped_at": "2026-10-26T06:47:18.125379+00:00",
+      "address": "19, Jamshedji Tata Road, Churchgate, Mumbai, Maharashtra 400020",
+      "rating": "4.3",
+      "reviews": "10944",
+      "place_url": "https://www.google.com/maps/place/Samrat/data=!4m7!3m6!1s0x3be7d1e80b64f02b:0xc8b364d48fa33c02!8m2!3d18.9305536!4d72.8264762!16s%2Fg%2F1tff1hr9!19sChIJK_BkC-jR5zsRAjyjj9Rks8g?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "022 4213 5401",
+      "website": "http://www.prashantcaterers.com/samrat/",
+      "hours": "",
+      "category": "Vegetarian restaurant",
+      "latitude": 18.9305536,
+      "longitude": 72.8264762
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "The Brasserie",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: The Brasserie - Chhatrapati Shivaji Maharaj Int'l Airport Rd, Ashok Nagar, Andheri East, Mumbai, Maharashtra 400099 | 4.3 | 799 (https://www.google.com/maps/place/The+Brasserie/data=!4m7!3m6!1s0x3be7c84844b1b5b7:0x7a75de01f81a0eb9!8m2!3d19.104445!4d72.8712423!16s%2Fg%2F1vppq_f_!19sChIJt7WxREjI5zsRuQ4a-AHedXo?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 88,
+      "scraped_at": "2026-10-26T06:47:18.125379+00:00",
+      "address": "Chhatrapati Shivaji Maharaj Int'l Airport Rd, Ashok Nagar, Andheri East, Mumbai, Maharashtra 400099",
+      "rating": "4.3",
+      "reviews": "799",
+      "place_url": "https://www.google.com/maps/place/The+Brasserie/data=!4m7!3m6!1s0x3be7c84844b1b5b7:0x7a75de01f81a0eb9!8m2!3d19.104445!4d72.8712423!16s%2Fg%2F1vppq_f_!19sChIJt7WxREjI5zsRuQ4a-AHedXo?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "099877 59672",
+      "website": "http://www.hiltonmumbai.com/",
+      "hours": "",
+      "category": "Buffet restaurant",
+      "latitude": 19.104445,
+      "longitude": 72.8712423
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "Farhang Restaurant",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: Farhang Restaurant - 251, P D'Mello Rd, opposite GPO, Indira Docks, Mumbai Port Trust, Fort, Mumbai, Maharashtra 400001 | 4.1 | 3396 (https://www.google.com/maps/place/Farhang+Restaurant/data=!4m7!3m6!1s0x3be7d1d98d7af1e1:0xec17b7fa36da81f9!8m2!3d18.9383403!4d72.8381946!16s%2Fg%2F1tcwdfy8!19sChIJ4fF6jdnR5zsR-YHaNvq3F-w?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 87,
+      "scraped_at": "2026-10-26T06:47:18.125379+00:00",
+      "address": "251, P D'Mello Rd, opposite GPO, Indira Docks, Mumbai Port Trust, Fort, Mumbai, Maharashtra 400001",
+      "rating": "4.1",
+      "reviews": "3396",
+      "place_url": "https://www.google.com/maps/place/Farhang+Restaurant/data=!4m7!3m6!1s0x3be7d1d98d7af1e1:0xec17b7fa36da81f9!8m2!3d18.9383403!4d72.8381946!16s%2Fg%2F1tcwdfy8!19sChIJ4fF6jdnR5zsR-YHaNvq3F-w?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "091677 56326",
+      "website": "",
+      "hours": "",
+      "category": "Mughlai restaurant",
+      "latitude": 18.9383403,
+      "longitude": 72.8381946
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "Dine at Mumbai's Kitchen",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: Dine at Mumbai's Kitchen - BDD 90 D N Warlekar Marg, opp. Shriram mill mhada tower, Worli, Mumbai, Maharashtra 400013 | 4.9 | 131 (https://www.google.com/maps/place/Dine+at+Mumbai%27s+Kitchen/data=!4m7!3m6!1s0x3be7cf4a6851ab91:0xe840f5ab3ef7da6c!8m2!3d19.0002076!4d72.8210356!16s%2Fg%2F11rvfxvhmf!19sChIJkatRaErP5zsRbNr3Pqv1QOg?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 94,
+      "scraped_at": "2026-10-26T06:47:18.125815+00:00",
+      "address": "BDD 90 D N Warlekar Marg, opp. Shriram mill mhada tower, Worli, Mumbai, Maharashtra 400013",
+      "rating": "4.9",
+      "reviews": "131",
+      "place_url": "https://www.google.com/maps/place/Dine+at+Mumbai%27s+Kitchen/data=!4m7!3m6!1s0x3be7cf4a6851ab91:0xe840f5ab3ef7da6c!8m2!3d19.0002076!4d72.8210356!16s%2Fg%2F11rvfxvhmf!19sChIJkatRaErP5zsRbNr3Pqv1QOg?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "",
+      "website": "",
+      "hours": "",
+      "category": "Chinese restaurant",
+      "latitude": 19.0002076,
+      "longitude": 72.8210356
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "Trishna",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: Trishna - Sai Baba Mandir Marg, next to Commerce House, opp. Kalaghoda Cafe, Kala Ghoda, Fort, Mumbai, Maharashtra 400001 | 4.6 | 3509 (https://www.google.com/maps/place/Trishna/data=!4m7!3m6!1s0x3be7d13c1abc5e8d:0x35306f3e0fd872bb!8m2!3d18.9286299!4d72.8324035!16s%2Fg%2F11g_yh3yf9!19sChIJjV68GjzR5zsRu3LYDz5vMDU?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 91,
+      "scraped_at": "2026-10-26T06:47:18.125815+00:00",
+      "address": "Sai Baba Mandir Marg, next to Commerce House, opp. Kalaghoda Cafe, Kala Ghoda, Fort, Mumbai, Maharashtra 400001",
+      "rating": "4.6",
+      "reviews": "3509",
+      "place_url": "https://www.google.com/maps/place/Trishna/data=!4m7!3m6!1s0x3be7d13c1abc5e8d:0x35306f3e0fd872bb!8m2!3d18.9286299!4d72.8324035!16s%2Fg%2F11g_yh3yf9!19sChIJjV68GjzR5zsRu3LYDz5vMDU?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "092062 60260",
+      "website": "",
+      "hours": "",
+      "category": "Seafood restaurant",
+      "latitude": 18.9286299,
+      "longitude": 72.8324035
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "24/7 Restaurant",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: 24/7 Restaurant - 4V4G+79V The Lalit, Mumbai, Airport Rd, Navpada, Marol, Andheri East, Mumbai, Maharashtra 400059 | 4.6 | 875 (https://www.google.com/maps/place/24%2F7+Restaurant/data=!4m7!3m6!1s0x3be7c86a8598b1b1:0xcba651f48fee0c01!8m2!3d19.1055364!4d72.8758281!16s%2Fg%2F1q5bvhdj_!19sChIJsbGYhWrI5zsRAQzuj_RRpss?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 91,
+      "scraped_at": "2026-10-26T06:47:18.125815+00:00",
+      "address": "4V4G+79V The Lalit, Mumbai, Airport Rd, Navpada, Marol, Andheri East, Mumbai, Maharashtra 400059",
+      "rating": "4.6",
+      "reviews": "875",
+      "place_url": "https://www.google.com/maps/place/24%2F7+Restaurant/data=!4m7!3m6!1s0x3be7c86a8598b1b1:0xcba651f48fee0c01!8m2!3d19.1055364!4d72.8758281!16s%2Fg%2F1q5bvhdj_!19sChIJsbGYhWrI5zsRAQzuj_RRpss?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "084510 04250",
+      "website": "http://www.thelalit.com/the-lalit-mumbai/eat-and-drink/247-restaurant/",
+      "hours": "",
+      "category": "Buffet restaurant",
+      "latitude": 19.1055364,
+      "longitude": 72.8758281
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "The Goose and Gridiron",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: The Goose and Gridiron - Murzabaan Streeet, opp. Sterling Theatre, Azad Maidan, Fort, Mumbai, Maharashtra 400001 | 4.2 | 2954 (https://www.google.com/maps/place/The+Goose+and+Gridiron/data=!4m7!3m6!1s0x3be7d1deb108bf05:0xc7c104a5fdf608ee!8m2!3d18.9381218!4d72.8333208!16s%2Fg%2F11f3cqdl70!19sChIJBb8Isd7R5zsR7gj2_aUEwcc?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 88,
+      "scraped_at": "2026-10-26T06:47:18.125815+00:00",
+      "address": "Murzabaan Streeet, opp. Sterling Theatre, Azad Maidan, Fort, Mumbai, Maharashtra 400001",
+      "rating": "4.2",
+      "reviews": "2954",
+      "place_url": "https://www.google.com/maps/place/The+Goose+and+Gridiron/data=!4m7!3m6!1s0x3be7d1deb108bf05:0xc7c104a5fdf608ee!8m2!3d18.9381218!4d72.8333208!16s%2Fg%2F11f3cqdl70!19sChIJBb8Isd7R5zsR7gj2_aUEwcc?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "096199 98999",
+      "website": "",
+      "hours": "",
+      "category": "European restaurant",
+      "latitude": 18.9381218,
+      "longitude": 72.8333208
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "Ummrao Saaj",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: Ummrao Saaj - C.T.S 215, Andheri - Kurla Rd, Hanuman Nagar, Andheri East, Mumbai, Maharashtra 400093 | 4.7 | 1004 (https://www.google.com/maps/place/Ummrao+Saaj/data=!4m7!3m6!1s0x3be7c9ca287298e1:0x74c6cb4f3571e339!8m2!3d19.1140367!4d72.8645845!16s%2Fg%2F11gsc115c0!19sChIJ4ZhyKMrJ5zsROeNxNU_LxnQ?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 92,
+      "scraped_at": "2026-10-26T06:47:18.125815+00:00",
+      "address": "C.T.S 215, Andheri - Kurla Rd, Hanuman Nagar, Andheri East, Mumbai, Maharashtra 400093",
+      "rating": "4.7",
+      "reviews": "1004",
+      "place_url": "https://www.google.com/maps/place/Ummrao+Saaj/data=!4m7!3m6!1s0x3be7c9ca287298e1:0x74c6cb4f3571e339!8m2!3d19.1140367!4d72.8645845!16s%2Fg%2F11gsc115c0!19sChIJ4ZhyKMrJ5zsROeNxNU_LxnQ?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "089767 08345",
+      "website": "https://www.ummraosaaj.com/",
+      "hours": "",
+      "category": "Modern Indian restaurant",
+      "latitude": 19.1140367,
+      "longitude": 72.8645845
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Restaurantss Mumbai",
+      "url": "https://www.facebook.com/rambo.restaurants.7",
+      "text": "Facebook page: Restaurantss Mumbai (https://www.facebook.com/rambo.restaurants.7)",
+      "value": 60,
+      "scraped_at": "2026-10-26T06:46:24.154544"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Restaurants Pav Bhaji",
+      "url": "https://www.facebook.com/people/Restaurants-Pav-Bhaji/pfbid035SwQ3j9zpwgKJo78rNyxgtXsZ8Fsp3mirkjpX7Wwb9ZTvfWYAtkbDEy49eAqmrEcl",
+      "text": "Facebook page: Restaurants Pav Bhaji (https://www.facebook.com/people/Restaurants-Pav-Bhaji/pfbid035SwQ3j9zpwgKJo78rNyxgtXsZ8Fsp3mirkjpX7Wwb9ZTvfWYAtkbDEy49eAqmrEcl)",
+      "value": 60,
+      "scraped_at": "2026-10-26T06:46:24.165815"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Mumbai Restaurants Lloret",
+      "url": "https://www.facebook.com/people/Mumbai-Restaurants-Lloret/pfbid02bLYLA6ibCRft9eYZjyDyn1VPUdAM82LsjaMWv3ng6spfRK5mBF8k9sxQU8gxfokWl",
+      "text": "Facebook page: Mumbai Restaurants Lloret (https://www.facebook.com/people/Mumbai-Restaurants-Lloret/pfbid02bLYLA6ibCRft9eYZjyDyn1VPUdAM82LsjaMWv3ng6spfRK5mBF8k9sxQU8gxfokWl)",
+      "value": 60,
+      "scraped_at": "2026-10-26T06:46:24.172038"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Aroma Restaurants",
+      "url": "https://www.facebook.com/people/Aroma-Restaurants/pfbid02mkUP4rQH5jCfgJ7JhfBHPXHQuAVwXWiuVrVdzGFTH4XkKsaUu3NFibCZrfb77XZNl",
+      "text": "Facebook page: Aroma Restaurants (https://www.facebook.com/people/Aroma-Restaurants/pfbid02mkUP4rQH5jCfgJ7JhfBHPXHQuAVwXWiuVrVdzGFTH4XkKsaUu3NFibCZrfb77XZNl)",
+      "value": 60,
+      "scraped_at": "2026-10-26T06:46:24.174053"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Mumbai Gateway Fast Food Family Restaurant",
+      "url": "https://www.facebook.com/mumbai.gateway.fast.food.family.restaurant",
+      "text": "Facebook page: Mumbai Gateway Fast Food Family Restaurant (https://www.facebook.com/mumbai.gateway.fast.food.family.restaurant)",
+      "value": 60,
+      "scraped_at": "2026-10-26T06:46:24.174053"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Taj Mumbai Restaurant's",
+      "url": "https://www.facebook.com/people/Taj-Mumbai-Restaurants/pfbid0MZtTjybod87TDmu7BjCERm1BmGx31RqEcmyTwVdoXmQmxYw7tEq5fmPKqnmntdeQl",
+      "text": "Facebook page: Taj Mumbai Restaurant's (https://www.facebook.com/people/Taj-Mumbai-Restaurants/pfbid0MZtTjybod87TDmu7BjCERm1BmGx31RqEcmyTwVdoXmQmxYw7tEq5fmPKqnmntdeQl)",
+      "value": 60,
+      "scraped_at": "2026-10-26T06:46:24.174053"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Restaurants Italienisch Meine",
+      "url": "https://www.facebook.com/people/Restaurants-Italienisch-Meine/pfbid02i6w4aHUpq4Ld6CWzBQJ8NdQfAMp3fjUX7wiTzheA17e2UTKypAnJRqiCKt7xQFDdl",
+      "text": "Facebook page: Restaurants Italienisch Meine (https://www.facebook.com/people/Restaurants-Italienisch-Meine/pfbid02i6w4aHUpq4Ld6CWzBQJ8NdQfAMp3fjUX7wiTzheA17e2UTKypAnJRqiCKt7xQFDdl)",
+      "value": 60,
+      "scraped_at": "2026-10-26T06:46:24.174053"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Nityanand Restaurants Bar",
+      "url": "https://www.facebook.com/people/Nityanand-Restaurants-Bar/pfbid0cjuMpJtrGL6rWnKtv2EfkUke4mNXjdC2eiG7uzZya6FC3gNJj2yfZVHr28raeirpl",
+      "text": "Facebook page: Nityanand Restaurants Bar (https://www.facebook.com/people/Nityanand-Restaurants-Bar/pfbid0cjuMpJtrGL6rWnKtv2EfkUke4mNXjdC2eiG7uzZya6FC3gNJj2yfZVHr28raeirpl)",
+      "value": 60,
+      "scraped_at": "2026-10-26T06:46:30.995392"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Mini Punjab Restaurants Bar",
+      "url": "https://www.facebook.com/people/Mini-Punjab-Restaurants-Bar/pfbid0q84whpPhP7rHxZdGtoVuXJQy9QodTVR8ibTvBvwBnMJP4eJBYgATN4HnjE7SrcMal",
+      "text": "Facebook page: Mini Punjab Restaurants Bar (https://www.facebook.com/people/Mini-Punjab-Restaurants-Bar/pfbid0q84whpPhP7rHxZdGtoVuXJQy9QodTVR8ibTvBvwBnMJP4eJBYgATN4HnjE7SrcMal)",
+      "value": 60,
+      "scraped_at": "2026-10-26T06:46:30.995392"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Restaurants Mao",
+      "url": "https://www.facebook.com/people/Restaurants-Mao/pfbid02GGgMstGiXa3i9B5W7XsM7o5WSTvmfegQZe2aTC3Fwf9tcYWTspi6sK4DB7EhkdPRl",
+      "text": "Facebook page: Restaurants Mao (https://www.facebook.com/people/Restaurants-Mao/pfbid02GGgMstGiXa3i9B5W7XsM7o5WSTvmfegQZe2aTC3Fwf9tcYWTspi6sK4DB7EhkdPRl)",
+      "value": 60,
+      "scraped_at": "2026-10-26T06:46:38.044517"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Mumbai Central Restaurants",
+      "url": "https://www.facebook.com/people/Mumbai-Central-Restaurants/pfbid0y1Ysi2ciAQqBxrKsKpouLX4A9iv9UQbs6ChfjtMskEYdSEvjcdokvNvCstSWLmSal",
+      "text": "Facebook page: Mumbai Central Restaurants (https://www.facebook.com/people/Mumbai-Central-Restaurants/pfbid0y1Ysi2ciAQqBxrKsKpouLX4A9iv9UQbs6ChfjtMskEYdSEvjcdokvNvCstSWLmSal)",
+      "value": 60,
+      "scraped_at": "2026-10-26T06:46:38.044517"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Mumbai Darbar Restaurants",
+      "url": "https://www.facebook.com/people/Mumbai-Darbar-Restaurants/pfbid02DGALA2CrzW1Xtxo9d8y2TYyo2fAbX46zZEqNzv6eSiyjV14mBgZHZ42QxStF9Jinl",
+      "text": "Facebook page: Mumbai Darbar Restaurants (https://www.facebook.com/people/Mumbai-Darbar-Restaurants/pfbid02DGALA2CrzW1Xtxo9d8y2TYyo2fAbX46zZEqNzv6eSiyjV14mBgZHZ42QxStF9Jinl)",
+      "value": 60,
+      "scraped_at": "2026-10-26T06:46:38.044517"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Maai Restaurants",
+      "url": "https://www.facebook.com/people/Maai-Restaurants/pfbid0syCEWFYw5PtvtdqeAD2aBVjwuhFVgU1iJKLLW94pUQVsZwJChRXqjVzdz6AX23a9l",
+      "text": "Facebook page: Maai Restaurants (https://www.facebook.com/people/Maai-Restaurants/pfbid0syCEWFYw5PtvtdqeAD2aBVjwuhFVgU1iJKLLW94pUQVsZwJChRXqjVzdz6AX23a9l)",
+      "value": 60,
+      "scraped_at": "2026-10-26T06:46:38.044517"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "MR Food vlogs",
+      "url": "https://www.facebook.com/MRFoodvlogs4",
+      "text": "Facebook page: MR Food vlogs (https://www.facebook.com/MRFoodvlogs4)",
+      "value": 60,
+      "scraped_at": "2026-10-26T06:46:45.214067"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Clooking Food Vlogs Mumbai",
+      "url": "https://www.facebook.com/clookingfoodvlogsmumbai",
+      "text": "Facebook page: Clooking Food Vlogs Mumbai (https://www.facebook.com/clookingfoodvlogsmumbai)",
+      "value": 60,
+      "scraped_at": "2026-10-26T06:46:45.214067"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Vital Foods",
+      "url": "https://www.facebook.com/people/Vital-Foods/pfbid02vRvyo9jJsBZKHTZYz74nTSLCKeX4SGNf2z1DWJ8ZRektLzem3AUKB3HRdAL9NPjCl",
+      "text": "Facebook page: Vital Foods (https://www.facebook.com/people/Vital-Foods/pfbid02vRvyo9jJsBZKHTZYz74nTSLCKeX4SGNf2z1DWJ8ZRektLzem3AUKB3HRdAL9NPjCl)",
+      "value": 60,
+      "scraped_at": "2026-10-26T06:46:45.214067"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Visionx Foods Rotighar",
+      "url": "https://www.facebook.com/people/Visionx-Foods-Rotighar/pfbid09CvZ4hQUiUqdHbZidWragnGRH2buTonfbcqa5p6n9WgaWmbK2CoYMqac2uADRR4hl",
+      "text": "Facebook page: Visionx Foods Rotighar (https://www.facebook.com/people/Visionx-Foods-Rotighar/pfbid09CvZ4hQUiUqdHbZidWragnGRH2buTonfbcqa5p6n9WgaWmbK2CoYMqac2uADRR4hl)",
+      "value": 60,
+      "scraped_at": "2026-10-26T06:46:45.217358"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Mayara Foods",
+      "url": "https://www.facebook.com/people/Mayara-Foods/pfbid05YWZWWSq2zDniju5VL6QSFkXRTXnvs6u9AW8zVkL71WX9bGkaQ2hCEm6M21LufhZl",
+      "text": "Facebook page: Mayara Foods (https://www.facebook.com/people/Mayara-Foods/pfbid05YWZWWSq2zDniju5VL6QSFkXRTXnvs6u9AW8zVkL71WX9bGkaQ2hCEm6M21LufhZl)",
+      "value": 60,
+      "scraped_at": "2026-10-26T06:46:45.217358"
+    },
+    {
+      "source": "facebook",
+      "type": "hashtag_post",
+      "hashtag": "mumbaifoodie",
+      "text": "Curly Tales 3 days ago 3d · #MyAdda Shubho Bijoya! As Durga Puja comes to an end, we’re keeping the celebrations alive with a Bengali feast in Mumbai, full of comfort, crunch and flavours that feel like home. #ShubhoBijoya #BengaliFood #MumbaiFoodie",
+      "value": 55,
+      "post_age_days": 3,
+      "scraped_at": "2026-10-26T06:47:18.592790"
+    },
+    {
+      "source": "facebook",
+      "type": "hashtag_post",
+      "hashtag": "mumbaifood",
+      "text": "Free Embroidery For Beginners · Join Nimra khan · August 15 · Buttery pav with spicy bhaji magic. #PavBhaji #IndianFood #StreetFoodLove #FoodCravings #MumbaiFood",
+      "value": 55,
+      "post_age_days": null,
+      "scraped_at": "2026-10-26T06:47:55.028967"
+    },
+    {
+      "source": "facebook",
+      "type": "hashtag_post",
+      "hashtag": "mumbaieats",
+      "text": "Prinecss Chef Vina August 29 · Had an extraordinary dinner experience at Trèsind Mumbai มื้อค่ำสุดวิเศษตามคำเชิญของเพื่อนรัก ตื่นตาตื่นใจมากกับความลงตัวของ Indian & Thai culinary cultures ทุกจานคือศิลปะ รสชาติเยี่ยม และเปิดประสบการณ์ใหม่ๆ มากค่ะ Deeply touched by the warm hospitality from the chef and the entire team. ขอบคุณเพื่อนมากๆ สำหรับมื้อค่ำสุดประทับใจครั้งนี้ ใครอยากสัมผัสดีๆ ทั้งอาหารและการบริการ ต้องมาลองให้ได้ค่ะ Location: Ground Floor, Inspire BKC, G Block BKC, Bandra Kurla Complex, Bandra East, Mumbai, Maharashtra 400051 #TresindMumbai #ModernistIndian #FineDiningMumbai #CulinaryJourney #IndianThaiFusion #ChefTable #MumbaiEats #FoodExperience #GourmetDining #BKC #MumbaiDining +11",
+      "value": 55,
+      "post_age_days": null,
+      "scraped_at": "2026-10-26T06:48:16.371715"
+    },
+    {
+      "source": "facebook",
+      "type": "hashtag_post",
+      "hashtag": "mumbaifoodblogger",
+      "text": "Food Fatafat · Join Bakasur Vlogs · September 30 at 3:17 PM · Omlette #trendingreelsvideo #reelsfacebook #reelschallenge #viralshorts #foodblogger #cooking #facebookviral #villagecooking #village #indianfood #foodie #trending #facebook #dosa #streetfood #kachori #panipuri #fastfood #uttapam #idli #mumbaistreetfood #mumbaifoodblogger #eggs #eggrecipes #omlette #chicken #chickencurry 0:00 / 0:57",
+      "value": 55,
+      "post_age_days": null,
+      "scraped_at": "2026-10-26T06:48:34.483670"
+    },
+    {
+      "source": "facebook",
+      "type": "hashtag_post",
+      "hashtag": "bestrestaurantsmumbai",
+      "text": "Seattle Met Magazine Paid partnership · November 4, 2022 · Since the pandemic, ghost kitchen businesses have increased in popularity, rightfully earning dedicated followings just like brick and mortar restaurants. Ghost kitchens, also called virtual or cloud restaurants, are commercial kitchens rented by pop-ups, food trucks, market vendors, caterers, or bakers — and they’re a lot more accessible than leasing costly Seattle real estate. They’re also important contributors to the city’s thriving culinary communities. It’s not uncommon to find family-run restaurants with authentic, generational recipes, or even a chef’s side project operating out of ghost kitchens. Check out some of these hidden gems during #SeattleRestaurantWeek, available for delivery or pick up! Seattle Sorbets is owned by the same family behind Distinguished Foods Commercial Kitchen in West Seattle. For SRW, Seattle So",
+      "value": 55,
+      "post_age_days": null,
+      "scraped_at": "2026-10-26T06:48:58.772079"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbairestaurants",
+      "text": "NOT ANOTHER HIDDEN GEM,💎 but a giant spot looking to be unravelled. \n\nI tried the food at Bandra’s newest property @sorena.mumbai and here’s what I think of it… \n\nPS. I also tried their truffle fries 🍟 and it was goooooooooodddd! But I am assuming everyone makes a good truffle potato fry\n\nWould you like to go to Sorena? LMK in the comments 👀\n\nSave this for your next Bandra outing \n:\n:\n:\n#explore #fyp #fypppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp \n:\n:\nRestaurants in Mumbai, Mumbai Restaurants, fine dine in Mumbai, Bandra Eats, New in Mumbai, Fine Dine Mumbai, Mumbai Food Blog",
+      "tag_description": "Watch short videos about mumbairestaurants from people around the world.",
+      "scraped_at": "2026-10-26T06:46:36.007247"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbairestaurants",
+      "text": "Who needs Dubai when you have Downtown 29 in Mumbai? ✨\nGood food, good vibes, and a cute date with a photobooth for the memories 🍕📸🥂\n@downtown.29\n\n.\n\n.\n\n.\n\n.\n\n#restaurant #review #explorepage #fyp #foryou\n\n[Mumbai food, mumbai date spots, Mumbai food spots, Mumbai restaurants, best restaurants in Mumbai, restaurant review, food review, must try food, food recommendations, hidden gems in Mumbai, aesthetic restaurants, date night Mumbai, girls night Mumbai, dinner places Mumbai, foodie Mumbai, food creator, food reels, restaurant hopping, places to eat in Mumbai]",
+      "tag_description": "Watch short videos about mumbairestaurants from people around the world.",
+      "scraped_at": "2026-10-26T06:46:36.007247"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbairestaurants",
+      "text": "Top 5 newly opened Pure Vegetarian Restaurants & Cafés in Mumbai you MUST visit! 😍🍴\n\nCalling all veg foodies! 💚 From comforting classics to delicious café vibes, these 5 spots deserve a spot on your Mumbai food bucket list! ✨\n\n- Estro, Borivali West @estro_mumbai \n- Devah cafe, Malabar Hill @devahcafe_ \n- Sizzlr by Onomato, Worli @sizzlr.byonomato \n- Finx commune, Kemps corner @finxcommune \n- Janu by Blondie, Juhu @janubyblondie \n\n📍 Save this for your next foodie date in Mumbai!\n 👀 Which one would you visit first?\n\nSave, Share & follow @explore_with_arti for more such recommendations \n\n#mumbairestaurants #newlyopened #purevegetarian #mumbaicafes \n\n( Mumbai restaurants, Mumbai cafés, pure vegetarian, newly opened, must visit)",
+      "tag_description": "Watch short videos about mumbairestaurants from people around the world.",
+      "scraped_at": "2026-10-26T06:46:36.007247"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbairestaurants",
+      "text": "Best kebabs in Mumbai?👀🔥”\n@miyakebabs 😍🫶🏻\n\nMiya Kebabs, Miya Kabab Mumbai, best kebabs in Mumbai, Mumbai food, Mumbai food spots, Mumbai food blogger, Mumbai food guide, kebab lovers, best kebabs Mumbai, Changezi Tikka, Dynamite Tangdi, Persian Paneer Tikka, Mumbai restaurants, Mumbai foodie, must try food in Mumbai, Mumbai dining, food recommendations Mumbai,content creator, foodies of instagram, instagram food, food is lovee, blogger,kebab lovers\n\n#fyp #foodies #reels #viralvideo #mumbaifood",
+      "tag_description": "Watch short videos about mumbairestaurants from people around the world.",
+      "scraped_at": "2026-10-26T06:46:36.007247"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbairestaurants",
+      "text": "The menu says “serve.”\nThe staff says “stay strong.”\nThe food says, “you know you want a bite.”\n\nWelcome to another day at KBT ;)\n\n 📍 Zaveri Bazaar – 9082266125\n 📍 Masjid Bunder – 8928255526\n 📍 Malad – 8657991978\n 📍 Andheri – 9820909031\n 📍 Borivali – 9820707022\n 📍 Phoenix Market City – 8454833901\n 📍 Sky City Mall Borivali – 9820707049\n 📍 Indore – 7880004874\n\n#KBhagatTarachand #BhagatTarachand #FoodReels #StaffLife #Vegetarian\n\n(K Bhagat Tarachand, KBT, Pure Vegetarian, Restaurant, Staff, Indian Cuisine, Family Dining, Food Lovers, Traditional Food, Flavours, Team, Mumbai Restaurants, FYP, Zaveri Bazaar, Malad, Goregaon, Borivali, Andheri, Mumbai, Indore, India)",
+      "tag_description": "Watch short videos about mumbairestaurants from people around the world.",
+      "scraped_at": "2026-10-26T06:46:36.007247"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbairestaurants",
+      "text": "Table for two please >>\n\ncomment “date” and I’ll drop the restaurant\n\ndate night, dinner date, date night ideas, romantic dinner, Mumbai restaurants, dinner in Mumbai, aesthetic restaurant, date night aesthetic, couple date, food and lifestyle, Mumbai food, restaurant recommendations\n\n#viral #fyp #likeslikes #datenight #suggestions",
+      "tag_description": "Watch short videos about mumbairestaurants from people around the world.",
+      "scraped_at": "2026-10-26T06:46:36.007247"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbairestaurants",
+      "text": "Cute new date spots in Mumbai 🥰 Save now! \n\nThese new restaurants in Mumbai are so pretty and romantic, perfect for a date with your bae!❤️ \n\nPS : the last one is not new but reopened with a new menu and some changes in the interiors. I love it. Best pan Asian food in the city and it’s right by Powai lake. \n\nFollow @thecrazyindianfoodie for more. \n\n#thecrazyindianfoodie \n\n(Mumbai, Mumbai restaurants, Mumbai food, Mumbai food blogger, New restaurants Mumbai, Mumbaikar, Date ideas Mumbai).",
+      "tag_description": "Watch short videos about mumbairestaurants from people around the world.",
+      "scraped_at": "2026-10-26T06:46:36.007247"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbairestaurants",
+      "text": "Unlimited Chicken & Mutton Thali starting at just ₹299! 🤤🔥\n\nThis Gatari, head to Marathi Tadka, Dadar East for a proper Maharashtrian non-veg feast with unlimited bhakri, Indrayani rice, alni rice, tamda rassa & alni rassa! 😋 \n\nAnd if you’re a hardcore non-veg foodie, try their pomfret fry, prawns fry, seafood specialities & mutton paya soup too! 💯\n\nPerfect spot to celebrate Gatari with your foodie gang & family, enjoy some authentic Maharashtrian flavours and support a Marathi maanus while you’re at it! 🫶🏽\n\nShare this with your non-veg foodie gang now!! 😋🍗\n\n#MumbaiFoodJunkie #MarathiTadka #NonVegFood #MaharashtrianFood #Mumbai \n\n(Marathi Tadka, unlimited chicken thali Mumbai, unlimited mutton thali Mumbai, chicken thali Dadar, best non veg food in Mumbai, best chicken thali in Mumbai, Gat",
+      "tag_description": "Watch short videos about mumbairestaurants from people around the world.",
+      "scraped_at": "2026-10-26T06:46:36.007247"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbairestaurants",
+      "text": "The beach view from here is insane!!\n\nComment “beach” and I’ll send you the location \n\n.\n.\n.\nMumbai, Bombay, Mumbai restaurants, Juhu, Juhu restaurants, soho house, where to go in Mumbai, must visit Mumbai, Fyp, explore, Bangalore, Zanealbum, famous, celebrities",
+      "tag_description": "Watch short videos about mumbairestaurants from people around the world.",
+      "scraped_at": "2026-10-26T06:46:36.007247"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbairestaurants",
+      "text": "Cecconi’s Calamari Fritti with lemon aioli — golden, crispy calamari with a creamy, zesty aioli. 🤌✨\n\nMore enjoyable in this monsoon 🌧 🌦 \n\nWherever our travels have taken us, especially to international destinations, whether for work or pleasure, crispy fried calamari is something we’ve always tried. 🌍✈️\n\nIt pairs so beautifully with a drink and is one of those perfect evening bites we’ve come to love. 🍸\n\nAnd this one at Cecconi’s was right up our alley. ❤️ We already love the food here, and this was another one we thoroughly enjoyed over an evening of good food and drinks. ✨\n\nLove discovering beautiful dining experiences? Follow @HungryIndianFoodies. ❤️\n\n#HungryIndianFoodies #LuxuryDining #PremiumDining #MumbaiFood #CecconisMumbai\n\n[Hungry Indian Foodies, luxury, luxe, premium, luxury dini",
+      "tag_description": "Watch short videos about mumbairestaurants from people around the world.",
+      "scraped_at": "2026-10-26T06:46:36.007247"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbairestaurants",
+      "text": "A South Bombay classic returns with a refreshed space, the same sense of nostalgia and a menu that gives its own take on North Indian favourites.\n\nFrom the indulgent Morel Parmesan Malai Tikka made with Gucchi mushrooms from Kashmir and the Lasooni Palak Paneer, to the comforting Murgh Makhanwala with Pudina Laccha Paratha, there’s plenty here to rediscover.\n\nAnd then there’s that Malai Kulfi with powdered Nankhatai, which deserves a dessert spot of its own. ✨\n\nThe royal yet warm interiors, beautifully designed bar and the return of an iconic name make this one worth revisiting if Gulmarg has been a part of your Mumbai memories.\n\n📍 Address: @gulmurg_mumbai , The Shalimar Hotel, August Kranti Rd, Kemps Corner, Mumbai, 400026\n\n[Mumbai Restaurants] [South Bombay] [Kemps Corner] [Gulmarg Mumba",
+      "tag_description": "Watch short videos about mumbairestaurants from people around the world.",
+      "scraped_at": "2026-10-26T06:46:36.007247"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbairestaurants",
+      "text": "Sushi cravings? Consider this your sign. \n\nFrom perfectly rolled sushi to flavour-packed bites, Blah! is serving the kind of spread you’ll want to keep coming back for.\n\nVisit Blah! at BKC or Santacruz and satisfy your sushi cravings.\n\n#BlahMumbai #SushiInMumbai #MumbaiSushi #SushiLovers #JapaneseFood \n\n[BKC Restaurants, Santacruz Restaurants, Mumbai Restaurants, Sushi restaurants in Mumbai, Sushi in Blah, Best sushi spot in Mumbai, Best Sushi restaurant, Best Sushi restaurant in Mumbai, Restaurants for Sushi]",
+      "tag_description": "Watch short videos about mumbairestaurants from people around the world.",
+      "scraped_at": "2026-10-26T06:46:36.007247"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbairestaurants",
+      "text": "When the cravings call for something hearty, flavourful and seriously satisfying — you know it’s time for Punjabi food. 🤌🏻 From the first bite to the last, this is a taste of Punjab you’ll want to come back for.\n\n[Taste of Punjab, Powai, Punjabi Food, North Indian Food, North Indian Cuisine, Punjabi Restaurant, Mumbai Restaurants, Mumbai Food, Mumbai]\n\n.\n\n#explorepage #fyp #northindiancuisine #tasteofpunjab #mumbairestaurants",
+      "tag_description": "Watch short videos about mumbairestaurants from people around the world.",
+      "scraped_at": "2026-10-26T06:46:36.007247"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbairestaurants",
+      "text": "Gavthi Chicken avaiable in @kdgarden__ \n\nChandansar, Virar (E). Dist: Palghar, Pin-401 305\nCalling -7378624008\n9209161438\nVasai Virar | Nallasopara | Food | Foodies | Seafood | Garden Restaurant | Fish | Indian |Chinese | Butter Chicken\n\n#vasaivirar #vasai #seafood #food #party\n\n[ Mumbai Restaurants, Places you must visit in Virar,Unique Restaurants, New Place Alert, VirarVasai\nFood ]",
+      "tag_description": "Watch short videos about mumbairestaurants from people around the world.",
+      "scraped_at": "2026-10-26T06:46:36.007247"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbairestaurants",
+      "text": "Wohi Punjabi swaad, full-on dhol, pagdi swag… te hun BAR 🍺 vi hai ji! 🍺🥁 Chakala wala naya adda! 😍🔥\n.\nBut the CRAZY part? 👀\n13th–31st August: Punjabi favourites at just ₹199! 🤯\nAmritsari Chole Kulche, Murgh Biryani, Dal Makhani Rice & more — ₹199 mein! ❤️\n.\nPIND di yaad? Oye Naa! Khar wale outlet di yaad!\nBasically… Punjab wali vibe, Chakala mein! 🫶🏻\nOnly at 📍The Bawa Kitchen, Guru Nanak Nagar, Chakala- See from 13th to 31st August! \n.\n(The Bawa Kitchen, Bawa Kitchen, Chakala, Punjabi Food, Amritsari Chole Kulche, Murgh Biryani, Dal Makhani Rice, Mumbai Food, Mumbai Restaurants, Punjabi Vibes, Dhol Vibes, ₹199 Menu, Gourmet Ayesha)",
+      "tag_description": "Watch short videos about mumbairestaurants from people around the world.",
+      "scraped_at": "2026-10-26T06:46:36.007247"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbairestaurants",
+      "text": "17 YEARS… SAME TASTE! ❤️ Hidden Malvani gem ke baare mein nahi suna hoga! 👀 @aniketnadkarni\n& @vinita.nadkarni \nWe tried \nHalawa Thali with Amboli\nPrawns Thali with Vade\nMutton Manglorean Style with Bhakari \n Crispy Bombil Fry \nand honestly… EVERY BITE WAS WORTH IT! 🤌🔥\nWhat impressed us the most?\n17 years of consistency + authentic flavours! ❤️\nIf you love Malvani Food, Mangalorean Food, Seafood, Bombil Fry, Prawns & Coastal Cuisine, this place deserves a spot on your food list! 😍\n\n📍 Malvani Kkalavan , Versova Road, Andheri West\n.\n.\n.\n.\n.\n.\n.\n\n[Malvani Kkalvan , Malvani Food, Malvani Cuisine, Mangalorean Food, Mumbai Food, Mumbai Foodie, Andheri West, Versova, Versova Food, Andheri Food, Mumbai Restaurants, Mumbai Food Bloggers, Mumbai Food Guide, Seafood Lovers, Seafood Mumbai, Bombil Fry",
+      "tag_description": "Watch short videos about mumbairestaurants from people around the world.",
+      "scraped_at": "2026-10-26T06:46:36.007247"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbairestaurants",
+      "text": "one of my favourite restaurants in Mumbai - serving delicious Japanese and Korean food all under one roof! 🍣🍲🥢\n\nComment “Location” and i’ll send exact location & details\n\n #japanesefood #koreanfood #mumbaifoodie #mumbairestaurants #sushi\n\n[Japanese Restaurant, Restaurants in Mumbai, Asian restaurant, Sushi spots, Mumbai restaurants, Best ramen spots, Malad, Versova, Mumbai Ramen, Versova Eats, Hidden Gems Mumbai, Japanese Food Mumbai, Mumbai Food Scenes, Ramen Lovers India, Sushi Lover, Mumbai, Cafe Guide]",
+      "tag_description": "Watch short videos about mumbairestaurants from people around the world.",
+      "scraped_at": "2026-10-26T06:46:36.007247"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbairestaurants",
+      "text": "Mumbai restaurants are reportedly dropping artificial red dyes from popular dishes like Chicken Lollipop and Manchurian amid intensified food safety inspections across the city. The Maharashtra Food and Drug Administration has been carrying out surprise checks at hotels, canteens, and food stalls.\n\nThe crackdown is also focusing on kitchen hygiene, food storage, pests, and other safety violations. With strict action being taken against non-compliant eateries, restaurants are under growing pressure to follow food safety rules.\n\n#TukaramMundhe #FoodSafety #Mumbai",
+      "tag_description": "Watch short videos about mumbairestaurants from people around the world.",
+      "scraped_at": "2026-10-26T06:46:36.007247"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbairestaurants",
+      "text": "A little softness, a lot of depth, and all the comforting Italian notes.\n\nMeet the gnocchi that melts into every bite, now part of Botticino’s menu.\n\nIn frame: Gnocchi with homemade pork & fennel sausage ragù\n\n[ Gnocchi, Italian flavours, Botticino, Mumbai restaurants, business hotel ] #italianflavours #mumbaireetaurants #tridenthotels",
+      "tag_description": "Watch short videos about mumbairestaurants from people around the world.",
+      "scraped_at": "2026-10-26T06:46:36.007247"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbairestaurants",
+      "text": "Wednesday means the weekend isn't far behind! 🤩 We’ve got THE list for your lunch and dinner plans.\nFrom a modern take on avocado to the cheesy comfort of an Italian pizza, these new Mumbai restaurants will keep your meals sorted!\n.\n.\n.\n[ Mumbai, Weekend Getaways, Restaurant, New places in mumbai, Mumbai restaurants, Trending, Knocksense Mumbai ]\n#mumbai #weekendgetaway #restaurantinmumbai #newrestaurants #newplacesinmumbai #mumbairestaurants #knocksensebandrandheri",
+      "tag_description": "Watch short videos about mumbairestaurants from people around the world.",
+      "scraped_at": "2026-10-26T06:46:36.007247"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbairestaurants",
+      "text": "Mumbai Restaurants Are Now Labelling Sauce And Other Condiment Containers With Preparation Dates And Times.\n\nThe change comes amid Tukaram Mundhe-led Maharashtra FDA's strict food-safety crackdown, which has triggered tighter hygiene, storage and food-handling practices across restaurants and eateries.\n\nTukaram Mundhe's Food Safety Drive Is Bringing A Major Change To Mumbai's Food Scene",
+      "tag_description": "Watch short videos about mumbairestaurants from people around the world.",
+      "scraped_at": "2026-10-26T06:46:36.007247"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbairestaurants",
+      "text": "Mumbai’s street food, but make it ✨sit-down & elevated✨\n\nJOSHH Bandra takes all your Indian street food favourites and gives them a fun, modern twist! From Shake Shake Bhel and Dahi Papdi Chaat served in a glass to Idli Pops, Chole Bhature, Pav Bhaji, and that BENNE DOSA 🤌🏻\n\nIf you’re a street food lover, this one NEEDS to be on your Mumbai food list! 🌶️\n\n📍 JOSHH, Bandra\n\n#MumbaiFood #BandraFood #MumbaiFoodie #IndianStreetFood #FoodReels\n\n[Joshh Bandra, Mumbai food, Bandra restaurants, Mumbai restaurants, Indian street food, Mumbai food blogger, best food in Mumbai, Bandra food places, Mumbai food reels, street food Mumbai]",
+      "tag_description": "Watch short videos about mumbairestaurants from people around the world.",
+      "scraped_at": "2026-10-26T06:46:36.008179"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbairestaurants",
+      "text": "Everything I ate at Burma Burma 🍜✨ The Khowsuey is an 11/10 every single time! What’s your favorite dish here?\n\nBurma Burma, Mumbai Foodies, Food Review, Everything I ate, Mumbai Restaurants, Restaurants in town, Restaurants in SoBo",
+      "tag_description": "Watch short videos about mumbairestaurants from people around the world.",
+      "scraped_at": "2026-10-26T06:46:36.008179"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbairestaurants",
+      "text": "From cozy conversations to memorable meals, this is where great food meets great ambience!\n\n📍 Come experience the pure veg vibes at Modern Culture by Bawarchi!\n\n(Modern Culture by Bawarchi, pure veg restaurant, vegetarian restaurant, pure vegetarian food, restaurant ambience, best veg food, Mumbai restaurants, veg dining, family restaurant, aesthetic restaurant, premium restaurants of mulund)\n\n#ModernCultureByBawarchi #PureVegRestaurant #VegetarianFood #RestaurantAmbience #MumbaiFood",
+      "tag_description": "Watch short videos about mumbairestaurants from people around the world.",
+      "scraped_at": "2026-10-26T06:46:36.008179"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbairestaurants",
+      "text": "From Europe to Mumbai, with love! \n\nLa Panthera brings you comforting European flavours in a stylish, laid-back ambiance.\n\nTable Reservations ☎️ 8000 9090 56 or 8000 9090 58.\n\n(La Panthera, Modern European, Chef Manuel Olveira, Mumbai Restaurants)",
+      "tag_description": "Watch short videos about mumbairestaurants from people around the world.",
+      "scraped_at": "2026-10-26T06:46:36.008179"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbairestaurants",
+      "text": "I like to spice things up, quite literally! \nRecently, in the hunt for some good food, I tried some of the best and spicest Kheema Pav in Mumbai. All thanks to the amazing recommendations from the @thrivenow.in app! 😋\n\n📍Olympia Coffee House- Spicy 🌶️\n📍Good Luck Bandra - Spicier 🌶️\n📍Hotel Grant House- Spicest 🌶️🔥\n\nKudos to the amazing foodies on @thrivenow.in for always leading me to the most delicious spots! If you’re a foodie like me, you NEED to download the app to eat your way around the city. 📲✨\n\n(Mumbai restaurants, Irani cafe, kheema, spicy food, mumbai finely chopped, Bandra, colaba, pav, kheema pav, ad)",
+      "tag_description": "Watch short videos about mumbairestaurants from people around the world.",
+      "scraped_at": "2026-10-26T06:46:36.008179"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbairestaurants",
+      "text": "Best spots in Mumbai for date night 💫 Save now. \n\nPlanning a date with your bae or a night out with friends? Visit these gorgeous new restaurants in Mumbai that have an incredible vibe and delicious food too! \n\nThey’re romantic, cozy, elegant and offer a great dining experience. \n\nFollow @thecrazyindianfoodie for more restaurant recommendations in Mumbai. \n\n#Thecrazyindianfoodie \n\n(Mumbai, Mumbai restaurants, new restaurants mumbai, things to do in Mumbai, Mumbai food blogger, Mumbai experiences, mumbai events, rooftops in Mumbai, dining in Mumbai, new cafés in Mumbai).",
+      "tag_description": "Watch short videos about mumbairestaurants from people around the world.",
+      "scraped_at": "2026-10-26T06:46:36.008179"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbairestaurants",
+      "text": "Must Visit @tanatanshivajipark 💗✨\n\n[Tanatan Dadar, Tanatan Shivaji Park, Tanatan Restaurant, Dadar restaurants, Shivaji Park restaurants, Mumbai restaurants, Mumbai food, Mumbai food blogger, Mumbai food reels, Indian food Mumbai, modern Indian food, Indo Indian cuisine, authentic Indian food, Indian food lover, food recommendations Mumbai, best restaurants in Dadar, Dadar food spots, Mumbai foodie, food places in Mumbai, chicken tandoori, butter chicken, lachha paratha, mocktails, chocolate brownie with ice cream, Mumbai food guide, Mumbai food places, restaurant reels, food reels India, Mumbai dining]\n\n#Tanatan #DadarFood #MumbaiFood #MumbaiFoodie #MumbaiRestaurants",
+      "tag_description": "Watch short videos about mumbairestaurants from people around the world.",
+      "scraped_at": "2026-10-26T06:46:36.008179"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbairestaurants",
+      "text": "Celebrating 15 glorious years of Indian Accent! With a special throwback menu featuring all the iconic dishes from the OG menu. Available until Aug 31st at @indianaccentmumbai #hosted #delisheats #mumbaifood \n\n(Where to eat in Mumbai, Mumbai restaurants, modern Indian cuisine, fine dining in Mumbai)",
+      "tag_description": "Watch short videos about mumbairestaurants from people around the world.",
+      "scraped_at": "2026-10-26T06:46:36.008179"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbairestaurants",
+      "text": "What an evening! ❤️✨ With my people around, good food on the table, and nothing but positive vibes!\nSo glad and happy to be a part of the Grand Opening of The Bawa Kitchen & Bar, Andheri East, Chakala. 🥂🍽️\nHad an absolute blast, enjoyed some amazing food, great conversations and beautiful energy!\nAnd yes… I think I’ve found my new regular place! 😍🔥\nHere’s to new beginnings, great food & even better memories! 🥂\n.\n.\n.\n.\n.\n.\n.\n.\nThe Bawa Kitchen & Bar | Andheri East | Chakala | Mumbai Foodie | Restaurant & Bar | Grand Opening | New Restaurant Mumbai | Food & Drinks | Good Food | Positive Vibes | Night Out Mumbai | Friends & Family | Mumbai Restaurants | Andheri Restaurants | Foodie Life | New Place Alert | Dining in Mumbai | Mumbai Nightlife | Good Times | New Favourite Place",
+      "tag_description": "Watch short videos about mumbairestaurants from people around the world.",
+      "scraped_at": "2026-10-26T06:46:36.008179"
+    },
+    {
+      "source": "instagram_ocr_llm",
+      "type": "ocr_reel",
+      "hashtag": "mumbairestaurants",
+      "post_url": "https://www.instagram.com/reel/DdDegqIyFsl/",
+      "spot": "Downtown 29",
+      "text": "Downtown 29",
+      "scraped_at": "2026-10-26T06:47:31.118084"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbaifoodie",
+      "text": "Do follow @chefanishdeshmukh200  for more ✅\n\nChef Michael brings authentic Indian flavours into the modern era! 🔥🇮🇳\n\nHad an incredible experience at Barbeque Nation, BKC exploring The Modern Indian Table — a specially curated menu where traditional Indian flavours meet contemporary techniques. From innovative starters to beautifully reimagined classics, this is definitely one for food lovers to experience! 🍽️✨\n\n📍 Barbeque Nation, BKC\n📅 19th–23rd August 2026\n\n( Modern Indian cuisine, Barbeque Nation, BKC Mumbai, Chef Michael, Indian food, contemporary Indian, Indian flavours, modern gastronomy, food experience, Mumbai food, Mumbai foodie, food influencer, chef special, signature dishes, culinary experience, food discovery, restaurant hopping, Mumbai restaurants, food reels, gastronomic jour",
+      "tag_description": "Watch short videos about mumbaifoodie from people around the world.",
+      "scraped_at": "2026-10-26T06:48:43.152567"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbaifoodie",
+      "text": "Gujarati thali done RIGHT! 🤌🏻💛\nSo much flavour, so comforting & absolutely loved every bite! 😍 If you’re a Gujarati food lover, this one is definitely worth saving! ✨\n\n#GujaratiThali #GujaratiFood #GujaratiFoodLovers #MumbaiFood #MumbaiFoodie MumbaiFoodies VegFood VegetarianFood Foodie FoodReels FoodCreator FoodInfluencer ThaliLovers BestGujaratiFood MumbaiInfluencer MumbaiContentCreator LifestyleInfluencer InstagramReels BrandCollaboration Collab PaidCollaboration PromotionalVideo PromotionalVideos PromotionalContent BrandPromotion SocialMediaPromotion Follow ReelItFeelIt GirlBehindTheBrands BestInTown\n\n Mumbai Food, Mumbai Foodie, Mumbai Foodies, Vegetarian Food, Veg Food, Thali Lovers, Food Creator, Food Influencer, Food Blogger, Mumbai Influencer, Mumbai Content Creator, Lifestyle Infl",
+      "tag_description": "Watch short videos about mumbaifoodie from people around the world.",
+      "scraped_at": "2026-10-26T06:48:43.152567"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbaifoodie",
+      "text": "Found your next pretty Juhu hangout 🌿🤍\n\n@theconservatory.in is all about lush greens, dreamy interiors, good food and that slow, unhurried vibe Mumbai sometimes needs 😍\n\nSave this one for your next café/restaurant plan ✨\n\n📍 Juhu, Mumbai\n\n(Things to do in Mumbai, places to visit in Mumbai, Mumbai recommendations, travel blog, content creator, Mumbai foodie, Juhu, Mumbai cafés, brunch spot, Mumbai restaurants, top restaurants, aesthetic cafés, aesthetics, pinteresty cafés)\n\n#mumbaifoodie #viral #explore #reels #juhu",
+      "tag_description": "Watch short videos about mumbaifoodie from people around the world.",
+      "scraped_at": "2026-10-26T06:48:43.152567"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbaifoodie",
+      "text": "₹99 for pancakes or waffles?! 🥞🧇🤯 \n\nThis New Store Opening Special at 99 Pancakes is one you need to try! 🍫🍓\n\n📍 99 Pancakes, Oshiwara, Andheri West\n📅 21st, 22nd & 23rd August 2026\n💰 ₹99 offer valid ONLY at the Oshiwara, Andheri West outlet!\n\nGrab your friends and family and go get your pancake fix! 🥞🍫🧇🍓🤤\n\n[99 Pancakes | Oshiwara | Andheri West | Mumbai Food | Mumbai Foodie | Pancakes | Waffles | Dessert Places | Dessert Lovers | Food Deals | Food Offers | New Store Opening | Mumbai Eats | Mumbai Food Guide | Things To Do In Mumbai | Affordable Eats | Sweet Cravings | Food Recommendations]\n\n#99Pancakes #Oshiwara #AndheriWest #MumbaiFood #MumbaiFoodie",
+      "tag_description": "Watch short videos about mumbaifoodie from people around the world.",
+      "scraped_at": "2026-10-26T06:48:43.152567"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbaifoodie",
+      "text": "Unlimited Asian feast for just ₹995! 🥢\n\nAt Kuai Kitchen, enjoy unlimited dimsums, sushi & noodles for ₹995 Or, you can also explore their amazing new Asian menu packed with so many delicious options!🤍 @kuaikitchenindia \n\n[Kuai Kitchen, unlimited Asian food, sushi, dimsums, noodles, new Asian menu, Asian food Mumbai, Mumbai foodie, Mumbai food lovers, Mumbai eats, must visit, must try, food recommendations, viral reel, Instagram reel, FYP, FYB, trending, explore more, like, share, save, comment, weekend plan]\n#fyp#instagramreels#exploremore#viral#trending",
+      "tag_description": "Watch short videos about mumbaifoodie from people around the world.",
+      "scraped_at": "2026-10-26T06:48:43.152567"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbaifoodie",
+      "text": "@rumbabaamumbai is proof that cafés can be more than just good coffee and food ☕️\n\nHere's what we ordered:\n☕ Dark Velvet Espresso Cold Coffee - 7/10\n☕ Brown Butter Caramel Latte - 8.5/10\n🥢 Enoki Uramaki - 8/10\n🌮 Bajra Tacos - 7.5/10\n🍕 Balsamic Burrata Pizza - 9/10\n🍞 Tiramisu French Toast - 5/10\n\nThis is your sign to ditch the boring cafés and try one that you'll actually remember 🤍\n\n#explore #trending #fypppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp #newinmumbai #specialitycoffee \n[Mumbai foodie, Mumbai cafés, café review, food review, hosted, Andheri cafés, work-friendly cafés, aesthetic cafés, specialty coffee, healthy food, brunch spots Mumbai, date cafés Mumbai, new cafés in Mumbai, Mumbai cafe recommendations, café hopping, quiet cafés Mumbai, weekend hangout,",
+      "tag_description": "Watch short videos about mumbaifoodie from people around the world.",
+      "scraped_at": "2026-10-26T06:48:43.152567"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbaifoodie",
+      "text": "This isn’t just a thali, it’s a whole royal  feast🤤 @maharajabhogindia \n\nMaharaja Bhog, Maharaja Bhog Thali, Rajasthani Thali, Gujarati Thali, Rajasthani Gujarati Thali, Mumbai Thali, Mumbai Food, Mumbai Foodie, Veg Thali, Unlimited Thali, Thali Lover, Indian Food Mumbai Eats Viral Trending\n#mumbaieats #thali #unlimitedfood #explore #rajasthani",
+      "tag_description": "Watch short videos about mumbaifoodie from people around the world.",
+      "scraped_at": "2026-10-26T06:48:43.152567"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbaifoodie",
+      "text": "My new fav vada pav 🫶😋\nTell me about more famous vada pav spots that you know of👇\n\n📍Aai Ekvira Vada Pav Center: Khateghar, Near Khateghar Bus Stop, Murbad-Ahilyanagar highway route, Murbad\n.\n\n.\n#vadapav #khateghar #murbad #viral #trending \n\n(Vada Pav, Best Vada Pav, Mumbai Foodie, Indian Street food, Junk food, Mumbai street food, tasty, food review, pocket friendly food, Vada pav lover, Murbad, Mumbai Eats, Madrasitadka, Vipasha Pillai, Aai Ekvira Vada Pav, Wada Pav, Thecha Vada Pav, Spicy food, Spicy Vada Pav)",
+      "tag_description": "Watch short videos about mumbaifoodie from people around the world.",
+      "scraped_at": "2026-10-26T06:48:43.152567"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbaifoodie",
+      "text": "🔥 Mumbai’s New Obsession for Chicken Cheesy Malai Kebabs is HERE! 🧀🍢🔥\n\nIf you’re craving juicy chicken kebabs loaded with creamy cheese, rich malai flavours, and that perfect smoky finish straight from the tandoor, this is one dish you need to try.\n\nEvery skewer is freshly prepared, grilled to perfection, and packed with melt-in-your-mouth goodness. The tender chicken, cheesy coating, and subtle smoky flavours make it the kind of kebab you’ll keep coming back for.\n\n📍 Location:\nPark Paradise, Opp. Raheja Windermere,\nMHADA Colony, Oshiwara, Andheri West,\nMumbai, Maharashtra 400102\n\n📞 Call: 9049047451 | 9834938446\n\n❤️ Save this post for your next kebab craving and tag your foodie gang!\n\nChicken Malai Kebab Mumbai, Cheesy Chicken Kebab, Best Kebabs Mumbai, Tandoori Chicken Mumbai, Andheri West",
+      "tag_description": "Watch short videos about mumbaifoodie from people around the world.",
+      "scraped_at": "2026-10-26T06:48:43.152567"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbaifoodie",
+      "text": "This modern Izakaya Experience in Mumbai should totally be on your checklist 😍♥️ \n\n📍Location in the reel \n\n[Asian restaurant in Mumbai, Asian food, Izakaya, Japanese Restaurants in Mumbai, Mumbai Foodie, Mumbai Eateries, Instagrammable Cafes]\n\n#instagrammable #asianrestaurant #asianfood #mumbaifoodblogger #mumbaifoodie",
+      "tag_description": "Watch short videos about mumbaifoodie from people around the world.",
+      "scraped_at": "2026-10-26T06:48:43.152567"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbaifoodie",
+      "text": "Momos lovers, this one is for you! 👀🥟\n\nTried Jhol Momos, Kurkure Momos, Steamed Momos, Korean Ramen & Boba at Rowdy Momos and honestly, the flavours were worth trying! 🤤🔥\n\nIf you love experimenting with different momo flavours, add this place to your Mumbai food list! ❤️\n\n📍 Nirlon complex near by Nesco 5min walk in Goregaon East \nTag your momo partner! 🥟👇\n\n#trendingreels #momo #foodie #goregaon #mumbai\n\n[ Rowdy Momos, Mumbai Momos, Best Momos in Mumbai, Mumbai Foodie, Mumbai Food, Jhol Momos, Kurkure Momos, Steamed Momos, Korean Ramen Mumbai, Boba Tea Mumbai, Mumbai Food Reels, Mumbai Food Vlogger, Mumbai Food Spots, Must Try Food Mumbai, Kanjurmarg Food, Goregaon Food]",
+      "tag_description": "Watch short videos about mumbaifoodie from people around the world.",
+      "scraped_at": "2026-10-26T06:48:43.152567"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbaifoodie",
+      "text": "350rs mein UNLIMITED lunch?! 😭🍽️\nHaan bhai, ₹350 mein pet bhar ke nahi… pet se zyada bhar ke! 😂\n\nGoregaon mein ye budget-friendly lunch spot save kar lo 📍✨\nTag someone who needs an unlimited food date 👀👇\nFollow :- @hiddengemsbyanu \n.\n.\n.\n.\n.\n.\n( 350rs. unlimited lunch, unlimited lunch in Mumbai, budget lunch Mumbai, best budget food Mumbai, affordable food in Mumbai, unlimited thali Mumbai, Mumbai food places, best food in Goregaon, Goregaon food, Goregaon food places, Mumbai food blogger, Mumbai foodie, Mumbai food reels, cheap eats Mumbai, must try food in Mumbai, hiddengembyanu, hidden gems, hidden gem in Mumbai, Anu, Anu karma, viral spot, famous restaurant in Mumbai, food blogger, unlimited lunch, unlimited buffet, trending reel, viral reel, trial, explore page, Instagram, pramotion, ",
+      "tag_description": "Watch short videos about mumbaifoodie from people around the world.",
+      "scraped_at": "2026-10-26T06:48:43.152567"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbaifoodie",
+      "text": "Baat toh sahi hai !\n.\n.\n.\nFollow : @laltapavbhaji.official \n.\n.\n.\n.\n[ Ghatkopar East, Lalta Pav Bhaji, Lalta Pav Bhaji Ghatkopar East, Best Pav Bhaji Ghatkopar, Best Pav Bhaji Mumbai, Mumbai Pav Bhaji, Famous Pav Bhaji Mumbai, Pav Bhaji Near Me, Ghatkopar Food, Ghatkopar East Food, Ghatkopar Restaurants, Ghatkopar Foodie, Ghatkopar Eats, Ghatkopar Buzz, Mumbai Food, Mumbai Foodie, Mumbai Food Blogger, Mumbai Food Reels, Mumbai Food Guide, Mumbai Food Hunt, Mumbai Food Trail, Mumbai Food Spots, Mumbai Eats, Mumbai Restaurants, Mumbai Street Food, Street Food Mumbai, Mumbai Local Food, Mumbai Food Lovers, Mumbai Food Community, Mumbai Food Photography, Mumbai Food Videos, Mumbai Reels, Viral Mumbai Food, Trending Mumbai Food, Best Street Food Mumbai, Best Veg Food Mumbai, Pure Veg Restaurant",
+      "tag_description": "Watch short videos about mumbaifoodie from people around the world.",
+      "scraped_at": "2026-10-26T06:48:43.152567"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbaifoodie",
+      "text": "4 must try South Indian spots in Mumbai ⭐️\nComment down ⬇️ your fav south indian spot \nso that I can make a part 2 \n\n1) Bangalore Benne - Opp. Ruia clg , Matunga \n\n2) Ayyappa Breakfast station- Shop No 5, Bawla Masjid, N M Joshi Marg, Delisle Rd, Lower Parel, Mumbai, Maharashtra \n\n3) Babu Idli - opp. Opera House, Charni Road East, Opera House, Girgaon, Mumbai, Maharashtra \n\n4) Liberty Veg Restaurant- Jasville, 9, Vitthaldas Thackersey Marg, opposite Liberty Cinema, New Marine Lines, Marine Lines, Mumbai, Maharashtra \n\n[Mumbai foodie , Mumbai south Indian , Best south indian in Mumbai , Matunga food , South Mumbai foodie, Benne dosa mumbai , Mumbai benne , mumbai street food]\n\n#mumbaifoodie #mumbaistreetfood #mumbaisouthindian #bennemumbai",
+      "tag_description": "Watch short videos about mumbaifoodie from people around the world.",
+      "scraped_at": "2026-10-26T06:48:43.152567"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbaifoodie",
+      "text": "🍗 Chicken Small Platter @ ₹4,444! 🔥\n\nAaj humne visit kiya Island Waves Dhaba 🌴✨ aur try kiya inka Chicken Small Platter — packed with so many delicious items! 🤤🍽️\n\n👨‍👩‍👧‍👦 6 people ke liye easily sufficient\n🍗 Variety of Chicken Items\n🔥 Perfect for a group feast\n💰 Small Platter – ₹4,444\n\nAgar aap friends ya family ke saath ek proper non-veg feast plan kar rahe ho, toh ye platter definitely try karna banta hai! 😍\n\n📍 Island Waves Dhaba\n\n#IslandWavesDhaba #ChickenPlatter #ChickenLovers #Foodie #FoodLovers MumbaiFoodie ThaneFoodie MumbraFoodie FoodReels FoodReview NonVegLovers ChickenLovers Foodstagram FoodBloggers MumbaiFoodBloggers ThaneFoodBloggers FamilyDinner FoodieIndia FoodVlogger InstaFood\n\nFirdous Pathan | Mumbai Influencer | Thane Influencer | Lifestyle Influencer | Fashion Influencer",
+      "tag_description": "Watch short videos about mumbaifoodie from people around the world.",
+      "scraped_at": "2026-10-26T06:48:43.152567"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbaifoodie",
+      "text": "Mumbai’s famous Pav Bhaji is now in Borivali! 🤤🔥 \n@mh12pavbhaji_ .\n.\nFrom buttery pav bhaji and masala pav to tawa pulao, pizza, jamun shots & more \n.\n.\nMH12 Pav Bhaji is a must-try for every Mumbai foodie! ❤️\n.\n.\n📍MH12 Pav Bhaji : Ground w2 Shop no 1 & 2,\nBhattad Tower, RM Bhattad Rd, opp. kora Kendra, Dalvi Nagar, Borivali, Mumbai, Maharashtra\n.\n.\nPav Bhaji Borivali, Mumbai Pav Bhaji, Borivali Food, Best Pav Bhaji, Mumbai Foodie, Borivali Restaurants, MH12 Pav Bhaji\n.\n.\n#borivali #pavbhaji #mumbaidiaries #fypシ #viralreels",
+      "tag_description": "Watch short videos about mumbaifoodie from people around the world.",
+      "scraped_at": "2026-10-26T06:48:43.152567"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbaifoodie",
+      "text": "Best kebabs in Mumbai?👀🔥”\n@miyakebabs 😍🫶🏻\n\nMiya Kebabs, Miya Kabab Mumbai, best kebabs in Mumbai, Mumbai food, Mumbai food spots, Mumbai food blogger, Mumbai food guide, kebab lovers, best kebabs Mumbai, Changezi Tikka, Dynamite Tangdi, Persian Paneer Tikka, Mumbai restaurants, Mumbai foodie, must try food in Mumbai, Mumbai dining, food recommendations Mumbai,content creator, foodies of instagram, instagram food, food is lovee, blogger,kebab lovers\n\n#fyp #foodies #reels #viralvideo #mumbaifood",
+      "tag_description": "Watch short videos about mumbaifoodie from people around the world.",
+      "scraped_at": "2026-10-26T06:48:43.152567"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbaifoodie",
+      "text": "So much better! 😍\n\n(Mumbai foodie, love food, fyp, funny reel, relatable, trends, pizza, pasta, brunch)",
+      "tag_description": "Watch short videos about mumbaifoodie from people around the world.",
+      "scraped_at": "2026-10-26T06:48:43.152567"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbaifoodie",
+      "text": "comment “location” for exact details of the place✨\n\nMalad’s late-night craving spot! If you’re around Mindspace and craving a juicy, loaded burger, this is your sign to add this place to your list. From seriously good burgers to meaty bites, it’s a heaven for meat lovers!\n\nPerfect for those late-night food runs with friends when you just NEED a good burger. 🤌🏻\n\n[things to eat in Malad, Malad food finds, Maladkars, Makabo Finds, Makabo Food Finds, Malad people you shouldn’t miss this place, Malad mindspace food, 5d Malad, Near joeys pizza, Malad Eats, Food reviews, Chicken Burger, Chicken wings, spicy chicken, Makabo foodies, Food finds in Malad, Mindspace Food Finds, Honest Food opinion, Wins smokehouse malad, mindspace malad, near infinity malad, exploring malad food, Malad food, best foo",
+      "tag_description": "Watch short videos about mumbaifoodie from people around the world.",
+      "scraped_at": "2026-10-26T06:48:43.152567"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbaifoodie",
+      "text": "Frankie Spot in Lalbaug which you have to visit!!\n\nStarting at just ₹59/- they have Veg, Cheese, Paneer, Tandoori and even Noodkes Frankie\n\nCurrently @kuchu.puchu.frankies will be available on 29th & 30th August from 3:00 pm to 10:00 pm\n\nLater from 01st September they will be available on daily basis from 3:00 pm to 10:00 pm\n\n📍Avighna IX Gate No 3 Opp Ladu Samrat Lalbaug\n\n#explorepage #explorefood #lalbaug #fyp #viralreels \n(Kuchu Puchu, Lalbaug, Parel, Aagman, Frankie, Mumbai Streets, Mumbai Foodie, Streets of Mumbai, Ganesh Galli)",
+      "tag_description": "Watch short videos about mumbaifoodie from people around the world.",
+      "scraped_at": "2026-10-26T06:48:43.152567"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbaifoodie",
+      "text": "Goregaon mein momo dhundh rahe ho? Rowdy Momo Cafe pe ruko🥟🤩\n\nNepali Jhol Momo, Korean Cheese Ramen, Peri Peri Devil Momo, Taro Bliss Bubble Tea, aur ek hi platter mein poori Momo Sizzler feast. Double sitting space bhi hai, toh apni vibe ke hisaab se kahin bhi chill karo.\n\n📍Rowdy Momo Cafe, Goregaon East\n🚶‍♀️Railway station se sirf 5 min distance par\n\nSave kar lo, next Goregaon visit pe kaam aayega\n\n#momos #bestmomos #jholmomo #bestfoodinmumbai #explorepage \n\n(Best momo in mumbai, Wow momos, Varieties of momos, Trending momos in Mumbai, Best momos in Goregaon, Trending reel, Trending song, Ek kachori do samosa, Viral reel, Mumbai cafe, Veg cafe in Mumbai, Best veg momo in Mumbai, Viral Cafe, Jhol momo, spicy momo, Highly recommended momo place, Rowdy Momos, Mumbai Momos, Best Momos in Mum",
+      "tag_description": "Watch short videos about mumbaifoodie from people around the world.",
+      "scraped_at": "2026-10-26T06:48:43.152567"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbaifoodie",
+      "text": "Dil aur dimag sirf Momos pe atka hai 😭❤️\n\nFollow @explorewithsmital 😍\n\n#momo #reelstrending #explore \n\n[momo, delhi foodie, mumbai foodie, momos, reel, trending, explore, food, instagood, spicy momo, street food india, viral reels, reel karo, tag someone, relatable, food meme",
+      "tag_description": "Watch short videos about mumbaifoodie from people around the world.",
+      "scraped_at": "2026-10-26T06:48:43.152567"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbaifoodie",
+      "text": "Everything i ate at Makau 🤌🏻\n\nMakau has been my favourite spot for more than 2 years, and all the must-tries are mentioned in the reel. Trust me, you won’t regret trying them.\n\nWhere- Makau Kitchen and Bar\nH.No. 8-2-293/82/A/732/1 Plot No. 732, Rd Number 37, opposite GVPR Engineering’s, Jubilee Hills\n\n{traveleatndrepeat, favourite, foodie, reeltoreel, reelitfeelit, fyp, explore, trending, instagood, Jubilee Hills, cafés, cafe hopping, Hyderabad foodie, Mumbai foodie, Kolkata foodie, mustvisit}\n\n#traveleatndrepeat #instagood #explore #trending #hyderabad",
+      "tag_description": "Watch short videos about mumbaifoodie from people around the world.",
+      "scraped_at": "2026-10-26T06:48:43.152567"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbaifoodie",
+      "text": "We’re poppin’ this summer 🍡\n\nParsi Dairy Farm’s Kulfi Pops are your main character moment—one each, no sharing 😉\n\nCreamy malai, real ingredients—go on, share the joy (or don’t) 💛 \n\nAvailable in a pack of 3—on our app, website, and via Swiggy & Zomato!🛵\n\n📍 Marine Lines | Borivali | Ghatkopar | Talasari \n\n[Kulfi Pops, Malai Kulfi Pops, New Launch Mumbai, Kulfi Pop Mumbai, Parsi Dairy Farm, Kulfi Lovers, Indian Kulfi, Fresh Kulfi, No Preservatives, Real Dairy, Pure Ingredients, Artisan Kulfi, Mumbai Food, Dairy Goodness, Clean Eating, Traditional Kulfi, Mumbai Foodie, Kulfi Mumbai, Century Old Brand, Heritage Dairy, Real Kulfi, Pure Dairy, Dessert Lovers, Frozen Dessert Mumbai, Malai Kulfi] \n\n#ParsiDairyFarm #KulfiPops #MalaiKulfi #NewLaunch #GoodnessForEveryday",
+      "tag_description": "Watch short videos about mumbaifoodie from people around the world.",
+      "scraped_at": "2026-10-26T06:48:43.152567"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbaifoodie",
+      "text": "Dessert paglus Wait is over now\n\n* Mumbai\n* Mumbai Food\n* Mumbai Foodie\n* Mumbai Foodies\n* Mumbai Eats\n* Mumbai Restaurants\n* Mumbai Cafe\n* Mumbai Cafes\n* Mumbai Dessert\n* Mumbai Desserts\n* Mumbai Food Bloggers\n* Mumbai Food Blogger\n* Mumbai Street Food\n* Mumbai Food Guide\n* Best Food In Mumbai\n* Mumbai Must Try\n* Mumbai Food Hunt\n* Mumbai Recommendations\n* Mumbai Cloud Kitchen\n* Mumbai Sweet Spots\n\n  Desserts\n* Dessert Lover\n* Dessert Lovers\n* Sweet Tooth\n* Dessert Heaven\n* Dessert Goals\n* Must Try Desserts\n* Best Desserts\n* Chocolate Desserts\n* Cake\n* Cheesecake\n* Waffles\n* Pancakes\n* Brownies\n* Milkshakes\n* Chocolate Cake\n* Dessert Box\n* Dessert Cafe\n* Sweet Treats\n* Foodie\n* Food Reels\n* Food Recommendations",
+      "tag_description": "Watch short videos about mumbaifoodie from people around the world.",
+      "scraped_at": "2026-10-26T06:48:43.152567"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbaifoodie",
+      "text": "📍AER, Four Seasons Mumbai\n\n(AER Four Seasons Mumbai, AER Mumbai, Four Seasons Mumbai, rooftop restaurant Mumbai, rooftop bar Mumbai, Mumbai skyline, luxury dining Mumbai, Mumbai nightlife, Mumbai restaurants, Mumbai foodie, Mumbai food, Mumbai dining, best rooftop restaurants Mumbai, rooftop dining Mumbai, Worli restaurants, Mumbai sunset views)",
+      "tag_description": "Watch short videos about mumbaifoodie from people around the world.",
+      "scraped_at": "2026-10-26T06:48:43.152567"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbaifoodie",
+      "text": "Vegetarian’s will regret not saving this! 🫢\n\nFollow @veddpatkarr for more fun 🤍\n\n📍Unique momos - Near De Unique Wardrobe, J.M.Street, opposite Takiya masjid, Parel , Mumbai - 400012\n\nMomos | Kurkure momos | Steam momos | Paneer tikka momos | Veg momos | Jain momos | Vegetarian food spot | Street food | Veg food | Food spots in Parel | Mumbai foodie | Lalbaug Parel | Ved Patkar \n\n#momos #streetfood #pureveg #lalbaugparel #mumbai",
+      "tag_description": "Watch short videos about mumbaifoodie from people around the world.",
+      "scraped_at": "2026-10-26T06:48:43.152567"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbaifoodie",
+      "text": "On today’s : What the fork opinions ☕️ \n\n#fyp #explore #coffee #mumbai #inflation \n\n(Mumbai, coffee, Mumbai coffee, coffee culture, Mumbai expensive, bandra, bandra cafes, Mumbai cafes, Mumbai food, Mumbai foodie, Mumbai food creator)",
+      "tag_description": "Watch short videos about mumbaifoodie from people around the world.",
+      "scraped_at": "2026-10-26T06:48:43.152567"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbaifoodie",
+      "text": "So save this, call your lunch buddy, and let’s Chowman!😋🍜\n\nChowman pe 32% ka benefit?\nyou get 16% instant discount + 16% cashback \nthat’s a total 32% benefit! 🔥\n\n. 7th to 11th September\n. Monday to Friday\n. 12 PM to 4 PM\nonly on dine-in via Chowman Pay💸\n\nChowman Mumbai | Mumbai food | Chinese food Mumbai | Mumbai food offers | Food deals Mumbai | Andheri food | Mumbai foodie | Chowman offer | Best Chinese in Mumbai \n\n#mumbaifoodblogger #deal #chinese #fypppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp #explorepage",
+      "tag_description": "Watch short videos about mumbaifoodie from people around the world.",
+      "scraped_at": "2026-10-26T06:48:43.152567"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbaifoodie",
+      "text": "So good🫰\n.\nShop 8,9,10/11 ,Ganesh Siddhi 2,Amarkant jha Road, Ram Mandir Rd, Vazira, Borivali West📍\n.\n#pureveg #purevegetarian #jainfood #borivali #borivaliwest \n\n( best pure veg restaurant in Borivali, Jain restaurant in Borivali, pure veg restaurant Borivali, Jain food in Borivali, best Jain food in Mumbai, pure veg food in Mumbai, vegetarian restaurant Borivali, best veg food in Borivali, Jain food Mumbai, veg restaurants in Borivali, Borivali food, Borivali food spots, Borivali restaurants, Borivali West food, best restaurants in Borivali, Mumbai food, Mumbai foodie, Mumbai food blogger, veg food Mumbai, Jain friendly restaurant Mumbai, family restaurant Borivali, fine dine veg restaurant Mumbai, new restaurant in Borivali, must try food in Borivali, hidden gem Borivali, best vegetaria",
+      "tag_description": "Watch short videos about mumbaifoodie from people around the world.",
+      "scraped_at": "2026-10-26T06:48:43.152567"
+    },
+    {
+      "source": "instagram_ocr_llm",
+      "type": "ocr_reel",
+      "hashtag": "mumbaifoodie",
+      "post_url": "https://www.instagram.com/reel/DcQiv0hyrGf/",
+      "spot": "Babi Kineshaan's Dikasi outlet",
+      "text": "Babi Kineshaan's Dikasi outlet",
+      "scraped_at": "2026-10-26T06:49:58.275244"
+    },
+    {
+      "source": "instagram_ocr_llm",
+      "type": "ocr_reel",
+      "hashtag": "mumbaifoodie",
+      "post_url": "https://www.instagram.com/reel/DcLtZfFtfCA/",
+      "spot": "99 Pancakes",
+      "text": "99 Pancakes",
+      "scraped_at": "2026-10-26T06:51:46.259689"
+    },
+    {
+      "source": "instagram_ocr_llm",
+      "type": "ocr_reel",
+      "hashtag": "mumbaifoodie",
+      "post_url": "https://www.instagram.com/reel/DcLtZfFtfCA/",
+      "spot": "Woffers",
+      "text": "Woffers",
+      "scraped_at": "2026-10-26T06:51:46.259689"
+    },
+    {
+      "source": "instagram_ocr_llm",
+      "type": "ocr_reel",
+      "hashtag": "mumbaifoodie",
+      "post_url": "https://www.instagram.com/reel/Dcv1O4bMwA3/",
+      "spot": "Koikichen",
+      "text": "Koikichen",
+      "scraped_at": "2026-10-26T06:51:58.559472"
+    },
+    {
+      "source": "instagram_ocr_llm",
+      "type": "ocr_reel",
+      "hashtag": "mumbaifoodie",
+      "post_url": "https://www.instagram.com/reel/Dcv1O4bMwA3/",
+      "spot": "Dimpsons",
+      "text": "Dimpsons",
+      "scraped_at": "2026-10-26T06:51:58.559472"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbaieats",
+      "text": "Turkish food in Mumbai  @istanbuldarbar 🤍🤌\n\nI tried:- \nIstanbuli Tikka\nCihan Kebab\nNizami tikka \nArabian champage \nChicken Faham Mandi Rice\nTurkish Pudding\n\nLocation :- Istanbul Darbar\nShop No 4/5A, Plot 211, Lal Bahadur Shastri Marg, near\nkalpana theatre, Friends Colony, Kurla West, Mumbai, 400070\n\n#MumbaiEats #trending #love #mumbaifoodie #kurla",
+      "tag_description": "Watch short videos about mumbaieats from people around the world.",
+      "scraped_at": "2026-10-26T06:52:17.501634"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbaieats",
+      "text": "#budgeteats Philip’s Dhaba, Juhu \n\n#mumbaieats #mumbaifoodbloggers #mumbaifoodlovers #parathalovers \nBudget eat, breakfast spot, juhu spot, paratha lover, cheese paratha, aloo paratha, juhu dhaba",
+      "tag_description": "Watch short videos about mumbaieats from people around the world.",
+      "scraped_at": "2026-10-26T06:52:17.501634"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbaieats",
+      "text": "Wait… ₹595 for THIS at Toscano?! 👀🍕\n\nMumbaikars, this lunch deal is definitely worth knowing about!\n\nGet any gourmet pizza + your choice of starter or dessert for just ₹595 at Toscano.\n\nThink authentic sourdough pizzas, artisanal starters, indulgent desserts and a gorgeous Italian ambience — all in one experience. 🇮🇹✨\n\nAvailable Monday to Friday during lunch hours.\n\nSave this one for your next lunch date! 🍕❤️\n\n#Toscano #ToscanoMumbai #MumbaiFoodie #MumbaiEats #MumbaiRestaurants GourmetPizza PizzaLovers LunchDeals MumbaiFood ItalianFood MumbaiLunch",
+      "tag_description": "Watch short videos about mumbaieats from people around the world.",
+      "scraped_at": "2026-10-26T06:52:17.501634"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbaieats",
+      "text": "Hot naans, comforting North Indian food & cosy vibes — exactly what this weather calls for🤤✨\n\nTucked away in the lanes of Bandra\n@ministryofnaan has something for every mood😍\n\nFrom quick bites to proper meals, with plenty of veg & non-veg options to choose from☺️\n\nVisit them at Bandra, Chembur or Navi Mumbai📍\n\n#ministryofnaan #bandraeats #mumbaieats #northindianfood #foodie",
+      "tag_description": "Watch short videos about mumbaieats from people around the world.",
+      "scraped_at": "2026-10-26T06:52:17.501634"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbaieats",
+      "text": "🔥 KURLA’S NEW HIDDEN GEM – SMOKERY! 🔥\n\nCraving delicious Pan-Asian food? 🍜🥢\nHead over to SMOKERY, where you can enjoy a wide variety of delicious Pan-Asian dishes packed with amazing flavours! ❤️‍🔥\n\n✨ Great Taste\n🍜 Pan-Asian Specialities\n🥢 Variety of Dishes\n🛵 Home Delivery Available\n\n📍 Aero View Housing Society, Shop No. 1, Kurla West\n📍 Near Sahara Hotel\n\n📞 083695 64201\n\nVisit SMOKERY and discover your new favourite Pan-Asian spot in Kurla! 🔥\n\n#Smokery #Kurla #KurlaEats #PanAsianFood #MumbaiEats MumbaiFoodies Foodie HiddenGem AsianFood KurlaWest",
+      "tag_description": "Watch short videos about mumbaieats from people around the world.",
+      "scraped_at": "2026-10-26T06:52:17.501634"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbaieats",
+      "text": "I found a spot for fast food lovers called “ crave cartel “\nIts newly opened in mahim west, near paradise cinema.\n\n📍 Location:- kapada bazar road, opp avhad building, mahim west, mumbai, Maharashtra 400016. \n\nTime:- 6pm to 3am \n.\n.\n.\n.\n#minivlog #cravecartel #mahim #mumbaieats #explore",
+      "tag_description": "Watch short videos about mumbaieats from people around the world.",
+      "scraped_at": "2026-10-26T06:52:17.501634"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbaieats",
+      "text": "🍔🌮 One stop. Every craving. One epic day out! 🛍️✨\n\nWelcome to the ultimate food + shopping hangout at Outlet Mall of India! 😍\n\nFrom pancakes & chikki to cheesy, spicy, smoky and comforting bites — the Food Truck Park brings together different cuisines, different flavours & different vibes all in one place. 🌮🍕🥞\n\nAnd when you’re craving your fast-food favourites, KFC, McDonald’s & Burger King are just a drive-thru away! 🚗🍔\n\nThen? Time to SHOP! 🛍️\nEnjoy up to 70% OFF, 365 days a year on premium brands and make a whole day out of it. ✨\n\n📍 Outlet Mall of India\n🍴 Come hungry\n🛍️ Shop happy\n✨ Stay all day!\n\n#OutletMallOfIndia #FoodTruckPark #FoodPark #MumbaiFoodies #MumbaiEats Foodie WeekendPlans MumbaiWeekend ShoppingInMumbai FoodAndShopping FoodLovers WeekendVibes",
+      "tag_description": "Watch short videos about mumbaieats from people around the world.",
+      "scraped_at": "2026-10-26T06:52:17.501634"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbaieats",
+      "text": "Tag your partner whose always Hungry...\nFor Orders  Contact : +91 91670 27132...\n.\n.\n.\n#trendingreel \n#zeechineseofficial \n#mumbaieats \n#viralreels \n#midnightcravings \n.\n.\n.\n[Mumbai, Gurda, kaleji, Barra, chicken tandoori, pulao, chinese,  chicken tikka,viral, fyp, minara masjid]",
+      "tag_description": "Watch short videos about mumbaieats from people around the world.",
+      "scraped_at": "2026-10-26T06:52:17.501634"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbaieats",
+      "text": "A hidden gem near Chowpatty! 🍕✨ Every item at Cafe 199 is just ₹199. Great food, amazing flavours, and the perfect spot to grab a bite after exploring Mumbai. Definitely worth a visit! ❤️\n\n#Cafe199 #MumbaiFood #Chowpatty #MumbaiEats #PizzaLover \n(Foodie MumbaiFoodBlogger AffordableEats FoodReels MustTry)",
+      "tag_description": "Watch short videos about mumbaieats from people around the world.",
+      "scraped_at": "2026-10-26T06:52:17.501634"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbaieats",
+      "text": "Mumbai ka hidden gem jahan food + experience dono next level 🤌🔥\n\nSince 2009, authentic taste jo ek baar try karo toh baar-baar aane ka mann kare 💯\n\nFamily, date ya cravings har vibe ke liye perfect 🍽️✨\n\nLocation: A-101, Lodha Rd,\nGeeta Nagar, Mira Road East, Mira Bhayandar, Maharashtra 401107\n\nSave kar lo, next plan sorted 📍❤️\n\n#MumbaiFood #MumbaiEats #FoodieMumbai #StreetFoodMumbai #MumbaiReels FoodReels InstaFoodIndia FoodLovers ChickenLovers FoodiesOfInstagram ExploreMumbai ViralReels ReelItFeelIt TrendingNow FoodVlog",
+      "tag_description": "Watch short videos about mumbaieats from people around the world.",
+      "scraped_at": "2026-10-26T06:52:17.501634"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbaieats",
+      "text": "Ramen dates just taste better in Versova 🍜❤️\n\nGood ramen, cozy vibes, and the kind of conversation that makes you forget to check your phone. If you’ve been looking for your next date spot, consider this your sign 👀\n\n📍8848 Ramen, Versova\n\n#8848Ramen #RamenDate #VersovaEats #VersovaFoodie #MumbaiFoodie MumbaiEats RamenLovers DateSpotsMumbai FoodieMumbai AndheriEats",
+      "tag_description": "Watch short videos about mumbaieats from people around the world.",
+      "scraped_at": "2026-10-26T06:52:17.501634"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbaieats",
+      "text": "🍔 Cravings ka full stop? Xtreme Burger! 🔥\n\nLoaded burgers, pizzas & more ,with veg + non-veg options, family seating, chill zone & kids zone! 😋\n\n📲 Online orders: 79778 52007\n🛵 Also LIVE on Swiggy & Zomato!\n\n📍Visit Xtreme Burger and satisfy those serious cravings! 🤤\n\n#XtremeBurger #MumbaiFood #MumbaiFoodie #BurgerLovers #FoodieMumbai MumbaiEats Swiggy Zomato CravesOfMumbai\n\n: Xtreme Burger Mumbai, best burgers in Mumbai, Mumbai food, burger places in Mumbai, online food delivery Mumbai",
+      "tag_description": "Watch short videos about mumbaieats from people around the world.",
+      "scraped_at": "2026-10-26T06:52:17.501634"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbaieats",
+      "text": "Bandra’s hidden gem for all the kebab lovers! 🤤🔥\n\nIf you’re craving juicy, flavour-packed kebabs, Al Kababish needs to be on your list! We started with the comforting Mutton Shorba, followed by the Rosemary & Pepper Chicken that was a solid 10/10. The Chicken Chelo Kebab Platter was the highlight—super juicy chicken, delicious seekh kebabs, buttery rice, and their tomato chutney made the perfect combo! ❤️\n\n🕔 Timings:\nWeekdays: 5:00 PM – 1:30 AM\nWeekends: 5:00 PM – 3:00 AM\n\n📍 Al Kababish, Bandra\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n#trendingfoodies #mumbaifoodies #kabab #foodiesofmumbai #mumbaieats",
+      "tag_description": "Watch short videos about mumbaieats from people around the world.",
+      "scraped_at": "2026-10-26T06:52:17.501634"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbaieats",
+      "text": "Mumbai ka sabse bada sandwich? Haan, Om Snacks ne hi introduce kiya tha! 🥪🔥\n\n11 saal se sandwiches ke saath cheesy pizza, cheesy pasta & unique snacks ke liye bhi famous hai! 😍\n\nRecently launched Smoked Paneer Grill Sandwich & Cold Coffee bhi definitely try karo! ☕🥪\n\nCorporate professionals ho ya families, Om Snacks is a go-to snacks spot in Andheri & Goregaon! ❤️\n\n📍 Andheri – Opp. Bagarka College, Near Chakala Metro Station, J.B. Nagar\n📍 Goregaon – Gagan Shopping Arcade, Gokuldham Colony\n\n#OmSnacks #MumbaiFoodies #MumbaiEats #SandwichLovers #MumbaiFood",
+      "tag_description": "Watch short videos about mumbaieats from people around the world.",
+      "scraped_at": "2026-10-26T06:52:17.501634"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbaieats",
+      "text": "🚨 Sunday Brunch at OG Sagar Chinese, Borivali 🍜🎶\n\n ( Pan Asian / Indo Chinese Available )\n\nLive Music from 1 PM onwards, unlimited vibes, delicious starters, mocktails & much more — all at just ₹900! 🤩\n\nTag your brunch gang and make your Sunday plans sorted! ✨\n\n#mumbaifoodie #explorepage #mumbaieats #desichinese #sundaybrunch",
+      "tag_description": "Watch short videos about mumbaieats from people around the world.",
+      "scraped_at": "2026-10-26T06:52:17.501634"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbaieats",
+      "text": "This isn’t just a thali, it’s a whole royal  feast🤤 @maharajabhogindia \n\nMaharaja Bhog, Maharaja Bhog Thali, Rajasthani Thali, Gujarati Thali, Rajasthani Gujarati Thali, Mumbai Thali, Mumbai Food, Mumbai Foodie, Veg Thali, Unlimited Thali, Thali Lover, Indian Food Mumbai Eats Viral Trending\n#mumbaieats #thali #unlimitedfood #explore #rajasthani",
+      "tag_description": "Watch short videos about mumbaieats from people around the world.",
+      "scraped_at": "2026-10-26T06:52:17.501634"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbaieats",
+      "text": "Have you ever tried the Cheese Crispy from this South Bombay takeaway spot? 🧀✨ \n\nOne bite and you’ll know why it’s a local favorite! 🤍\n\n📍T3 THE TASTY TREAT \nSHOP NO 3 KESHAVLAL MANSION NATH MAHADEV LANE KHATTAR GALLI, 1, Cawasji Patel Tank Rd, Mumbai, Maharashtra 400004\n#SouthBombay #CheeseCrispy #MumbaiFoodie #MumbaiEats #Explore [ CheeseLover,StreetFoodMumbai,Takeaway,\nVegFood,MumbaiFoodBloggers, Foodstagram InstaFood, MyFoodssnaps ]",
+      "tag_description": "Watch short videos about mumbaieats from people around the world.",
+      "scraped_at": "2026-10-26T06:52:17.501634"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbaieats",
+      "text": "Comment \"SKY\" for Exact location!😍Dinner like this in Mumbai ❄️Tag your Partner💕\nAt Luna et Sol, it feels like stepping into an Arctic dream — glowing auroras, snowy projections, 18°C chills, and European indulgence all under one roof. 🌌🤍\n.\n📍 Comment Down for Exact Location!\nDo follow for more such recommendations❤️✅\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n\n.\n\n.\n.\n.\n\n.\n.\n\n.\n\n#mumbairestaurants #mumbaieats #lowerparel #mumbaieats #mumbaifoodscenes\n[ Northern Lights restaurant Mumbai, Arctic themed restaurant Lower Parel, immersive dining restaurant Mumbai, European restaurant in Mumbai, unique restaurants in Lower Parel, aesthetic dining places Mumbai, fine dining restaurant Mumbai, themed restaurants in Mumbai, viral Mumbai restaurant, Luna et Sol Mumbai ]",
+      "tag_description": "Watch short videos about mumbaieats from people around the world.",
+      "scraped_at": "2026-10-26T06:52:17.501634"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbaieats",
+      "text": "It was a privilege to welcome Hon. Rajsaheb Thackeray to The Big Fish & Co.\n\nThank you for choosing to dine with us. We truly appreciate your visit and look forward to welcoming you again. ❤️ #thebigfishco #rajthackrey #mumbaieats #seafoodlovers #mumbaifoodies",
+      "tag_description": "Watch short videos about mumbaieats from people around the world.",
+      "scraped_at": "2026-10-26T06:52:17.501634"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbaieats",
+      "text": "Roast & Rice Muti Cuisine Restaurant \nAddress - \n📍Shop No 1\nOpp. Fatima High School \nKirol Village Vidyavihar West Mumbai - 400086\n📞 9076170271\n.\nFor 1 -  270₹\nChicken Chilli Noodles\n200ml Soft Drink\n.\nFor 4 - 620₹\nChicken Schezwan Kepsa \n500ml Soft Drink\n.\nAlso Try Their -\nTeryaki Chicken &\nChicken Chilli Burnt Garlic Pot Rice\n.\n#RoastAndRice #Vidyavihar #MumbaiEats #khepsa\n#ChickenChillNoodles \n.\n[ Roast And Rice, Vidyavihar, Ghatkopar, Kurla, Somaiya College, Mumbai Chinese Food, Mumbai Eats, Khepsa, Chicken Chilli Noodles, Teryaki Chicken ]",
+      "tag_description": "Watch short videos about mumbaieats from people around the world.",
+      "scraped_at": "2026-10-26T06:52:17.501634"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbaieats",
+      "text": "If you’re a true seafood lover, put this place on your Mumbai food map🦐🤤\n\nDalip Tahil recommends this spot for a meal that’s worth making a trip for. Would you add it to your food bucket list? 👀👇\n.\n.\n#MashableIndia #DalipTahil #MumbaiFood #SeafoodLovers #Foodie\n\n(DalipTahil, SeafoodLovers, MumbaiFood, FoodRecommendations, MumbaiEats, Foodie, MustTry, CelebrityRecommendations,",
+      "tag_description": "Watch short videos about mumbaieats from people around the world.",
+      "scraped_at": "2026-10-26T06:52:17.501634"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbaieats",
+      "text": "A royal Indian dining experience 💫\n\n📍Namak, Sahara Star\n\n#mumbairestaurants #mumbaieats #vileparle #mumbaifoodscenes #mumbaifoodies \n\nDubai vibes Mumbai, luxury dining Mumbai, Dubai inspired restaurant Mumbai, luxury restaurant in Vile Parle, Vile Parle restaurants, best restaurants in Vile Parle, Mumbai food, Mumbai dining, luxury dining experience, aesthetic restaurants Mumbai, Dubai aesthetic restaurant, premium dining Mumbai, fine dining Mumbai, Vile Parle food, Mumbai food blogger, Mumbai food places, restaurants in Mumbai, luxury ambience Mumbai, Dubai luxury vibes, best food places in Mumbai",
+      "tag_description": "Watch short videos about mumbaieats from people around the world.",
+      "scraped_at": "2026-10-26T06:52:17.501634"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbaieats",
+      "text": "Stressful day? I deserve this. 🍧✨\n\nITTUSA ice pops are my new go-to dessert — delicious, flavourful and only around 25 calories each! ❤️\n\nAvailable in Powai on Swiggy & Zomato. 🛵\n\n#ITTUSA #Powai #MumbaiFoodies #MumbaiEats #DessertLover IcePops FrozenDesserts FoodReels ReelsIndia MindfulIndulgence WeekendTreat Foodstagram ExploreMumbai",
+      "tag_description": "Watch short videos about mumbaieats from people around the world.",
+      "scraped_at": "2026-10-26T06:52:17.501634"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbaieats",
+      "text": "@fountainsizzlers at Sky City Mall, Borivali, is an absolute vibe! Sizzling hot plates, bold flavours, and a menu that will make you come back for more — every single time! 🍽️✨\n.\n📍 Sky City Mall, Borivali\n🔥 Newly Opened",
+      "tag_description": "Watch short videos about mumbaieats from people around the world.",
+      "scraped_at": "2026-10-26T06:52:17.501634"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbaieats",
+      "text": "Tried SOZO IZAKAYA, Malad and here's my honest review! 🍜🥢\n\nWe ordered: 🥟 Mushroom & Cheese Pan-Seared Dumplings 🌶️ Sriracha Chicken Dimsums 🍣 Shrimp Dynamite Sushi 🍛 Katsu Curry Rice Bowl 🍜 Laksa 🥣 Khao Suey 🍰 Basque Cheesecake\n\nOverall, the food was decent, but two dishes really stood out for me—the Laksa was rich, creamy, and packed with flavour, while the Basque Cheesecake was the perfect way to end the meal. ❤️\n\nWould I go back? ... maybe for the Laksa and that incredible cheesecake!\n\n📍SOZO IZAKAYA, Malad\n\nHave you been here? \n\n#SozoIzakaya #MaladFood #MumbaiFoodie #MumbaiEats #FoodReels FoodBlogger AsianCuisine Laksa BasqueCheesecake DimsumLover SushiLover MumbaiRestaurants FoodReview DCWU",
+      "tag_description": "Watch short videos about mumbaieats from people around the world.",
+      "scraped_at": "2026-10-26T06:52:17.501634"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbaieats",
+      "text": "Good food, great vibes and enough space to bring your whole gang along!\n\nFrom loaded bowls and crispy bites to plenty of variety at pocket-friendly prices — this one’s definitely worth a visit.\n\n📍 Avhad Building, Ground Floor, Kapad Bazar Road, Mahim, Mumbai\n📌 Near Paradise Petrol Pump\n\nSave this spot for your next food run!\n\n#MumbaiFoodie #MumbaiEats #FoodieIndia",
+      "tag_description": "Watch short videos about mumbaieats from people around the world.",
+      "scraped_at": "2026-10-26T06:52:17.501634"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbaieats",
+      "text": "✨ Andheri West just got a new foodie hotspot! 🍽️🌧️\n\nIf you’re looking for great food, a beautiful ambience, and the perfect monsoon vibe, then 4thpeg bar bistro is a must-visit! 🤩\n\nTheir Special Monsoon Menu is finally here, packed with delicious dishes and refreshing mocktails that are perfect for this rainy season. 🌦️❤️\n\n📍Visit n 4thpeg bar bistro, Andheri West and don’t miss their Monsoon Special Menu!\n\nTag your foodie gang, save this reel, and plan your visit today! 🤝✨\n\n#AndheriWest #n 4thpeg bar bistro #MonsoonMenu #MumbaiFoodie #MumbaiEats FoodReels CafeHopping FoodLover MonsoonVibes Mocktails MustVisit MumbaiRestaurants InstaFood ExploreMumbai FoodBlogger",
+      "tag_description": "Watch short videos about mumbaieats from people around the world.",
+      "scraped_at": "2026-10-26T06:52:17.501634"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbaieats",
+      "text": "Craving authentic Kathiyawadi food with\nunlimited desi flavours? This Mira Road spot is a must-visit!\nIf spicy Gujarati and Kathiyawadi food is your weakness, New Kathiyawadi Dhaba in Mira Road deserves a place on your foodie list\nKnown for its rustic dhaba-style experience and authentic regional flavours, this local favourite serves comforting meals packed with bold spices and traditional recipes\nAuthentic Kathiyawadi Cuisine\nSpicy & Flavorful Traditional Dishes\nUnlimited Thali Options\nRustic Dhaba-Style Experience\nPerfect for Family Dining\nFrom hearty sev tameta and lasaniya bataka to traditional Gujarati favourites, every dish brings the taste of Kathiyawad straight to your plate The simple atmosphere, generous portions, and homely flavours make it a go-to destination for anyone craving",
+      "tag_description": "Watch short videos about mumbaieats from people around the world.",
+      "scraped_at": "2026-10-26T06:52:17.501634"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbaieats",
+      "text": "POV: Charni Road ka ek hidden gem mil gaya! 🌯🍝🤤\nAgar tumhe cheesy sandwiches, loaded rolls, spicy noodles aur creamy pasta pasand hai, toh is place ko apni food bucket list mein abhi add kar lo. 💯\n📍 Rolls on Coals, Charni Road\n\nKaunsi dish tum sabse pehle try karoge? 👇 Comment karo aur apne foodie dost ko tag karo! ❤️\nSave this reel for your next Mumbai food hunt. 📌 \n#MumbaiFood #MumbaiFoodie #FoodReels #FoodVlogger #MumbaiEats CharniRoad RollsOnCoals StreetFoodMumbai VegFood PureVeg JainFood SandwichLover PaneerLover PastaLover NoodlesLover FoodExplorer FoodGram ReelKaroFeelKaro ExploreMumbai InstaFood FoodBloggerIndia ViralReels TrendingReels ReelsIndia",
+      "tag_description": "Watch short videos about mumbaieats from people around the world.",
+      "scraped_at": "2026-10-26T06:52:17.501634"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbaieats",
+      "text": "Galouti Kebab | Marol | Sakinaka \n\nLocation : Opposite Lefio Hotel, Marol Naka , Mumbai \n#chicken #mutton #marol #kabab #kebab \nCall : 8652312140\n\nLocation : Opposite Leafio Hotel , Marol Naka , Mumbai\n\nGaloutiKebab GaloutiKebabs Kebab KebabLovers LucknowiFood MughlaiFood IndianFood NonVegLovers MeatLovers MustTry\nMumbaiFood MumbaiFoodie MumbaiStreetFood MumbaiEats FoodInMumbai MumbaiRestaurants StreetFoodIndia EatLocal FoodExplorer FoodPhotography\nFoodReels FoodPorn FoodGram FoodBlogger InstaFood FoodiesOfInstagram ReelItFeelIt ExplorePage ViralReels ForYou",
+      "tag_description": "Watch short videos about mumbaieats from people around the world.",
+      "scraped_at": "2026-10-26T06:52:17.501634"
+    },
+    {
+      "source": "instagram_ocr_llm",
+      "type": "ocr_reel",
+      "hashtag": "mumbaieats",
+      "post_url": "https://www.instagram.com/reel/DafqzpHtSYH/",
+      "spot": "Purlam Kesar Restaurant",
+      "text": "Purlam Kesar Restaurant",
+      "scraped_at": "2026-10-26T06:53:04.253049"
+    },
+    {
+      "source": "instagram_ocr_llm",
+      "type": "ocr_reel",
+      "hashtag": "mumbaieats",
+      "post_url": "https://www.instagram.com/reel/DafqzpHtSYH/",
+      "spot": "Mebad Caro Istanbul Darba Restaurant",
+      "text": "Mebad Caro Istanbul Darba Restaurant",
+      "scraped_at": "2026-10-26T06:53:04.253049"
+    },
+    {
+      "source": "instagram_ocr_llm",
+      "type": "ocr_reel",
+      "hashtag": "mumbaieats",
+      "post_url": "https://www.instagram.com/reel/DafqzpHtSYH/",
+      "spot": "Chihan Gabab",
+      "text": "Chihan Gabab",
+      "scraped_at": "2026-10-26T06:53:04.253049"
+    },
+    {
+      "source": "instagram_ocr_llm",
+      "type": "ocr_reel",
+      "hashtag": "mumbaieats",
+      "post_url": "https://www.instagram.com/reel/DcTN8o3Iz7S/",
+      "spot": "Dore Pizzas",
+      "text": "Dore Pizzas",
+      "scraped_at": "2026-10-26T06:53:20.180167"
+    },
+    {
+      "source": "instagram_ocr_llm",
+      "type": "ocr_reel",
+      "hashtag": "mumbaieats",
+      "post_url": "https://www.instagram.com/reel/DcTN8o3Iz7S/",
+      "spot": "Aranchal",
+      "text": "Aranchal",
+      "scraped_at": "2026-10-26T06:53:20.180167"
+    },
+    {
+      "source": "instagram_ocr_llm",
+      "type": "ocr_reel",
+      "hashtag": "mumbaieats",
+      "post_url": "https://www.instagram.com/reel/DcTN8o3Iz7S/",
+      "spot": "Decadent Dizzards",
+      "text": "Decadent Dizzards",
+      "scraped_at": "2026-10-26T06:53:20.180167"
+    },
+    {
+      "source": "instagram_ocr_llm",
+      "type": "ocr_reel",
+      "hashtag": "mumbaieats",
+      "post_url": "https://www.instagram.com/reel/DcTN8o3Iz7S/",
+      "spot": "Thing Autonix",
+      "text": "Thing Autonix",
+      "scraped_at": "2026-10-26T06:53:20.180167"
+    },
+    {
+      "source": "instagram_ocr_llm",
+      "type": "ocr_reel",
+      "hashtag": "mumbaieats",
+      "post_url": "https://www.instagram.com/reel/DcLoVRxy8_S/",
+      "spot": "Ministry of Nought",
+      "text": "Ministry of Nought",
+      "scraped_at": "2026-10-26T06:53:30.922612"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbaifood",
+      "text": "Do follow @chefanishdeshmukh200  for more ✅\n\nChef Michael brings authentic Indian flavours into the modern era! 🔥🇮🇳\n\nHad an incredible experience at Barbeque Nation, BKC exploring The Modern Indian Table — a specially curated menu where traditional Indian flavours meet contemporary techniques. From innovative starters to beautifully reimagined classics, this is definitely one for food lovers to experience! 🍽️✨\n\n📍 Barbeque Nation, BKC\n📅 19th–23rd August 2026\n\n( Modern Indian cuisine, Barbeque Nation, BKC Mumbai, Chef Michael, Indian food, contemporary Indian, Indian flavours, modern gastronomy, food experience, Mumbai food, Mumbai foodie, food influencer, chef special, signature dishes, culinary experience, food discovery, restaurant hopping, Mumbai restaurants, food reels, gastronomic jour",
+      "tag_description": "Watch short videos about mumbaifood from people around the world.",
+      "scraped_at": "2026-10-26T06:54:17.968859"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbaifood",
+      "text": "130 YEARS OF JALebi? 😮‍💨🔥\nOkay, that’s not a sweet shop… that’s Mumbai heritage fr. 🧿💛\n\n📍 Mumbadevi Jalebiwala — serving those crispy, syrupy jalebis for 130 YEARS!\nMade with pure desi ghee + high-quality ingredients = crispy outside, juicy inside, certified W food. 🤌🏽\n\nIf you’re a jalebi person, this spot needs to be on your Mumbai food bucket list. 😮‍💨\n\n📍 Flagship: 77, Zaveri Bazaar, Near Mumbadevi Temple, Mumbai-2\n📞 7900143333\n\n📍 Opp. DMart, Mahavir Nagar, Kandivali West\n📞 8976934031\n\n📍 Near Moksh Plaza, Jambli Galli, Borivali West\n📞 8976934032\n\n📍 Near Maxus Mall, Bhayander West\n📞 8976934033\n\n130 years of legacy. One bite and you’ll understand the hype. 🫠🔥\n\n#MumbadeviJalebiwala #Jalebi #MumbaiFood #MumbaiFoodie",
+      "tag_description": "Watch short videos about mumbaifood from people around the world.",
+      "scraped_at": "2026-10-26T06:54:17.968859"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbaifood",
+      "text": "Bandra, we have a new smokehouse to talk about. 🔥🥩\n\nTavora Smokehouse is where meat gets the slow-smoking treatment — hours of wood smoke, bold rubs, juicy cuts and sauces that make you keep going back for another bite.\n\nAnd Chef Nicole? Let’s just say she has worked in some seriously impressive kitchens, including Gordon Ramsay’s Savoy Grill. 👀\n\nMy must-tries:\n\n🌯 Jumbo Shawarma Smoked Moroccan Chicken Wrap\n🍔 12-Hour Wood-Smoked Pulled Pork Burger\n🍫 Chocolate Malva Pudding\n🍗 Spicy Saucy Smoked Wings\n🥩 All-Meat Platter\n🍗 Smokin’ Hot Chicks with your choice of breast, thigh or wings, served with mashed potatoes & sautéed vegetables\n☕ Coffee\n\nIf you LOVE smoky, juicy, slow-cooked meat… save this one. 🔥\n\n📍 Tavora Smokehouse, Shop No. 1, Dr. Babasaheb Rajgir Mansion, Dr. Ambedkar Road, Union Pa",
+      "tag_description": "Watch short videos about mumbaifood from people around the world.",
+      "scraped_at": "2026-10-26T06:54:17.968859"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbaifood",
+      "text": "Delhi famous Nihari at just ₹80😳\n\n🍖 Delhi Khaas – Delhi-Style Nihari in Mumbai\n\nLooking for Delhi-style Nihari in Mumbai? Delhi Khaas Restaurant serves delicious Mughlai-style dishes at pocket-friendly prices. Their Nihari starts at just ₹80, while their Nalli Nihari is available throughout the day from 11 AM to 1 AM. 🤤🔥\n\n💰 Food Prices\n\n* Nihari – ₹80\n* Nalli Nihari – ₹130\n* Nalli Keema – ₹130\n* Nalli Pulao – ₹130\n* Chicken Stew – ₹60\n* Chicken Angara – ₹60\n* Khameeri Tandoori – ₹7\n* Bheja – Price not mentioned\n* Keema Paya – Price not mentioned\n\n📍 Location\n\nByculla West, Mumbai Central East, Madanpura, located in a narrow street.\n\nOther Branches:\n• Near J.J. Hospital, Nagpada\n• Byculla Kalapani\n• Near Maharashtra College, Mumbai Central – Faras Road\n\n🛵 Available on Zomato & Swiggy\n📞 70216",
+      "tag_description": "Watch short videos about mumbaifood from people around the world.",
+      "scraped_at": "2026-10-26T06:54:17.968859"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbaifood",
+      "text": "POV: Jab 6 logon ke liye ek normal dinner nahi, ek proper THAAL experience chahiye! 🤤🔥\n\nTried the SMC Special Thaal — loaded with starters, main course & a sweet ending! 🍗✨\nFrom Golden Thaal 1.0 & 2.0 to the royal Safeer-e-Shaan Thaal — every bite was a whole experience. 👑\n\nPerfect for a family/friends’ feast! ❤️‍🔥\nTag your foodie gang & tell them — “Thaal pe chalte hain?” 😂👇\n\n#FoodCollab #ThaalExperience #Foodie #MumbaiFoodie #MumbaiFood",
+      "tag_description": "Watch short videos about mumbaifood from people around the world.",
+      "scraped_at": "2026-10-26T06:54:17.968859"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbaifood",
+      "text": "VIRAL Pistachio-affogato FINALLYYY in📍Mumbaiii☕️\n.\n.\n.\n#affogato #viraldessert #mumbai #pistachioaffogato #mumbaifood",
+      "tag_description": "Watch short videos about mumbaifood from people around the world.",
+      "scraped_at": "2026-10-26T06:54:17.968859"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbaifood",
+      "text": "One of yhe best desserts I’ve had in Mumbai for sure!\n.\n.\n.\n( Mumbai desserts, sobo )\n#mumbaifood #reelsindia #desserts",
+      "tag_description": "Watch short videos about mumbaifood from people around the world.",
+      "scraped_at": "2026-10-26T06:54:17.968859"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbaifood",
+      "text": "Mumbai ka sabse bada sandwich? Haan, Om Snacks ne hi introduce kiya tha! 🥪🔥\n\n11 saal se sandwiches ke saath cheesy pizza, cheesy pasta & unique snacks ke liye bhi famous hai! 😍\n\nRecently launched Smoked Paneer Grill Sandwich & Cold Coffee bhi definitely try karo! ☕🥪\n\nCorporate professionals ho ya families, Om Snacks is a go-to snacks spot in Andheri & Goregaon! ❤️\n\n📍 Andheri – Opp. Bagarka College, Near Chakala Metro Station, J.B. Nagar\n📍 Goregaon – Gagan Shopping Arcade, Gokuldham Colony\n\n#OmSnacks #MumbaiFoodies #MumbaiEats #SandwichLovers #MumbaiFood",
+      "tag_description": "Watch short videos about mumbaifood from people around the world.",
+      "scraped_at": "2026-10-26T06:54:17.968859"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbaifood",
+      "text": "Best Sandwich n Pizza spot in Andheri (E) jb nagar 😍\n\n@omsnacksmum \n\nWe tried 👇🏻\n——————————\nHulk\nMelting cheese grill\nSmoked paneer grill- toast\nPaneer tikka pizza\nArabiata pasta\nCold coffee \nSchezwan wrap\nPav bhaji\n\n📍Om Snacks, Anurag, Shriniwas Bagarka Rd, opp.\nBagadka College, S B Singh Colony, J B Nagar, Andheri East.\n\n#OmSnacks #MumbaiFoodies #MumbaiEats #SandwichLovers #MumbaiFood",
+      "tag_description": "Watch short videos about mumbaifood from people around the world.",
+      "scraped_at": "2026-10-26T06:54:17.968859"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbaifood",
+      "text": "Sapno ki nagri, apni Mumbai. ❤️🌆.\n.\n.\n.\n#Mumbai #MumbaiCity #MumbaiDiaries #MumbaiLife #MumbaiMeriJaan IncredibleIndia ExploreMumbai StreetsofMumbai MumbaiReels CityLife MarineDrive GatewayOfIndia MumbaiLocal MumbaiVibes Mumbaikar MumbaiUpdates MumbaiFood MumbaiStreets ReelIndia TrendingReels India Explore TravelIndia DailyMumbai MumbaiLove",
+      "tag_description": "Watch short videos about mumbaifood from people around the world.",
+      "scraped_at": "2026-10-26T06:54:17.968859"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbaifood",
+      "text": "‼️New Place Find ‼️\nBORIVALI, THIS ONE’S A FOODIE FIND! 👀🔥\n\nPizza, sushi, healthy bowls, mocktails & desserts — 9 Estro Dining is serving it ALL! 🤩\n\n🍕 Deep Dish Pizza\n🍣 Exotic Veg Sushi\n🥗 Satvik Wellness Bowl\n🔥 Blazing Paneer\n🥑 Guacamole nachos\n 🧀 Monster garlic bread \n🍹 Refreshing Mocktails\n🍫 Hazelnut Chocolate Pot\n\nA 100% pure veg spot spread across multiple floors, with different vibes and food made using A2 Gir Cow Cultured Ghee & Cold-Pressed Sunflower Oil. 💚\n\n📍9 Estro Dining, Ward R/C Sureshwari villas ,building 5, Eskay road Borivali West,Mumbai.\n\n#MumbaiFood #MumbaiFoodie #BorivaliFood Borivali PureVeg MumbaiRestaurants FoodieFinds",
+      "tag_description": "Watch short videos about mumbaifood from people around the world.",
+      "scraped_at": "2026-10-26T06:54:17.968859"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbaifood",
+      "text": "Nagpada ka food sabse famous hai 😏❤️\n\n[mumbai food, best food in mumbai, street food mumbai, hidden food spots, must try food mumbai, pov food hunt, food recommendations, mumbai food spots, foodie india, food reels india]\n\n#mumbaifood #foodreels #foodieindia",
+      "tag_description": "Watch short videos about mumbaifood from people around the world.",
+      "scraped_at": "2026-10-26T06:54:17.968859"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbaifood",
+      "text": "Fast time Mumbai street food eating \n.\n.\n.\n.\nstreet food,street food lover, Mumbai , Mumbai food, street food Mumbai , \n.\n.\n.\n.\n#mumbaistreetfood #streetfood #fyp #mumbaifood #viralreel",
+      "tag_description": "Watch short videos about mumbaifood from people around the world.",
+      "scraped_at": "2026-10-26T06:54:17.968859"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbaifood",
+      "text": "Disagreement on fries 🍟🤷🏻‍♂️\n.\n.\n.\n#funny #mumbai #food #mumbaifood",
+      "tag_description": "Watch short videos about mumbaifood from people around the world.",
+      "scraped_at": "2026-10-26T06:54:17.968859"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbaifood",
+      "text": "HERE’S EVERYTHING I ATE AT MY MOST FAVORITE PLACE IN MUMBAI !!! \n@bombaysweetshop \n\nFoods Mentioned- Palak Patta Chaat// Jalebi Fafda Waffle// Gulab Jamun Churros// Margherita Kulcha// Butterscotch Choco Barks \n\nI absolutely love the creative food combos that they do!! who would’ve thought that Jalebi and Fafda would come together in a waffle or that Gulab Jamun would be served as churros! 10/10 for innovation and tasteeee!! \n\n#mumbai#mumbaifood#foodvlog#fyp#explore\n\n[Mumbai, Mumbai Food, Fusion Food, Best Foods in Mumbai, Places to Eat in Mumbai, Famous Restaurants in Mumbai, What to in Mumbai, Food, Food Vlog]",
+      "tag_description": "Watch short videos about mumbaifood from people around the world.",
+      "scraped_at": "2026-10-26T06:54:17.968859"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbaifood",
+      "text": "Only KABUL FLAMES 🔥 \n.\n.\n.\n.\n.\n#foodlover #afganifood #foods #kabirkhan #mumbaifood",
+      "tag_description": "Watch short videos about mumbaifood from people around the world.",
+      "scraped_at": "2026-10-26T06:54:17.968859"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbaifood",
+      "text": "📍Govind Ki Bandi, Veer Hanuman Complex, Gulzar Hauz, Ghansi Bazaar, Charminar, Hyderabad .\n\nIf you’re in Hyderabad, you’ve probably heard of Govind Dosa! 😍🔥\n\nCrispy dosa, loads of flavour, fresh chutneys and that perfect South Indian taste no wonder this place is so popular! 🤤\n\nDefinitely one of those spots you should try at least once when exploring Hyderabad. ❤️\n\nHave you tried it yet? 👀\n\n#delhifood #mumbaifood #explorepage #foodies #explorepage",
+      "tag_description": "Watch short videos about mumbaifood from people around the world.",
+      "scraped_at": "2026-10-26T06:54:17.968859"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbaifood",
+      "text": "Mumbai Famous Irani Keema made easy at home #iranikeema #mumbaifood #muttonkeema #instagram #instadaily",
+      "tag_description": "Watch short videos about mumbaifood from people around the world.",
+      "scraped_at": "2026-10-26T06:54:17.968859"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbaifood",
+      "text": "Newly launched Paisa vasool platter at bandra 😍\n\nContact for order:- 97690 94285 \nAddress:- laziz seekh kabab , next to jama masjid , bandra west, mumbai📍\n\n#mumbaifood #mughlaifood #nonvegfood #chickenmandi #viralfood \n[ mahim , bandra , khar road , santacruz , vile parle , andheri , jogeshwari ]",
+      "tag_description": "Watch short videos about mumbaifood from people around the world.",
+      "scraped_at": "2026-10-26T06:54:17.968859"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbaifood",
+      "text": "Your Mumbai Bucket List 🥳\n\nFollow for more @hunger_road ❤️\n\n#mumbai #mumbaifood #foodlover #mustvisit #mumbaifoodblogger \n\n(mumbai, mumbaifoodie, mumbaifoodblogger, mumbaikar, thingstodoinmumbai, reelsinstagram, trendingreels explorepage, reelitfeelit, foryou,  viralreels, foodlover,  budegtfriendlyfood, hiddengem, mustvisit, famousspot, hungerroad)",
+      "tag_description": "Watch short videos about mumbaifood from people around the world.",
+      "scraped_at": "2026-10-26T06:54:17.968859"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbaifood",
+      "text": "Mumbai Ka Dry Fruits Ka Khazana! 🤯❤️\n\nAgar aap bhi Dry Fruits ke shaukeen ho, toh Crawford Market ki ye jagah zaroor explore karna! 😍💯\n\nYahan milti hai Dry Fruits ki zabardast variety! 🥜✨\n\n📍 Location: Crawford Market, Mumbai 📍\n\n💬 Aapko kaunsa Dry Fruit sabse zyada pasand hai? Comment karke batao! 👇❤️\n\n📌 Video ko SAVE kar lo aur apne friends ke saath SHARE zaroor karo! 🔥\n\n.\n.\n.\n#dryfruit #mumbaimarket #mumbaifood #market #reelsındia",
+      "tag_description": "Watch short videos about mumbaifood from people around the world.",
+      "scraped_at": "2026-10-26T06:54:17.968859"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbaifood",
+      "text": "500 ₹ Food challenge in Juhu Chopati 😱😱\n\n#reels #mumbaifood #juhubeach #juhuchowpatty #streerfood",
+      "tag_description": "Watch short videos about mumbaifood from people around the world.",
+      "scraped_at": "2026-10-26T06:54:17.968859"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbaifood",
+      "text": "#CTDiscovery Mumbai’s most wholesome Marwari dining experience is here!\n\nMeet the founder of Parampara who brings the flavours of a traditional Rajasthani Maharaja thali to Andheri through exclusive supper clubs.\n\nFrom crispy moong dal kachori, stuffed mirchi bhaji and khichiya papad to a royal thali featuring **20+ dishes**, every bite is packed with authentic Marwari flavours. The gatte ki sabzi, sev tamatar, chutneys and rice were absolute standouts- it was hands down one of the best thalis I’ve ever had!\n\nIf you’ve been wanting to experience authentic Marwari food in Mumbai, make sure you join Parampara’s next supper club \n\nDm @theparamparaaexperience for more details\n\n#MarwariFood #RajasthaniThali #MumbaiFood",
+      "tag_description": "Watch short videos about mumbaifood from people around the world.",
+      "scraped_at": "2026-10-26T06:54:17.968859"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbaifood",
+      "text": "Majjjaa aa gaya 💃\n\n📍Ta.meal cafe: Shop No. 5, Ground Floor, Gaurav Corner CHS LTD, K V B, VB Phadake Rd, Devgandhar Society, Sane Guruji Nagar, Mulund East, Mumbai, Maharashtra 400081\n\n#mulund #mumbai #southindianfood #mumbaifood #mulundfoodie",
+      "tag_description": "Watch short videos about mumbaifood from people around the world.",
+      "scraped_at": "2026-10-26T06:54:17.968859"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbaifood",
+      "text": "Bandra’s ultimate shawarma spot, approved by Raghav Juyal and Niharika! 🌯🤤\n\nIf you’re a shawarma lover, this one deserves a spot on your food bucket list👇\n.\n.\n#MashableIndia #RaghavJuyal #Niharika #Bandra #Shawarma\n\n(RaghavJuyal, Niharika, Bandra, Shawarma, BandraFood, FoodRecommendations, MumbaiFood, StreetFood, Foodie, ViralReel)",
+      "tag_description": "Watch short videos about mumbaifood from people around the world.",
+      "scraped_at": "2026-10-26T06:54:17.968859"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbaifood",
+      "text": "Sometimes the best food discoveries happen when you’re not even looking for them. ✨\n\nI was out in Jogeshwari for some shopping and a little self-care, just wandering around when @shalimar.india caught my eye. I decided to step in for a quick bite… and that quick stop somehow turned into a full dinner!\n\nStarted with Pani Puri at their live counter, followed by Basket Chaat, Mutton Seekh Kebab, Chicken Lebanese Tikka and Chicken Crispy Dry.\n\nThen came the mains — Shalimar Mutton Do Pyaaza, Chicken Lucknowi, Chicken Biryani and Roti Tokri, along with Sunrise and Green Temptation.\n\nAnd of course, no dinner is complete without dessert — Shalimar Special Falooda and Shahi Tukda. 🤌🏻\n\nA completely unplanned stop that turned into a pretty satisfying food discovery. ❤️\n\n#Shalimar #Jogeshwari #Mumbai",
+      "tag_description": "Watch short videos about mumbaifood from people around the world.",
+      "scraped_at": "2026-10-26T06:54:17.968859"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbaifood",
+      "text": "This Legendary 32-Year-Old Chinese Spot in Mumbai is Open till 3 AM! 🔥\n\nWe Visited @zeechineseofficial Near Mohammed Ali Road, A Legendary Spot that’s been Serving Delicious Chinese Food for Over 32 Years. If You’re Looking for Late-Night Chinese Cravings, This Place Should Definitely be On Your List 😍\n\nHere’s Everything We Tried -\n\n🍚 Chicken Dum Dum Rice\n🍛 Chicken Triple Rice\n🍜 Singapore Rice\n🥢 Hong Kong Rice\n🍝 Hakka Noodles\n🍗 Malaysian Rice With Gravy\n🍚 Mongolian Rice\n\nThe Portion Sizes Were Massive, The Flavours Were Spot On, & Every Dish Was Packed with Taste. Whether You’re Visiting with Friends Or Family, This Place Won’t Disappoint 🫶🏻\n\n📍Zee Chinese, Shop No. 6, Jaffer Chambers, Memon Wada Rd, Near Mohammed Ali Road, Cummu, Mandvi, Mumbai, Maharashtra 400003\n\nFollow @_masala.moments_",
+      "tag_description": "Watch short videos about mumbaifood from people around the world.",
+      "scraped_at": "2026-10-26T06:54:17.968859"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbaifood",
+      "text": "Trying a seafood boil for the first time 📍Thane\n\n@divyaindulkarr \n\n📍Machli ghar - coastal seafood restaurant, Ghodbunder rd, near bhoomi acres-2, Hiranandani estate, Thane West.\n\nI tried,\n1. Seafood boil ₹2999\n2. Stuffed mirchi prawns\n3. Mumbai khekda\n4. Butter garlic prawns\n5. Surmai thali\n6. Squid ghee roast\n7. Neer dosa\n8. Paya soup\n9. Modak\n\n#seafood #mumbaifood #mumbaifoodbloggers #mumbaifoodie #explore",
+      "tag_description": "Watch short videos about mumbaifood from people around the world.",
+      "scraped_at": "2026-10-26T06:54:17.968859"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbaifood",
+      "text": "Best Place for Pav Patties in Mumbai 🔥😍\n\n📍Swagat Pav Patties, Mahatma Gandhi Rd, Kandivali, Shankar Pada, Kandivali West, Mumbai.\n\n#food #thefingerlickingtales #mumbai #mumbaifood #jorrfood",
+      "tag_description": "Watch short videos about mumbaifood from people around the world.",
+      "scraped_at": "2026-10-26T06:54:17.968859"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbaifood",
+      "text": "Come eat with me at Lucky Bakery, Bandra 🌊🌶️\n\nTook some of their best dishes to Bandstand Beach and tried them all! 🍗🧀\n\n📍 Lucky Bakery, 9, Hill Rd, S.V. Road, Santosh Nagar, Bandra West, Mumbai, Maharashtra 400050\n\nSave this for your next Bandra food trip! 📌\n\n#mumbaifoodie #food #mumbaikar #bandra #mumbaifood",
+      "tag_description": "Watch short videos about mumbaifood from people around the world.",
+      "scraped_at": "2026-10-26T06:54:17.968859"
+    },
+    {
+      "source": "instagram_ocr_llm",
+      "type": "ocr_reel",
+      "hashtag": "mumbaifood",
+      "post_url": "https://www.instagram.com/reel/DcAvaXQKsMV/",
+      "spot": "Vijayalviwala",
+      "text": "Vijayalviwala",
+      "scraped_at": "2026-10-26T06:55:44.296057"
+    },
+    {
+      "source": "instagram_ocr_llm",
+      "type": "ocr_reel",
+      "hashtag": "mumbaifood",
+      "post_url": "https://www.instagram.com/reel/Dd3zyJuIMRF/",
+      "spot": "Pandaya",
+      "text": "Pandaya",
+      "scraped_at": "2026-10-26T06:55:58.104597"
+    },
+    {
+      "source": "instagram_ocr_llm",
+      "type": "ocr_reel",
+      "hashtag": "mumbaifood",
+      "post_url": "https://www.instagram.com/reel/Dd3zyJuIMRF/",
+      "spot": "The 12",
+      "text": "The 12",
+      "scraped_at": "2026-10-26T06:55:58.104597"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bestrestaurantsmumbai",
+      "text": "Contact Uploading & Non-Users",
+      "tag_description": "",
+      "scraped_at": "2026-10-26T06:59:55.518344"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "mumbaidining",
+      "text": "Contact Uploading & Non-Users",
+      "tag_description": "",
+      "scraped_at": "2026-10-26T07:00:18.002947"
+    }
+  ]
+}

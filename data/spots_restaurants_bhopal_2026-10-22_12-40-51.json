@@ -1,0 +1,288 @@
+{
+  "category": "restaurants",
+  "location": "Bhopal",
+  "sources": [
+    "instagram",
+    "facebook",
+    "google_maps",
+    "google",
+    "venues"
+  ],
+  "scraped_at": "2026-10-22T12:40:51.107781",
+  "total_spots": 21,
+  "spots": [
+    {
+      "rank": 1,
+      "spot": "The Famous Chourasiya Dhaba Restaurant",
+      "category": "restaurants",
+      "location": "Bhopal",
+      "mention_count": 1,
+      "trend_score": 84,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: the famous chourasiya dhaba restaurant (Restaurant) located in Bhopal",
+      "extracted_at": "2026-10-22T12:40:51.107781"
+    },
+    {
+      "rank": 2,
+      "spot": "Narmada Restaurant",
+      "category": "restaurants",
+      "location": "Bhopal",
+      "mention_count": 1,
+      "trend_score": 84,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Narmada Restaurant (Restaurant) located in Bhopal",
+      "extracted_at": "2026-10-22T12:40:51.107781"
+    },
+    {
+      "rank": 3,
+      "spot": "Raj Darbar",
+      "category": "restaurants",
+      "location": "Bhopal",
+      "mention_count": 1,
+      "trend_score": 84,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Raj Darbar (Restaurant) located in Bhopal",
+      "extracted_at": "2026-10-22T12:40:51.107781"
+    },
+    {
+      "rank": 4,
+      "spot": "New Darbar",
+      "category": "restaurants",
+      "location": "Bhopal",
+      "mention_count": 1,
+      "trend_score": 84,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: New Darbar (Restaurant) located in Bhopal",
+      "extracted_at": "2026-10-22T12:40:51.107781"
+    },
+    {
+      "rank": 5,
+      "spot": "Shuddh Barfi House",
+      "category": "restaurants",
+      "location": "Bhopal",
+      "mention_count": 1,
+      "trend_score": 84,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: SHUDDH BARFI HOUSE (Restaurant) located in Bhopal",
+      "extracted_at": "2026-10-22T12:40:51.107781"
+    },
+    {
+      "rank": 6,
+      "spot": "A-One Bhojnalaya",
+      "category": "restaurants",
+      "location": "Bhopal",
+      "mention_count": 1,
+      "trend_score": 84,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: A-One Bhojnalaya (Restaurant) located in Bhopal",
+      "extracted_at": "2026-10-22T12:40:51.107781"
+    },
+    {
+      "rank": 7,
+      "spot": "Daddy'S Kitchen",
+      "category": "restaurants",
+      "location": "Bhopal",
+      "mention_count": 1,
+      "trend_score": 84,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Daddy's Kitchen (Restaurant) located in Bhopal",
+      "extracted_at": "2026-10-22T12:40:51.107781"
+    },
+    {
+      "rank": 8,
+      "spot": "Rajoriya Family Restaurant",
+      "category": "restaurants",
+      "location": "Bhopal",
+      "mention_count": 1,
+      "trend_score": 84,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Rajoriya Family Restaurant (Restaurant) located in Bhopal",
+      "extracted_at": "2026-10-22T12:40:51.107781"
+    },
+    {
+      "rank": 9,
+      "spot": "Evergreen Restaurant",
+      "category": "restaurants",
+      "location": "Bhopal",
+      "mention_count": 1,
+      "trend_score": 84,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Evergreen Restaurant (Restaurant) located in Bhopal",
+      "extracted_at": "2026-10-22T12:40:51.107781"
+    },
+    {
+      "rank": 10,
+      "spot": "Akash Garden",
+      "category": "restaurants",
+      "location": "Bhopal",
+      "mention_count": 1,
+      "trend_score": 84,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Akash garden (Restaurant) located in Bhopal",
+      "extracted_at": "2026-10-22T12:40:51.107781"
+    },
+    {
+      "rank": 11,
+      "spot": "Sakshi Dhaba",
+      "category": "restaurants",
+      "location": "Bhopal",
+      "mention_count": 1,
+      "trend_score": 84,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Sakshi Dhaba (Restaurant) located in Bhopal",
+      "extracted_at": "2026-10-22T12:40:51.107781"
+    },
+    {
+      "rank": 12,
+      "spot": "Lakeview Coffee House",
+      "category": "restaurants",
+      "location": "Bhopal",
+      "mention_count": 1,
+      "trend_score": 84,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Lakeview Coffee House (Cafe) located in Bhopal",
+      "extracted_at": "2026-10-22T12:40:51.107781"
+    },
+    {
+      "rank": 13,
+      "spot": "Cafe Coffee Day",
+      "category": "restaurants",
+      "location": "Bhopal",
+      "mention_count": 1,
+      "trend_score": 84,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Cafe Coffee Day (Cafe) located in Bhopal",
+      "extracted_at": "2026-10-22T12:40:51.107781"
+    },
+    {
+      "rank": 14,
+      "spot": "Chimes Bistro Cafe",
+      "category": "restaurants",
+      "location": "Bhopal",
+      "mention_count": 1,
+      "trend_score": 84,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Chimes Bistro Cafe (Cafe) located in Bhopal",
+      "extracted_at": "2026-10-22T12:40:51.107781"
+    },
+    {
+      "rank": 15,
+      "spot": "Unique Cafe",
+      "category": "restaurants",
+      "location": "Bhopal",
+      "mention_count": 1,
+      "trend_score": 84,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Unique Cafe (Cafe) located in Bhopal",
+      "extracted_at": "2026-10-22T12:40:51.107781"
+    },
+    {
+      "rank": 16,
+      "spot": "Lake Ccd",
+      "category": "restaurants",
+      "location": "Bhopal",
+      "mention_count": 1,
+      "trend_score": 84,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Lake CCD (Cafe) located in Bhopal",
+      "extracted_at": "2026-10-22T12:40:51.107781"
+    },
+    {
+      "rank": 17,
+      "spot": "Fruit Crush Cafe",
+      "category": "restaurants",
+      "location": "Bhopal",
+      "mention_count": 1,
+      "trend_score": 84,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Fruit Crush Cafe (Cafe) located in Bhopal",
+      "extracted_at": "2026-10-22T12:40:51.107781"
+    },
+    {
+      "rank": 18,
+      "spot": "Sweet Tooth Cafe",
+      "category": "restaurants",
+      "location": "Bhopal",
+      "mention_count": 1,
+      "trend_score": 84,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Sweet Tooth Cafe (Cafe) located in Bhopal",
+      "extracted_at": "2026-10-22T12:40:51.107781"
+    },
+    {
+      "rank": 19,
+      "spot": "Rebound Cafe",
+      "category": "restaurants",
+      "location": "Bhopal",
+      "mention_count": 1,
+      "trend_score": 84,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Rebound Cafe (Cafe) located in Bhopal",
+      "extracted_at": "2026-10-22T12:40:51.107781"
+    },
+    {
+      "rank": 20,
+      "spot": "Nescafe",
+      "category": "restaurants",
+      "location": "Bhopal",
+      "mention_count": 1,
+      "trend_score": 84,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Nescafe (Cafe) located in Bhopal",
+      "extracted_at": "2026-10-22T12:40:51.107781"
+    },
+    {
+      "rank": 21,
+      "spot": "Hidden Cafe",
+      "category": "restaurants",
+      "location": "Bhopal",
+      "mention_count": 1,
+      "trend_score": 84,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: HIDDEN CAFE (Cafe) located in Bhopal",
+      "extracted_at": "2026-10-22T12:40:51.107781"
+    }
+  ]
+}

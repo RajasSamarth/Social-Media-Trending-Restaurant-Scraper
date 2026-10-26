@@ -1,0 +1,666 @@
+{
+  "category": "mutton",
+  "location": "Nagpur",
+  "sources": [
+    "venues",
+    "google",
+    "instagram",
+    "facebook"
+  ],
+  "scraped_at": "2026-10-17T10:27:31.561091",
+  "total_spots": 50,
+  "spots": [
+    {
+      "rank": 1,
+      "spot": "Mutton Biryani",
+      "category": "mutton",
+      "location": "Nagpur",
+      "mention_count": 6,
+      "trend_score": 98,
+      "sources": [
+        "google_trends",
+        "web_trends"
+      ],
+      "sample_context": "best mutton biryani in nagpur",
+      "extracted_at": "2026-10-17T10:27:31.561091"
+    },
+    {
+      "rank": 2,
+      "spot": "Saoji Mutton",
+      "category": "mutton",
+      "location": "Nagpur",
+      "mention_count": 5,
+      "trend_score": 95,
+      "sources": [
+        "google_trends"
+      ],
+      "sample_context": "best saoji mutton in nagpur",
+      "extracted_at": "2026-10-17T10:27:31.561091"
+    },
+    {
+      "rank": 3,
+      "spot": "Mutton In Reddit",
+      "category": "mutton",
+      "location": "Nagpur",
+      "mention_count": 3,
+      "trend_score": 95,
+      "sources": [
+        "google_trends"
+      ],
+      "sample_context": "best mutton in nagpur reddit",
+      "extracted_at": "2026-10-17T10:27:31.561091"
+    },
+    {
+      "rank": 4,
+      "spot": "Mutton Restaurant",
+      "category": "mutton",
+      "location": "Nagpur",
+      "mention_count": 4,
+      "trend_score": 86,
+      "sources": [
+        "google_trends"
+      ],
+      "sample_context": "best mutton restaurant in nagpur",
+      "extracted_at": "2026-10-17T10:27:31.561091"
+    },
+    {
+      "rank": 5,
+      "spot": "Mutton Market",
+      "category": "mutton",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Mutton Market (Butcher) located in Nagpur",
+      "extracted_at": "2026-10-17T10:27:31.561091"
+    },
+    {
+      "rank": 6,
+      "spot": "Central Museum",
+      "category": "mutton",
+      "location": "Nagpur",
+      "mention_count": 6,
+      "trend_score": 78,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "Exploring our Central Museum of  Nagpur🌺✨\n\nLocation:\n📍Central Museum of Nagpur (Ajab Bangla)\nWardha Rd, near the RBI Squ...",
+      "extracted_at": "2026-10-17T10:27:31.561091"
+    },
+    {
+      "rank": 7,
+      "spot": "Sonegaon Lake",
+      "category": "mutton",
+      "location": "Nagpur",
+      "mention_count": 6,
+      "trend_score": 78,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "Sonegaon Lake must visit lakeside park in Nagpur \n.\n.\n.\n.\n.\n#SonegaonLakeNagpur #LakesideViewPark #NagpurTourism\n\n[Soneg...",
+      "extracted_at": "2026-10-17T10:27:31.561091"
+    },
+    {
+      "rank": 8,
+      "spot": "Wardha Rd",
+      "category": "mutton",
+      "location": "Nagpur",
+      "mention_count": 4,
+      "trend_score": 78,
+      "sources": [
+        "instagram",
+        "web_trends"
+      ],
+      "sample_context": "Zomato lists Babbu's Galaxy Restaurant as a top spot for mutton delivery in Nagpur , known for its famous mutton biryani...",
+      "extracted_at": "2026-10-17T10:27:31.561091"
+    },
+    {
+      "rank": 9,
+      "spot": "Mutton Thali",
+      "category": "mutton",
+      "location": "Nagpur",
+      "mention_count": 3,
+      "trend_score": 81,
+      "sources": [
+        "google_trends"
+      ],
+      "sample_context": "best mutton thali in nagpur",
+      "extracted_at": "2026-10-17T10:27:31.561091"
+    },
+    {
+      "rank": 10,
+      "spot": "Heritage",
+      "category": "mutton",
+      "location": "Nagpur",
+      "mention_count": 5,
+      "trend_score": 75,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "Exploring our Central Museum of  Nagpur🌺✨\n\nLocation:\n📍Central Museum of Nagpur (Ajab Bangla)\nWardha Rd, near the RBI Squ...",
+      "extracted_at": "2026-10-17T10:27:31.561091"
+    },
+    {
+      "rank": 11,
+      "spot": "Festival",
+      "category": "mutton",
+      "location": "Nagpur",
+      "mention_count": 5,
+      "trend_score": 75,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "Nagpur’s Most Unique Festival Marbat 2026🔥🌺\n\nNagpur, Nagpur Festival, Unique Festival, Nagpur Unique Festival, Nagpur Cu...",
+      "extracted_at": "2026-10-17T10:27:31.561091"
+    },
+    {
+      "rank": 12,
+      "spot": "Diaries",
+      "category": "mutton",
+      "location": "Nagpur",
+      "mention_count": 5,
+      "trend_score": 75,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "Nagpur Diaries 💫\n.\n.\n.\n#viral #reels #nagpur #hostellife #explore...",
+      "extracted_at": "2026-10-17T10:27:31.561091"
+    },
+    {
+      "rank": 13,
+      "spot": "Mutton Dish",
+      "category": "mutton",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 81,
+      "sources": [
+        "google_trends"
+      ],
+      "sample_context": "famous mutton dish in nagpur",
+      "extracted_at": "2026-10-17T10:27:31.561091"
+    },
+    {
+      "rank": 14,
+      "spot": "Mutton Curry",
+      "category": "mutton",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 79,
+      "sources": [
+        "google_trends"
+      ],
+      "sample_context": "best mutton curry in nagpur",
+      "extracted_at": "2026-10-17T10:27:31.561091"
+    },
+    {
+      "rank": 15,
+      "spot": "Khamla Square",
+      "category": "mutton",
+      "location": "Nagpur",
+      "mention_count": 4,
+      "trend_score": 72,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "Nagpur, are you ready to refresh your wardrobe without breaking the bank? 🛍️✨ The Garment Festival is coming to Khamla S...",
+      "extracted_at": "2026-10-17T10:27:31.561091"
+    },
+    {
+      "rank": 16,
+      "spot": "Special Event",
+      "category": "mutton",
+      "location": "Nagpur",
+      "mention_count": 4,
+      "trend_score": 72,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "Nagpur’s Most Unique Festival Marbat 2026🔥🌺\n\nNagpur, Nagpur Festival, Unique Festival, Nagpur Unique Festival, Nagpur Cu...",
+      "extracted_at": "2026-10-17T10:27:31.561091"
+    },
+    {
+      "rank": 17,
+      "spot": "Orange City",
+      "category": "mutton",
+      "location": "Nagpur",
+      "mention_count": 4,
+      "trend_score": 72,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "Nagpur’s Most Unique Festival Marbat 2026🔥🌺\n\nNagpur, Nagpur Festival, Unique Festival, Nagpur Unique Festival, Nagpur Cu...",
+      "extracted_at": "2026-10-17T10:27:31.561091"
+    },
+    {
+      "rank": 18,
+      "spot": "Maharashtra Festivals",
+      "category": "mutton",
+      "location": "Nagpur",
+      "mention_count": 4,
+      "trend_score": 72,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "Nagpur’s Most Unique Festival Marbat 2026🔥🌺\n\nNagpur, Nagpur Festival, Unique Festival, Nagpur Unique Festival, Nagpur Cu...",
+      "extracted_at": "2026-10-17T10:27:31.561091"
+    },
+    {
+      "rank": 19,
+      "spot": "Maharashtra Culture",
+      "category": "mutton",
+      "location": "Nagpur",
+      "mention_count": 4,
+      "trend_score": 72,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "Nagpur’s Most Unique Festival Marbat 2026🔥🌺\n\nNagpur, Nagpur Festival, Unique Festival, Nagpur Unique Festival, Nagpur Cu...",
+      "extracted_at": "2026-10-17T10:27:31.561091"
+    },
+    {
+      "rank": 20,
+      "spot": "Indian Festivals",
+      "category": "mutton",
+      "location": "Nagpur",
+      "mention_count": 4,
+      "trend_score": 72,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "Nagpur’s Most Unique Festival Marbat 2026🔥🌺\n\nNagpur, Nagpur Festival, Unique Festival, Nagpur Unique Festival, Nagpur Cu...",
+      "extracted_at": "2026-10-17T10:27:31.561091"
+    },
+    {
+      "rank": 21,
+      "spot": "Life",
+      "category": "mutton",
+      "location": "Nagpur",
+      "mention_count": 4,
+      "trend_score": 72,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "Nagpur’s Most Unique Festival Marbat 2026🔥🌺\n\nNagpur, Nagpur Festival, Unique Festival, Nagpur Unique Festival, Nagpur Cu...",
+      "extracted_at": "2026-10-17T10:27:31.561091"
+    },
+    {
+      "rank": 22,
+      "spot": "Unique Festival",
+      "category": "mutton",
+      "location": "Nagpur",
+      "mention_count": 4,
+      "trend_score": 72,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "Nagpur’s Most Unique Festival Marbat 2026🔥🌺\n\nNagpur, Nagpur Festival, Unique Festival, Nagpur Unique Festival, Nagpur Cu...",
+      "extracted_at": "2026-10-17T10:27:31.561091"
+    },
+    {
+      "rank": 23,
+      "spot": "Mutton Rate",
+      "category": "mutton",
+      "location": "Nagpur",
+      "mention_count": 1,
+      "trend_score": 78,
+      "sources": [
+        "google_trends"
+      ],
+      "sample_context": "mutton rate in nagpur",
+      "extracted_at": "2026-10-17T10:27:31.561091"
+    },
+    {
+      "rank": 24,
+      "spot": "Mutton Shop",
+      "category": "mutton",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 73,
+      "sources": [
+        "google_trends"
+      ],
+      "sample_context": "best mutton shop in nagpur",
+      "extracted_at": "2026-10-17T10:27:31.561091"
+    },
+    {
+      "rank": 25,
+      "spot": "Which Mutton Is Best",
+      "category": "mutton",
+      "location": "Nagpur",
+      "mention_count": 1,
+      "trend_score": 75,
+      "sources": [
+        "google_trends"
+      ],
+      "sample_context": "which mutton is best",
+      "extracted_at": "2026-10-17T10:27:31.561091"
+    },
+    {
+      "rank": 26,
+      "spot": "Banquet Halls",
+      "category": "mutton",
+      "location": "Nagpur",
+      "mention_count": 3,
+      "trend_score": 69,
+      "sources": [
+        "web_trends"
+      ],
+      "sample_context": "2828 mutton biryani in Nagpur . Find mutton biryani Rs 1001 To Rs 2000, mutton biryani Rs 2001 To Rs 3000, Banquet Halls...",
+      "extracted_at": "2026-10-17T10:27:31.561091"
+    },
+    {
+      "rank": 27,
+      "spot": "Tarri Poha",
+      "category": "mutton",
+      "location": "Nagpur",
+      "mention_count": 3,
+      "trend_score": 69,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "Tarri Poha ke bina subha nahi hoti ab meri 😌☀️\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n#nagpurlife #nagpur #aesthetic #outfitideas #tarripoh...",
+      "extracted_at": "2026-10-17T10:27:31.561091"
+    },
+    {
+      "rank": 28,
+      "spot": "Mutton Places",
+      "category": "mutton",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 70,
+      "sources": [
+        "google_trends"
+      ],
+      "sample_context": "best mutton places in nagpur",
+      "extracted_at": "2026-10-17T10:27:31.561091"
+    },
+    {
+      "rank": 29,
+      "spot": "Explore The Best Mutton",
+      "category": "mutton",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 66,
+      "sources": [
+        "web_trends"
+      ],
+      "sample_context": "Explore The Best Mutton Restaurants In Nagpur . View Menus, Photos, Ratings, Reviews Or Order Online And Enjoy Mouth-wat...",
+      "extracted_at": "2026-10-17T10:27:31.561091"
+    },
+    {
+      "rank": 30,
+      "spot": "View Menus",
+      "category": "mutton",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 66,
+      "sources": [
+        "web_trends"
+      ],
+      "sample_context": "Explore The Best Mutton Restaurants In Nagpur . View Menus, Photos, Ratings, Reviews Or Order Online And Enjoy Mouth-wat...",
+      "extracted_at": "2026-10-17T10:27:31.561091"
+    },
+    {
+      "rank": 31,
+      "spot": "Reviews Or Order Online",
+      "category": "mutton",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 66,
+      "sources": [
+        "web_trends"
+      ],
+      "sample_context": "Explore The Best Mutton Restaurants In Nagpur . View Menus, Photos, Ratings, Reviews Or Order Online And Enjoy Mouth-wat...",
+      "extracted_at": "2026-10-17T10:27:31.561091"
+    },
+    {
+      "rank": 32,
+      "spot": "And Enjoy Mouth",
+      "category": "mutton",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 66,
+      "sources": [
+        "web_trends"
+      ],
+      "sample_context": "Explore The Best Mutton Restaurants In Nagpur . View Menus, Photos, Ratings, Reviews Or Order Online And Enjoy Mouth-wat...",
+      "extracted_at": "2026-10-17T10:27:31.561091"
+    },
+    {
+      "rank": 33,
+      "spot": "Galaxy Restaurant",
+      "category": "mutton",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 66,
+      "sources": [
+        "web_trends"
+      ],
+      "sample_context": "Zomato lists Babbu's Galaxy Restaurant as a top spot for mutton delivery in Nagpur , known for its famous mutton biryani...",
+      "extracted_at": "2026-10-17T10:27:31.561091"
+    },
+    {
+      "rank": 34,
+      "spot": "Katol Rd",
+      "category": "mutton",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 66,
+      "sources": [
+        "web_trends"
+      ],
+      "sample_context": "Zomato lists Babbu's Galaxy Restaurant as a top spot for mutton delivery in Nagpur , known for its famous mutton biryani...",
+      "extracted_at": "2026-10-17T10:27:31.561091"
+    },
+    {
+      "rank": 35,
+      "spot": "Gupta Farm & Resort",
+      "category": "mutton",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 66,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "📍Gupta Farm & Resort , Kamptee Rd, Khairi, Tara Nagar, Nagpur\n\n☎️9422103940\n\nFarmhouse at Just Rs. 3000 For 10 People (D...",
+      "extracted_at": "2026-10-17T10:27:31.561091"
+    },
+    {
+      "rank": 36,
+      "spot": "Kamptee Rd",
+      "category": "mutton",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 66,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "📍Gupta Farm & Resort , Kamptee Rd, Khairi, Tara Nagar, Nagpur\n\n☎️9422103940\n\nFarmhouse at Just Rs. 3000 For 10 People (D...",
+      "extracted_at": "2026-10-17T10:27:31.561091"
+    },
+    {
+      "rank": 37,
+      "spot": "Couple Friendly Rooms Available",
+      "category": "mutton",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 66,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "📍Gupta Farm & Resort , Kamptee Rd, Khairi, Tara Nagar, Nagpur\n\n☎️9422103940\n\nFarmhouse at Just Rs. 3000 For 10 People (D...",
+      "extracted_at": "2026-10-17T10:27:31.561091"
+    },
+    {
+      "rank": 38,
+      "spot": "Farmhouse At Just Rs",
+      "category": "mutton",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 66,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "📍Gupta Farm & Resort , Kamptee Rd, Khairi, Tara Nagar, Nagpur\n\n☎️9422103940\n\nFarmhouse at Just Rs. 3000 For 10 People (D...",
+      "extracted_at": "2026-10-17T10:27:31.561091"
+    },
+    {
+      "rank": 39,
+      "spot": "Museum",
+      "category": "mutton",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 66,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "Exploring our Central Museum of  Nagpur🌺✨\n\nLocation:\n📍Central Museum of Nagpur (Ajab Bangla)\nWardha Rd, near the RBI Squ...",
+      "extracted_at": "2026-10-17T10:27:31.561091"
+    },
+    {
+      "rank": 40,
+      "spot": "Ajab Bangla",
+      "category": "mutton",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 66,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "Exploring our Central Museum of  Nagpur🌺✨\n\nLocation:\n📍Central Museum of Nagpur (Ajab Bangla)\nWardha Rd, near the RBI Squ...",
+      "extracted_at": "2026-10-17T10:27:31.561091"
+    },
+    {
+      "rank": 41,
+      "spot": "Maharashtra Local",
+      "category": "mutton",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 66,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "On the auspicious day of Ram Navami, I enjoyed a very hearty veg saoji meal with Maharashtra’s CM Shri Eknath Shinde....",
+      "extracted_at": "2026-10-17T10:27:31.561091"
+    },
+    {
+      "rank": 42,
+      "spot": "Bags & Tops",
+      "category": "mutton",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 66,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "Nagpur, are you ready to refresh your wardrobe without breaking the bank? 🛍️✨ The Garment Festival is coming to Khamla S...",
+      "extracted_at": "2026-10-17T10:27:31.561091"
+    },
+    {
+      "rank": 43,
+      "spot": "Royal Parate Sabhagruha",
+      "category": "mutton",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 66,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "Nagpur, are you ready to refresh your wardrobe without breaking the bank? 🛍️✨ The Garment Festival is coming to Khamla S...",
+      "extracted_at": "2026-10-17T10:27:31.561091"
+    },
+    {
+      "rank": 44,
+      "spot": "Most Unique Festival Marbat",
+      "category": "mutton",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 66,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "Nagpur’s Most Unique Festival Marbat 2026🔥🌺\n\nNagpur, Nagpur Festival, Unique Festival, Nagpur Unique Festival, Nagpur Cu...",
+      "extracted_at": "2026-10-17T10:27:31.561091"
+    },
+    {
+      "rank": 45,
+      "spot": "Culture",
+      "category": "mutton",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 66,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "Nagpur’s Most Unique Festival Marbat 2026🔥🌺\n\nNagpur, Nagpur Festival, Unique Festival, Nagpur Unique Festival, Nagpur Cu...",
+      "extracted_at": "2026-10-17T10:27:31.561091"
+    },
+    {
+      "rank": 46,
+      "spot": "Tradition",
+      "category": "mutton",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 66,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "Nagpur’s Most Unique Festival Marbat 2026🔥🌺\n\nNagpur, Nagpur Festival, Unique Festival, Nagpur Unique Festival, Nagpur Cu...",
+      "extracted_at": "2026-10-17T10:27:31.561091"
+    },
+    {
+      "rank": 47,
+      "spot": "Celebration",
+      "category": "mutton",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 66,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "Nagpur’s Most Unique Festival Marbat 2026🔥🌺\n\nNagpur, Nagpur Festival, Unique Festival, Nagpur Unique Festival, Nagpur Cu...",
+      "extracted_at": "2026-10-17T10:27:31.561091"
+    },
+    {
+      "rank": 48,
+      "spot": "Vidarbha Culture",
+      "category": "mutton",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 66,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "Nagpur’s Most Unique Festival Marbat 2026🔥🌺\n\nNagpur, Nagpur Festival, Unique Festival, Nagpur Unique Festival, Nagpur Cu...",
+      "extracted_at": "2026-10-17T10:27:31.561091"
+    },
+    {
+      "rank": 49,
+      "spot": "Traditional Festival",
+      "category": "mutton",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 66,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "Nagpur’s Most Unique Festival Marbat 2026🔥🌺\n\nNagpur, Nagpur Festival, Unique Festival, Nagpur Unique Festival, Nagpur Cu...",
+      "extracted_at": "2026-10-17T10:27:31.561091"
+    },
+    {
+      "rank": 50,
+      "spot": "Cultural Celebration",
+      "category": "mutton",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 66,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "Nagpur’s Most Unique Festival Marbat 2026🔥🌺\n\nNagpur, Nagpur Festival, Unique Festival, Nagpur Unique Festival, Nagpur Cu...",
+      "extracted_at": "2026-10-17T10:27:31.561091"
+    }
+  ]
+}

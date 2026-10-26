@@ -1,0 +1,104 @@
+{
+  "category": "restaurants",
+  "location": "Nagpur",
+  "sources": [
+    "instagram",
+    "facebook",
+    "google"
+  ],
+  "scraped_at": "2026-10-24T09:31:36.146035",
+  "total_spots": 7,
+  "spots": [
+    {
+      "rank": 1,
+      "spot": "Diamond Green Chilli Restaurant Vv Nagar",
+      "category": "restaurants",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 52,
+      "sources": [
+        "facebook"
+      ],
+      "sample_context": "Facebook page: Diamond Green Chilli Restaurant VV Nagar (https://www.facebook.com/diamond.green.chilli.restaurant.vv.nagar)",
+      "extracted_at": "2026-10-24T09:31:36.129085"
+    },
+    {
+      "rank": 2,
+      "spot": "Calcutta Restaurants",
+      "category": "restaurants",
+      "location": "Nagpur",
+      "mention_count": 3,
+      "trend_score": 48,
+      "sources": [
+        "facebook"
+      ],
+      "sample_context": "Facebook page: Calcutta Restaurants Nagpur (https://www.facebook.com/calcutta.restaurantsnagpur)",
+      "extracted_at": "2026-10-24T09:31:36.129085"
+    },
+    {
+      "rank": 3,
+      "spot": "Nupur Restaurant",
+      "category": "restaurants",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 47,
+      "sources": [
+        "facebook"
+      ],
+      "sample_context": "Facebook page: Nupur Restaurant (https://www.facebook.com/nupur.restaurant)",
+      "extracted_at": "2026-10-24T09:31:36.129085"
+    },
+    {
+      "rank": 4,
+      "spot": "Ashtavinayak Restaurants",
+      "category": "restaurants",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 47,
+      "sources": [
+        "facebook"
+      ],
+      "sample_context": "Facebook page: Ashtavinayak Restaurants (https://www.facebook.com/ashtavinayak.restaurants)",
+      "extracted_at": "2026-10-24T09:31:36.129085"
+    },
+    {
+      "rank": 5,
+      "spot": "Tandoor Restaurants (Tandoor)",
+      "category": "restaurants",
+      "location": "Nagpur",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "facebook"
+      ],
+      "sample_context": "Facebook page: Tandoor Restaurants (Tandoor) (https://www.facebook.com/tandoor.restaurants)",
+      "extracted_at": "2026-10-24T09:31:36.129085"
+    },
+    {
+      "rank": 6,
+      "spot": "Ashvaryum Restaurant",
+      "category": "restaurants",
+      "location": "Nagpur",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "facebook"
+      ],
+      "sample_context": "Facebook page: Ashvaryum Restaurant (https://www.facebook.com/ashvaryumrestaurant)",
+      "extracted_at": "2026-10-24T09:31:36.129085"
+    },
+    {
+      "rank": 7,
+      "spot": "Sfc Restaurants",
+      "category": "restaurants",
+      "location": "Nagpur",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "facebook"
+      ],
+      "sample_context": "Facebook page: Sfc Restaurants (https://www.facebook.com/people/Sfc-Restaurants/61572685312781)",
+      "extracted_at": "2026-10-24T09:31:36.129085"
+    }
+  ]
+}

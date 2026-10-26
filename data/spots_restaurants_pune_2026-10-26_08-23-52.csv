@@ -1,0 +1,111 @@
+rank,spot,category,location,trend_score,mention_count,sources,sample_context,extracted_at
+1,Haldiram's Station,restaurants,Pune,87,1,google_maps,"Google Maps place: Haldiram's Pune Station - Platform No. 6, Side, Circulating Area, PUNE RAILWAY STATION, Tadiwala Rd, near DRM Office, Sangamvadi, Pune, Maharashtra 411001 | 4.7 | 11899 (https://www.google.com/maps/place/Haldiram%27s+Pune+Station/data=!4m7!3m6!1s0x3bc2c1a3ce6edfa1:0x97ade35eb4e64f8f!8m2!3d18.530279!4d73.8731734!16s%2Fg%2F11vklffvt_!19sChIJod9uzqPBwjsRj0_mtF7jrZc?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",2026-10-26T08:23:51.963463
+2,Vohuman Cafe,restaurants,Pune,82,2,"google_maps, reddit","Google Maps place: Vohuman Cafe - Millenium Star, Chatrapati Shahu Maharaj Rd, near Ruby Hall, Sangamvadi, Pune, Maharashtra 411001 | 4.3 | 15329 (https://www.google.com/maps/place/Vohuman+Cafe/data=!4m7!3m6!1s0x3bc2c0580f2b091d:0x17824b3c0a333279!8m2!3d18.5325972!4d73.8768405!16s%2Fg%2F1yfprvc1p!19sChIJHQkrD1jAwjsReTIzCjxLghc?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",2026-10-26T08:23:51.963463
+3,ZENZI Restaurant Cafe,restaurants,Pune,81,1,google_maps,"Google Maps place: ZENZI Restaurant Cafe - Dhole Patil Road,Next To Hotel Quality Inn Mint, behind Desai House, Pune, Maharashtra 411001 | 5.0 | 1119 (https://www.google.com/maps/place/ZENZI+Restaurant+Cafe/data=!4m7!3m6!1s0x3bc2c1f483072a41:0x1bfda927ae5b2fc3!8m2!3d18.5356005!4d73.8749616!16s%2Fg%2F11r3l78dwr!19sChIJQSoHg_TBwjsRwy9briep_Rs?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",2026-10-26T08:23:51.963463
+4,Savya Rasa,restaurants,Pune,81,1,google_maps,"Google Maps place: Savya Rasa - Gera Serenity Building, CTS No. 15, near Starbucks Cafe, Koregaon Park, Pune, Maharashtra 411001 | 4.5 | 4116 (https://www.google.com/maps/place/Savya+Rasa/data=!4m7!3m6!1s0x3bc2c0fddaed0f03:0x12deb40aec3cac92!8m2!3d18.5388527!4d73.8866766!16s%2Fg%2F11bwgw690p!19sChIJAw_t2v3AwjsRkqw87Aq03hI?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",2026-10-26T08:23:51.963463
+5,Vaishali Restaurant,restaurants,Pune,81,1,google_maps,"Google Maps place: Vaishali Restaurant - 1218/1, Ferguson College Rd, Ganeshwadi, Shivajinagar, Pune, Maharashtra 411004 | 4.3 | 18729 (https://www.google.com/maps/place/Vaishali+Restaurant/data=!4m7!3m6!1s0x3bc2bf0f2dfc1f77:0x91569070e0816020!8m2!3d18.5208789!4d73.841237!16s%2Fg%2F11j10vz1k5!19sChIJdx_8LQ-_wjsRIGCB4HCQVpE?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",2026-10-26T08:23:51.963463
+6,Sukanta Thali,restaurants,Pune,81,1,google_maps,"Google Maps place: Sukanta Thali - K. Ramchandra Sonaba Karpe Rd, Pulachi Wadi, Deccan Gymkhana, Pune, Maharashtra 411004 | 4.1 | 21702 (https://www.google.com/maps/place/Sukanta+Thali/@18.5168369,73.8441892,17z/data=!3m1!4b1!4m6!3m5!1s0x3bc2c07780ed2ca7:0x4fc848b31ccbab4e!8m2!3d18.5168369!4d73.8441892!16s%2Fg%2F1tgy_0t4?authuser=0&hl=en&entry=ttu&g_ep=EgoyMDI2MTAyMC4wIKXMDSoASAFQAw%3D%3D)",2026-10-26T08:23:51.963463
+7,George Restaurant,restaurants,Pune,81,1,google_maps,"Google Maps place: George Restaurant - 2436, General Thimayya Road, East St, Camp, Pune, Maharashtra 411001 | 4.1 | 17596 (https://www.google.com/maps/place/George+Restaurant/data=!4m7!3m6!1s0x3bc2c04fa7f55113:0x71f5938ce54115b4!8m2!3d18.5174086!4d73.8793602!16s%2Fg%2F1tj87wpf!19sChIJE1H1p0_AwjsRtBVB5YyT9XE?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",2026-10-26T08:23:51.963463
+8,Nusara Restaurant,restaurants,Pune,80,1,google_maps,Google Maps place: Nusara Restaurant - 4.6 | 1739 (https://www.google.com/maps/place/Nusara+Restaurant/data=!4m7!3m6!1s0x3bc2c0812c3623cb:0xa9fbc62677c3d33d!8m2!3d18.5204641!4d73.843538!16s%2Fg%2F11byxh2lr3!19sChIJyyM2LIHAwjsRPdPDdybG-6k?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1),2026-10-26T08:23:51.963463
+9,The Mills,restaurants,Pune,80,1,google_maps,"Google Maps place: The Mills - 5, Raja Bahadur Mill Rd, Behind Hotel Grand Sheraton, Sangamvadi, Pune, Maharashtra 411001 | 4.5 | 1373 (https://www.google.com/maps/place/The+Mills/data=!4m7!3m6!1s0x3bc2c109dadf6efd:0x95155f605ce5a6d8!8m2!3d18.5320614!4d73.8708819!16s%2Fg%2F11fl_nt0pz!19sChIJ_W7f2gnBwjsR2KblXGBfFZU?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",2026-10-26T08:23:51.963463
+10,Shabree Restaurant,restaurants,Pune,80,1,google_maps,"Google Maps place: Shabree Restaurant-Pune - 1199, 1A, behind Tukaram Paduka Temple, Shivajinagar, Pune, Maharashtra 411004 | 4.2 | 5309 (https://www.google.com/maps/place/Shabree+Restaurant-Pune/data=!4m7!3m6!1s0x3bc2bf809ebc9bdf:0x6070b950ffd406ab!8m2!3d18.5245066!4d73.8416289!16s%2Fg%2F11gfjbj7l1!19sChIJ35u8noC_wjsRqwbU_1C5cGA?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",2026-10-26T08:23:51.963463
+11,Spice Kitchen,restaurants,Pune,80,1,google_maps,"Google Maps place: Spice Kitchen - Lobby Level, West JW Marriott, Senapati Bapat Rd, Laxmi Society, Model Colony, Shivajinagar, Pune, Maharashtra 411016 | 4.4 | 3291 (https://www.google.com/maps/place/Spice+Kitchen/data=!4m7!3m6!1s0x3bc2bf7750b6353f:0xa46d9a759a66e680!8m2!3d18.5320462!4d73.8296485!16s%2Fg%2F1hd_n08qz!19sChIJPzW2UHe_wjsRgOZmmnWabaQ?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",2026-10-26T08:23:51.963463
+12,High Garden,restaurants,Pune,79,1,google_maps,"Google Maps place: High Garden - 8th Floor, Next Gen Avenue, Senapati Bapat Rd, near Icc Trade Tower, Bahiratwadi, Shivajinagar, Pune, Maharashtra 411016 | 4.4 | 1464 (https://www.google.com/maps/place/High+Garden/data=!4m7!3m6!1s0x3bc2bf02dc73734f:0x1e183e4f3b994c51!8m2!3d18.5346922!4d73.8279414!16s%2Fg%2F11qfr9h5kd!19sChIJT3Nz3AK_wjsRUUyZO08-GB4?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",2026-10-26T08:23:51.963463
+13,Coriander Kitchen,restaurants,Pune,78,1,google_maps,Google Maps place: Coriander Kitchen - 4.3 | 868 (https://www.google.com/maps/place/Coriander+Kitchen/data=!4m7!3m6!1s0x3bc2c0f92a9e79d1:0xb93b509be1d64d57!8m2!3d18.5351!4d73.883051!16s%2Fg%2F11c13_rr5b!19sChIJ0XmeKvnAwjsRV03W4ZtQO7k?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1),2026-10-26T08:23:51.963463
+14,Oxford Golf Resort,restaurants,Pune,52,5,facebook,"Oxford Golf Resort Pune August 20 · Some meals are remembered long after the last bite. At Oxford Golf Resort, dining is...",2026-10-26T08:23:51.963463
+15,Shree Sai Krupa Restaurant,restaurants,Pune,52,2,instagram,"20km दूरून परत आलोय फक्त या authentic taste साठी! 🤤🔥
+Creamy Tandoori Chicken पासून Chicken Biryani, Caramel Pudding & re...",2026-10-26T08:23:51.963463
+16,Pan Asian Cafe,restaurants,Pune,50,4,instagram,"Karve Nagar’s first authentic Pan Asian café!
+@uukii.cafe is serving the kind of food that keeps you planning your next...",2026-10-26T08:23:51.963463
+17,Camp Burger King,restaurants,Pune,50,1,instagram,"🍔 Have you tried Camp Burger King Pune’s newly launched Papa Shaps Burger yet? 👀
+
+Priced at just ₹160, this burger comes...",2026-10-26T08:23:51.963463
+18,Aesthetic Pure Veg Restaurant,restaurants,Pune,50,1,instagram,"Pune City’s Most aesthetic pure veg & Jain restaurant is serving an unlimited on-table buffet for just ₹549/- 🤍
+
+Locatio...",2026-10-26T08:23:51.963463
+19,Cafe Hopping,restaurants,Pune,48,3,instagram,"Cafe in the middle of a forest in Pune🌿
+
+#pune #punecafe #punefood #punerestaurants #puneplaces 
+
+(Hidden Cafe in Pune,...",2026-10-26T08:23:51.963463
+20,Basari Hotel Hadapsar,restaurants,Pune,48,3,instagram,"Unlimited बासुंदी थाळी 😍
+@basari_pure_veg_and_snacs 
+
+For Contact - ‪9096772307‬
+
+Unlimited Thali only ₹250/- 
+
+Follow @...",2026-10-26T08:23:51.963463
+21,"T3 Cafe, Bavdhan",restaurants,Pune,48,3,instagram,"I’ve found my go-to spot for Indori food in Pune! 🥹 The food, the warmth, and the sweetest staff — everything makes you...",2026-10-26T08:23:51.963463
+22,Restaurants Café Job,restaurants,Pune,47,2,facebook,Facebook page: Restaurants Café Job Pune (https://www.facebook.com/people/Restaurants-Caf%C3%A9-Job-Pune/pfbid03532DDLsMWiCzvrkzk9Z417vk6tdSu3M1ivN15oqywhehA2HkPyS6bnek4DoBDAsal),2026-10-26T08:23:51.963463
+23,Royal Theme Restaurant,restaurants,Pune,47,2,instagram,"This fort-themed restaurant in Pune deserves a spot on your must-visit list! 👑
+
+📍Fort by Sahara, Wakad
+
+#punefoodie #pun...",2026-10-26T08:23:51.963463
+24,Hotel Central Park,restaurants,Pune,47,2,instagram,"Caption 🍽️🔥
+
+अस्सल महाराष्ट्रीयन चव, रॉयल Ambiance आणि Comfortable Seating… सगळं काही एका ठिकाणी! 😍❤️
+
+🌶️ Masswadi Thali...",2026-10-26T08:23:51.963463
+25,The Pahadi Bistro,restaurants,Pune,47,2,instagram,"🏔️ Craving authentic Nepali food in Pune?
+
+The Pahadi Bistro is serving some amazing Nepali flavours that you shouldn’t...",2026-10-26T08:23:51.963463
+26,Train-Themed Restaurant,restaurants,Pune,47,2,instagram,"POV: Your dinner comes with a train journey 🚂😍
+Maharashtra’s 1st Train-Themed Restaurant, right here in Pune! ✨
+Would yo...",2026-10-26T08:23:51.963463
+27,Karve Nagar Food,restaurants,Pune,47,2,instagram,"Karve Nagar’s first authentic Pan Asian café!
+@uukii.cafe is serving the kind of food that keeps you planning your next...",2026-10-26T08:23:51.963463
+28,Hotel Sahil Sadashiv Peth,restaurants,Pune,47,2,instagram,"🔥 Sadashiv Peth मधल्या Chicken Lovers साठी फक्त 3 दिवस!
+
+₹260 ची Chicken Kombdi-Vade Thali 🍗
+सोबत Bombil Fry Starter FRE...",2026-10-26T08:23:51.963463
+29,Karve Nagar Restaurants,restaurants,Pune,47,2,instagram,"पुण्यातला हा वाढीव South Indian Spot तुम्ही ट्राय केलाय का? 😋🔥
+
+South Indian Food, South Indian Food Pune, Best South In...",2026-10-26T08:23:51.963463
+30,Quresh Qabila Restaurant,restaurants,Pune,47,2,instagram,"Ep: 4 of exploring Pune food 
+
+Finally found Bombay falooda in Pune😋😍
+
+@faloodae 
+⏰1 pm- 1 am
+
+Check highlights for menu...",2026-10-26T08:23:51.963463
+31,Hotel Shetkari,restaurants,Pune,47,2,instagram,"Must Try Mutton Thali in Pune 😋 
+
+📌 Hotel Shetkari wada Velu Phata Khedshivapur Pune 
+
+Non Veg Restaurant in Khed Shivap...",2026-10-26T08:23:51.963463
+32,Niramaya Veg Restaurant,restaurants,Pune,47,2,instagram,"Dinner Buffet 599+ – A delightful spread of flavors paired with relaxing vibes and stylish interiors.
+
+From sizzling sta...",2026-10-26T08:23:51.963463
+33,"West High Court Road, Civil Lines",restaurants,Pune,47,2,instagram,"Purity Meets Brilliance!!
+
+📞 Call Now & Reserve Your Table: 7767002111 | 7767003444
+
+📍 Visit Us:
+MTDC Building, MLA Host...",2026-10-26T08:23:51.963463
+34,Piquant Restaurant,restaurants,Pune,47,2,instagram,"BREAKING NEWS: The rumours are true! 
+
+You heard it here first—we are officially launching our Unlimited Buffet at Piqua...",2026-10-26T08:23:51.963463
+35,Palm Club,restaurants,Pune,47,2,instagram,"Thane’s favorite spread has finally returned to its home. 🥘✨
+
+Whether it’s a long, leisurely lunch or a soulful dinner w...",2026-10-26T08:23:51.963463
+36,Vaibhav Hotel Saswad,restaurants,Pune,47,2,instagram,"Come hungry. Leave happy.
+
+Unlimited welcome drinks. Unlimited starters. Unlimited mains. Unlimited desserts.
+Pure veg i...",2026-10-26T08:23:51.963463
+37,Kitchen Team,restaurants,Pune,45,1,reddit,"Namaskar Punekars! A huge thank you to everyone who commented on my last post. The response was incredible and made us even more excited to bring this café to life. As we're getting closer to opening, we're now looking for the people who'll help build it from day one. We're hiring: **Baristas** **Kitchen Team (Chef / Commis)** **Guest Experience Associates** This is a startup, so we're not looking for years of experience. Passion, curiosity, a positive attitude, and a willingness to learn matter far more than a polished résumé. Freshers and interns are absolutely welcome. We're looking for people who want to take ownership, grow with us, and help create a space where people genuinely enjoy spending time. If you're excited about specialty coffee, hospitality, and being part of building something from the ground up, we'd love to hear from you. If this sounds like someone you know, please t",2026-10-26T08:23:51.963463
+38,Baristas,restaurants,Pune,45,1,reddit,"Namaskar Punekars! A huge thank you to everyone who commented on my last post. The response was incredible and made us even more excited to bring this café to life. As we're getting closer to opening, we're now looking for the people who'll help build it from day one. We're hiring: **Baristas** **Kitchen Team (Chef / Commis)** **Guest Experience Associates** This is a startup, so we're not looking for years of experience. Passion, curiosity, a positive attitude, and a willingness to learn matter far more than a polished résumé. Freshers and interns are absolutely welcome. We're looking for people who want to take ownership, grow with us, and help create a space where people genuinely enjoy spending time. If you're excited about specialty coffee, hospitality, and being part of building something from the ground up, we'd love to hear from you. If this sounds like someone you know, please t",2026-10-26T08:23:51.963463
+39,Egg Mayo Mustard,restaurants,Pune,45,1,reddit,It has to be Egg Mayo Mustard sauce Garlic sauce and some veg oil is what i feel,2026-10-26T08:23:51.963463
+40,Narrative,restaurants,Pune,45,1,reddit,"I think they do. Both of them serve good food. Narrative is more chill, is less crowded, and has great ambiance. If you don't like Foo, you can go to Doolally, which is right across from it.",2026-10-26T08:23:51.963463
+41,Irish,restaurants,Pune,45,1,reddit,We went to Irish hotel in phoenix mall. Let me know if you want something near balewadi high street also,2026-10-26T08:23:51.963463
+42,Kairili Cafe,restaurants,Pune,45,1,instagram_ocr_llm,kairili cafe,2026-10-26T08:23:51.963463
+43,Chicken Lover,restaurants,Pune,45,1,instagram_ocr_llm,Chicken lover,2026-10-26T08:23:51.963463
+44,Krizanto Piman Nagar,restaurants,Pune,45,1,instagram_ocr_llm,Krizanto Piman Nagar Pune,2026-10-26T08:23:51.963463
+45,Awadh Restaurants,restaurants,Pune,45,1,facebook,Facebook page: Awadh Restaurants Pune (https://www.facebook.com/people/Awadh-Restaurants-Pune/pfbid0LQqJ8mqHSaeXCkX3WUvT37pvX8zaPXGchkZQ5GWkwJnnkYqn7CLT7FqHSqgU36Bbl),2026-10-26T08:23:51.963463
+46,Utsav Restaurants,restaurants,Pune,45,1,facebook,Facebook page: Utsav Restaurants Pune (https://www.facebook.com/utsav.restaurantspune),2026-10-26T08:23:51.963463
+47,Annapurna Restaurants,restaurants,Pune,45,1,facebook,Facebook page: Annapurna Restaurants (https://www.facebook.com/people/Annapurna-Restaurants/pfbid02kNrm17CaJJCgXznFeLLV63Nj6o2CnxoCwhv3kdGb1aVY5ZrPqxBXGcorZW2BCZdkl),2026-10-26T08:23:51.963463
+48,Rajwada Restaurant Punvile,restaurants,Pune,45,1,facebook,Facebook page: Rajwada Restaurant Pune punvile (https://www.facebook.com/rajwada.restaurant.pune.punvile),2026-10-26T08:23:51.963463
+49,Ashapuri Restaurants,restaurants,Pune,45,1,facebook,Facebook page: Ashapuri Restaurants (https://www.facebook.com/ashapuri.restaurants),2026-10-26T08:23:51.963463
+50,Parampara Restaurants,restaurants,Pune,45,1,facebook,Facebook page: Parampara Restaurants (https://www.facebook.com/people/Parampara-Restaurants/pfbid02CLRupJskEWN2xAjRYEPNTLgKUdn527ybeQZExTJWEWVQRK37LAqSCnk2Yt6MofTul),2026-10-26T08:23:51.963463

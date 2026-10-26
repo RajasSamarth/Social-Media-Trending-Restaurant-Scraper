@@ -1,0 +1,12 @@
+rank,spot,category,location,trend_score,mention_count,sources,sample_context,extracted_at
+1,Cafe Coffee Day Express,cafes,Mumbai,88,2,verified_poi,Verified venue: Cafe Coffee Day Express (Cafe) located in Mumbai,2026-10-22T08:30:23.089653
+2,"Pondichery Cafe, Sofitel Hotel",cafes,Mumbai,84,1,verified_poi,"Verified venue: Pondichery Cafe, Sofitel Hotel (Cafe) located in Mumbai",2026-10-22T08:30:23.089653
+3,Cafe Instaa,cafes,Mumbai,84,1,verified_poi,Verified venue: Cafe Instaa (Cafe) located in Mumbai,2026-10-22T08:30:23.089653
+4,Cafe Terrace At Night,cafes,Mumbai,84,1,verified_poi,Verified venue: Cafe Terrace at Night (Cafe) located in Mumbai,2026-10-22T08:30:23.089653
+5,Mani'S Cafe,cafes,Mumbai,84,1,verified_poi,Verified venue: Mani's Cafe (Cafe) located in Mumbai,2026-10-22T08:30:23.089653
+6,Irani Cafe,cafes,Mumbai,84,1,verified_poi,Verified venue: Irani Cafe (Cafe) located in Mumbai,2026-10-22T08:30:23.089653
+7,Apna Hotel,cafes,Mumbai,84,1,verified_poi,Verified venue: Apna Hotel (Restaurant) located in Mumbai,2026-10-22T08:30:23.089653
+8,Sangam Hotel,cafes,Mumbai,84,1,verified_poi,Verified venue: Sangam Hotel (Restaurant) located in Mumbai,2026-10-22T08:30:23.089653
+9,Hotel Shraddha,cafes,Mumbai,84,1,verified_poi,Verified venue: Hotel shraddha (Restaurant) located in Mumbai,2026-10-22T08:30:23.089653
+10,Saheel Restaurant,cafes,Mumbai,84,1,verified_poi,Verified venue: Saheel Restaurant (Restaurant) located in Mumbai,2026-10-22T08:30:23.089653
+11,Hanuman Veg Restaurant,cafes,Mumbai,84,1,verified_poi,Verified venue: Hanuman Veg Restaurant (Restaurant) located in Mumbai,2026-10-22T08:30:23.089653

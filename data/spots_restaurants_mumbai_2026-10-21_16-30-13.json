@@ -1,0 +1,665 @@
+{
+  "category": "restaurants",
+  "location": "Mumbai",
+  "sources": [
+    "instagram",
+    "facebook",
+    "google_maps",
+    "google",
+    "venues"
+  ],
+  "scraped_at": "2026-10-21T16:30:13.044603",
+  "total_spots": 50,
+  "spots": [
+    {
+      "rank": 1,
+      "spot": "Restaurants",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 13,
+      "trend_score": 99,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "Discover the best restaurants in Mumbai , from fine dining to cool cafes and street food, which mix Indian with internat...",
+      "extracted_at": "2026-10-21T16:30:13.022839"
+    },
+    {
+      "rank": 2,
+      "spot": "Barbeque Nation",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 10,
+      "trend_score": 90,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "Do follow @chefanishdeshmukh200  for more ✅\n\nChef Michael brings authentic Indian flavours into the modern era! 🔥🇮🇳\n\nHad...",
+      "extracted_at": "2026-10-21T16:30:13.022839"
+    },
+    {
+      "rank": 3,
+      "spot": "Cafe Coffee Day Express",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 4,
+      "trend_score": 96,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Cafe Coffee Day Express (Cafe) located in Mumbai",
+      "extracted_at": "2026-10-21T16:30:13.022839"
+    },
+    {
+      "rank": 4,
+      "spot": "Butterfly High",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Butterfly High (Restaurant) located in Mumbai",
+      "extracted_at": "2026-10-21T16:30:13.022839"
+    },
+    {
+      "rank": 5,
+      "spot": "O Pedro",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: O Pedro (Restaurant) located in Mumbai",
+      "extracted_at": "2026-10-21T16:30:13.022839"
+    },
+    {
+      "rank": 6,
+      "spot": "Amazonia",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Amazonia (Restaurant) located in Mumbai",
+      "extracted_at": "2026-10-21T16:30:13.022839"
+    },
+    {
+      "rank": 7,
+      "spot": "Apna Hotel",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Apna Hotel (Restaurant) located in Mumbai",
+      "extracted_at": "2026-10-21T16:30:13.022839"
+    },
+    {
+      "rank": 8,
+      "spot": "Origami Japanese & Korean Restaurant",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Origami Japanese & Korean Restaurant (Restaurant) located in Mumbai",
+      "extracted_at": "2026-10-21T16:30:13.022839"
+    },
+    {
+      "rank": 9,
+      "spot": "Kyma",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Kyma (Restaurant) located in Mumbai",
+      "extracted_at": "2026-10-21T16:30:13.022839"
+    },
+    {
+      "rank": 10,
+      "spot": "Sequel",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Sequel (Restaurant) located in Mumbai",
+      "extracted_at": "2026-10-21T16:30:13.022839"
+    },
+    {
+      "rank": 11,
+      "spot": "Cincin",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: CinCin (Restaurant) located in Mumbai",
+      "extracted_at": "2026-10-21T16:30:13.022839"
+    },
+    {
+      "rank": 12,
+      "spot": "Yauatcha",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Yauatcha (Restaurant) located in Mumbai",
+      "extracted_at": "2026-10-21T16:30:13.022839"
+    },
+    {
+      "rank": 13,
+      "spot": "Nara Thai",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Nara Thai (Restaurant) located in Mumbai",
+      "extracted_at": "2026-10-21T16:30:13.022839"
+    },
+    {
+      "rank": 14,
+      "spot": "Sangam Hotel",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Sangam Hotel (Restaurant) located in Mumbai",
+      "extracted_at": "2026-10-21T16:30:13.022839"
+    },
+    {
+      "rank": 15,
+      "spot": "Indian Accent",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Indian Accent (Restaurant) located in Mumbai",
+      "extracted_at": "2026-10-21T16:30:13.022839"
+    },
+    {
+      "rank": 16,
+      "spot": "Hotel Shraddha",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Hotel shraddha (Restaurant) located in Mumbai",
+      "extracted_at": "2026-10-21T16:30:13.022839"
+    },
+    {
+      "rank": 17,
+      "spot": "Gulam Mohhamed Shubrati Building;Suleman Usman Mithiwala",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: GULAM MOHHAMED SHUBRATI BUILDING;suleman usman mithiwala (Restaurant) located in Mumbai",
+      "extracted_at": "2026-10-21T16:30:13.022839"
+    },
+    {
+      "rank": 18,
+      "spot": "Aparna",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Aparna (Restaurant) located in Mumbai",
+      "extracted_at": "2026-10-21T16:30:13.022839"
+    },
+    {
+      "rank": 19,
+      "spot": "Soda Bottle Opener Wala",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Soda Bottle Opener Wala (Restaurant) located in Mumbai",
+      "extracted_at": "2026-10-21T16:30:13.022839"
+    },
+    {
+      "rank": 20,
+      "spot": "Saheel Restaurant",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Saheel Restaurant (Restaurant) located in Mumbai",
+      "extracted_at": "2026-10-21T16:30:13.022839"
+    },
+    {
+      "rank": 21,
+      "spot": "Sadakchaap",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Sadakchaap (Restaurant) located in Mumbai",
+      "extracted_at": "2026-10-21T16:30:13.022839"
+    },
+    {
+      "rank": 22,
+      "spot": "Kailash Sarovar",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Kailash Sarovar (Restaurant) located in Mumbai",
+      "extracted_at": "2026-10-21T16:30:13.022839"
+    },
+    {
+      "rank": 23,
+      "spot": "Rajwada Thal",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Rajwada Thal (Restaurant) located in Mumbai",
+      "extracted_at": "2026-10-21T16:30:13.022839"
+    },
+    {
+      "rank": 24,
+      "spot": "Peninsula Veg",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Peninsula Veg (Restaurant) located in Mumbai",
+      "extracted_at": "2026-10-21T16:30:13.022839"
+    },
+    {
+      "rank": 25,
+      "spot": "Hanuman Veg Restaurant",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Hanuman Veg Restaurant (Restaurant) located in Mumbai",
+      "extracted_at": "2026-10-21T16:30:13.022839"
+    },
+    {
+      "rank": 26,
+      "spot": "Gurukripa",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Gurukripa (Restaurant) located in Mumbai",
+      "extracted_at": "2026-10-21T16:30:13.022839"
+    },
+    {
+      "rank": 27,
+      "spot": "Famous Biryani Corner",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Famous Biryani Corner (Restaurant) located in Mumbai",
+      "extracted_at": "2026-10-21T16:30:13.022839"
+    },
+    {
+      "rank": 28,
+      "spot": "Dhaba",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: dhaba (Fast Food) located in Mumbai",
+      "extracted_at": "2026-10-21T16:30:13.022839"
+    },
+    {
+      "rank": 29,
+      "spot": "Shree Thaker Bhojanalay",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Shree Thaker Bhojanalay (Restaurant) located in Mumbai",
+      "extracted_at": "2026-10-21T16:30:13.022839"
+    },
+    {
+      "rank": 30,
+      "spot": "Chaayos",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Chaayos (Cafe) located in Mumbai",
+      "extracted_at": "2026-10-21T16:30:13.022839"
+    },
+    {
+      "rank": 31,
+      "spot": "Starbucks",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Starbucks (Cafe) located in Mumbai",
+      "extracted_at": "2026-10-21T16:30:13.022839"
+    },
+    {
+      "rank": 32,
+      "spot": "Pondichery Cafe, Sofitel Hotel",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Pondichery Cafe, Sofitel Hotel (Cafe) located in Mumbai",
+      "extracted_at": "2026-10-21T16:30:13.022839"
+    },
+    {
+      "rank": 33,
+      "spot": "Ab.Coffee",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: ab.coffee (Cafe) located in Mumbai",
+      "extracted_at": "2026-10-21T16:30:13.022839"
+    },
+    {
+      "rank": 34,
+      "spot": "Cafe Instaa",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Cafe Instaa (Cafe) located in Mumbai",
+      "extracted_at": "2026-10-21T16:30:13.022839"
+    },
+    {
+      "rank": 35,
+      "spot": "Cafe Terrace At Night",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Cafe Terrace at Night (Cafe) located in Mumbai",
+      "extracted_at": "2026-10-21T16:30:13.022839"
+    },
+    {
+      "rank": 36,
+      "spot": "Mani'S Cafe",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Mani's Cafe (Cafe) located in Mumbai",
+      "extracted_at": "2026-10-21T16:30:13.022839"
+    },
+    {
+      "rank": 37,
+      "spot": "Pinky Store",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: pinky store (Cafe) located in Mumbai",
+      "extracted_at": "2026-10-21T16:30:13.022839"
+    },
+    {
+      "rank": 38,
+      "spot": "Juice Center",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Juice Center (Cafe) located in Mumbai",
+      "extracted_at": "2026-10-21T16:30:13.022839"
+    },
+    {
+      "rank": 39,
+      "spot": "My Little Tea Pot",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: My Little Tea Pot (Cafe) located in Mumbai",
+      "extracted_at": "2026-10-21T16:30:13.022839"
+    },
+    {
+      "rank": 40,
+      "spot": "The Cake House",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: The cake house (Cafe) located in Mumbai",
+      "extracted_at": "2026-10-21T16:30:13.022839"
+    },
+    {
+      "rank": 41,
+      "spot": "Bakery",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Bakery (Cafe) located in Mumbai",
+      "extracted_at": "2026-10-21T16:30:13.022839"
+    },
+    {
+      "rank": 42,
+      "spot": "Third Wave Coffee Roasters",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Third Wave Coffee Roasters (Cafe) located in Mumbai",
+      "extracted_at": "2026-10-21T16:30:13.022839"
+    },
+    {
+      "rank": 43,
+      "spot": "Vig Refreshment",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: VIG Refreshment (Cafe) located in Mumbai",
+      "extracted_at": "2026-10-21T16:30:13.022839"
+    },
+    {
+      "rank": 44,
+      "spot": "Fries.Com",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Fries.com (Cafe) located in Mumbai",
+      "extracted_at": "2026-10-21T16:30:13.022839"
+    },
+    {
+      "rank": 45,
+      "spot": "Tvlolz",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: TVlolz (Cafe) located in Mumbai",
+      "extracted_at": "2026-10-21T16:30:13.022839"
+    },
+    {
+      "rank": 46,
+      "spot": "Chay Shay",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Chay Shay (Cafe) located in Mumbai",
+      "extracted_at": "2026-10-21T16:30:13.022839"
+    },
+    {
+      "rank": 47,
+      "spot": "Spoon Of Love Express",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Spoon Of Love Express (Cafe) located in Mumbai",
+      "extracted_at": "2026-10-21T16:30:13.022839"
+    },
+    {
+      "rank": 48,
+      "spot": "Irani Cafe",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 2,
+      "trend_score": 90,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Irani Cafe (Cafe) located in Mumbai",
+      "extracted_at": "2026-10-21T16:30:13.022839"
+    },
+    {
+      "rank": 49,
+      "spot": "District Top Restaurant Awards",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 4,
+      "trend_score": 72,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "At the Condé Nast Traveller x District Top Restaurant Awards 2025, Mumbai once again claimed the crown with 13 restauran...",
+      "extracted_at": "2026-10-21T16:30:13.022839"
+    },
+    {
+      "rank": 50,
+      "spot": "The Bawa Kitchen",
+      "category": "restaurants",
+      "location": "Mumbai",
+      "mention_count": 3,
+      "trend_score": 69,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "Wohi Punjabi swaad, full-on dhol, pagdi swag… te hun BAR 🍺 vi hai ji! 🍺🥁 Chakala wala naya adda! 😍🔥\n.\nBut the CRAZY part...",
+      "extracted_at": "2026-10-21T16:30:13.022839"
+    }
+  ]
+}

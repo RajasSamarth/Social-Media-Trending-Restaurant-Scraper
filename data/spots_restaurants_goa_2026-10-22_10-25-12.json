@@ -1,0 +1,289 @@
+{
+  "category": "restaurants",
+  "location": "Goa",
+  "sources": [
+    "instagram",
+    "facebook",
+    "google_maps",
+    "google",
+    "venues"
+  ],
+  "scraped_at": "2026-10-22T10:25:12.689063",
+  "total_spots": 21,
+  "spots": [
+    {
+      "rank": 1,
+      "spot": "Sangela Restaurant",
+      "category": "restaurants",
+      "location": "Goa",
+      "mention_count": 1,
+      "trend_score": 84,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Sangela Restaurant (Restaurant) located in Goa",
+      "extracted_at": "2026-10-22T10:25:12.675856"
+    },
+    {
+      "rank": 2,
+      "spot": "Bollywood Cafe Bar & Restaurant",
+      "category": "restaurants",
+      "location": "Goa",
+      "mention_count": 1,
+      "trend_score": 84,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Bollywood Cafe Bar & Restaurant (Restaurant) located in Goa",
+      "extracted_at": "2026-10-22T10:25:12.675856"
+    },
+    {
+      "rank": 3,
+      "spot": "Shilpa Restaurant",
+      "category": "restaurants",
+      "location": "Goa",
+      "mention_count": 1,
+      "trend_score": 84,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Shilpa Restaurant (Restaurant) located in Goa",
+      "extracted_at": "2026-10-22T10:25:12.675856"
+    },
+    {
+      "rank": 4,
+      "spot": "Wild West Bar N Restaurant",
+      "category": "restaurants",
+      "location": "Goa",
+      "mention_count": 1,
+      "trend_score": 84,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Wild West Bar n Restaurant (Restaurant) located in Goa",
+      "extracted_at": "2026-10-22T10:25:12.675856"
+    },
+    {
+      "rank": 5,
+      "spot": "Udupi Restaurant",
+      "category": "restaurants",
+      "location": "Goa",
+      "mention_count": 1,
+      "trend_score": 84,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Udupi Restaurant (Restaurant) located in Goa",
+      "extracted_at": "2026-10-22T10:25:12.675856"
+    },
+    {
+      "rank": 6,
+      "spot": "The World Famous Decades Bar, Agar Vaddo",
+      "category": "restaurants",
+      "location": "Goa",
+      "mention_count": 1,
+      "trend_score": 84,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: The World Famous Decades Bar, Agar Vaddo (Restaurant) located in Goa",
+      "extracted_at": "2026-10-22T10:25:12.675856"
+    },
+    {
+      "rank": 7,
+      "spot": "Shree Santosh Family Dhaba",
+      "category": "restaurants",
+      "location": "Goa",
+      "mention_count": 1,
+      "trend_score": 84,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Shree Santosh Family Dhaba (Restaurant) located in Goa",
+      "extracted_at": "2026-10-22T10:25:12.675856"
+    },
+    {
+      "rank": 8,
+      "spot": "Satkar Dhaba",
+      "category": "restaurants",
+      "location": "Goa",
+      "mention_count": 1,
+      "trend_score": 84,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Satkar dhaba (Restaurant) located in Goa",
+      "extracted_at": "2026-10-22T10:25:12.675856"
+    },
+    {
+      "rank": 9,
+      "spot": "Roadside Dhaba",
+      "category": "restaurants",
+      "location": "Goa",
+      "mention_count": 1,
+      "trend_score": 84,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Roadside dhaba (Cafe) located in Goa",
+      "extracted_at": "2026-10-22T10:25:12.675856"
+    },
+    {
+      "rank": 10,
+      "spot": "Urban Dhaba",
+      "category": "restaurants",
+      "location": "Goa",
+      "mention_count": 1,
+      "trend_score": 84,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Urban dhaba (Fast Food) located in Goa",
+      "extracted_at": "2026-10-22T10:25:12.675856"
+    },
+    {
+      "rank": 11,
+      "spot": "Dhaba@Gox",
+      "category": "restaurants",
+      "location": "Goa",
+      "mention_count": 1,
+      "trend_score": 84,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Dhaba@GOX (Restaurant) located in Goa",
+      "extracted_at": "2026-10-22T10:25:12.675856"
+    },
+    {
+      "rank": 12,
+      "spot": "Dhaba @ Gox",
+      "category": "restaurants",
+      "location": "Goa",
+      "mention_count": 1,
+      "trend_score": 84,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Dhaba @ GOX (Restaurant) located in Goa",
+      "extracted_at": "2026-10-22T10:25:12.675856"
+    },
+    {
+      "rank": 13,
+      "spot": "Chandra Cafe",
+      "category": "restaurants",
+      "location": "Goa",
+      "mention_count": 1,
+      "trend_score": 84,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Chandra cafe (Cafe) located in Goa",
+      "extracted_at": "2026-10-22T10:25:12.675856"
+    },
+    {
+      "rank": 14,
+      "spot": "Shantadurga Hotel",
+      "category": "restaurants",
+      "location": "Goa",
+      "mention_count": 7,
+      "trend_score": 73,
+      "sources": [
+        "instagram",
+        "instagram_ocr"
+      ],
+      "sample_context": "🔥 Kaka’s Special Pav Bhaji at Shantadurga Hotel! 🤤🍞\nButtery pav, spicy bhaji & full-on desi flavour! ❤️\n\n📍 Location: Sha...",
+      "extracted_at": "2026-10-22T10:25:12.675856"
+    },
+    {
+      "rank": 15,
+      "spot": "Beer Garden",
+      "category": "restaurants",
+      "location": "Goa",
+      "mention_count": 2,
+      "trend_score": 59,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "They may not wear capes… but they deliver with dramatic commitment. \nNo green screens. No stunt doubles. Just one brave...",
+      "extracted_at": "2026-10-22T10:25:12.675856"
+    },
+    {
+      "rank": 16,
+      "spot": "Omma Restaurant",
+      "category": "restaurants",
+      "location": "Goa",
+      "mention_count": 2,
+      "trend_score": 59,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "🌴 OMMA RESTAURANT, CALANGUTE — A MUST-TRY IN GOA! 🍽️✨\n\nLooking for a delicious place to eat near Calangute Beach, Goa? 🌊...",
+      "extracted_at": "2026-10-22T10:25:12.675856"
+    },
+    {
+      "rank": 17,
+      "spot": "North Cafes",
+      "category": "restaurants",
+      "location": "Goa",
+      "mention_count": 1,
+      "trend_score": 57,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "Nothing beats this place in Goa ☕️, coffee lovers you can't miss this.\n[Restaurants In Goa, Goa Restaurants, Coffee Love...",
+      "extracted_at": "2026-10-22T10:25:12.675856"
+    },
+    {
+      "rank": 18,
+      "spot": "Cafe Hopping",
+      "category": "restaurants",
+      "location": "Goa",
+      "mention_count": 1,
+      "trend_score": 57,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "Safe to say Goa fed us well.\nGood food, great vibes, and every flavour that felt like its own mini vacation 😌✨\n\n(Goa Foo...",
+      "extracted_at": "2026-10-22T10:25:12.675856"
+    },
+    {
+      "rank": 19,
+      "spot": "Beach Cafes",
+      "category": "restaurants",
+      "location": "Goa",
+      "mention_count": 1,
+      "trend_score": 57,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "Safe to say Goa fed us well.\nGood food, great vibes, and every flavour that felt like its own mini vacation 😌✨\n\n(Goa Foo...",
+      "extracted_at": "2026-10-22T10:25:12.675856"
+    },
+    {
+      "rank": 20,
+      "spot": "Blue Heaven Restaurant",
+      "category": "restaurants",
+      "location": "Goa",
+      "mention_count": 1,
+      "trend_score": 57,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "🌴 GOA TRAVEL SERIES | PART 03\n\nGoa मधली ही special Bhatkar Fish Thali तुम्हाला माहितेय का? \n\nयावेळी आम्ही try केली Blue...",
+      "extracted_at": "2026-10-22T10:25:12.675856"
+    },
+    {
+      "rank": 21,
+      "spot": "Shree Satteri Kamakshi Restaurant",
+      "category": "restaurants",
+      "location": "Goa",
+      "mention_count": 1,
+      "trend_score": 57,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "📍 Budget-Friendly Food Spot in Goa! 🌴🍛\n\nIf you’re looking for authentic homemade Goan food without spending a fortune, S...",
+      "extracted_at": "2026-10-22T10:25:12.675856"
+    }
+  ]
+}

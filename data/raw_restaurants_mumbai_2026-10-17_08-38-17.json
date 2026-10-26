@@ -1,0 +1,691 @@
+{
+  "category": "restaurants",
+  "location": "Mumbai",
+  "sources": [
+    "google"
+  ],
+  "scraped_at": "2026-10-17_08-38-17",
+  "count": 80,
+  "records": [
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Mumbai",
+      "query": "best restaurants in mumbai",
+      "rank": 1,
+      "value": 100,
+      "scraped_at": "2026-10-17T08:38:03.181462"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Mumbai",
+      "query": "best restaurants in mumbai for family dinner",
+      "rank": 2,
+      "value": 95,
+      "scraped_at": "2026-10-17T08:38:03.181462"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Mumbai",
+      "query": "best restaurants in mumbai for dinner",
+      "rank": 3,
+      "value": 90,
+      "scraped_at": "2026-10-17T08:38:03.181462"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Mumbai",
+      "query": "best restaurants in mumbai for couples",
+      "rank": 4,
+      "value": 85,
+      "scraped_at": "2026-10-17T08:38:03.181462"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Mumbai",
+      "query": "best restaurants in mumbai for lunch",
+      "rank": 5,
+      "value": 80,
+      "scraped_at": "2026-10-17T08:38:03.181462"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Mumbai",
+      "query": "best restaurants in mumbai to celebrate birthday",
+      "rank": 6,
+      "value": 75,
+      "scraped_at": "2026-10-17T08:38:03.181462"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Mumbai",
+      "query": "best restaurants in mumbai central",
+      "rank": 7,
+      "value": 70,
+      "scraped_at": "2026-10-17T08:38:03.181462"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Mumbai",
+      "query": "best restaurants in mumbai for family",
+      "rank": 8,
+      "value": 65,
+      "scraped_at": "2026-10-17T08:38:03.181462"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Mumbai",
+      "query": "best restaurants in mumbai near me",
+      "rank": 9,
+      "value": 60,
+      "scraped_at": "2026-10-17T08:38:03.181462"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Mumbai",
+      "query": "best restaurants in mumbai for birthday dinner",
+      "rank": 10,
+      "value": 55,
+      "scraped_at": "2026-10-17T08:38:03.181462"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Mumbai",
+      "query": "famous restaurants in mumbai",
+      "rank": 1,
+      "value": 100,
+      "scraped_at": "2026-10-17T08:38:03.525493"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Mumbai",
+      "query": "famous restaurants in mumbai where celebrities go",
+      "rank": 2,
+      "value": 95,
+      "scraped_at": "2026-10-17T08:38:03.525493"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Mumbai",
+      "query": "famous restaurants in mumbai central",
+      "rank": 3,
+      "value": 90,
+      "scraped_at": "2026-10-17T08:38:03.525493"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Mumbai",
+      "query": "famous restaurants in mumbai for dinner",
+      "rank": 4,
+      "value": 85,
+      "scraped_at": "2026-10-17T08:38:03.525493"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Mumbai",
+      "query": "famous restaurants in mumbai bandra",
+      "rank": 5,
+      "value": 80,
+      "scraped_at": "2026-10-17T08:38:03.525493"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Mumbai",
+      "query": "famous restaurants in mumbai near me",
+      "rank": 6,
+      "value": 75,
+      "scraped_at": "2026-10-17T08:38:03.525493"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Mumbai",
+      "query": "famous restaurants in mumbai veg",
+      "rank": 7,
+      "value": 70,
+      "scraped_at": "2026-10-17T08:38:03.525493"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Mumbai",
+      "query": "best restaurants in mumbai",
+      "rank": 8,
+      "value": 65,
+      "scraped_at": "2026-10-17T08:38:03.525493"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Mumbai",
+      "query": "top restaurants in mumbai",
+      "rank": 9,
+      "value": 60,
+      "scraped_at": "2026-10-17T08:38:03.525493"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Mumbai",
+      "query": "famous food in mumbai",
+      "rank": 10,
+      "value": 55,
+      "scraped_at": "2026-10-17T08:38:03.525493"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Mumbai",
+      "query": "top restaurants in mumbai",
+      "rank": 1,
+      "value": 100,
+      "scraped_at": "2026-10-17T08:38:03.914461"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Mumbai",
+      "query": "top restaurants in mumbai for dinner",
+      "rank": 2,
+      "value": 95,
+      "scraped_at": "2026-10-17T08:38:03.914461"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Mumbai",
+      "query": "top restaurants in mumbai for lunch",
+      "rank": 3,
+      "value": 90,
+      "scraped_at": "2026-10-17T08:38:03.914461"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Mumbai",
+      "query": "top restaurants in mumbai where celebrities go",
+      "rank": 4,
+      "value": 85,
+      "scraped_at": "2026-10-17T08:38:03.914461"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Mumbai",
+      "query": "top restaurants in mumbai india",
+      "rank": 5,
+      "value": 80,
+      "scraped_at": "2026-10-17T08:38:03.914461"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Mumbai",
+      "query": "top restaurants in mumbai 2025",
+      "rank": 6,
+      "value": 75,
+      "scraped_at": "2026-10-17T08:38:03.914461"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Mumbai",
+      "query": "top restaurants in mumbai bandra",
+      "rank": 7,
+      "value": 70,
+      "scraped_at": "2026-10-17T08:38:03.914461"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Mumbai",
+      "query": "top restaurants in mumbai bkc",
+      "rank": 8,
+      "value": 65,
+      "scraped_at": "2026-10-17T08:38:03.914461"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Mumbai",
+      "query": "top restaurants in mumbai juhu",
+      "rank": 9,
+      "value": 60,
+      "scraped_at": "2026-10-17T08:38:03.914461"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Mumbai",
+      "query": "top restaurants in mumbai for family",
+      "rank": 10,
+      "value": 55,
+      "scraped_at": "2026-10-17T08:38:03.914461"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "must visit restaurants in Mumbai",
+      "query": "must visit restaurants in mumbai",
+      "rank": 1,
+      "value": 100,
+      "scraped_at": "2026-10-17T08:38:04.255409"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "must visit restaurants in Mumbai",
+      "query": "must try restaurants in mumbai",
+      "rank": 2,
+      "value": 95,
+      "scraped_at": "2026-10-17T08:38:04.255409"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "must visit restaurants in Mumbai",
+      "query": "must eat restaurants in mumbai",
+      "rank": 3,
+      "value": 90,
+      "scraped_at": "2026-10-17T08:38:04.255409"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "must visit restaurants in Mumbai",
+      "query": "must visit eateries in mumbai",
+      "rank": 4,
+      "value": 85,
+      "scraped_at": "2026-10-17T08:38:04.255409"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "must visit restaurants in Mumbai",
+      "query": "must try restaurants in mumbai reddit",
+      "rank": 5,
+      "value": 80,
+      "scraped_at": "2026-10-17T08:38:04.255409"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "must visit restaurants in Mumbai",
+      "query": "must visit restaurants in south mumbai",
+      "rank": 6,
+      "value": 75,
+      "scraped_at": "2026-10-17T08:38:04.255409"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "must visit restaurants in Mumbai",
+      "query": "must visit restaurants in navi mumbai",
+      "rank": 7,
+      "value": 70,
+      "scraped_at": "2026-10-17T08:38:04.255409"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "must visit restaurants in Mumbai",
+      "query": "must visit veg restaurants in mumbai",
+      "rank": 8,
+      "value": 65,
+      "scraped_at": "2026-10-17T08:38:04.255409"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "must visit restaurants in Mumbai",
+      "query": "best must visit restaurants in mumbai",
+      "rank": 9,
+      "value": 60,
+      "scraped_at": "2026-10-17T08:38:04.255409"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "must visit restaurants in Mumbai",
+      "query": "must visit cafes and restaurants in mumbai",
+      "rank": 10,
+      "value": 55,
+      "scraped_at": "2026-10-17T08:38:04.255409"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Mumbai",
+      "query": "popular restaurants in mumbai",
+      "rank": 1,
+      "value": 100,
+      "scraped_at": "2026-10-17T08:38:04.647728"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Mumbai",
+      "query": "best restaurants in mumbai",
+      "rank": 2,
+      "value": 95,
+      "scraped_at": "2026-10-17T08:38:04.647728"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Mumbai",
+      "query": "top restaurants in mumbai",
+      "rank": 3,
+      "value": 90,
+      "scraped_at": "2026-10-17T08:38:04.647728"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Mumbai",
+      "query": "famous restaurants in mumbai",
+      "rank": 4,
+      "value": 85,
+      "scraped_at": "2026-10-17T08:38:04.647728"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Mumbai",
+      "query": "best restaurants in mumbai for family dinner",
+      "rank": 5,
+      "value": 80,
+      "scraped_at": "2026-10-17T08:38:04.647728"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Mumbai",
+      "query": "best restaurants in mumbai for dinner",
+      "rank": 6,
+      "value": 75,
+      "scraped_at": "2026-10-17T08:38:04.647728"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Mumbai",
+      "query": "best restaurants in mumbai for couples",
+      "rank": 7,
+      "value": 70,
+      "scraped_at": "2026-10-17T08:38:04.647728"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Mumbai",
+      "query": "best restaurants in mumbai for lunch",
+      "rank": 8,
+      "value": 65,
+      "scraped_at": "2026-10-17T08:38:04.647728"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Mumbai",
+      "query": "top restaurants in mumbai for dinner",
+      "rank": 9,
+      "value": 60,
+      "scraped_at": "2026-10-17T08:38:04.647728"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Mumbai",
+      "query": "best restaurants in mumbai central",
+      "rank": 10,
+      "value": 55,
+      "scraped_at": "2026-10-17T08:38:04.647728"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "trending restaurants in Mumbai",
+      "query": "trending restaurants in mumbai",
+      "rank": 1,
+      "value": 100,
+      "scraped_at": "2026-10-17T08:38:05.030393"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "trending restaurants in Mumbai",
+      "query": "popular restaurants in mumbai",
+      "rank": 2,
+      "value": 95,
+      "scraped_at": "2026-10-17T08:38:05.030393"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "trending restaurants in Mumbai",
+      "query": "trending food in mumbai",
+      "rank": 3,
+      "value": 90,
+      "scraped_at": "2026-10-17T08:38:05.030393"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "trending restaurants in Mumbai",
+      "query": "trending places to eat in mumbai",
+      "rank": 4,
+      "value": 85,
+      "scraped_at": "2026-10-17T08:38:05.030393"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "trending restaurants in Mumbai",
+      "query": "most trending restaurants in mumbai",
+      "rank": 5,
+      "value": 80,
+      "scraped_at": "2026-10-17T08:38:05.030393"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "trending restaurants in Mumbai",
+      "query": "new trending restaurants in mumbai",
+      "rank": 6,
+      "value": 75,
+      "scraped_at": "2026-10-17T08:38:05.030393"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "trending restaurants in Mumbai",
+      "query": "trending restaurants in south mumbai",
+      "rank": 7,
+      "value": 70,
+      "scraped_at": "2026-10-17T08:38:05.030393"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "trending restaurants in Mumbai",
+      "query": "best trending restaurants in mumbai",
+      "rank": 8,
+      "value": 65,
+      "scraped_at": "2026-10-17T08:38:05.030393"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "trending restaurants in Mumbai",
+      "query": "trending restaurants in navi mumbai",
+      "rank": 9,
+      "value": 60,
+      "scraped_at": "2026-10-17T08:38:05.030393"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "trending restaurants in Mumbai",
+      "query": "top 10 trending restaurants in mumbai",
+      "rank": 10,
+      "value": 55,
+      "scraped_at": "2026-10-17T08:38:05.030393"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous restaurants in Mumbai",
+      "text": "Dining in Mumbai , Maharashtra: See 2,06,064 Tripadvisor traveller reviews of 10,106 Mumbai restaurants and search by cuisine, price, location, and more.",
+      "scraped_at": "2026-10-17T08:38:06.037640"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous restaurants in Mumbai",
+      "text": "At the Condé Nast Traveller x District Top Restaurant Awards 2025, Mumbai once again claimed the crown with 13 restaurants in the top 50, including the top three spots. At #1 is The Table, Masque at #2, and Papa's at #3. Find the full list of the best restaurants in India here.",
+      "scraped_at": "2026-10-17T08:38:06.037640"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous restaurants in Mumbai",
+      "text": "Dining in Mumbai , Maharashtra: See 2,06,044 Tripadvisor traveller reviews of 10,106 Mumbai restaurants and search by cuisine, price, location, and more.",
+      "scraped_at": "2026-10-17T08:38:06.037640"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous restaurants in Mumbai",
+      "text": "Discover the best restaurants in Mumbai , from fine dining to cool cafes and street food, which mix Indian with international flavours.",
+      "scraped_at": "2026-10-17T08:38:06.037640"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous restaurants in Mumbai",
+      "text": "Discover Mumbai's top restaurants that you shouldn't miss. From iconic eateries to hidden gems, enjoy a range of exceptional dining experiences across the city!",
+      "scraped_at": "2026-10-17T08:38:06.037640"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous restaurants in Mumbai",
+      "text": "From Neuma to Bastian, the best restaurants in Mumbai serve up a delectable combination of style and tasty food, making them the perfect spot for some celebrity spotting too.",
+      "scraped_at": "2026-10-17T08:38:06.037640"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous restaurants in Mumbai",
+      "text": "A guide to Mumbai's best restaurants will incite debate. Mumbaiites will passionately rep their favorite thali place, vada pav stall, and perfect pizza spot, and have an opinion on every new opening—this city has over 20 million people and over 85,000 restaurants , so, yes, there's plenty to talk about, and many places to eat. Mumbai packs in everything. There are tasting menus built ...",
+      "scraped_at": "2026-10-17T08:38:06.037640"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous restaurants in Mumbai",
+      "text": "Discover the top 10 restaurants in Mumbai serving scrumptious dishes and refreshing drinks, combined with the best food offers only through eazydiner.",
+      "scraped_at": "2026-10-17T08:38:06.037640"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous restaurants in Mumbai",
+      "text": "The best food in Mumbai (Bombay), including Maharashtrian cuisine, Irani chai cafes, vegetarian thalis, street food classics like vada pav and other chaat, and the best meals in south Mumbai ...",
+      "scraped_at": "2026-10-17T08:38:06.037640"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous restaurants in Mumbai",
+      "text": "Want a meal to remember? Come to Mumbai ! With as many as 12 restaurants in the top 50, Mumbai beat all other cities at the Condé Nast Traveller's Top Restaurant Awards 2023. Put together, the Mumbai winners form an exciting palette of options: ingredient-forward menus, regional Indian fare served with modern twists, deliciously carby western cuisine, contemporary and classic Japanese fine ...",
+      "scraped_at": "2026-10-17T08:38:06.037640"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous restaurants in Mumbai",
+      "text": "www.tripadvisor.in/Restaurants-g304554-Mumbai_Maharashtra.html",
+      "scraped_at": "2026-10-17T08:38:06.038756"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous restaurants in Mumbai",
+      "text": "www.cntraveller.in/story/the-best-restaurants-in-mumbai-2025-top-restaurant-awards/",
+      "scraped_at": "2026-10-17T08:38:06.038756"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous restaurants in Mumbai",
+      "text": "www.tripadvisor.in/Restaurants-g304554-zfg16556-Mumbai_Maharashtra.html",
+      "scraped_at": "2026-10-17T08:38:06.038756"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous restaurants in Mumbai",
+      "text": "roadbook.com/mumbai/city-guide/best-restaurants-mumbai-india/",
+      "scraped_at": "2026-10-17T08:38:06.038756"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous restaurants in Mumbai",
+      "text": "lbb.in/all/best-restaurants-mumbai/",
+      "scraped_at": "2026-10-17T08:38:06.038756"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous restaurants in Mumbai",
+      "text": "www.architecturaldigest.in/story/10-restaurants-in-mumbai-that-are-celebrity-favourites/",
+      "scraped_at": "2026-10-17T08:38:06.038756"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous restaurants in Mumbai",
+      "text": "www.theinfatuation.com/mumbai/guides/best-restaurants-mumbai",
+      "scraped_at": "2026-10-17T08:38:06.038756"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous restaurants in Mumbai",
+      "text": "www.eazydiner.com/food-trends/the-flavour-circuit-top-10-restaurants-in-mumbai-redefining-mumbais-food-map",
+      "scraped_at": "2026-10-17T08:38:06.038756"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous restaurants in Mumbai",
+      "text": "www.eater.com/maps/best-mumbai-restaurants",
+      "scraped_at": "2026-10-17T08:38:06.038756"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous restaurants in Mumbai",
+      "text": "www.cntraveller.in/story/these-are-the-12-best-restaurants-in-mumbai-right-now-top-restaurant-awards/",
+      "scraped_at": "2026-10-17T08:38:06.038756"
+    }
+  ]
+}

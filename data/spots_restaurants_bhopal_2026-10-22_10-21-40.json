@@ -1,0 +1,482 @@
+{
+  "category": "restaurants",
+  "location": "Bhopal",
+  "sources": [
+    "instagram",
+    "facebook",
+    "google_maps",
+    "venues"
+  ],
+  "scraped_at": "2026-10-22T10:21:40.633075",
+  "total_spots": 36,
+  "spots": [
+    {
+      "rank": 1,
+      "spot": "The Famous Chourasiya Dhaba Restaurant",
+      "category": "restaurants",
+      "location": "Bhopal",
+      "mention_count": 1,
+      "trend_score": 84,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: the famous chourasiya dhaba restaurant (Restaurant) located in Bhopal",
+      "extracted_at": "2026-10-22T10:21:40.610165"
+    },
+    {
+      "rank": 2,
+      "spot": "Narmada Restaurant",
+      "category": "restaurants",
+      "location": "Bhopal",
+      "mention_count": 1,
+      "trend_score": 84,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Narmada Restaurant (Restaurant) located in Bhopal",
+      "extracted_at": "2026-10-22T10:21:40.610165"
+    },
+    {
+      "rank": 3,
+      "spot": "Raj Darbar",
+      "category": "restaurants",
+      "location": "Bhopal",
+      "mention_count": 1,
+      "trend_score": 84,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Raj Darbar (Restaurant) located in Bhopal",
+      "extracted_at": "2026-10-22T10:21:40.610165"
+    },
+    {
+      "rank": 4,
+      "spot": "New Darbar",
+      "category": "restaurants",
+      "location": "Bhopal",
+      "mention_count": 1,
+      "trend_score": 84,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: New Darbar (Restaurant) located in Bhopal",
+      "extracted_at": "2026-10-22T10:21:40.610165"
+    },
+    {
+      "rank": 5,
+      "spot": "Shuddh Barfi House",
+      "category": "restaurants",
+      "location": "Bhopal",
+      "mention_count": 1,
+      "trend_score": 84,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: SHUDDH BARFI HOUSE (Restaurant) located in Bhopal",
+      "extracted_at": "2026-10-22T10:21:40.610165"
+    },
+    {
+      "rank": 6,
+      "spot": "A-One Bhojnalaya",
+      "category": "restaurants",
+      "location": "Bhopal",
+      "mention_count": 1,
+      "trend_score": 84,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: A-One Bhojnalaya (Restaurant) located in Bhopal",
+      "extracted_at": "2026-10-22T10:21:40.610165"
+    },
+    {
+      "rank": 7,
+      "spot": "Daddy'S Kitchen",
+      "category": "restaurants",
+      "location": "Bhopal",
+      "mention_count": 1,
+      "trend_score": 84,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Daddy's Kitchen (Restaurant) located in Bhopal",
+      "extracted_at": "2026-10-22T10:21:40.610165"
+    },
+    {
+      "rank": 8,
+      "spot": "Rajoriya Family Restaurant",
+      "category": "restaurants",
+      "location": "Bhopal",
+      "mention_count": 1,
+      "trend_score": 84,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Rajoriya Family Restaurant (Restaurant) located in Bhopal",
+      "extracted_at": "2026-10-22T10:21:40.610165"
+    },
+    {
+      "rank": 9,
+      "spot": "Evergreen Restaurant",
+      "category": "restaurants",
+      "location": "Bhopal",
+      "mention_count": 1,
+      "trend_score": 84,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Evergreen Restaurant (Restaurant) located in Bhopal",
+      "extracted_at": "2026-10-22T10:21:40.610165"
+    },
+    {
+      "rank": 10,
+      "spot": "Akash Garden",
+      "category": "restaurants",
+      "location": "Bhopal",
+      "mention_count": 1,
+      "trend_score": 84,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Akash garden (Restaurant) located in Bhopal",
+      "extracted_at": "2026-10-22T10:21:40.610165"
+    },
+    {
+      "rank": 11,
+      "spot": "Sakshi Dhaba",
+      "category": "restaurants",
+      "location": "Bhopal",
+      "mention_count": 1,
+      "trend_score": 84,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Sakshi Dhaba (Restaurant) located in Bhopal",
+      "extracted_at": "2026-10-22T10:21:40.610165"
+    },
+    {
+      "rank": 12,
+      "spot": "Lakeview Coffee House",
+      "category": "restaurants",
+      "location": "Bhopal",
+      "mention_count": 1,
+      "trend_score": 84,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Lakeview Coffee House (Cafe) located in Bhopal",
+      "extracted_at": "2026-10-22T10:21:40.610165"
+    },
+    {
+      "rank": 13,
+      "spot": "Cafe Coffee Day",
+      "category": "restaurants",
+      "location": "Bhopal",
+      "mention_count": 1,
+      "trend_score": 84,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Cafe Coffee Day (Cafe) located in Bhopal",
+      "extracted_at": "2026-10-22T10:21:40.610165"
+    },
+    {
+      "rank": 14,
+      "spot": "Chimes Bistro Cafe",
+      "category": "restaurants",
+      "location": "Bhopal",
+      "mention_count": 1,
+      "trend_score": 84,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Chimes Bistro Cafe (Cafe) located in Bhopal",
+      "extracted_at": "2026-10-22T10:21:40.610165"
+    },
+    {
+      "rank": 15,
+      "spot": "Unique Cafe",
+      "category": "restaurants",
+      "location": "Bhopal",
+      "mention_count": 1,
+      "trend_score": 84,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Unique Cafe (Cafe) located in Bhopal",
+      "extracted_at": "2026-10-22T10:21:40.610165"
+    },
+    {
+      "rank": 16,
+      "spot": "Lake Ccd",
+      "category": "restaurants",
+      "location": "Bhopal",
+      "mention_count": 1,
+      "trend_score": 84,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Lake CCD (Cafe) located in Bhopal",
+      "extracted_at": "2026-10-22T10:21:40.610165"
+    },
+    {
+      "rank": 17,
+      "spot": "Fruit Crush Cafe",
+      "category": "restaurants",
+      "location": "Bhopal",
+      "mention_count": 1,
+      "trend_score": 84,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Fruit Crush Cafe (Cafe) located in Bhopal",
+      "extracted_at": "2026-10-22T10:21:40.610165"
+    },
+    {
+      "rank": 18,
+      "spot": "Sweet Tooth Cafe",
+      "category": "restaurants",
+      "location": "Bhopal",
+      "mention_count": 1,
+      "trend_score": 84,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Sweet Tooth Cafe (Cafe) located in Bhopal",
+      "extracted_at": "2026-10-22T10:21:40.610165"
+    },
+    {
+      "rank": 19,
+      "spot": "Rebound Cafe",
+      "category": "restaurants",
+      "location": "Bhopal",
+      "mention_count": 1,
+      "trend_score": 84,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Rebound Cafe (Cafe) located in Bhopal",
+      "extracted_at": "2026-10-22T10:21:40.610165"
+    },
+    {
+      "rank": 20,
+      "spot": "Nescafe",
+      "category": "restaurants",
+      "location": "Bhopal",
+      "mention_count": 1,
+      "trend_score": 84,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: Nescafe (Cafe) located in Bhopal",
+      "extracted_at": "2026-10-22T10:21:40.610165"
+    },
+    {
+      "rank": 21,
+      "spot": "Hidden Cafe",
+      "category": "restaurants",
+      "location": "Bhopal",
+      "mention_count": 1,
+      "trend_score": 84,
+      "sources": [
+        "verified_poi"
+      ],
+      "sample_context": "Verified venue: HIDDEN CAFE (Cafe) located in Bhopal",
+      "extracted_at": "2026-10-22T10:21:40.610165"
+    },
+    {
+      "rank": 22,
+      "spot": "Brothers Cafe",
+      "category": "restaurants",
+      "location": "Bhopal",
+      "mention_count": 2,
+      "trend_score": 59,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "Bhopal, your favourite café is coming closer to you! 🧡🔥\n\nGood food, great vibes & now… NO NEED TO STEP OUT! 👀\n\n🚨 BROTHER...",
+      "extracted_at": "2026-10-22T10:21:40.610165"
+    },
+    {
+      "rank": 23,
+      "spot": "Barbie Cunation",
+      "category": "restaurants",
+      "location": "Bhopal",
+      "mention_count": 2,
+      "trend_score": 58,
+      "sources": [
+        "instagram_ocr"
+      ],
+      "sample_context": "Barbie Cunation...",
+      "extracted_at": "2026-10-22T10:21:40.610165"
+    },
+    {
+      "rank": 24,
+      "spot": "Marhaba Restaurant",
+      "category": "restaurants",
+      "location": "Bhopal",
+      "mention_count": 1,
+      "trend_score": 57,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "Itni quantity, itna zaika 🤯\nBhopal foodies, miss mat karo!\n\n📍 Marhaba Restaurant - C196, BDA Colony, lake breezeapartmen...",
+      "extracted_at": "2026-10-22T10:21:40.610165"
+    },
+    {
+      "rank": 25,
+      "spot": "Anand Nagar Cafe",
+      "category": "restaurants",
+      "location": "Bhopal",
+      "mention_count": 1,
+      "trend_score": 57,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "Bhopal, your favourite café is coming closer to you! 🧡🔥\n\nGood food, great vibes & now… NO NEED TO STEP OUT! 👀\n\n🚨 BROTHER...",
+      "extracted_at": "2026-10-22T10:21:40.610165"
+    },
+    {
+      "rank": 26,
+      "spot": "Cafe Vibes",
+      "category": "restaurants",
+      "location": "Bhopal",
+      "mention_count": 1,
+      "trend_score": 57,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "Bhopal, your favourite café is coming closer to you! 🧡🔥\n\nGood food, great vibes & now… NO NEED TO STEP OUT! 👀\n\n🚨 BROTHER...",
+      "extracted_at": "2026-10-22T10:21:40.610165"
+    },
+    {
+      "rank": 27,
+      "spot": "Cafe Hopping",
+      "category": "restaurants",
+      "location": "Bhopal",
+      "mention_count": 1,
+      "trend_score": 57,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "Bhopal, your favourite café is coming closer to you! 🧡🔥\n\nGood food, great vibes & now… NO NEED TO STEP OUT! 👀\n\n🚨 BROTHER...",
+      "extracted_at": "2026-10-22T10:21:40.610165"
+    },
+    {
+      "rank": 28,
+      "spot": "Cafe Hangout",
+      "category": "restaurants",
+      "location": "Bhopal",
+      "mention_count": 1,
+      "trend_score": 57,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "Bhopal, your favourite café is coming closer to you! 🧡🔥\n\nGood food, great vibes & now… NO NEED TO STEP OUT! 👀\n\n🚨 BROTHER...",
+      "extracted_at": "2026-10-22T10:21:40.610165"
+    },
+    {
+      "rank": 29,
+      "spot": "Cafe Reels",
+      "category": "restaurants",
+      "location": "Bhopal",
+      "mention_count": 1,
+      "trend_score": 57,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "Bhopal, your favourite café is coming closer to you! 🧡🔥\n\nGood food, great vibes & now… NO NEED TO STEP OUT! 👀\n\n🚨 BROTHER...",
+      "extracted_at": "2026-10-22T10:21:40.610165"
+    },
+    {
+      "rank": 30,
+      "spot": "Cafe Aesthetic",
+      "category": "restaurants",
+      "location": "Bhopal",
+      "mention_count": 1,
+      "trend_score": 57,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "Bhopal, your favourite café is coming closer to you! 🧡🔥\n\nGood food, great vibes & now… NO NEED TO STEP OUT! 👀\n\n🚨 BROTHER...",
+      "extracted_at": "2026-10-22T10:21:40.610165"
+    },
+    {
+      "rank": 31,
+      "spot": "Shri Balaji Family Restaurant",
+      "category": "restaurants",
+      "location": "Bhopal",
+      "mention_count": 1,
+      "trend_score": 57,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "🔥 Bhopal Foodies, Friday = offers Day! 🍽️😋\n\nThis Friday, 26 December, get ready for pocket-friendly cravings in Bhopal w...",
+      "extracted_at": "2026-10-22T10:21:40.610165"
+    },
+    {
+      "rank": 32,
+      "spot": "Restaurant Meme",
+      "category": "restaurants",
+      "location": "Bhopal",
+      "mention_count": 1,
+      "trend_score": 57,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "Love life ke chakkar mein poori kitchen delay ho gayi.🙂\n \n📍 15+ outlets across Bhopal\n📦 Now delivering on Zomato & Swigg...",
+      "extracted_at": "2026-10-22T10:21:40.610165"
+    },
+    {
+      "rank": 33,
+      "spot": "Kitchen Chaos",
+      "category": "restaurants",
+      "location": "Bhopal",
+      "mention_count": 1,
+      "trend_score": 57,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "Love life ke chakkar mein poori kitchen delay ho gayi.🙂\n \n📍 15+ outlets across Bhopal\n📦 Now delivering on Zomato & Swigg...",
+      "extracted_at": "2026-10-22T10:21:40.610165"
+    },
+    {
+      "rank": 34,
+      "spot": "Restaurant Humour",
+      "category": "restaurants",
+      "location": "Bhopal",
+      "mention_count": 1,
+      "trend_score": 57,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "Love life ke chakkar mein poori kitchen delay ho gayi.🙂\n \n📍 15+ outlets across Bhopal\n📦 Now delivering on Zomato & Swigg...",
+      "extracted_at": "2026-10-22T10:21:40.610165"
+    },
+    {
+      "rank": 35,
+      "spot": "Cafe Dates",
+      "category": "restaurants",
+      "location": "Bhopal",
+      "mention_count": 1,
+      "trend_score": 57,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "Ever felt like you want to try everything on the menu? 🤤\n\nFrom the cheese-pull on the pizza to the perfect Korean Cheese...",
+      "extracted_at": "2026-10-22T10:21:40.610165"
+    },
+    {
+      "rank": 36,
+      "spot": "City Of Lakes",
+      "category": "restaurants",
+      "location": "Bhopal",
+      "mention_count": 1,
+      "trend_score": 57,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "Ever felt like you want to try everything on the menu? 🤤\n\nFrom the cheese-pull on the pizza to the perfect Korean Cheese...",
+      "extracted_at": "2026-10-22T10:21:40.610165"
+    }
+  ]
+}

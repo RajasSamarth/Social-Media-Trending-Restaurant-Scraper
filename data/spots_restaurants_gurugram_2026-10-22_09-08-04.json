@@ -1,0 +1,13 @@
+{
+  "category": "restaurants",
+  "location": "Gurugram",
+  "sources": [
+    "instagram",
+    "facebook",
+    "google_maps",
+    "google"
+  ],
+  "scraped_at": "2026-10-22T09:08:04.994737",
+  "total_spots": 0,
+  "spots": []
+}

@@ -1,0 +1,58 @@
+{
+  "title": "Social Media Places Scraper Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "category": {
+      "title": "Category",
+      "type": "string",
+      "description": "Spot category to search for (e.g. restaurants, cafes, tourist spots, garba events)",
+      "default": "restaurants",
+      "example": "restaurants"
+    },
+    "location": {
+      "title": "Location",
+      "type": "string",
+      "description": "Target location (e.g. Mumbai, Delhi, Goa, Bangalore, India, World)",
+      "default": "India",
+      "example": "Mumbai"
+    },
+    "sources": {
+      "title": "Sources",
+      "type": "array",
+      "description": "Data sources to scrape. Social-first recommended.",
+      "default": ["instagram", "facebook", "google"],
+      "example": ["instagram", "facebook", "google"],
+      "prefill": ["instagram", "facebook", "google"],
+      "enum": ["venues", "google", "google_maps", "instagram", "facebook", "overpass"],
+      "enumTitles": [
+        "OSM Nominatim & Wikipedia (static POIs)",
+        "Google Trends & Autocomplete",
+        "Google Maps (browser scraping)",
+        "Instagram hashtags & reels (top priority)",
+        "Facebook public posts & check-ins",
+        "OpenStreetMap Overpass API"
+      ]
+    },
+    "pipeline": {
+      "title": "Pipeline",
+      "type": "string",
+      "description": "Pipeline mode. Social-first uses Instagram + Facebook + Google (recommended).",
+      "default": "social",
+      "example": "social",
+      "enum": ["social", "optimized", "google_maps"],
+      "enumTitles": ["Social-first (Instagram + Facebook + Google)", "Optimized (same as social)", "Full pipeline (incl. browser scraping + static POIs)"]
+    },
+    "max_spots": {
+      "title": "Max spots",
+      "type": "integer",
+      "description": "Maximum number of spots to return in results",
+      "default": 50,
+      "example": 50,
+      "minimum": 1,
+      "maximum": 200
+    }
+  },
+  "required": ["category", "location"],
+  "order": ["category", "location", "sources", "pipeline", "max_spots"]
+}

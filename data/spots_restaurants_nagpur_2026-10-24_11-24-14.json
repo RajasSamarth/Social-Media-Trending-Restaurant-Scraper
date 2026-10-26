@@ -1,0 +1,379 @@
+{
+  "category": "restaurants",
+  "location": "Nagpur",
+  "sources": [
+    "instagram",
+    "facebook",
+    "reddit",
+    "google_maps",
+    "google"
+  ],
+  "scraped_at": "2026-10-24T11:24:14.626426",
+  "total_spots": 28,
+  "spots": [
+    {
+      "rank": 1,
+      "spot": "Farmhouse Kitchen Restaurant",
+      "category": "restaurants",
+      "location": "Nagpur",
+      "mention_count": 1,
+      "trend_score": 87,
+      "sources": [
+        "google_maps"
+      ],
+      "sample_context": "Google Maps place: Farmhouse Kitchen Restaurant - Near Ganesh Lawn East Shankar Nagar Ramdaspeth, Bajaj Nagar, Nagpur, Maharashtra 440010 | 4.6 | 14025 (https://www.google.com/maps/place/Farmhouse+Kitchen+Restaurant/data=!4m7!3m6!1s0x3bd4c07d57290f77:0x5bb8a30813899261!8m2!3d21.131145!4d79.064159!16s%2Fg%2F11g8_swgzh!19sChIJdw8pV33A1DsRYZKJEwijuFs?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "extracted_at": "2026-10-24T11:24:14.616783"
+    },
+    {
+      "rank": 2,
+      "spot": "Lucknowala Restaurant",
+      "category": "restaurants",
+      "location": "Nagpur",
+      "mention_count": 1,
+      "trend_score": 85,
+      "sources": [
+        "google_maps"
+      ],
+      "sample_context": "Google Maps place: Lucknowala Restaurant - Shop No. 4, 1st Floor, Poonam Arcade, Residency Rd, Sadar, Nagpur, Maharashtra 440001 | 4.6 | 1450 (https://www.google.com/maps/place/Lucknowala+Restaurant/data=!4m7!3m6!1s0x3bd4c0e394bbffff:0x6f1ea596aa7c39e3!8m2!3d21.159966!4d79.0798827!16s%2Fg%2F11twhzhmxv!19sChIJ__-7lOPA1DsR4zl8qpalHm8?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "extracted_at": "2026-10-24T11:24:14.616783"
+    },
+    {
+      "rank": 3,
+      "spot": "Huboho - Cafe & Eatery",
+      "category": "restaurants",
+      "location": "Nagpur",
+      "mention_count": 1,
+      "trend_score": 85,
+      "sources": [
+        "google_maps"
+      ],
+      "sample_context": "Google Maps place: Huboho - Cafe & Eatery - Plot no. 55, Canal Rd Gokulpeth, Gokulpeth, Nagpur, Maharashtra 440010 | 4.5 | 1331 (https://www.google.com/maps/place/Huboho+-+Cafe+%26+Eatery/data=!4m7!3m6!1s0x3bd4c18f3ea723bf:0x955f5c6b6c21b599!8m2!3d21.1448809!4d79.0577153!16s%2Fg%2F11vynpfk0m!19sChIJvyOnPo_B1DsRmbUhbGtcX5U?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "extracted_at": "2026-10-24T11:24:14.616783"
+    },
+    {
+      "rank": 4,
+      "spot": "Food Junxion - Multi Cuisine Restaurant In",
+      "category": "restaurants",
+      "location": "Nagpur",
+      "mention_count": 1,
+      "trend_score": 85,
+      "sources": [
+        "google_maps"
+      ],
+      "sample_context": "Google Maps place: Food Junxion - Multi Cuisine Restaurant In Nagpur - 4, Wardha Rd, Ajni Square, Samarth Nagar East, Nagpur, Maharashtra 440015 | 4.7 | 574 (https://www.google.com/maps/place/Food+Junxion+-+Multi+Cuisine+Restaurant+In+Nagpur/data=!4m7!3m6!1s0x3bd4bf95e80e1a03:0x302866c06b7f8478!8m2!3d21.1183964!4d79.0724419!16s%2Fg%2F11k9dvrvzg!19sChIJAxoO6JW_1DsReIR_a8BmKDA?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "extracted_at": "2026-10-24T11:24:14.616783"
+    },
+    {
+      "rank": 5,
+      "spot": "Tanjore",
+      "category": "restaurants",
+      "location": "Nagpur",
+      "mention_count": 1,
+      "trend_score": 85,
+      "sources": [
+        "google_maps"
+      ],
+      "sample_context": "Google Maps place: Tanjore - Ground Floor Pathak House, Abhyankar Nagar Rd, Near VNIT, Nagpur, Maharashtra 440010 | 4.1 | 4857 (https://www.google.com/maps/place/Tanjore/data=!4m7!3m6!1s0x3bd4c1b201470a43:0x502c8ea5a3ecef28!8m2!3d21.1268527!4d79.0580054!16s%2Fg%2F11hdjhgv_b!19sChIJQwpHAbLB1DsRKO_so6WOLFA?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "extracted_at": "2026-10-24T11:24:14.616783"
+    },
+    {
+      "rank": 6,
+      "spot": "Tipsy Turk",
+      "category": "restaurants",
+      "location": "Nagpur",
+      "mention_count": 1,
+      "trend_score": 85,
+      "sources": [
+        "google_maps"
+      ],
+      "sample_context": "Google Maps place: Tipsy Turk - 2nd Floor, Buty Building, Tipsy Turk - Rooftop & Bar, Block no. 14, Mount Rd Ext, Sadar, Nagpur, Maharashtra 440001 | 4.3 | 3336 (https://www.google.com/maps/place/Tipsy+Turk/data=!4m7!3m6!1s0x3bd4c141e643b58b:0xf5f4fdca8a4454b4!8m2!3d21.1586187!4d79.0807291!16s%2Fg%2F11txdy4x8z!19sChIJi7VD5kHB1DsRtFREisr99PU?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "extracted_at": "2026-10-24T11:24:14.616783"
+    },
+    {
+      "rank": 7,
+      "spot": "Penthaus Restaurant",
+      "category": "restaurants",
+      "location": "Nagpur",
+      "mention_count": 1,
+      "trend_score": 84,
+      "sources": [
+        "google_maps"
+      ],
+      "sample_context": "Google Maps place: PENTHAUS RESTAURANT - HOTEL BRIJINN, NEAR, St Stand Rd, adjacent to KHURANA TRAVELS, Ganeshpeth Colony, Nagpur, Maharashtra 440018 | 4.5 | 892 (https://www.google.com/maps/place/PENTHAUS+RESTAURANT/data=!4m7!3m6!1s0x3bd4c108254f2e8d:0x75572bf0c864ded6!8m2!3d21.1415457!4d79.096245!16s%2Fg%2F11j_1b5c47!19sChIJjS5PJQjB1DsR1t5kyPArV3U?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "extracted_at": "2026-10-24T11:24:14.616783"
+    },
+    {
+      "rank": 8,
+      "spot": "Spice Theory: Fine Dinning",
+      "category": "restaurants",
+      "location": "Nagpur",
+      "mention_count": 1,
+      "trend_score": 84,
+      "sources": [
+        "google_maps"
+      ],
+      "sample_context": "Google Maps place: Spice Theory: Fine Dinning - Chitnavis Centre, 56, Temple Rd, Dobhi Nagar, Civil Lines, Nagpur, Maharashtra 440001 | 4.6 | 418 (https://www.google.com/maps/place/Spice+Theory:+Fine+Dinning/data=!4m7!3m6!1s0x3bd4c11ceb7b825b:0x19896add977b1518!8m2!3d21.1479976!4d79.0700291!16s%2Fg%2F11mrxybvnr!19sChIJW4J76xzB1DsRGBV7l91qiRk?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "extracted_at": "2026-10-24T11:24:14.616783"
+    },
+    {
+      "rank": 9,
+      "spot": "Tattwam Restaurant",
+      "category": "restaurants",
+      "location": "Nagpur",
+      "mention_count": 1,
+      "trend_score": 84,
+      "sources": [
+        "google_maps"
+      ],
+      "sample_context": "Google Maps place: Tattwam Restaurant - Manomay Plaza, 101, Ramdaspeth, Nagpur, Maharashtra 440010 | 4.1 | 3632 (https://www.google.com/maps/place/Tattwam+Restaurant/data=!4m7!3m6!1s0x3bd4c1fa2339a1f7:0xbdbe66729dfabd8d!8m2!3d21.1325874!4d79.069781!16s%2Fg%2F11m422fwm1!19sChIJ96E5I_rB1DsRjb36nXJmvr0?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "extracted_at": "2026-10-24T11:24:14.616783"
+    },
+    {
+      "rank": 10,
+      "spot": "Mustard Restro Lounge & Bar",
+      "category": "restaurants",
+      "location": "Nagpur",
+      "mention_count": 1,
+      "trend_score": 84,
+      "sources": [
+        "google_maps"
+      ],
+      "sample_context": "Google Maps place: Mustard Restro Lounge & Bar - Vijay arcade, Plot no. 16, N Ambazari Rd, Shankar Nagar, Dharampeth, Nagpur, Maharashtra 440010 | 4.1 | 1982 (https://www.google.com/maps/place/Mustard+Restro+Lounge+%26+Bar/data=!4m7!3m6!1s0x3bd4c0eed8955555:0xd91fb344f8d0ff80!8m2!3d21.1356202!4d79.0592369!16s%2Fg%2F1td4y9h8!19sChIJVVWV2O7A1DsRgP_Q-ESzH9k?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "extracted_at": "2026-10-24T11:24:14.616783"
+    },
+    {
+      "rank": 11,
+      "spot": "Raasta",
+      "category": "restaurants",
+      "location": "Nagpur",
+      "mention_count": 1,
+      "trend_score": 84,
+      "sources": [
+        "google_maps"
+      ],
+      "sample_context": "Google Maps place: Raasta Nagpur - 20th Floor, Ved Solitaire, Cement Rd, Dharampeth Extension, Shivaji Nagar, Nagpur, Maharashtra 440010 | 4.2 | 1468 (https://www.google.com/maps/place/Raasta+Nagpur/data=!4m7!3m6!1s0x3bd4c118e88f8477:0xb1a3edb37d9d4feb!8m2!3d21.1380433!4d79.0583477!16s%2Fg%2F11vf6cn1kv!19sChIJd4SP6BjB1DsR60-dfbPto7E?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "extracted_at": "2026-10-24T11:24:14.616783"
+    },
+    {
+      "rank": 12,
+      "spot": "The Palate",
+      "category": "restaurants",
+      "location": "Nagpur",
+      "mention_count": 1,
+      "trend_score": 84,
+      "sources": [
+        "google_maps"
+      ],
+      "sample_context": "Google Maps place: The Palate - Track, hotel, Traffic Park, Opp Dharampeth school, next to Aditya Hotel, Nagpur, Maharashtra 440010 | 4.4 | 655 (https://www.google.com/maps/place/The+Palate/data=!4m7!3m6!1s0x3bd4c1e07a8b0771:0x92d375b1bc717001!8m2!3d21.137274!4d79.0657954!16s%2Fg%2F11k4w_hhs4!19sChIJcQeLeuDB1DsRAXBxvLF105I?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "extracted_at": "2026-10-24T11:24:14.616783"
+    },
+    {
+      "rank": 13,
+      "spot": "Retreat Cafe And Eatery (Previously Momma’S Cafe)",
+      "category": "restaurants",
+      "location": "Nagpur",
+      "mention_count": 1,
+      "trend_score": 83,
+      "sources": [
+        "google_maps"
+      ],
+      "sample_context": "Google Maps place: Retreat Cafe and Eatery (previously Momma’s Cafe) - Shop No. 3, Plot 43, Central Bazar Road, next to Anna Restaurant, Bajaj Nagar, Nagpur, Maharashtra 440010 | 4.6 | 214 (https://www.google.com/maps/place/Retreat+Cafe+and+Eatery+%28previously+Momma%E2%80%99s+Cafe%29/data=!4m7!3m6!1s0x3bd4c19e347225f1:0x9a86de86e2c04bc4!8m2!3d21.1288652!4d79.058619!16s%2Fg%2F11lm4vcwjj!19sChIJ8SVyNJ7B1DsRxEvA4obehpo?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "extracted_at": "2026-10-24T11:24:14.616783"
+    },
+    {
+      "rank": 14,
+      "spot": "The Grand Cuisines (Tgc)",
+      "category": "restaurants",
+      "location": "Nagpur",
+      "mention_count": 1,
+      "trend_score": 83,
+      "sources": [
+        "google_maps"
+      ],
+      "sample_context": "Google Maps place: The Grand Cuisines (TGC) - Chowk, Bajaj Nagar, Nagpur, Maharashtra 440010 | 4.1 | 1387 (https://www.google.com/maps/place/The+Grand+Cuisines+%28TGC%29/data=!4m7!3m6!1s0x3bd4c1dde62156ad:0xb5452887a6d08f9d!8m2!3d21.1305484!4d79.0630771!16s%2Fg%2F11t5jdxh5z!19sChIJrVYh5t3B1DsRnY_QpocoRbU?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "extracted_at": "2026-10-24T11:24:14.616783"
+    },
+    {
+      "rank": 15,
+      "spot": "Meeting Point- Multi Cuisine Restaurant",
+      "category": "restaurants",
+      "location": "Nagpur",
+      "mention_count": 1,
+      "trend_score": 83,
+      "sources": [
+        "google_maps"
+      ],
+      "sample_context": "Google Maps place: Meeting Point- Multi Cuisine Restaurant - Ground floor Floor, Hotel Centre Point, 24, Central Bazar Road, Ramdaspeth, Nagpur, Maharashtra 440010 | 4.4 | 592 (https://www.google.com/maps/place/Meeting+Point-+Multi+Cuisine+Restaurant/data=!4m7!3m6!1s0x3bd4c08fbfd307fd:0xfe0e5ad0d71f69ee!8m2!3d21.1349043!4d79.0764899!16s%2Fg%2F11hc_v448q!19sChIJ_QfTv4_A1DsR7mkf19BaDv4?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "extracted_at": "2026-10-24T11:24:14.616783"
+    },
+    {
+      "rank": 16,
+      "spot": "Majestic Masala",
+      "category": "restaurants",
+      "location": "Nagpur",
+      "mention_count": 1,
+      "trend_score": 83,
+      "sources": [
+        "google_maps"
+      ],
+      "sample_context": "Google Maps place: Majestic Masala - 37, Central Bazar Road, Farm Land, Ramdaspeth, Nagpur, Maharashtra 440010 | 4.2 | 505 (https://www.google.com/maps/place/Majestic+Masala/data=!4m7!3m6!1s0x3bd4c08fa0055555:0x9c9f086924a96971!8m2!3d21.1338326!4d79.0729393!16s%2Fg%2F11bz0bpcxg!19sChIJVVUFoI_A1DsRcWmpJGkIn5w?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "extracted_at": "2026-10-24T11:24:14.616783"
+    },
+    {
+      "rank": 17,
+      "spot": "Two Joes Gastro Bar",
+      "category": "restaurants",
+      "location": "Nagpur",
+      "mention_count": 1,
+      "trend_score": 80,
+      "sources": [
+        "google_maps"
+      ],
+      "sample_context": "Google Maps place: Two Joes Gastro Bar - 81, Abhyankar Nagar Rd, Abhyankar Nagar, Nagpur, Maharashtra 440010 | 4.4 | 2001 (https://www.google.com/maps/place/Two+Joes+Gastro+Bar/data=!4m7!3m6!1s0x3bd4c15f80954687:0x573be84b9ffbdfe7!8m2!3d21.1263513!4d79.0582341!16s%2Fg%2F11rg0tr0gl!19sChIJh0aVgF_B1DsR59_7n0voO1c?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "extracted_at": "2026-10-24T11:24:14.616783"
+    },
+    {
+      "rank": 18,
+      "spot": "Shivaay Family Restaurant",
+      "category": "restaurants",
+      "location": "Nagpur",
+      "mention_count": 1,
+      "trend_score": 79,
+      "sources": [
+        "google_maps"
+      ],
+      "sample_context": "Google Maps place: Shivaay Family Restaurant - Shivaay Restaurant, opp. Eternity Mall, Variety Square, Civil Lines, Nagpur, Maharashtra 440001 | 4.8 | 164 (https://www.google.com/maps/place/Shivaay+Family+Restaurant/data=!4m7!3m6!1s0x3bd4c1004813e97d:0x76f8cd926c6c8eaa!8m2!3d21.1437912!4d79.0802155!16s%2Fg%2F11n9ttdp34!19sChIJfekTSADB1DsRqo5sbJLN-HY?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "extracted_at": "2026-10-24T11:24:14.616783"
+    },
+    {
+      "rank": 19,
+      "spot": "Anna The Restaurant",
+      "category": "restaurants",
+      "location": "Nagpur",
+      "mention_count": 1,
+      "trend_score": 77,
+      "sources": [
+        "google_maps"
+      ],
+      "sample_context": "Google Maps place: Anna The Restaurant - Shop No.1, Universal Complex, Plot No.43, Central Bazar Road, Bajaj Nagar, Nagpur, Maharashtra 440010 | 3.9 | 962 (https://www.google.com/maps/place/Anna+The+Restaurant/data=!4m7!3m6!1s0x3bd4c07c45555555:0x99c7e28739a4e555!8m2!3d21.128921!4d79.0585644!16s%2Fg%2F1tjtgqws!19sChIJVVVVRXzA1DsRVeWkOYfix5k?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "extracted_at": "2026-10-24T11:24:14.616783"
+    },
+    {
+      "rank": 20,
+      "spot": "Annaaji Saoji Family Restaurant",
+      "category": "restaurants",
+      "location": "Nagpur",
+      "mention_count": 1,
+      "trend_score": 77,
+      "sources": [
+        "google_maps"
+      ],
+      "sample_context": "Google Maps place: Annaaji Saoji Family Restaurant - opposite Sanman lawn, Shankar Nagar, Nagpur - 10, Nagpur, Maharashtra 440010 | 4.9 | 7 (https://www.google.com/maps/place/Annaaji+Saoji+Family+Restaurant/data=!4m7!3m6!1s0x3bd4c15db4e9fbb7:0x180fa4659e55e63f!8m2!3d21.1316304!4d79.0614554!16s%2Fg%2F11zyp9bksw!19sChIJt_vptF3B1DsRP-ZVnmWkDxg?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "extracted_at": "2026-10-24T11:24:14.616783"
+    },
+    {
+      "rank": 21,
+      "spot": "Open House Restaurant",
+      "category": "restaurants",
+      "location": "Nagpur",
+      "mention_count": 1,
+      "trend_score": 77,
+      "sources": [
+        "google_maps"
+      ],
+      "sample_context": "Google Maps place: Open House Restaurant - 63, Central Bazar Road, Bajaj Nagar Square, East Shankar Nagar, Bajaj Nagar, Nagpur, Maharashtra 440010 | 4.0 | 409 (https://www.google.com/maps/place/Open+House+Restaurant/data=!4m7!3m6!1s0x3bd4c07d19c92ecb:0xc0defa4b79c2137f!8m2!3d21.1299679!4d79.0623114!16s%2Fg%2F1hm5t2y0g!19sChIJyy7JGX3A1DsRfxPCeUv63sA?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "extracted_at": "2026-10-24T11:24:14.616783"
+    },
+    {
+      "rank": 22,
+      "spot": "Diamond Green Chilli Restaurant Vv Nagar",
+      "category": "restaurants",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 52,
+      "sources": [
+        "facebook"
+      ],
+      "sample_context": "Facebook page: Diamond Green Chilli Restaurant VV Nagar (https://www.facebook.com/diamond.green.chilli.restaurant.vv.nagar)",
+      "extracted_at": "2026-10-24T11:24:14.616783"
+    },
+    {
+      "rank": 23,
+      "spot": "Calcutta Restaurants",
+      "category": "restaurants",
+      "location": "Nagpur",
+      "mention_count": 3,
+      "trend_score": 48,
+      "sources": [
+        "facebook"
+      ],
+      "sample_context": "Facebook page: Calcutta Restaurants Nagpur (https://www.facebook.com/calcutta.restaurantsnagpur)",
+      "extracted_at": "2026-10-24T11:24:14.616783"
+    },
+    {
+      "rank": 24,
+      "spot": "Nupur Restaurant",
+      "category": "restaurants",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 47,
+      "sources": [
+        "facebook"
+      ],
+      "sample_context": "Facebook page: Nupur Restaurant (https://www.facebook.com/nupur.restaurant)",
+      "extracted_at": "2026-10-24T11:24:14.616783"
+    },
+    {
+      "rank": 25,
+      "spot": "Ashvaryum Restaurant",
+      "category": "restaurants",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 47,
+      "sources": [
+        "facebook"
+      ],
+      "sample_context": "Facebook page: Ashvaryum Restaurant (https://www.facebook.com/ashvaryumrestaurant)",
+      "extracted_at": "2026-10-24T11:24:14.616783"
+    },
+    {
+      "rank": 26,
+      "spot": "Ashtavinayak Restaurants",
+      "category": "restaurants",
+      "location": "Nagpur",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "facebook"
+      ],
+      "sample_context": "Facebook page: Ashtavinayak Restaurants (https://www.facebook.com/ashtavinayak.restaurants)",
+      "extracted_at": "2026-10-24T11:24:14.616783"
+    },
+    {
+      "rank": 27,
+      "spot": "Tandoor Restaurants (Tandoor)",
+      "category": "restaurants",
+      "location": "Nagpur",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "facebook"
+      ],
+      "sample_context": "Facebook page: Tandoor Restaurants (Tandoor) (https://www.facebook.com/tandoor.restaurants)",
+      "extracted_at": "2026-10-24T11:24:14.616783"
+    },
+    {
+      "rank": 28,
+      "spot": "Sfc Restaurants",
+      "category": "restaurants",
+      "location": "Nagpur",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "facebook"
+      ],
+      "sample_context": "Facebook page: Sfc Restaurants (https://www.facebook.com/people/Sfc-Restaurants/61572685312781)",
+      "extracted_at": "2026-10-24T11:24:14.616783"
+    }
+  ]
+}

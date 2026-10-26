@@ -1,0 +1,235 @@
+{
+  "category": "restaurants",
+  "location": "nagpur",
+  "sources": [
+    "google",
+    "instagram",
+    "facebook"
+  ],
+  "scraped_at": "2026-10-17T08:50:08.708258",
+  "total_spots": 17,
+  "spots": [
+    {
+      "rank": 1,
+      "spot": "District",
+      "category": "restaurants",
+      "location": "nagpur",
+      "mention_count": 6,
+      "trend_score": 94,
+      "sources": [
+        "web_trends"
+      ],
+      "sample_context": "Dining in Nagpur , Nagpur District: See 6,315 Tripadvisor traveller reviews of 842 Nagpur restaurants and search by cuis...",
+      "extracted_at": "2026-10-17T08:50:08.697568"
+    },
+    {
+      "rank": 2,
+      "spot": "Fine Dining",
+      "category": "restaurants",
+      "location": "nagpur",
+      "mention_count": 4,
+      "trend_score": 96,
+      "sources": [
+        "web_trends",
+        "google_trends"
+      ],
+      "sample_context": "fine dining restaurants in nagpur",
+      "extracted_at": "2026-10-17T08:50:08.697568"
+    },
+    {
+      "rank": 3,
+      "spot": "Family Price",
+      "category": "restaurants",
+      "location": "nagpur",
+      "mention_count": 2,
+      "trend_score": 78,
+      "sources": [
+        "google_trends"
+      ],
+      "sample_context": "best restaurants in nagpur for family with price",
+      "extracted_at": "2026-10-17T08:50:08.697568"
+    },
+    {
+      "rank": 4,
+      "spot": "Zomato",
+      "category": "restaurants",
+      "location": "nagpur",
+      "mention_count": 2,
+      "trend_score": 78,
+      "sources": [
+        "web_trends"
+      ],
+      "sample_context": "Check out the list of all the best dining restaurants near you in Nagpur . View Menus, Pictures, Ratings, Reviews & book...",
+      "extracted_at": "2026-10-17T08:50:08.697568"
+    },
+    {
+      "rank": 5,
+      "spot": "Local Cuisine",
+      "category": "restaurants",
+      "location": "nagpur",
+      "mention_count": 2,
+      "trend_score": 78,
+      "sources": [
+        "web_trends"
+      ],
+      "sample_context": "Best Restaurants In Nagpur . Top Restaurants Serving Cuisine In Nagpur . Find Out The Best Restaurants For Local Cuisine...",
+      "extracted_at": "2026-10-17T08:50:08.697568"
+    },
+    {
+      "rank": 6,
+      "spot": "Most",
+      "category": "restaurants",
+      "location": "nagpur",
+      "mention_count": 1,
+      "trend_score": 74,
+      "sources": [
+        "google_trends"
+      ],
+      "sample_context": "most popular restaurants in nagpur",
+      "extracted_at": "2026-10-17T08:50:08.697568"
+    },
+    {
+      "rank": 7,
+      "spot": "Birthday Celebration",
+      "category": "restaurants",
+      "location": "nagpur",
+      "mention_count": 1,
+      "trend_score": 74,
+      "sources": [
+        "google_trends"
+      ],
+      "sample_context": "best restaurants in nagpur for birthday celebration",
+      "extracted_at": "2026-10-17T08:50:08.697568"
+    },
+    {
+      "rank": 8,
+      "spot": "Ambience",
+      "category": "restaurants",
+      "location": "nagpur",
+      "mention_count": 1,
+      "trend_score": 74,
+      "sources": [
+        "google_trends"
+      ],
+      "sample_context": "best restaurants in nagpur with good ambience",
+      "extracted_at": "2026-10-17T08:50:08.697568"
+    },
+    {
+      "rank": 9,
+      "spot": "Explore Today",
+      "category": "restaurants",
+      "location": "nagpur",
+      "mention_count": 1,
+      "trend_score": 74,
+      "sources": [
+        "web_trends"
+      ],
+      "sample_context": "Discover the best restaurants in Nagpur for family dining, vegetarian food, Asian cuisine, buffets, and fine dining. Exp...",
+      "extracted_at": "2026-10-17T08:50:08.697568"
+    },
+    {
+      "rank": 10,
+      "spot": "Dining District",
+      "category": "restaurants",
+      "location": "nagpur",
+      "mention_count": 1,
+      "trend_score": 74,
+      "sources": [
+        "web_trends"
+      ],
+      "sample_context": "Best Dining in Nagpur District, Maharashtra: See 6,541 Tripadvisor traveler reviews of 906 Nagpur District restaurants a...",
+      "extracted_at": "2026-10-17T08:50:08.697568"
+    },
+    {
+      "rank": 11,
+      "spot": "View Menus, Pictures",
+      "category": "restaurants",
+      "location": "nagpur",
+      "mention_count": 1,
+      "trend_score": 74,
+      "sources": [
+        "web_trends"
+      ],
+      "sample_context": "Check out the list of all the best dining restaurants near you in Nagpur . View Menus, Pictures, Ratings, Reviews & book...",
+      "extracted_at": "2026-10-17T08:50:08.697568"
+    },
+    {
+      "rank": 12,
+      "spot": "Ratings, Reviews",
+      "category": "restaurants",
+      "location": "nagpur",
+      "mention_count": 1,
+      "trend_score": 74,
+      "sources": [
+        "web_trends"
+      ],
+      "sample_context": "Check out the list of all the best dining restaurants near you in Nagpur . View Menus, Pictures, Ratings, Reviews & book...",
+      "extracted_at": "2026-10-17T08:50:08.697568"
+    },
+    {
+      "rank": 13,
+      "spot": "View Menus",
+      "category": "restaurants",
+      "location": "nagpur",
+      "mention_count": 1,
+      "trend_score": 74,
+      "sources": [
+        "web_trends"
+      ],
+      "sample_context": "Check out the list of all the best dining restaurants near you in Nagpur . View Menus, Pictures, Ratings, Reviews & book...",
+      "extracted_at": "2026-10-17T08:50:08.697568"
+    },
+    {
+      "rank": 14,
+      "spot": "Serving Cuisine",
+      "category": "restaurants",
+      "location": "nagpur",
+      "mention_count": 1,
+      "trend_score": 74,
+      "sources": [
+        "web_trends"
+      ],
+      "sample_context": "Best Restaurants In Nagpur . Top Restaurants Serving Cuisine In Nagpur . Find Out The Best Restaurants For Local Cuisine...",
+      "extracted_at": "2026-10-17T08:50:08.697568"
+    },
+    {
+      "rank": 15,
+      "spot": "Find Out",
+      "category": "restaurants",
+      "location": "nagpur",
+      "mention_count": 1,
+      "trend_score": 74,
+      "sources": [
+        "web_trends"
+      ],
+      "sample_context": "Best Restaurants In Nagpur . Top Restaurants Serving Cuisine In Nagpur . Find Out The Best Restaurants For Local Cuisine...",
+      "extracted_at": "2026-10-17T08:50:08.697568"
+    },
+    {
+      "rank": 16,
+      "spot": "International Flavors",
+      "category": "restaurants",
+      "location": "nagpur",
+      "mention_count": 1,
+      "trend_score": 74,
+      "sources": [
+        "web_trends"
+      ],
+      "sample_context": "Best Restaurants In Nagpur . Top Restaurants Serving Cuisine In Nagpur . Find Out The Best Restaurants For Local Cuisine...",
+      "extracted_at": "2026-10-17T08:50:08.697568"
+    },
+    {
+      "rank": 17,
+      "spot": "Dishes",
+      "category": "restaurants",
+      "location": "nagpur",
+      "mention_count": 1,
+      "trend_score": 74,
+      "sources": [
+        "web_trends"
+      ],
+      "sample_context": "Best Restaurants In Nagpur . Top Restaurants Serving Cuisine In Nagpur . Find Out The Best Restaurants For Local Cuisine...",
+      "extracted_at": "2026-10-17T08:50:08.697568"
+    }
+  ]
+}

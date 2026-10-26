@@ -1,0 +1,548 @@
+{
+  "category": "restaurants",
+  "location": "Nagpur",
+  "sources": [
+    "reddit",
+    "google"
+  ],
+  "scraped_at": "2026-10-24_12-39-44",
+  "count": 64,
+  "records": [
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Nagpur",
+      "query": "best restaurants in nagpur",
+      "rank": 1,
+      "value": 100,
+      "scraped_at": "2026-10-24T12:39:14.537201"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Nagpur",
+      "query": "best restaurants in nagpur for family",
+      "rank": 2,
+      "value": 95,
+      "scraped_at": "2026-10-24T12:39:14.537201"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Nagpur",
+      "query": "best restaurants in nagpur for dinner",
+      "rank": 3,
+      "value": 90,
+      "scraped_at": "2026-10-24T12:39:14.537201"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Nagpur",
+      "query": "best restaurants in nagpur for family dinner",
+      "rank": 4,
+      "value": 85,
+      "scraped_at": "2026-10-24T12:39:14.537201"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Nagpur",
+      "query": "best restaurants in nagpur for couples",
+      "rank": 5,
+      "value": 80,
+      "scraped_at": "2026-10-24T12:39:14.537201"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Nagpur",
+      "query": "best restaurants in nagpur near me",
+      "rank": 6,
+      "value": 75,
+      "scraped_at": "2026-10-24T12:39:14.537201"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Nagpur",
+      "query": "best restaurants in nagpur for lunch",
+      "rank": 7,
+      "value": 70,
+      "scraped_at": "2026-10-24T12:39:14.537201"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Nagpur",
+      "query": "best restaurants in nagpur for birthday celebration",
+      "rank": 8,
+      "value": 65,
+      "scraped_at": "2026-10-24T12:39:14.537201"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Nagpur",
+      "query": "best restaurants in nagpur veg",
+      "rank": 9,
+      "value": 60,
+      "scraped_at": "2026-10-24T12:39:14.537201"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Nagpur",
+      "query": "best restaurants in nagpur reddit",
+      "rank": 10,
+      "value": 55,
+      "scraped_at": "2026-10-24T12:39:14.537201"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Nagpur",
+      "query": "famous restaurants in nagpur",
+      "rank": 1,
+      "value": 100,
+      "scraped_at": "2026-10-24T12:39:14.904030"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Nagpur",
+      "query": "best restaurants in nagpur",
+      "rank": 2,
+      "value": 95,
+      "scraped_at": "2026-10-24T12:39:14.904030"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Nagpur",
+      "query": "best restaurants in nagpur for family",
+      "rank": 3,
+      "value": 90,
+      "scraped_at": "2026-10-24T12:39:14.904030"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Nagpur",
+      "query": "best restaurants in nagpur for dinner",
+      "rank": 4,
+      "value": 85,
+      "scraped_at": "2026-10-24T12:39:14.904030"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Nagpur",
+      "query": "top restaurants in nagpur",
+      "rank": 5,
+      "value": 80,
+      "scraped_at": "2026-10-24T12:39:14.904030"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Nagpur",
+      "query": "best restaurants in nagpur for family dinner",
+      "rank": 6,
+      "value": 75,
+      "scraped_at": "2026-10-24T12:39:14.904030"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Nagpur",
+      "query": "best restaurants in nagpur for couples",
+      "rank": 7,
+      "value": 70,
+      "scraped_at": "2026-10-24T12:39:14.904030"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Nagpur",
+      "query": "best restaurants in nagpur for lunch",
+      "rank": 8,
+      "value": 65,
+      "scraped_at": "2026-10-24T12:39:14.904030"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Nagpur",
+      "query": "famous places to eat in nagpur",
+      "rank": 9,
+      "value": 60,
+      "scraped_at": "2026-10-24T12:39:14.904030"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Nagpur",
+      "query": "best restaurants in nagpur for family with price",
+      "rank": 10,
+      "value": 55,
+      "scraped_at": "2026-10-24T12:39:14.904030"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Nagpur",
+      "query": "top restaurants in nagpur",
+      "rank": 1,
+      "value": 100,
+      "scraped_at": "2026-10-24T12:39:15.276507"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Nagpur",
+      "query": "top restaurants in nagpur for dinner",
+      "rank": 2,
+      "value": 95,
+      "scraped_at": "2026-10-24T12:39:15.276507"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Nagpur",
+      "query": "top restaurants in nagpur for lunch",
+      "rank": 3,
+      "value": 90,
+      "scraped_at": "2026-10-24T12:39:15.276507"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Nagpur",
+      "query": "best restaurants in nagpur",
+      "rank": 4,
+      "value": 85,
+      "scraped_at": "2026-10-24T12:39:15.276507"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Nagpur",
+      "query": "best restaurants in nagpur for family",
+      "rank": 5,
+      "value": 80,
+      "scraped_at": "2026-10-24T12:39:15.276507"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Nagpur",
+      "query": "good restaurants in nagpur",
+      "rank": 6,
+      "value": 75,
+      "scraped_at": "2026-10-24T12:39:15.276507"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Nagpur",
+      "query": "best restaurants in nagpur for family dinner",
+      "rank": 7,
+      "value": 70,
+      "scraped_at": "2026-10-24T12:39:15.276507"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Nagpur",
+      "query": "best restaurants in nagpur for couples",
+      "rank": 8,
+      "value": 65,
+      "scraped_at": "2026-10-24T12:39:15.276507"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Nagpur",
+      "query": "fine dining restaurants in nagpur",
+      "rank": 9,
+      "value": 60,
+      "scraped_at": "2026-10-24T12:39:15.276507"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Nagpur",
+      "query": "best restaurants in nagpur for lunch",
+      "rank": 10,
+      "value": 55,
+      "scraped_at": "2026-10-24T12:39:15.276507"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "must visit restaurants in Nagpur",
+      "query": "must visit restaurants in nagpur",
+      "rank": 1,
+      "value": 100,
+      "scraped_at": "2026-10-24T12:39:15.654173"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Nagpur",
+      "query": "popular restaurants in nagpur",
+      "rank": 1,
+      "value": 100,
+      "scraped_at": "2026-10-24T12:39:16.004206"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Nagpur",
+      "query": "best restaurants in nagpur",
+      "rank": 2,
+      "value": 95,
+      "scraped_at": "2026-10-24T12:39:16.004206"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Nagpur",
+      "query": "best restaurants in nagpur for family",
+      "rank": 3,
+      "value": 90,
+      "scraped_at": "2026-10-24T12:39:16.004206"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Nagpur",
+      "query": "best restaurants in nagpur for dinner",
+      "rank": 4,
+      "value": 85,
+      "scraped_at": "2026-10-24T12:39:16.004206"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Nagpur",
+      "query": "top restaurants in nagpur",
+      "rank": 5,
+      "value": 80,
+      "scraped_at": "2026-10-24T12:39:16.004206"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Nagpur",
+      "query": "famous restaurants in nagpur",
+      "rank": 6,
+      "value": 75,
+      "scraped_at": "2026-10-24T12:39:16.004206"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Nagpur",
+      "query": "best restaurants in nagpur for family dinner",
+      "rank": 7,
+      "value": 70,
+      "scraped_at": "2026-10-24T12:39:16.004206"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Nagpur",
+      "query": "best restaurants in nagpur for couples",
+      "rank": 8,
+      "value": 65,
+      "scraped_at": "2026-10-24T12:39:16.004206"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Nagpur",
+      "query": "best restaurants in nagpur for lunch",
+      "rank": 9,
+      "value": 60,
+      "scraped_at": "2026-10-24T12:39:16.004206"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Nagpur",
+      "query": "best restaurants in nagpur for family with price",
+      "rank": 10,
+      "value": 55,
+      "scraped_at": "2026-10-24T12:39:16.004206"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "trending restaurants in Nagpur",
+      "query": "trending restaurants in nagpur",
+      "rank": 1,
+      "value": 100,
+      "scraped_at": "2026-10-24T12:39:16.379247"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "trending restaurants in Nagpur",
+      "query": "popular restaurants in nagpur",
+      "rank": 2,
+      "value": 95,
+      "scraped_at": "2026-10-24T12:39:16.379247"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "trending restaurants in Nagpur",
+      "query": "most popular restaurants in nagpur",
+      "rank": 3,
+      "value": 90,
+      "scraped_at": "2026-10-24T12:39:16.379247"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous restaurants in Nagpur",
+      "text": "Dining in Nagpur , Nagpur District: See 6,318 Tripadvisor traveller reviews of 842 Nagpur restaurants and search by cuisine, price, location, and more.",
+      "scraped_at": "2026-10-24T12:39:17.372435"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous restaurants in Nagpur",
+      "text": "Best Dining in Nagpur , Nagpur District: See 6,318 Tripadvisor traveler reviews of 842 Nagpur restaurants and search by cuisine, price, location, and more.",
+      "scraped_at": "2026-10-24T12:39:17.372435"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous restaurants in Nagpur",
+      "text": "Discover the best restaurants in Nagpur for family dining, vegetarian food, Asian cuisine, buffets, and fine dining. Explore Nagpur Today's independent 2026 rankings.",
+      "scraped_at": "2026-10-24T12:39:17.372435"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous restaurants in Nagpur",
+      "text": "Best Dinner Restaurants in Nagpur , Nagpur District: Find Tripadvisor traveler reviews of THE BEST Nagpur Dinner Restaurants and search by price, location, and more.",
+      "scraped_at": "2026-10-24T12:39:17.372435"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous restaurants in Nagpur",
+      "text": "Dining in Nagpur District, Maharashtra: See 6,544 Tripadvisor traveller reviews of 906 Nagpur District restaurants and search by cuisine, price, location, and more.",
+      "scraped_at": "2026-10-24T12:39:17.372435"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous restaurants in Nagpur",
+      "text": "Looking for the best places to eat in Nagpur ? Check out our top 20 restaurant picks, featuring a range of delicious dishes and cuisines to suit all tastes.",
+      "scraped_at": "2026-10-24T12:39:17.372435"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous restaurants in Nagpur",
+      "text": "Discover the best dining out options in Nagpur . Check menus, photos, ratings, reviews, and book a table on Zomato for great deals.",
+      "scraped_at": "2026-10-24T12:39:17.372435"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous restaurants in Nagpur",
+      "text": "Check out the list of all the best dining restaurants near you in Nagpur . View Menus, Pictures, Ratings, Reviews & book through Zomato to get various offers.",
+      "scraped_at": "2026-10-24T12:39:17.372435"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous restaurants in Nagpur",
+      "text": "Best Dining in Nagpur , Nagpur District: See 6,315 Tripadvisor traveller reviews of 842 Nagpur restaurants and search by cuisine, price, location, and more.",
+      "scraped_at": "2026-10-24T12:39:17.372435"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous restaurants in Nagpur",
+      "text": "Find best places to eat and drink at in Nagpur and nearby. View menus and photo, read users' reviews and choose a restaurant near you.",
+      "scraped_at": "2026-10-24T12:39:17.372435"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous restaurants in Nagpur",
+      "text": "www.tripadvisor.in/Restaurants-g662323-Nagpur_Nagpur_District_Maharashtra.html",
+      "scraped_at": "2026-10-24T12:39:17.382074"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous restaurants in Nagpur",
+      "text": "www.tripadvisor.com/Restaurants-g662323-Nagpur_Nagpur_District_Maharashtra.html",
+      "scraped_at": "2026-10-24T12:39:17.382074"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous restaurants in Nagpur",
+      "text": "www.nagpurtoday.in/best-restaurants-in-nagpur/",
+      "scraped_at": "2026-10-24T12:39:17.382074"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous restaurants in Nagpur",
+      "text": "www.tripadvisor.com/Restaurants-g662323-zfp58-Nagpur_Nagpur_District_Maharashtra.html",
+      "scraped_at": "2026-10-24T12:39:17.382074"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous restaurants in Nagpur",
+      "text": "www.tripadvisor.in/Restaurants-g11983559-Nagpur_District_Maharashtra.html",
+      "scraped_at": "2026-10-24T12:39:17.382074"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous restaurants in Nagpur",
+      "text": "www.crazymasalafood.com/top-20-best-restaurants-nagpur/",
+      "scraped_at": "2026-10-24T12:39:17.382074"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous restaurants in Nagpur",
+      "text": "www.zomato.com/nagpur/restaurants",
+      "scraped_at": "2026-10-24T12:39:17.382074"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous restaurants in Nagpur",
+      "text": "www.zomato.com/nagpur/dine-out",
+      "scraped_at": "2026-10-24T12:39:17.382074"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous restaurants in Nagpur",
+      "text": "www.tripadvisor.com.my/Restaurants-g662323-Nagpur_Nagpur_District_Maharashtra.html",
+      "scraped_at": "2026-10-24T12:39:17.382074"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous restaurants in Nagpur",
+      "text": "restaurant-guru.in/Nagpur",
+      "scraped_at": "2026-10-24T12:39:17.382074"
+    }
+  ]
+}

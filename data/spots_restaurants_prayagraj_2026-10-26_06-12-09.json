@@ -1,0 +1,210 @@
+{
+  "category": "restaurants",
+  "location": "Prayagraj",
+  "sources": [
+    "instagram",
+    "facebook",
+    "reddit",
+    "google_maps",
+    "google"
+  ],
+  "scraped_at": "2026-10-26T06:12:09.425158",
+  "total_spots": 15,
+  "spots": [
+    {
+      "rank": 1,
+      "spot": "The Art Of Spices (AOS) - A Pure Veg Multicuisine Restaurant",
+      "category": "restaurants",
+      "location": "Prayagraj",
+      "mention_count": 5,
+      "trend_score": 97,
+      "sources": [
+        "google_maps"
+      ],
+      "sample_context": "Google Maps place: The Art of Spices (AOS) - A Pure Veg Multicuisine Restaurant - 07F, Millennium Inn, High Court, 06A, Nyaya Marg, near Hanuman Mandir, Canton, Dhoomanganj, Prayagraj, Uttar Pradesh 211001 | 4.9 | 1838 (https://www.google.com/maps/place/The+Art+of+Spices+%28AOS%29+-+A+Pure+Veg+Multicuisine+Restaurant/data=!4m7!3m6!1s0x399acbe5b5a13f8d:0x775db1c2817e24d4!8m2!3d25.4508426!4d81.8222032!16s%2Fg%2F11flbs48y1!19sChIJjT-hteXLmjkR1CR-gcKxXXc?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "extracted_at": "2026-10-26T06:12:09.413016"
+    },
+    {
+      "rank": 2,
+      "spot": "Makkhan's Veg Restaurant Civil Lines",
+      "category": "restaurants",
+      "location": "Prayagraj",
+      "mention_count": 1,
+      "trend_score": 86,
+      "sources": [
+        "google_maps"
+      ],
+      "sample_context": "Google Maps place: Makkhan's Veg Restaurant Civil lines - 8-9, Tulsiani Grace 25-Edmonston Road, Civil Lines, Prayagraj, Uttar Pradesh 211001 | 4.6 | 7003 (https://www.google.com/maps/place/Makkhan%27s+Veg+Restaurant+Civil+lines/data=!4m7!3m6!1s0x399acb3160a47dbf:0xb3817bb5659b48a1!8m2!3d25.4546046!4d81.8333922!16s%2Fg%2F11f9fbnvd2!19sChIJv32kYDHLmjkRoUibZbV7gbM?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "extracted_at": "2026-10-26T06:12:09.413016"
+    },
+    {
+      "rank": 3,
+      "spot": "Flavours Restaurant | Family Resturant In",
+      "category": "restaurants",
+      "location": "Prayagraj",
+      "mention_count": 1,
+      "trend_score": 83,
+      "sources": [
+        "google_maps"
+      ],
+      "sample_context": "Google Maps place: Flavours Restaurant | Family Resturant In Prayagraj - Hanuman Mandir, Mahatma Gandhi Marg, near High Court, Canton, Dhoomanganj, Prayagraj, Uttar Pradesh 211001 | 4.5 | 171 (https://www.google.com/maps/place/Flavours+Restaurant+%7C+Family+Resturant+In+Prayagraj/data=!4m7!3m6!1s0x399acb5b05305a49:0xe0791208bf6960e7!8m2!3d25.4513528!4d81.8227859!16s%2Fg%2F11vwv3xty2!19sChIJSVowBVvLmjkR52BpvwgSeeA?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "extracted_at": "2026-10-26T06:12:09.413016"
+    },
+    {
+      "rank": 4,
+      "spot": "Methi Dana Restaurant",
+      "category": "restaurants",
+      "location": "Prayagraj",
+      "mention_count": 1,
+      "trend_score": 79,
+      "sources": [
+        "google_maps"
+      ],
+      "sample_context": "Google Maps place: Methi Dana Restaurant - Shop10, 11 & 12, Vinayak Mayank Magnus, Sardar Patel Marg, Civil Lines, Prayagraj, Uttar Pradesh 211001 | 4.5 | 440 (https://www.google.com/maps/place/Methi+Dana+Restaurant/data=!4m7!3m6!1s0x399acb005df97445:0x872505d97795342a!8m2!3d25.4514845!4d81.8344934!16s%2Fg%2F11ytfdydqb!19sChIJRXT5XQDLmjkRKjSVd9kFJYc?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "extracted_at": "2026-10-26T06:12:09.413016"
+    },
+    {
+      "rank": 5,
+      "spot": "Sardaar Ji Dhaba",
+      "category": "restaurants",
+      "location": "Prayagraj",
+      "mention_count": 1,
+      "trend_score": 79,
+      "sources": [
+        "google_maps"
+      ],
+      "sample_context": "Google Maps place: Sardaar Ji Dhaba - Prayagraj - 138C, Mahatma Gandhi Marg, near El Chico, Civil Lines, Prayagraj, Uttar Pradesh 211001 | 4.2 | 1301 (https://www.google.com/maps/place/Sardaar+Ji+Dhaba+-+Prayagraj/data=!4m7!3m6!1s0x399acbc0a2060591:0xf012b98fb584e217!8m2!3d25.4514682!4d81.8330833!16s%2Fg%2F11s110xx00!19sChIJkQUGosDLmjkRF-KEtY-5EvA?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "extracted_at": "2026-10-26T06:12:09.413016"
+    },
+    {
+      "rank": 6,
+      "spot": "El Chico",
+      "category": "restaurants",
+      "location": "Prayagraj",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "​ Hey everyone! I'm looking for a good restaurant or cafe in Prayagraj with really tasty food and a nice ambiance and vegetarian restaurant. Please suggest places that are actually worth visiting and have good food. The budget is flexible. Please don't suggest El Chico, Aryans, or Eden Alimento — I'm looking for something different. Would really appreciate recommendations based on your personal experience! 😄 submitted by to r/Allahabad [link] [comments]",
+      "extracted_at": "2026-10-26T06:12:09.413016"
+    },
+    {
+      "rank": 7,
+      "spot": "Eden Alimento",
+      "category": "restaurants",
+      "location": "Prayagraj",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "​ Hey everyone! I'm looking for a good restaurant or cafe in Prayagraj with really tasty food and a nice ambiance and vegetarian restaurant. Please suggest places that are actually worth visiting and have good food. The budget is flexible. Please don't suggest El Chico, Aryans, or Eden Alimento — I'm looking for something different. Would really appreciate recommendations based on your personal experience! 😄 submitted by to r/Allahabad [link] [comments]",
+      "extracted_at": "2026-10-26T06:12:09.413016"
+    },
+    {
+      "rank": 8,
+      "spot": "Chicken Mandi",
+      "category": "restaurants",
+      "location": "Prayagraj",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "instagram_ocr_llm"
+      ],
+      "sample_context": "Chicken Mandi",
+      "extracted_at": "2026-10-26T06:12:09.413016"
+    },
+    {
+      "rank": 9,
+      "spot": "Jaiswal Restaurants",
+      "category": "restaurants",
+      "location": "Prayagraj",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "facebook"
+      ],
+      "sample_context": "Facebook page: Jaiswal Restaurants Prayagraj (https://www.facebook.com/people/Jaiswal-Restaurants-Prayagraj/61587517768583)",
+      "extracted_at": "2026-10-26T06:12:09.413016"
+    },
+    {
+      "rank": 10,
+      "spot": "Restaurants Naini",
+      "category": "restaurants",
+      "location": "Prayagraj",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "facebook"
+      ],
+      "sample_context": "Facebook page: Restaurants Naini (https://www.facebook.com/people/Restaurants-Naini/pfbid033pMzYDZAre1oHPNpfi2T3qR4UBHH84NdQqX9whsQBwCMY7dEa42ANbqKPevUqKbQl)",
+      "extracted_at": "2026-10-26T06:12:09.413016"
+    },
+    {
+      "rank": 11,
+      "spot": "Starbelly Restaurants",
+      "category": "restaurants",
+      "location": "Prayagraj",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "facebook"
+      ],
+      "sample_context": "Facebook page: Starbelly Restaurants (https://www.facebook.com/people/Starbelly-Restaurants/pfbid02RTQXCVsM7UciP8yG1fHsSVLDh9auhx7r8aUEN3paHuaFDVhws3YMXhkEp3GE1ddDl)",
+      "extracted_at": "2026-10-26T06:12:09.413016"
+    },
+    {
+      "rank": 12,
+      "spot": "Aroma Restaurants",
+      "category": "restaurants",
+      "location": "Prayagraj",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "facebook"
+      ],
+      "sample_context": "Facebook page: Aroma Restaurants (https://www.facebook.com/people/Aroma-Restaurants/pfbid0iZufbZoKZzXsQ5ZmYsQkFjvVtCMPJJAMcL4L4o6FGj2RTHNGSkgAKgPBdbj9FrfYl)",
+      "extracted_at": "2026-10-26T06:12:09.413016"
+    },
+    {
+      "rank": 13,
+      "spot": "Haldi Restaurants",
+      "category": "restaurants",
+      "location": "Prayagraj",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "facebook"
+      ],
+      "sample_context": "Facebook page: Haldi Restaurants (https://www.facebook.com/people/Haldi-Restaurants/pfbid021d2Pf8S7oxd7uErPjkq32vK9szWD9oQDAr4E9CkB16SSPX6pbQjkA7SRUT2Bt3SLl)",
+      "extracted_at": "2026-10-26T06:12:09.413016"
+    },
+    {
+      "rank": 14,
+      "spot": "Radhey Foods",
+      "category": "restaurants",
+      "location": "Prayagraj",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "facebook"
+      ],
+      "sample_context": "Facebook page: Radhey Foods (https://www.facebook.com/radhey.foods.5)",
+      "extracted_at": "2026-10-26T06:12:09.413016"
+    },
+    {
+      "rank": 15,
+      "spot": "Kar Ek Food",
+      "category": "restaurants",
+      "location": "Prayagraj",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "instagram_ocr"
+      ],
+      "sample_context": "Kar Ek Food",
+      "extracted_at": "2026-10-26T06:12:09.413016"
+    }
+  ]
+}

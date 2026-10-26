@@ -1,0 +1,89 @@
+{
+  "name": "social-media-places-scraper",
+  "title": "Social Media Places Scraper",
+  "description": "Scrapes trending places and spots from Instagram, Facebook, Google Trends, and OSM for any category and location. Returns verified physical venues with trend scores.",
+  "version": "1.0.0",
+  "templateId": "python-scraper",
+  "entryPoint": "apify_main.py",
+  "dockerfile": "Dockerfile",
+  "displayName": "Social Media Places Scraper",
+  "descriptionLong": "A multi-source trending places scraper that discovers verified physical establishments from Instagram hashtags, Facebook posts, Google Trends, and OpenStreetMap. Outputs ranked spots with trend scores and source attribution.",
+  "groupId": "scrapers",
+  "categories": ["scraper", "travel", "social-media", "places"],
+  "proxyConfiguration": {
+    "useApifyProxy": true
+  },
+  "networkPackages": ["playwright"],
+  "resources": {
+    "memoryMbytes": 2048
+  },
+  "input": [
+    {
+      "title": "Category",
+      "description": "Spot category to search for (e.g. restaurants, cafes, tourist spots)",
+      "editor": "textfield",
+      "name": "category",
+      "type": "string",
+      "default": "restaurants",
+      "prefill": "restaurants",
+      "example": "restaurants",
+      "sectionTitle": "Search",
+      "sectionOrder": 1,
+      "order": 1
+    },
+    {
+      "title": "Location",
+      "description": "Target location (e.g. Mumbai, Delhi, Goa, Bangalore, India)",
+      "editor": "textfield",
+      "name": "location",
+      "type": "string",
+      "default": "India",
+      "prefill": "India",
+      "example": "Mumbai",
+      "sectionTitle": "Search",
+      "sectionOrder": 1,
+      "order": 2
+    },
+    {
+      "title": "Sources",
+      "description": "Data sources to scrape (social-first recommended)",
+      "editor": "multiselect",
+      "name": "sources",
+      "type": "array",
+      "default": ["instagram", "facebook", "google"],
+      "prefill": ["instagram", "facebook", "google"],
+      "example": ["instagram", "facebook", "google"],
+      "enum": ["venues", "google", "google_maps", "instagram", "facebook", "overpass"],
+      "sectionTitle": "Search",
+      "sectionOrder": 1,
+      "order": 3
+    },
+    {
+      "title": "Pipeline",
+      "description": "Pipeline mode: social (top priority), optimized, or google_maps",
+      "editor": "combobox",
+      "name": "pipeline",
+      "type": "string",
+      "default": "social",
+      "prefill": "social",
+      "example": "social",
+      "enum": ["social", "optimized", "google_maps"],
+      "sectionTitle": "Search",
+      "sectionOrder": 1,
+      "order": 4
+    },
+    {
+      "title": "Max spots",
+      "description": "Maximum number of spots to return",
+      "editor": "number",
+      "name": "max_spots",
+      "type": "integer",
+      "default": 50,
+      "prefill": 50,
+      "example": 50,
+      "sectionTitle": "Output",
+      "sectionOrder": 2,
+      "order": 1
+    }
+  ]
+}

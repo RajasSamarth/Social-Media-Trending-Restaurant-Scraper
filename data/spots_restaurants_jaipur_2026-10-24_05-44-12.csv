@@ -1,0 +1,15 @@
+rank,spot,category,location,trend_score,mention_count,sources,sample_context,extracted_at
+1,Hotel Marc Inn,restaurants,Jaipur,69,1,verified_poi,Verified venue: Hotel Marc Inn (Restaurant) located in Jaipur,2026-10-24T05:44:12.541590
+2,Dengri'S - The Restro Lounge,restaurants,Jaipur,69,1,verified_poi,Verified venue: Dengri's - The Restro Lounge (Restaurant) located in Jaipur,2026-10-24T05:44:12.541590
+3,Restaurant Rzd,restaurants,Jaipur,69,1,verified_poi,Verified venue: Restaurant RZD (Restaurant) located in Jaipur,2026-10-24T05:44:12.541590
+4,Kanha Restaurant,restaurants,Jaipur,69,1,verified_poi,Verified venue: Kanha Restaurant (Restaurant) located in Jaipur,2026-10-24T05:44:12.541590
+5,Gulati Nagari,restaurants,Jaipur,69,1,verified_poi,Verified venue: Gulati Nagari (Restaurant) located in Jaipur,2026-10-24T05:44:12.541590
+6,Tea Time Cafe,restaurants,Jaipur,69,1,verified_poi,Verified venue: TEA TIME CAFE (Cafe) located in Jaipur,2026-10-24T05:44:12.541590
+7,Rajdhani Cafe,restaurants,Jaipur,69,1,verified_poi,Verified venue: Rajdhani Cafe (Cafe) located in Jaipur,2026-10-24T05:44:12.541590
+8,Srash Cafe,restaurants,Jaipur,69,1,verified_poi,Verified venue: SRASH CAFE (Cafe) located in Jaipur,2026-10-24T05:44:12.541590
+9,Roof Top Cafe,restaurants,Jaipur,69,1,verified_poi,Verified venue: roof top cafe (Cafe) located in Jaipur,2026-10-24T05:44:12.541590
+10,Kgn Cafe,restaurants,Jaipur,69,1,verified_poi,Verified venue: kgn cafe (Cafe) located in Jaipur,2026-10-24T05:44:12.541590
+11,Cafe Coffee Day,restaurants,Jaipur,69,1,verified_poi,Verified venue: Cafe Coffee Day (Cafe) located in Jaipur,2026-10-24T05:44:12.541590
+12,Decked Up By Garden Café,restaurants,Jaipur,69,1,verified_poi,Verified venue: Decked Up By Garden Café (Cafe) located in Jaipur,2026-10-24T05:44:12.541590
+13,Sonis Cafe,restaurants,Jaipur,69,1,verified_poi,Verified venue: Sonis Cafe (Cafe) located in Jaipur,2026-10-24T05:44:12.541590
+14,Pink City Treat Cafe,restaurants,Jaipur,69,1,verified_poi,Verified venue: Pink City Treat Cafe (Cafe) located in Jaipur,2026-10-24T05:44:12.541590

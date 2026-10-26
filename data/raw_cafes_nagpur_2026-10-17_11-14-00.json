@@ -1,0 +1,1478 @@
+{
+  "category": "cafes",
+  "location": "Nagpur",
+  "sources": [
+    "venues",
+    "google",
+    "instagram",
+    "facebook"
+  ],
+  "scraped_at": "2026-10-17_11-14-00",
+  "count": 174,
+  "records": [
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Sam'S Cafe",
+      "venue_type": "Cafe",
+      "text": "Verified venue: Sam's Cafe (Cafe) located in Nagpur",
+      "value": 90,
+      "scraped_at": "2026-10-17T11:12:45.169252"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "All About Coffee",
+      "venue_type": "Cafe",
+      "text": "Verified venue: All About Coffee (Cafe) located in Nagpur",
+      "value": 90,
+      "scraped_at": "2026-10-17T11:12:45.169252"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Amrut Chai",
+      "venue_type": "Cafe",
+      "text": "Verified venue: Amrut Chai (Cafe) located in Nagpur",
+      "value": 90,
+      "scraped_at": "2026-10-17T11:12:45.169252"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Cafe Coffee Day",
+      "venue_type": "Cafe",
+      "text": "Verified venue: Cafe Coffee Day (Cafe) located in Nagpur",
+      "value": 90,
+      "scraped_at": "2026-10-17T11:12:45.169252"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Twinklink - The Coffee Hub",
+      "venue_type": "Cafe",
+      "text": "Verified venue: TwinkLink - The Coffee Hub (Cafe) located in Nagpur",
+      "value": 90,
+      "scraped_at": "2026-10-17T11:12:45.169252"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Bouffage Cafe And Bistro",
+      "venue_type": "Cafe",
+      "text": "Verified venue: Bouffage Cafe And Bistro (Cafe) located in Nagpur",
+      "value": 90,
+      "scraped_at": "2026-10-17T11:12:45.169252"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Infusion - Coffee & You",
+      "venue_type": "Cafe",
+      "text": "Verified venue: Infusion - Coffee & You (Cafe) located in Nagpur",
+      "value": 90,
+      "scraped_at": "2026-10-17T11:12:45.169252"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "The Belgian Waffle Co",
+      "venue_type": "Cafe",
+      "text": "Verified venue: The Belgian Waffle Co (Cafe) located in Nagpur",
+      "value": 90,
+      "scraped_at": "2026-10-17T11:12:45.169252"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Icing On The Cake",
+      "venue_type": "Cafe",
+      "text": "Verified venue: Icing on the cake (Cafe) located in Nagpur",
+      "value": 90,
+      "scraped_at": "2026-10-17T11:12:45.169252"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Bombay Chaat",
+      "venue_type": "Cafe",
+      "text": "Verified venue: Bombay Chaat (Cafe) located in Nagpur",
+      "value": 90,
+      "scraped_at": "2026-10-17T11:12:45.169252"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "I Love Momos",
+      "venue_type": "Cafe",
+      "text": "Verified venue: I love momos (Cafe) located in Nagpur",
+      "value": 90,
+      "scraped_at": "2026-10-17T11:12:45.169252"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Sapling'S Cafe",
+      "venue_type": "Cafe",
+      "text": "Verified venue: Sapling's Cafe (Cafe) located in Nagpur",
+      "value": 90,
+      "scraped_at": "2026-10-17T11:12:45.170788"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Cafe Illusions",
+      "venue_type": "Cafe",
+      "text": "Verified venue: Cafe Illusions (Cafe) located in Nagpur",
+      "value": 90,
+      "scraped_at": "2026-10-17T11:12:45.170788"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "22Nd Bridge Coffee Roasters",
+      "venue_type": "Cafe",
+      "text": "Verified venue: 22nd Bridge Coffee Roasters (Cafe) located in Nagpur",
+      "value": 90,
+      "scraped_at": "2026-10-17T11:12:45.170788"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Nh353I",
+      "venue_type": "Cafe",
+      "text": "Verified venue: NH353I (Cafe) located in Nagpur",
+      "value": 90,
+      "scraped_at": "2026-10-17T11:12:45.170788"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Café Coffee Day",
+      "venue_type": "Cafe",
+      "text": "Verified venue: Café Coffee Day (Cafe) located in Nagpur",
+      "value": 90,
+      "scraped_at": "2026-10-17T11:12:45.170788"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Amrutatulya Chaha",
+      "venue_type": "Cafe",
+      "text": "Verified venue: Amrutatulya Chaha (Cafe) located in Nagpur",
+      "value": 90,
+      "scraped_at": "2026-10-17T11:12:45.170788"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Radha Cafe And Restaurant",
+      "venue_type": "Cafe",
+      "text": "Verified venue: Radha cafe and restaurant (Cafe) located in Nagpur",
+      "value": 90,
+      "scraped_at": "2026-10-17T11:12:45.170788"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Meethas Cafe",
+      "venue_type": "Cafe",
+      "text": "Verified venue: Meethas cafe (Cafe) located in Nagpur",
+      "value": 90,
+      "scraped_at": "2026-10-17T11:12:45.170788"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Sugar",
+      "venue_type": "Cafe",
+      "text": "Verified venue: Sugar (Cafe) located in Nagpur",
+      "value": 90,
+      "scraped_at": "2026-10-17T11:12:45.170788"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Capsule Cafe",
+      "venue_type": "Cafe",
+      "text": "Verified venue: Capsule Cafe (Cafe) located in Nagpur",
+      "value": 90,
+      "scraped_at": "2026-10-17T11:12:45.170788"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Sandwich Cafe",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Sandwich Cafe (Restaurant) located in Nagpur",
+      "value": 90,
+      "scraped_at": "2026-10-17T11:12:45.293604"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Maha Chai",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Maha Chai (Restaurant) located in Nagpur",
+      "value": 90,
+      "scraped_at": "2026-10-17T11:12:45.293604"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Chinese Cafe",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Chinese Cafe (Restaurant) located in Nagpur",
+      "value": 90,
+      "scraped_at": "2026-10-17T11:12:45.293604"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Siddhi Cafe",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Siddhi Cafe (Restaurant) located in Nagpur",
+      "value": 90,
+      "scraped_at": "2026-10-17T11:12:45.293604"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Tandoori Villa",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Tandoori Villa (Restaurant) located in Nagpur",
+      "value": 90,
+      "scraped_at": "2026-10-17T11:12:45.293604"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Hotel Indian Tandoori",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Hotel Indian Tandoori (Restaurant) located in Nagpur",
+      "value": 90,
+      "scraped_at": "2026-10-17T11:12:45.293604"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Ghate Restaurant",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Ghate Restaurant (Restaurant) located in Nagpur",
+      "value": 90,
+      "scraped_at": "2026-10-17T11:12:45.293604"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Abhi Restaurant",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Abhi Restaurant (Restaurant) located in Nagpur",
+      "value": 90,
+      "scraped_at": "2026-10-17T11:12:45.293604"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Shrisant Kirpa Family Restaurant",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Shrisant Kirpa Family Restaurant (Restaurant) located in Nagpur",
+      "value": 90,
+      "scraped_at": "2026-10-17T11:12:45.293604"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Shrinath Farsan",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Shrinath Farsan (Restaurant) located in Nagpur",
+      "value": 90,
+      "scraped_at": "2026-10-17T11:12:45.293604"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Shashi'S Barbeque Kitchen",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Shashi's Barbeque Kitchen (Restaurant) located in Nagpur",
+      "value": 90,
+      "scraped_at": "2026-10-17T11:12:45.294711"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Jagdish Restaurant & Mess",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Jagdish Restaurant & Mess (Restaurant) located in Nagpur",
+      "value": 90,
+      "scraped_at": "2026-10-17T11:12:45.295027"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Gokul Brindaban South Indian",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Gokul Brindaban South Indian (Restaurant) located in Nagpur",
+      "value": 90,
+      "scraped_at": "2026-10-17T11:12:45.295027"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Fiona Restaurant",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Fiona Restaurant (Restaurant) located in Nagpur",
+      "value": 90,
+      "scraped_at": "2026-10-17T11:12:45.295027"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Amaira Atharvam",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Amaira Atharvam (Restaurant) located in Nagpur",
+      "value": 90,
+      "scraped_at": "2026-10-17T11:12:45.295027"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Calcutta Rolls",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Calcutta Rolls (Restaurant) located in Nagpur",
+      "value": 90,
+      "scraped_at": "2026-10-17T11:12:45.295027"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Hungry Puttar Restaurant",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: HUNGRY PUTTAR RESTAURANT (Restaurant) located in Nagpur",
+      "value": 90,
+      "scraped_at": "2026-10-17T11:12:45.295027"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Cafe-Holics",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: CAFE-HOLICS (Restaurant) located in Nagpur",
+      "value": 90,
+      "scraped_at": "2026-10-17T11:12:45.295027"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Cluckers",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Cluckers (Restaurant) located in Nagpur",
+      "value": 90,
+      "scraped_at": "2026-10-17T11:12:45.295027"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Shreeji Thali",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Shreeji Thali (Restaurant) located in Nagpur",
+      "value": 90,
+      "scraped_at": "2026-10-17T11:12:45.295027"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Uttar Dakshin",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Uttar Dakshin (Restaurant) located in Nagpur",
+      "value": 90,
+      "scraped_at": "2026-10-17T11:12:45.295027"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Gayatri Bhojanalaya",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Gayatri Bhojanalaya (Restaurant) located in Nagpur",
+      "value": 90,
+      "scraped_at": "2026-10-17T11:12:45.295027"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Punjabi Dhaba",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Punjabi Dhaba (Restaurant) located in Nagpur",
+      "value": 90,
+      "scraped_at": "2026-10-17T11:12:45.338048"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Dashmesh Dhaba",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Dashmesh Dhaba (Restaurant) located in Nagpur",
+      "value": 90,
+      "scraped_at": "2026-10-17T11:12:45.338048"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Rajkamal Dhaba",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Rajkamal Dhaba (Restaurant) located in Nagpur",
+      "value": 90,
+      "scraped_at": "2026-10-17T11:12:45.338048"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Khalsa Dhaba",
+      "venue_type": "Hotel",
+      "text": "Verified venue: Khalsa Dhaba (Hotel) located in Nagpur",
+      "value": 90,
+      "scraped_at": "2026-10-17T11:12:45.338048"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Savji Dhaba And Bhojanalaya",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Savji Dhaba and Bhojanalaya (Restaurant) located in Nagpur",
+      "value": 90,
+      "scraped_at": "2026-10-17T11:12:45.338048"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Ashu Da Dhaba Family Restaurant",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Ashu Da Dhaba Family Restaurant (Restaurant) located in Nagpur",
+      "value": 90,
+      "scraped_at": "2026-10-17T11:12:45.338048"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "Adwani Dhaba",
+      "venue_type": "Restaurant",
+      "text": "Verified venue: Adwani Dhaba (Restaurant) located in Nagpur",
+      "value": 90,
+      "scraped_at": "2026-10-17T11:12:45.339079"
+    },
+    {
+      "source": "verified_poi",
+      "type": "place_venue",
+      "spot": "New Punjabi Khalsa Dhaba",
+      "venue_type": "Hotel",
+      "text": "Verified venue: New Punjabi Khalsa Dhaba (Hotel) located in Nagpur",
+      "value": 90,
+      "scraped_at": "2026-10-17T11:12:45.339079"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best cafes in Nagpur",
+      "query": "best cafes in nagpur",
+      "rank": 1,
+      "value": 100,
+      "scraped_at": "2026-10-17T11:12:45.583367"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best cafes in Nagpur",
+      "query": "best cafes in nagpur for couples",
+      "rank": 2,
+      "value": 95,
+      "scraped_at": "2026-10-17T11:12:45.583367"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best cafes in Nagpur",
+      "query": "best cafes in nagpur for friends",
+      "rank": 3,
+      "value": 90,
+      "scraped_at": "2026-10-17T11:12:45.583367"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best cafes in Nagpur",
+      "query": "best cafes in nagpur near me",
+      "rank": 4,
+      "value": 85,
+      "scraped_at": "2026-10-17T11:12:45.583367"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best cafes in Nagpur",
+      "query": "best cafes in nagpur for birthday",
+      "rank": 5,
+      "value": 80,
+      "scraped_at": "2026-10-17T11:12:45.583367"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best cafes in Nagpur",
+      "query": "best cafes in nagpur dharampeth",
+      "rank": 6,
+      "value": 75,
+      "scraped_at": "2026-10-17T11:12:45.583367"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best cafes in Nagpur",
+      "query": "best cafes in nagpur for birthday celebration",
+      "rank": 7,
+      "value": 70,
+      "scraped_at": "2026-10-17T11:12:45.583367"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best cafes in Nagpur",
+      "query": "best cafes in nagpur reddit",
+      "rank": 8,
+      "value": 65,
+      "scraped_at": "2026-10-17T11:12:45.583367"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best cafes in Nagpur",
+      "query": "best cafes in nagpur for date",
+      "rank": 9,
+      "value": 60,
+      "scraped_at": "2026-10-17T11:12:45.583367"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best cafes in Nagpur",
+      "query": "best cafes in nagpur open now",
+      "rank": 10,
+      "value": 55,
+      "scraped_at": "2026-10-17T11:12:45.583367"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous cafes in Nagpur",
+      "query": "famous cafes in nagpur",
+      "rank": 1,
+      "value": 100,
+      "scraped_at": "2026-10-17T11:12:45.942654"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous cafes in Nagpur",
+      "query": "best cafes in nagpur",
+      "rank": 2,
+      "value": 95,
+      "scraped_at": "2026-10-17T11:12:45.942654"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous cafes in Nagpur",
+      "query": "famous restaurants in nagpur",
+      "rank": 3,
+      "value": 90,
+      "scraped_at": "2026-10-17T11:12:45.942654"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous cafes in Nagpur",
+      "query": "best cafes in nagpur for couples",
+      "rank": 4,
+      "value": 85,
+      "scraped_at": "2026-10-17T11:12:45.942654"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous cafes in Nagpur",
+      "query": "nice cafes in nagpur",
+      "rank": 5,
+      "value": 80,
+      "scraped_at": "2026-10-17T11:12:45.942654"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous cafes in Nagpur",
+      "query": "best cafes in nagpur for friends",
+      "rank": 6,
+      "value": 75,
+      "scraped_at": "2026-10-17T11:12:45.942654"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous cafes in Nagpur",
+      "query": "famous coffee in nagpur",
+      "rank": 7,
+      "value": 70,
+      "scraped_at": "2026-10-17T11:12:45.942654"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous cafes in Nagpur",
+      "query": "popular cafes in nagpur",
+      "rank": 8,
+      "value": 65,
+      "scraped_at": "2026-10-17T11:12:45.942654"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous cafes in Nagpur",
+      "query": "cool cafes in nagpur",
+      "rank": 9,
+      "value": 60,
+      "scraped_at": "2026-10-17T11:12:45.942654"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous cafes in Nagpur",
+      "query": "best cafes in nagpur near me",
+      "rank": 10,
+      "value": 55,
+      "scraped_at": "2026-10-17T11:12:45.942654"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top cafes in Nagpur",
+      "query": "top cafes in nagpur",
+      "rank": 1,
+      "value": 100,
+      "scraped_at": "2026-10-17T11:12:46.306588"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top cafes in Nagpur",
+      "query": "best cafes in nagpur",
+      "rank": 2,
+      "value": 95,
+      "scraped_at": "2026-10-17T11:12:46.309658"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top cafes in Nagpur",
+      "query": "top restaurants in nagpur",
+      "rank": 3,
+      "value": 90,
+      "scraped_at": "2026-10-17T11:12:46.309658"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top cafes in Nagpur",
+      "query": "famous cafes in nagpur",
+      "rank": 4,
+      "value": 85,
+      "scraped_at": "2026-10-17T11:12:46.309658"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top cafes in Nagpur",
+      "query": "best cafes in nagpur for couples",
+      "rank": 5,
+      "value": 80,
+      "scraped_at": "2026-10-17T11:12:46.309658"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top cafes in Nagpur",
+      "query": "nice cafes in nagpur",
+      "rank": 6,
+      "value": 75,
+      "scraped_at": "2026-10-17T11:12:46.309658"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top cafes in Nagpur",
+      "query": "top restaurants in nagpur for dinner",
+      "rank": 7,
+      "value": 70,
+      "scraped_at": "2026-10-17T11:12:46.309658"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top cafes in Nagpur",
+      "query": "best cafes in nagpur for friends",
+      "rank": 8,
+      "value": 65,
+      "scraped_at": "2026-10-17T11:12:46.309658"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top cafes in Nagpur",
+      "query": "cool cafes in nagpur",
+      "rank": 9,
+      "value": 60,
+      "scraped_at": "2026-10-17T11:12:46.309658"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top cafes in Nagpur",
+      "query": "best cafes in nagpur near me",
+      "rank": 10,
+      "value": 55,
+      "scraped_at": "2026-10-17T11:12:46.309658"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "must visit cafes in Nagpur",
+      "query": "must visit cafes in nagpur",
+      "rank": 1,
+      "value": 100,
+      "scraped_at": "2026-10-17T11:12:46.662175"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "must visit cafes in Nagpur",
+      "query": "must visit restaurants in nagpur",
+      "rank": 2,
+      "value": 95,
+      "scraped_at": "2026-10-17T11:12:46.662175"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "must visit cafes in Nagpur",
+      "query": "must try cafes in nagpur",
+      "rank": 3,
+      "value": 90,
+      "scraped_at": "2026-10-17T11:12:46.662175"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular cafes in Nagpur",
+      "query": "top cafes in nagpur",
+      "rank": 1,
+      "value": 100,
+      "scraped_at": "2026-10-17T11:12:47.018685"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular cafes in Nagpur",
+      "query": "famous cafes in nagpur",
+      "rank": 2,
+      "value": 95,
+      "scraped_at": "2026-10-17T11:12:47.018685"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular cafes in Nagpur",
+      "query": "top 10 cafes in nagpur",
+      "rank": 3,
+      "value": 90,
+      "scraped_at": "2026-10-17T11:12:47.018685"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular cafes in Nagpur",
+      "query": "roof top cafes in nagpur",
+      "rank": 4,
+      "value": 85,
+      "scraped_at": "2026-10-17T11:12:47.018685"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular cafes in Nagpur",
+      "query": "top rated cafes in nagpur",
+      "rank": 5,
+      "value": 80,
+      "scraped_at": "2026-10-17T11:12:47.018685"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "trending cafes in Nagpur",
+      "query": "trending cafes in nagpur",
+      "rank": 1,
+      "value": 100,
+      "scraped_at": "2026-10-17T11:12:47.378007"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "trending cafes in Nagpur",
+      "query": "popular cafes in nagpur",
+      "rank": 2,
+      "value": 95,
+      "scraped_at": "2026-10-17T11:12:47.378007"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "trending cafes in Nagpur",
+      "query": "trending restaurants in nagpur",
+      "rank": 3,
+      "value": 90,
+      "scraped_at": "2026-10-17T11:12:47.378007"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous cafes in Nagpur",
+      "text": "Best Cafés in Nagpur , Nagpur District: Find Tripadvisor traveller reviews of Nagpur Cafés and search by price, location, and more.",
+      "scraped_at": "2026-10-17T11:12:48.321209"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous cafes in Nagpur",
+      "text": "Best Cafés in Nagpur District, Maharashtra: Find Tripadvisor traveller reviews of Nagpur District Cafés and search by price, location, and more.",
+      "scraped_at": "2026-10-17T11:12:48.321209"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous cafes in Nagpur",
+      "text": "Looking for a place to relax or catch up with friends? Find a cozy spot to unwind and enjoy great food from this carefully curated list of best cafes in Nagpur .",
+      "scraped_at": "2026-10-17T11:12:48.321209"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous cafes in Nagpur",
+      "text": "Experience the aesthetic ambiance and delicious food of the top 20 cafes in Nagpur located near Burdi and Shankar Nagar, perfect for a chill hangout spot.",
+      "scraped_at": "2026-10-17T11:12:48.321209"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous cafes in Nagpur",
+      "text": "Discover the best cafes in Nagpur for coffee, breakfast, work, and ambience. Explore Nagpur Today's independent 2026 ranking of the city's top coffee destinations.",
+      "scraped_at": "2026-10-17T11:12:48.321209"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous cafes in Nagpur",
+      "text": "Nagpur's caf é scene continues to grow, offering a mix of specialty coffee, modern ambience, and unique concepts. Based on popularity, consistency, and customer experience, here are the Top 5 Cafes in Nagpur worth visiting. 1. Corridor Seven Coffee Roasters A pioneer in Nagpur's specialty coffee movement, Corridor Seven Coffee Roasters is known for ethically sourced beans, expert brewing ...",
+      "scraped_at": "2026-10-17T11:12:48.321209"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous cafes in Nagpur",
+      "text": "Find the best cafes in Nagpur — perfect for coffee dates, work sessions, and hangouts. Wifi, ambiance, menu highlights, and prices.",
+      "scraped_at": "2026-10-17T11:12:48.321209"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous cafes in Nagpur",
+      "text": "Best 2 Out of 241 Cafes & Party Places in Nagpur Are you looking for the best cafes in Nagpur for your upcoming Wedding, Birthday Party, Corporate Party, Anniversaries? VenueLook helps you discover and compare top cafes in Nagpur based on your event requirements, location, guest capacity, budget, and preferred facilities.",
+      "scraped_at": "2026-10-17T11:12:48.321209"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous cafes in Nagpur",
+      "text": "Nagpur is a famous city in Maharashtra, not only for its culture, tradition, heritage and history but also for its mouth-watering cuisine. Destination cuisine is one of the main contents of research and analysis of the historical background of the province.",
+      "scraped_at": "2026-10-17T11:12:48.321209"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous cafes in Nagpur",
+      "text": "Discover the best cafes in Nagpur offering delicious coffee, cozy ambience, and great places to relax with friends and family over a meal.",
+      "scraped_at": "2026-10-17T11:12:48.321209"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous cafes in Nagpur",
+      "text": "www.tripadvisor.in/Restaurants-g662323-c8-Nagpur_Nagpur_District_Maharashtra.html",
+      "scraped_at": "2026-10-17T11:12:48.324247"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous cafes in Nagpur",
+      "text": "www.tripadvisor.com/Restaurants-g11983559-c8-Nagpur_District_Maharashtra.html",
+      "scraped_at": "2026-10-17T11:12:48.324247"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous cafes in Nagpur",
+      "text": "www.zomato.com/nagpur/great-cafes",
+      "scraped_at": "2026-10-17T11:12:48.324247"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous cafes in Nagpur",
+      "text": "www.crazymasalafood.com/top-20-aesthetic-cafes-of-nagpur-near-burdi-and-shankar-nagar/",
+      "scraped_at": "2026-10-17T11:12:48.324247"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous cafes in Nagpur",
+      "text": "www.nagpurtoday.in/best-cafes-in-nagpur-2026-our-independent-ranking-based-on-reviews-coffee-quality-ambience-customer-experience/",
+      "scraped_at": "2026-10-17T11:12:48.324247"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous cafes in Nagpur",
+      "text": "kaapfi90s.com/top-5-cafes-in-nagpur-updated-2026",
+      "scraped_at": "2026-10-17T11:12:48.324247"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous cafes in Nagpur",
+      "text": "www.dinecard.in/discover/top-10-cafes-in-nagpur",
+      "scraped_at": "2026-10-17T11:12:48.324247"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous cafes in Nagpur",
+      "text": "www.venuelook.com/nagpur/cafes",
+      "scraped_at": "2026-10-17T11:12:48.324247"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous cafes in Nagpur",
+      "text": "ournagpur.com/top-13-cafes-of-nagpur/",
+      "scraped_at": "2026-10-17T11:12:48.324247"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous cafes in Nagpur",
+      "text": "www.stanzaliving.com/blog/best-cafes-in-nagpur",
+      "scraped_at": "2026-10-17T11:12:48.324247"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "nagpurcafes",
+      "text": "prasidhahaha's profile picture",
+      "tag_description": "Watch short videos about nagpurcafes from people around the world.",
+      "scraped_at": "2026-10-17T11:13:06.717202"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "nagpurcafes",
+      "text": "We tried finding the most loved coffee at Piccolo ☕✨\n\nWhat we found instead? From frappes and lattes to cold brews, everyone has a different favourite. And honestly, we're not complaining.\n\nDrop your go-to Piccolo order below 👇\n.\n.\n.\n.\n.\n.\n[ Favourite coffee, coffee lovers, Nagpur cafes, Nagpur foodies, Nagpur eats, Piccolo, Best Cafe in Nagpur, The Brewed Leaf, best coffee in Nagpur]",
+      "tag_description": "Watch short videos about nagpurcafes from people around the world.",
+      "scraped_at": "2026-10-17T11:13:06.717202"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "nagpurcafes",
+      "text": "piccolobytbl's profile picture",
+      "tag_description": "Watch short videos about nagpurcafes from people around the world.",
+      "scraped_at": "2026-10-17T11:13:06.717202"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "nagpurcafes",
+      "text": "Nagpur Cafes are KILLING IT! 💯 \n\nThis is @betwynbycheckers 💪\n\n📍 PLOT NO. 1, opposite LIT COLLEGE, KINKHEDE LAYOUT, Bharatnagar, Nagpur, Maharashtra 440010\n.\n.\n.\n.\n.\n#cafes #newcafes #cafereview #foodreview #foodblogging",
+      "tag_description": "Watch short videos about nagpurcafes from people around the world.",
+      "scraped_at": "2026-10-17T11:13:06.717202"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "nagpurcafes",
+      "text": "siddhant.haste's profile picture",
+      "tag_description": "Watch short videos about nagpurcafes from people around the world.",
+      "scraped_at": "2026-10-17T11:13:06.717202"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "nagpurcafes",
+      "text": "Reviews !! \n\n[coffea foods, coffea Nagpur , Nagpur cafes , cafe in nagpur, combo offer in nagpur, affordable cafe in nagpur \n\n#coffea #nagpurfoodblogger #nagpurblogger #nagpurfoodies",
+      "tag_description": "Watch short videos about nagpurcafes from people around the world.",
+      "scraped_at": "2026-10-17T11:13:06.717202"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "nagpurcafes",
+      "text": "coffea_nagpur's profile picture",
+      "tag_description": "Watch short videos about nagpurcafes from people around the world.",
+      "scraped_at": "2026-10-17T11:13:06.717202"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "nagpurcafes",
+      "text": "Some people have a coffee order.\nOur regulars have a signature order. ☕️🤎\n\nBecause at Collective, we already know what you’re having. 👀\n\n[Collective Coffee House, Collective Coffee House Nagpur, coffee shop Nagpur, cafes in Nagpur, best cafe in Nagpur, Nagpur cafes, Nagpur coffee, coffee lovers Nagpur, cafe regulars]",
+      "tag_description": "Watch short videos about nagpurcafes from people around the world.",
+      "scraped_at": "2026-10-17T11:13:06.717202"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "nagpurcafes",
+      "text": "collectivecoffeehouse_'s profile picture",
+      "tag_description": "Watch short videos about nagpurcafes from people around the world.",
+      "scraped_at": "2026-10-17T11:13:06.717202"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "nagpurcafes",
+      "text": "One word for @at_co.so — straight from the people who make it what it is.✨\r\n\nReservations at +91 808 084 8178!☎️\r\n\n(Coso Nagpur, restaurant in Nagpur, best restaurants Nagpur, Nagpur food scene, Nagpur cafes, people of Coso, restaurant team vibes,\r\nhospitality stories, behind the scenes restaurant, restaurant staff stories, team behind the scenes, food & people, culture driven Restaurant, cafe culture Nagpur, warm hospitality, Nagpur dining, dine in Nagpur, local favourites Nagpur, restaurant li",
+      "tag_description": "Watch short videos about nagpurcafes from people around the world.",
+      "scraped_at": "2026-10-17T11:13:06.717202"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "nagpurcafes",
+      "text": "at_co.so's profile picture",
+      "tag_description": "Watch short videos about nagpurcafes from people around the world.",
+      "scraped_at": "2026-10-17T11:13:06.717202"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "nagpurcafes",
+      "text": "POV: Marketing never takes a day off 😝\n\n[brewin Cafe , Nagpur Cafes , Coffe lovers, dessert lovers, Nagpur Cafe,] \n\n#nagpurcafes #nagpurcity #nagpurfoodies",
+      "tag_description": "Watch short videos about nagpurcafes from people around the world.",
+      "scraped_at": "2026-10-17T11:13:06.717202"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "nagpurcafes",
+      "text": "brewincafe_nagpur's profile picture",
+      "tag_description": "Watch short videos about nagpurcafes from people around the world.",
+      "scraped_at": "2026-10-17T11:13:06.717202"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "nagpurcafes",
+      "text": "Comment \"Location\" 📍to Get exact location of this place ✨🫶\n\nThere is a new pretty Cafe in Nagpur the place name is lush house in between which is located near RBI square Sadar,\nI love the vibe there the staff is very sweet, food was very nice the menu is very vast , all over I love the experience  and I would highly recommend everyone to go there and enjoyed Vibe of the cafe, the owner told us that view in the morning is one of the best thing so you can also visit there for breakfast \n\n#nagpur #",
+      "tag_description": "Watch short videos about nagpurcafes from people around the world.",
+      "scraped_at": "2026-10-17T11:13:06.717202"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "nagpurcafes",
+      "text": "that.nagpurgirl's profile picture",
+      "tag_description": "Watch short videos about nagpurcafes from people around the world.",
+      "scraped_at": "2026-10-17T11:13:06.717202"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "nagpurcafes",
+      "text": "When the weather calls for a good coffee 😍\n\n⁠#nagpurrain #nagpur #coffee #trending #nagpurcafe\n\nNagpur rain, Monsoon in Nagpur, Rainy day in Nagpur, Nagpur coffee places, Nagpur cafes, Nagpur aesthetic, Romanticizing rainy days, Cozy monsoon vibes, Rainy day aesthetic, Slow living aesthetic, Cozy aesthetic reel, POV rainy day, Hot coffee in the rain, Coffee and rain mood, Rainy coffee date, Monsoon coffee cravings, Coffee aesthetic, Cozy cafe moments NagpurRains CoffeeInTheRain RainyDayVibes Mon",
+      "tag_description": "Watch short videos about nagpurcafes from people around the world.",
+      "scraped_at": "2026-10-17T11:13:06.717202"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "nagpurcafes",
+      "text": "saniasspace's profile picture",
+      "tag_description": "Watch short videos about nagpurcafes from people around the world.",
+      "scraped_at": "2026-10-17T11:13:06.717202"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "nagpurcafes",
+      "text": "Location at the end!Ppl w* sweet tooth[cozy cafe, aesthetic brunch, slow mornings, food reels, coffee dates, Nagpur cafes, Nagpur food, Mexican restaurant in Nagpur]#BrunchDiaries#CafeDateVibes#CafeHopping#Nagpurfood#nagpurcafes",
+      "tag_description": "Watch short videos about nagpurcafes from people around the world.",
+      "scraped_at": "2026-10-17T11:13:06.717202"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "nagpurcafes",
+      "text": "chetnaspov's profile picture",
+      "tag_description": "Watch short videos about nagpurcafes from people around the world.",
+      "scraped_at": "2026-10-17T11:13:06.717202"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "nagpurcafes",
+      "text": "private cabin wala cafe perfect hai ☕🍕\n\nCouple time ho ya birthday celebration 🎂\nparty hall bhi available hai sirf ₹2000 mein with free decoration cake and 5 starter ✨\n\n[Million Dollar Cafe, Fhutala cafe, private cabin cafe, couple cafe Nagpur, romantic cafe Nagpur, birthday celebration Nagpur, party hall Nagpur, Nagpur cafes, thin crust pizza, chai maggi cafe]\n\n#nagpurcafe \n#fhutala \n#couplecafe \n#privatecabin \n#nagpurfood",
+      "tag_description": "Watch short videos about nagpurcafes from people around the world.",
+      "scraped_at": "2026-10-17T11:13:06.717202"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "nagpurcafes",
+      "text": "_aish_journey_'s profile picture",
+      "tag_description": "Watch short videos about nagpurcafes from people around the world.",
+      "scraped_at": "2026-10-17T11:13:06.717202"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "nagpurcafes",
+      "text": "found your little escape 🌿\n\n(By The Lake Nagpur, Nagpur cafes, Nagpur cafe hopping, Nagpur food places, Nagpur aesthetic cafes,Nagpur hidden gems, Nagpur hangout places,Nagpur date spots, Nagpur places to visit, cafe aesthetic, lakeside cafe, peaceful places in Nagpur, things to do in Nagpur, Nagpur reels, Nagpur lifestyle)\n#explorepage #newplace #nagpurcafes #bythelake #foryou",
+      "tag_description": "Watch short videos about nagpurcafes from people around the world.",
+      "scraped_at": "2026-10-17T11:13:06.717202"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "nagpurcafes",
+      "text": "bhumika.kashwani.9's profile picture",
+      "tag_description": "Watch short videos about nagpurcafes from people around the world.",
+      "scraped_at": "2026-10-17T11:13:06.717202"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "nagpurcafes",
+      "text": "Hello Nagpurkars! ☕✨\n\nLooks like Nagpur has a new café on the block, and I couldn’t resist checking it out. @tancoffeeindia \n\n📍Tan Coffee, Nagpur\n\nNo overhype, no unnecessary drama—just good food, good vibes, and honest ratings for everything I tried.\n\nIf you’re always on the hunt for good cafés, this one deserves a spot on your list.\n\n📍Save this reel for your next café date in Nagpur.\n\nNagpur, Nagpur cafes, Best cafes in Nagpur, New cafe in Nagpur, Nagpur foodies, Cafe hopping, Best coffee in N",
+      "tag_description": "Watch short videos about nagpurcafes from people around the world.",
+      "scraped_at": "2026-10-17T11:13:06.717202"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "nagpurcafes",
+      "text": "talesbynehaa's profile picture",
+      "tag_description": "Watch short videos about nagpurcafes from people around the world.",
+      "scraped_at": "2026-10-17T11:13:06.717202"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "nagpurcafes",
+      "text": "🇮🇳 Independence Day Special Offer! 🇮🇳☕✨\n\n₹250+ ki billing par 1 Cold Coffee absolutely FREE! 😍\n\nOffer valid only on 14, 15 & 16 August — so don’t miss it! 🔥\n\nDelicious food, refreshing drinks aur ekdum chill ambience… friends & family ke saath hangout ke liye perfect spot! ❤️\n\nSIGNATURE CHAI SUTTA CAFE 🙌🏻\n\n📍 Beside HDFC Bank, Nandanvan, Nagpur\n📞 8055413261\n\nSave this reel & visit during the offer! 🇮🇳❤️\n\n#instagood #viral #instagram #video #fyp \n\nNagpur Cafe, Best Cafe in Nagpur, Nagpur Cafes, Ca",
+      "tag_description": "Watch short videos about nagpurcafes from people around the world.",
+      "scraped_at": "2026-10-17T11:13:06.717202"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "nagpurcafes",
+      "text": "nagpurian28's profile picture",
+      "tag_description": "Watch short videos about nagpurcafes from people around the world.",
+      "scraped_at": "2026-10-17T11:13:06.717202"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "nagpurcafes",
+      "text": "🌿✨ Home Away from Home 🫶 ✨🌿\n\nFor all the Lush House Legends, this is your call to return to the place where it all feels right. 🍕☕ From the coffee that energizes your mornings to the pizzas that satisfy your soul, Lush House is your perfect escape. ❤️\n\n📍 Location: Opposite Kalyan Jewellers, Abhyankar Nagar Road, Nagpur\n🕒 Timings: 10:30 AM - 11:30 PM | Open all 7 days\n\nTag your Lush House crew and let’s relive the magic of your favorite spot!\n\n#LushHouseLegends #HomeAwayFromHome #NagpurEats #Pizz",
+      "tag_description": "Watch short videos about nagpurcafes from people around the world.",
+      "scraped_at": "2026-10-17T11:13:06.717202"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "nagpurcafes",
+      "text": "lushhouse.in's profile picture",
+      "tag_description": "Watch short videos about nagpurcafes from people around the world.",
+      "scraped_at": "2026-10-17T11:13:06.717202"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "nagpurcafes",
+      "text": "Felt cute, might post again 💕\n\n[fyp, foryoupage, explore, nagpur, Nagpur cafes, reels, insta reels, trending]\n#explore #insta #reels #nagpurcafe #foryoupage",
+      "tag_description": "Watch short videos about nagpurcafes from people around the world.",
+      "scraped_at": "2026-10-17T11:13:06.717202"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "nagpurcoffee",
+      "text": "Contact Uploading & Non-Users",
+      "tag_description": "",
+      "scraped_at": "2026-10-17T11:13:18.050407"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "cafesinnagpur",
+      "text": "ashish.sherekar_'s profile picture",
+      "tag_description": "Watch short videos about cafesinnagpur from people around the world.",
+      "scraped_at": "2026-10-17T11:13:28.937726"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "cafesinnagpur",
+      "text": "Top 5 Cafe’s to visit in📍Nagpur\nRight from the aesthetics to food, everything is soo at point🙌🏻\n\n📍Crumble Bean, Manish Nagar. \n📍Wild Cup Roasters, Pardi Road. \n📍Fika The Coffee Break, Prajapati Nagar. \n📍Godwit Cafe, Civil Lines. \n📍Mr. Crunchos, Jaripatka. \n\n#nagpurian #nagpurphotography #nagpurdiaries #nagpurkar #nagpurfood\n\n[ Nagpur Food , Nagpur Cafe , Nagpur , Nagpur Street Food , Nagpur Reels , Nagpur Restaurant , Mumbai Street Food , Mumbai Food , Street Food , Mumbai , Indian Street Food ,",
+      "tag_description": "Watch short videos about cafesinnagpur from people around the world.",
+      "scraped_at": "2026-10-17T11:13:28.937726"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "cafesinnagpur",
+      "text": "ishita.dive's profile picture",
+      "tag_description": "Watch short videos about cafesinnagpur from people around the world.",
+      "scraped_at": "2026-10-17T11:13:28.937726"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "cafesinnagpur",
+      "text": "Exploring my go-to cafes – did you spot your favorite? Drop recommendations for part 2!💕\nTag a friend who owes you a treat!\n.\n.\n\n.\n.\n.\n.\n.\n.\n.\n.\n.\n#cafesinnagpur #foodplacesinnagpur #foodgalery #foodgasm #nagpur #nagpurblogger",
+      "tag_description": "Watch short videos about cafesinnagpur from people around the world.",
+      "scraped_at": "2026-10-17T11:13:28.937726"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "cafesinnagpur",
+      "text": "vineetathakur's profile picture",
+      "tag_description": "Watch short videos about cafesinnagpur from people around the world.",
+      "scraped_at": "2026-10-17T11:13:28.937726"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "cafesinnagpur",
+      "text": "Super fun Slumber Partyyy in the city 💜🌸✨🎀\n\nSuper glad to be a part of the celebrations and making the theme come to life. #artandaurabyrajasi \nDM for such decors at your home/ cafe or for your special occasions! #nagpurcity #eventdecor #slumberparty [ slumber party theme decor , decor solutions , event decor , nagpur decor , nagpur city , nagpur , visual merchandising , party decor , bows , giant bow balloons , popcorn cart ]",
+      "tag_description": "Watch short videos about cafesinnagpur from people around the world.",
+      "scraped_at": "2026-10-17T11:13:28.937726"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "cafesinnagpur",
+      "text": "artandaurabyrajasi's profile picture",
+      "tag_description": "Watch short videos about cafesinnagpur from people around the world.",
+      "scraped_at": "2026-10-17T11:13:28.937726"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "cafesinnagpur",
+      "text": "Share this with your “You & Me” person 🤎\n\nVisited Saplings ✨🤎 \nand it truly lived up to the vibe.\n\nFood shown in this reel ✨\n\nPeri peri Fries – 10/10\nSourdough sandwich – 10/10\nChocolate croissant – 5/10\nAmbience & vibe – 10/10\n\nSoft cozy lighting, calm aesthetic & comfort food done perfectly ☕✨\n\nDefinitely a place I’d love to visit again.\n\n@saplingscafe – you’ve got the vibe just right ✨🤎\n\n[fries, sourdough, croissant, coffee, comfort food, crispy bites, sweet cravings, café vibes, Nagpur cafe,",
+      "tag_description": "Watch short videos about cafesinnagpur from people around the world.",
+      "scraped_at": "2026-10-17T11:13:28.937726"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "cafesinnagpur",
+      "text": "forkandfoam's profile picture",
+      "tag_description": "Watch short videos about cafesinnagpur from people around the world.",
+      "scraped_at": "2026-10-17T11:13:28.937726"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "cafesinnagpur",
+      "text": "📍: Location : dharmpet near trafik park Dac’Denils cafe, VIP road Nagpur 🛵\n\nPOV: It’s 2:00 AM in Nagpur and you’re hungry. 🍔 Head over to this spot—open until 4:00 AM!\n\nTotally recommended this place with friends 🫶🏻\nAnd follow for more 💜🫶🏻\n.\n.\n#food #nagpur #cafe #night #love",
+      "tag_description": "Watch short videos about cafesinnagpur from people around the world.",
+      "scraped_at": "2026-10-17T11:13:28.937726"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "cafesinnagpur",
+      "text": "explore_with_saloni_'s profile picture",
+      "tag_description": "Watch short videos about cafesinnagpur from people around the world.",
+      "scraped_at": "2026-10-17T11:13:28.937726"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "cafesinnagpur",
+      "text": "New Aesthetic Cafe in Ajni Nagpur\nSorso & Co.📍Deo Nagar, Near Ajni Metro Station\n\n🌭 Hotdogs, 🍔Burgers, 🥪 Sandos\n (Veg & Non-Veg)\n\nNew flavors in Cold Brew: Pink Grapefruit, Passion Fruit, Apple Carnival & more\n\nTimings: Morning 9 AM to 11 PM at Night\n\n#nagpurfoodies #nagpur #gourmetmusafir #nagpurcity #nagpurcoffee \n\n[ Best Cafe in Ajni Nagpur , Best Truffle Fries In Nagpur , Best Cold Brews in Nagpur , Best Coffee in Nagpur ]",
+      "tag_description": "Watch short videos about cafesinnagpur from people around the world.",
+      "scraped_at": "2026-10-17T11:13:28.937726"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "cafesinnagpur",
+      "text": "gourmetmusafir's profile picture",
+      "tag_description": "Watch short videos about cafesinnagpur from people around the world.",
+      "scraped_at": "2026-10-17T11:13:28.937726"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "cafesinnagpur",
+      "text": "One of it’s kind cafe in Nagpur- Brickhaus 😍\n@brickhaus_tapsnbrews is the place to be at nowadays ✨\nMust Try- Cold Brews, Pepperoni Pizza and Spinach Ricotta Ravioli💯\n📍Brickhaus, Chitnavis Centre, Civil Lines, Nagpur.\n.\n.\n#brickhaus #nagpur #nagpurcafe #nagpurblogger #nagpurbased",
+      "tag_description": "Watch short videos about cafesinnagpur from people around the world.",
+      "scraped_at": "2026-10-17T11:13:28.937726"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "cafesinnagpur",
+      "text": "nagpur_buzz's profile picture",
+      "tag_description": "Watch short videos about cafesinnagpur from people around the world.",
+      "scraped_at": "2026-10-17T11:13:28.937726"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "cafesinnagpur",
+      "text": "Nagpur, this brownie shocked me.\nOne of the best brownies I’ve had in the city under ₹150.\n\nToday I’m at the all-new Fudgito – The Bakery Café,\nand the best part their entire menu is under ₹150.\n\nWhat I tried:\nNutella Loaded Brownie\nClassic Cold Coffee\nVeggie Delight Pizza\nCorn & Cheese Garlic Bread\nFudgito Signature Paneer Tikka & Cheese Sandwich\nOreo Crumble Waffle\n\nPerfect spot for good food without overspending.\n\nAddress:\nFudgito – The Bakery Café\nGlocal Square Mall, Burdi, Nagpur\n\nSave this",
+      "tag_description": "Watch short videos about cafesinnagpur from people around the world.",
+      "scraped_at": "2026-10-17T11:13:28.937726"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "cafesinnagpur",
+      "text": "foodmaniabystar's profile picture",
+      "tag_description": "Watch short videos about cafesinnagpur from people around the world.",
+      "scraped_at": "2026-10-17T11:13:28.937726"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "cafesinnagpur",
+      "text": "All new signature cafe @july7nagpur serving ☕️world-class café 🥗experience in Nagpur.\n\nThe vibe is luxurious🍯, yet so warm and ✨welcoming.\nAmazing coffee🥤, a solid food menu🍲 and a space that still keeps its sporting 💖soul alive.\n\nWhat’s interesting is — this space earlier housed Underworld Sports Café, a favourite for snooker and pool lovers. Today, the family has reimagined it into something truly special.💫\n\n#nagpurcafe #nagpurfoodblogger #nagpurfoodies #nagpurfoodie #nagpurfoodbloggers",
+      "tag_description": "Watch short videos about cafesinnagpur from people around the world.",
+      "scraped_at": "2026-10-17T11:13:28.937726"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "cafesinnagpur",
+      "text": "thetongueandscissors's profile picture",
+      "tag_description": "Watch short videos about cafesinnagpur from people around the world.",
+      "scraped_at": "2026-10-17T11:13:28.937726"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "cafesinnagpur",
+      "text": "@thecrib.nagpur …. Who doesn’t love games ? \n.\n.\n.\n.\n.\n.\n.\nNagpur cafés , cafés with indoor and outdoor games , Nagpur restaurant, nagpur creator , the crib nagpur , nagpur new cafés , pickleball in Nagpur , rock climbing in Nagpur .\n#thecribnagpur #pickbleball #rockclimbing #cafewithgames #explorepage✨ #cafesinnagpur #nagpurcafe #nagpurcreators #reelitfeelit #newcafeintown #newcafeinnagpur #nagpurcafessocial #reelitfeelit #fyp #pickleballturf #bouldering",
+      "tag_description": "Watch short videos about cafesinnagpur from people around the world.",
+      "scraped_at": "2026-10-17T11:13:28.937726"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "cafesinnagpur",
+      "text": "wandharegayatri's profile picture",
+      "tag_description": "Watch short videos about cafesinnagpur from people around the world.",
+      "scraped_at": "2026-10-17T11:13:28.937726"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "cafesinnagpur",
+      "text": "shayad aapne kabhi try nahi kiye honge! 🤯\n.\n.\n📍 Hidden Gem: Sip & Talk Cafe, Frullato ke opposite, Nandanvan, Nagpur \n.\n.\n.\n#NagpurDiaries #CafeVibesOnly #CoffeeDate #FoodiesOfNagpur #ReelItFeelIt \n\n[Nagpur cafe, best cafe in Nagpur, Nandanvan cafe, hidden cafe Nagpur, Nagpur desserts, Nagpur food places, Sip and Talk cafe Nagpur, best desserts in Nagpur]",
+      "tag_description": "Watch short videos about cafesinnagpur from people around the world.",
+      "scraped_at": "2026-10-17T11:13:28.937726"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "cafesinnagpur",
+      "text": "aaye_diwane's profile picture",
+      "tag_description": "Watch short videos about cafesinnagpur from people around the world.",
+      "scraped_at": "2026-10-17T11:13:28.937726"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "cafesinnagpur",
+      "text": "This has become one of my favourite cafe to go! My friend told me about it and since then, this has become my comfort place! Super chill..the food is amazing the vibe is so good! And they have a banger playlist!\n\nThey have all kind of food and coffee options!\nMy go to is Sourdough Bombay grilled sandwich and Potato wedges with Nagpur Orange Mocha♥️🤌🏻\n\nThey also make in house breads and lot of other things in their bakery!\n\n📍Essence Bakery and Cafe\nBehind Dominos, Mate square.\n\n#food #foodblogger",
+      "tag_description": "Watch short videos about cafesinnagpur from people around the world.",
+      "scraped_at": "2026-10-17T11:13:28.937726"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "cafesinnagpur",
+      "text": "samyfilllms's profile picture",
+      "tag_description": "Watch short videos about cafesinnagpur from people around the world.",
+      "scraped_at": "2026-10-17T11:13:28.937726"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "cafesinnagpur",
+      "text": "Best Place In Nagpur To Have Sourdough Items😍🫶🏻\nYaha Ke Pizza Ek Var Khaloge To Sari Jagahe Fail Lagegi🥳🙌🏻\n\n📍GANZA PIZZA BY DOPIO CAFE, BESIDE HERITAGE HOTEL, CIVIL LINES, NAGPUR. \nTimings - 6:00 PM - 11:00 PM. \n\nIn Frame -\n•Pizza - Ganza Bird Pizza ₹499\n•Garlic Bread ₹245\n•Butter Chicken Naanza ₹275\n•Pizza Bowl Pesto Linguine Pasta ₹599\n•Grilled Veggies Panuzza ₹275\n•Veg Sourdough Burger ₹289\n•Basil Cold Brew ₹229\n•Orange Bumble Cold Brew ₹229\n•Vietnamese Ice Late ₹219\n•Mango Shake ₹219\n\nMaze T",
+      "tag_description": "Watch short videos about cafesinnagpur from people around the world.",
+      "scraped_at": "2026-10-17T11:13:28.937726"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "cafesinnagpur",
+      "text": "bhukkadofficial's profile picture",
+      "tag_description": "Watch short videos about cafesinnagpur from people around the world.",
+      "scraped_at": "2026-10-17T11:13:28.937726"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "cafesinnagpur",
+      "text": "Stepping into Sip ‘N Unwind feels like pressing pause on the world. The teas soothe, the pasta comforts, and every corner hums with that quiet magic we all crave😍. \n\nShare it with your cafe-loving circle and swing by to feel it for real ✨🍃\n\n#SipNUnwindCafe #CafeVibesNagpur #NagpurCafeCulture #Dharampet #NagpurEats #CoffeeLoversIndia #CafesInNagpur #NagpurFoodies #NagpurDiaries #TeaTimeIndia #NagpurLifestyle #CafeHoppingNagpur",
+      "tag_description": "Watch short videos about cafesinnagpur from people around the world.",
+      "scraped_at": "2026-10-17T11:13:28.937726"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "cafesinnagpur",
+      "text": "styledbyaayushi's profile picture",
+      "tag_description": "Watch short videos about cafesinnagpur from people around the world.",
+      "scraped_at": "2026-10-17T11:13:28.937726"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "cafesinnagpur",
+      "text": "#newplacealert  one of the most soothing and aesthetic cafe in Nagpur @aromascafenagpur #cafesinnagpur #newcafeintown",
+      "tag_description": "Watch short videos about cafesinnagpur from people around the world.",
+      "scraped_at": "2026-10-17T11:13:28.937726"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "nagpurfoodie",
+      "text": "Contact Uploading & Non-Users",
+      "tag_description": "",
+      "scraped_at": "2026-10-17T11:13:39.766325"
+    }
+  ]
+}

@@ -1,0 +1,2838 @@
+{
+  "category": "restaurants",
+  "location": "Hyderabad",
+  "sources": [
+    "instagram",
+    "facebook",
+    "reddit",
+    "google_maps",
+    "google"
+  ],
+  "scraped_at": "2026-10-26_07-58-50",
+  "count": 293,
+  "records": [
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Hyderabad",
+      "query": "best restaurants in hyderabad",
+      "rank": 1,
+      "value": 100,
+      "scraped_at": "2026-10-26T07:45:36.100860"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Hyderabad",
+      "query": "best restaurants in hyderabad for dinner",
+      "rank": 2,
+      "value": 95,
+      "scraped_at": "2026-10-26T07:45:36.100860"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Hyderabad",
+      "query": "best restaurants in hyderabad for biryani",
+      "rank": 3,
+      "value": 90,
+      "scraped_at": "2026-10-26T07:45:36.100860"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Hyderabad",
+      "query": "best restaurants in hyderabad for family",
+      "rank": 4,
+      "value": 85,
+      "scraped_at": "2026-10-26T07:45:36.100860"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Hyderabad",
+      "query": "best restaurants in hyderabad for date night",
+      "rank": 5,
+      "value": 80,
+      "scraped_at": "2026-10-26T07:45:36.100860"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Hyderabad",
+      "query": "best restaurants in hyderabad with good ambience",
+      "rank": 6,
+      "value": 75,
+      "scraped_at": "2026-10-26T07:45:36.100860"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Hyderabad",
+      "query": "best restaurants in hyderabad for dinner date",
+      "rank": 7,
+      "value": 70,
+      "scraped_at": "2026-10-26T07:45:36.100860"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Hyderabad",
+      "query": "best restaurants in hyderabad near charminar",
+      "rank": 8,
+      "value": 65,
+      "scraped_at": "2026-10-26T07:45:36.100860"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Hyderabad",
+      "query": "best restaurants in hyderabad to order food",
+      "rank": 9,
+      "value": 60,
+      "scraped_at": "2026-10-26T07:45:36.100860"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Hyderabad",
+      "query": "best restaurants in hyderabad for veg biryani",
+      "rank": 10,
+      "value": 55,
+      "scraped_at": "2026-10-26T07:45:36.100860"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Hyderabad",
+      "query": "famous restaurants in hyderabad",
+      "rank": 1,
+      "value": 100,
+      "scraped_at": "2026-10-26T07:45:36.462942"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Hyderabad",
+      "query": "famous restaurants in hyderabad for biryani",
+      "rank": 2,
+      "value": 95,
+      "scraped_at": "2026-10-26T07:45:36.462942"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Hyderabad",
+      "query": "famous restaurants in hyderabad veg",
+      "rank": 3,
+      "value": 90,
+      "scraped_at": "2026-10-26T07:45:36.462942"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Hyderabad",
+      "query": "famous restaurants in hyderabad pakistan",
+      "rank": 4,
+      "value": 85,
+      "scraped_at": "2026-10-26T07:45:36.462942"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Hyderabad",
+      "query": "famous restaurants in hyderabad hitech city",
+      "rank": 5,
+      "value": 80,
+      "scraped_at": "2026-10-26T07:45:36.462942"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Hyderabad",
+      "query": "famous restaurants in hyderabad india",
+      "rank": 6,
+      "value": 75,
+      "scraped_at": "2026-10-26T07:45:36.462942"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Hyderabad",
+      "query": "famous restaurants in hyderabad near me",
+      "rank": 7,
+      "value": 70,
+      "scraped_at": "2026-10-26T07:45:36.462942"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Hyderabad",
+      "query": "famous restaurants in hyderabad old city",
+      "rank": 8,
+      "value": 65,
+      "scraped_at": "2026-10-26T07:45:36.462942"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Hyderabad",
+      "query": "famous restaurants in hyderabad gachibowli",
+      "rank": 9,
+      "value": 60,
+      "scraped_at": "2026-10-26T07:45:36.462942"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Hyderabad",
+      "query": "famous restaurants in hyderabad near charminar",
+      "rank": 10,
+      "value": 55,
+      "scraped_at": "2026-10-26T07:45:36.462942"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Hyderabad",
+      "query": "top restaurants in hyderabad",
+      "rank": 1,
+      "value": 100,
+      "scraped_at": "2026-10-26T07:45:36.856632"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Hyderabad",
+      "query": "top restaurants in hyderabad for biryani",
+      "rank": 2,
+      "value": 95,
+      "scraped_at": "2026-10-26T07:45:36.857674"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Hyderabad",
+      "query": "top restaurants in hyderabad for dinner",
+      "rank": 3,
+      "value": 90,
+      "scraped_at": "2026-10-26T07:45:36.857674"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Hyderabad",
+      "query": "top restaurants in hyderabad for lunch",
+      "rank": 4,
+      "value": 85,
+      "scraped_at": "2026-10-26T07:45:36.857674"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Hyderabad",
+      "query": "top restaurants in hyderabad sindh",
+      "rank": 5,
+      "value": 80,
+      "scraped_at": "2026-10-26T07:45:36.857674"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Hyderabad",
+      "query": "top restaurants in hyderabad india",
+      "rank": 6,
+      "value": 75,
+      "scraped_at": "2026-10-26T07:45:36.857674"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Hyderabad",
+      "query": "top restaurants in hyderabad near me",
+      "rank": 7,
+      "value": 70,
+      "scraped_at": "2026-10-26T07:45:36.857674"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Hyderabad",
+      "query": "top restaurants in hyderabad hitech city",
+      "rank": 8,
+      "value": 65,
+      "scraped_at": "2026-10-26T07:45:36.857674"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Hyderabad",
+      "query": "top restaurants in hyderabad gachibowli",
+      "rank": 9,
+      "value": 60,
+      "scraped_at": "2026-10-26T07:45:36.857674"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Hyderabad",
+      "query": "top restaurants in hyderabad jubilee hills",
+      "rank": 10,
+      "value": 55,
+      "scraped_at": "2026-10-26T07:45:36.857674"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "must visit restaurants in Hyderabad",
+      "query": "must visit restaurants in hyderabad",
+      "rank": 1,
+      "value": 100,
+      "scraped_at": "2026-10-26T07:45:37.215821"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "must visit restaurants in Hyderabad",
+      "query": "must try restaurants in hyderabad",
+      "rank": 2,
+      "value": 95,
+      "scraped_at": "2026-10-26T07:45:37.215821"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "must visit restaurants in Hyderabad",
+      "query": "must eat restaurants in hyderabad",
+      "rank": 3,
+      "value": 90,
+      "scraped_at": "2026-10-26T07:45:37.215821"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "must visit restaurants in Hyderabad",
+      "query": "must try restaurants in hyderabad reddit",
+      "rank": 4,
+      "value": 85,
+      "scraped_at": "2026-10-26T07:45:37.215821"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "must visit restaurants in Hyderabad",
+      "query": "must visit veg restaurants in hyderabad",
+      "rank": 5,
+      "value": 80,
+      "scraped_at": "2026-10-26T07:45:37.215821"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "must visit restaurants in Hyderabad",
+      "query": "best must try restaurants in hyderabad",
+      "rank": 6,
+      "value": 75,
+      "scraped_at": "2026-10-26T07:45:37.215821"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "must visit restaurants in Hyderabad",
+      "query": "must try south indian restaurants in hyderabad",
+      "rank": 7,
+      "value": 70,
+      "scraped_at": "2026-10-26T07:45:37.215821"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "must visit restaurants in Hyderabad",
+      "query": "must try non veg restaurants in hyderabad",
+      "rank": 8,
+      "value": 65,
+      "scraped_at": "2026-10-26T07:45:37.215821"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "must visit restaurants in Hyderabad",
+      "query": "must try pure veg restaurants in hyderabad",
+      "rank": 9,
+      "value": 60,
+      "scraped_at": "2026-10-26T07:45:37.215821"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Hyderabad",
+      "query": "popular restaurants in hyderabad",
+      "rank": 1,
+      "value": 100,
+      "scraped_at": "2026-10-26T07:45:37.599186"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Hyderabad",
+      "query": "best restaurants in hyderabad",
+      "rank": 2,
+      "value": 95,
+      "scraped_at": "2026-10-26T07:45:37.599186"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Hyderabad",
+      "query": "top restaurants in hyderabad",
+      "rank": 3,
+      "value": 90,
+      "scraped_at": "2026-10-26T07:45:37.599186"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Hyderabad",
+      "query": "famous restaurants in hyderabad",
+      "rank": 4,
+      "value": 85,
+      "scraped_at": "2026-10-26T07:45:37.599186"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Hyderabad",
+      "query": "best restaurants in hyderabad for family",
+      "rank": 5,
+      "value": 80,
+      "scraped_at": "2026-10-26T07:45:37.599186"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Hyderabad",
+      "query": "best restaurants in hyderabad for lunch",
+      "rank": 6,
+      "value": 75,
+      "scraped_at": "2026-10-26T07:45:37.599186"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Hyderabad",
+      "query": "best restaurants in hyderabad for dinner",
+      "rank": 7,
+      "value": 70,
+      "scraped_at": "2026-10-26T07:45:37.599186"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Hyderabad",
+      "query": "best restaurants in hyderabad for family dinner",
+      "rank": 8,
+      "value": 65,
+      "scraped_at": "2026-10-26T07:45:37.599186"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Hyderabad",
+      "query": "best restaurants in hyderabad sindh",
+      "rank": 9,
+      "value": 60,
+      "scraped_at": "2026-10-26T07:45:37.599186"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Hyderabad",
+      "query": "best restaurants in hyderabad for lunch with family",
+      "rank": 10,
+      "value": 55,
+      "scraped_at": "2026-10-26T07:45:37.599186"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "trending restaurants in Hyderabad",
+      "query": "trending restaurants in hyderabad",
+      "rank": 1,
+      "value": 100,
+      "scraped_at": "2026-10-26T07:45:37.975022"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "trending restaurants in Hyderabad",
+      "query": "trendy restaurants in hyderabad",
+      "rank": 2,
+      "value": 95,
+      "scraped_at": "2026-10-26T07:45:37.975022"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "trending restaurants in Hyderabad",
+      "query": "popular restaurants in hyderabad",
+      "rank": 3,
+      "value": 90,
+      "scraped_at": "2026-10-26T07:45:37.975022"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "trending restaurants in Hyderabad",
+      "query": "cool restaurants in hyderabad",
+      "rank": 4,
+      "value": 85,
+      "scraped_at": "2026-10-26T07:45:37.975022"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "trending restaurants in Hyderabad",
+      "query": "trending buffet in hyderabad",
+      "rank": 5,
+      "value": 80,
+      "scraped_at": "2026-10-26T07:45:37.975022"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "trending restaurants in Hyderabad",
+      "query": "coolest restaurants in hyderabad",
+      "rank": 6,
+      "value": 75,
+      "scraped_at": "2026-10-26T07:45:37.975022"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "trending restaurants in Hyderabad",
+      "query": "new trending restaurants in hyderabad",
+      "rank": 7,
+      "value": 70,
+      "scraped_at": "2026-10-26T07:45:37.975022"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "trending restaurants in Hyderabad",
+      "query": "best trending restaurants in hyderabad",
+      "rank": 8,
+      "value": 65,
+      "scraped_at": "2026-10-26T07:45:37.975022"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "trending restaurants in Hyderabad",
+      "query": "top 10 trending restaurants in hyderabad",
+      "rank": 9,
+      "value": 60,
+      "scraped_at": "2026-10-26T07:45:37.975022"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "trending restaurants in Hyderabad",
+      "query": "top rated trending restaurants in hyderabad",
+      "rank": 10,
+      "value": 55,
+      "scraped_at": "2026-10-26T07:45:37.975022"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous restaurants in Hyderabad",
+      "text": "Dining in Hyderabad , Hyderabad District: See 59,237 Tripadvisor traveller reviews of 3,764 Hyderabad restaurants and search by cuisine, price, location, and more.",
+      "scraped_at": "2026-10-26T07:45:39.020254"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous restaurants in Hyderabad",
+      "text": "Best Dining in Hyderabad , Hyderabad District: See 59,227 Tripadvisor traveler reviews of 3,764 Hyderabad restaurants and search by cuisine, price, location, and more.",
+      "scraped_at": "2026-10-26T07:45:39.020254"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous restaurants in Hyderabad",
+      "text": "Best Fine Dining Restaurants in Hyderabad , Hyderabad District: Find Tripadvisor traveler reviews of THE BEST Hyderabad Fine Dining Restaurants and search by price, location, and more.",
+      "scraped_at": "2026-10-26T07:45:39.020254"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous restaurants in Hyderabad",
+      "text": "From hole- in -the-wall izakayas to refined Cantonese kitchens, moonlit rooftop bars to neighbourhood trattorias, Hyderabad has a lot more to offer.",
+      "scraped_at": "2026-10-26T07:45:39.020254"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous restaurants in Hyderabad",
+      "text": "Discover the best restaurants in Hyderabad . Enjoy a range of cuisines and exceptional dining experiences. Read here for timings, pricing, ratings and more.",
+      "scraped_at": "2026-10-26T07:45:39.020254"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous restaurants in Hyderabad",
+      "text": "Discover Hyderabad's best restaurants ranked by reviews — from Adaa at Taj Falaknuma to Hotel Shadab's legendary biryani. Find ratings, prices, AI-summarised reviews, and travel times.",
+      "scraped_at": "2026-10-26T07:45:39.020254"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous restaurants in Hyderabad",
+      "text": "Hyderabad , a city renowned for its rich cultural heritage and delectable cuisine, offers a diverse culinary landscape that caters to every palate. From traditional Hyderabadi delicacies to global culinary delights, Hyderabad's famous restaurants take gastronomy to a whole new level. In this article, we will explore 25 popular restaurants in Hyderabad that have captured the hearts of locals ...",
+      "scraped_at": "2026-10-26T07:45:39.020254"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous restaurants in Hyderabad",
+      "text": "These top 10 restaurants in Hyderabad are recognised under the division of the best and the very famous restaurants in Hyderabad .",
+      "scraped_at": "2026-10-26T07:45:39.020254"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous restaurants in Hyderabad",
+      "text": "Hyderabad is a city loaded with famous monuments and exciting things to do but most of all it is a destination that delights the satiates the foodie inside you! Best restaurants in Hyderabad have been listed for you to choose the one that best fits your taste. So while you are at exploring the historical sites and monuments of the city, we lay down the top restaurants , diners, and cafes in the ...",
+      "scraped_at": "2026-10-26T07:45:39.020254"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous restaurants in Hyderabad",
+      "text": "Hyderabad , known for its rich culinary heritage, boasts a vibrant fine-dining scene that reflects both traditional and contemporary influences. The best fine-dining venues in Hyderabad offer a range of cuisines, from authentic Hyderabadi biryani to international fare, catering to diverse palates.",
+      "scraped_at": "2026-10-26T07:45:39.020254"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous restaurants in Hyderabad",
+      "text": "www.tripadvisor.in/Restaurants-g297586-Hyderabad_Hyderabad_District_Telangana.html",
+      "scraped_at": "2026-10-26T07:45:39.021257"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous restaurants in Hyderabad",
+      "text": "www.tripadvisor.com/Restaurants-g297586-Hyderabad_Hyderabad_District_Telangana.html",
+      "scraped_at": "2026-10-26T07:45:39.021257"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous restaurants in Hyderabad",
+      "text": "www.tripadvisor.in/Restaurants-g297586-zfp10954-Hyderabad_Hyderabad_District_Telangana.html",
+      "scraped_at": "2026-10-26T07:45:39.021257"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous restaurants in Hyderabad",
+      "text": "www.timeout.com/india/restaurants/best-restaurants-in-hyderabad",
+      "scraped_at": "2026-10-26T07:45:39.021257"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous restaurants in Hyderabad",
+      "text": "lbb.in/hyderabad/best-restaurants/",
+      "scraped_at": "2026-10-26T07:45:39.021257"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous restaurants in Hyderabad",
+      "text": "explorehyd.com/restaurants",
+      "scraped_at": "2026-10-26T07:45:39.021257"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous restaurants in Hyderabad",
+      "text": "travelmax.in/india/restaurants-in-hyderabad/",
+      "scraped_at": "2026-10-26T07:45:39.021257"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous restaurants in Hyderabad",
+      "text": "www.travelandleisureasia.com/in/dining/food/best-restaurants-in-hyderabad/",
+      "scraped_at": "2026-10-26T07:45:39.021257"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous restaurants in Hyderabad",
+      "text": "traveltriangle.com/blog/best-restaurants-in-hyderabad/",
+      "scraped_at": "2026-10-26T07:45:39.021257"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous restaurants in Hyderabad",
+      "text": "jetlygo.com/India/Hyderabad/restaurants/fine-dining",
+      "scraped_at": "2026-10-26T07:45:39.021257"
+    },
+    {
+      "source": "reddit",
+      "text": "Hey! I'm planning to move to Hyderabad soon and looking for a PG near Hitech City. Preferably women-only or safe co-ed, with good food (this is important 😭) and a clean, livable space. Would love recommendations for: PGs you've personally stayed in or know are reliable Areas near Hitech City that are good to look in Any places to avoid Also open to coliving options if they're actually worth it and not just overpriced for no reason. Thanks in advance! 🙏",
+      "context": "Looking for a good PG near Hitech City (women/co-ed, with decent food)",
+      "permalink": "https://www.reddit.com/r/hyderabad/comments/1sye4ot/looking_for_a_good_pg_near_hitech_city_womencoed/",
+      "subreddit": "hyderabad",
+      "upvotes": 0,
+      "num_comments": 8,
+      "sentiment": 0.4320987654320988,
+      "reddit_post_id": "1sye4ot",
+      "spot": "Hitech City",
+      "value": 55
+    },
+    {
+      "source": "reddit",
+      "text": "I'm considering opening a small, focused chicken burger joint rather than a huge menu restaurant. Think: •Proper crispy chicken burgers •Freshly made, good-quality ingredients •A few signature burgers rather than 20+ options Fries/sides + drinks •Roughly ₹350–₹500 for a burger/meal depending on the item •Primarily takeaway/delivery, with a small seating area Before I put serious money into it, I want to understand what people living here actually think. **For people who eat chicken burgers, I'd love honest answers:** **Where do you currently go for a really good chicken burger?** What do you like about it? **What do you think is missing from the current burger scene here?** Taste, quality, portion size, price, consistency, variety, ambience, etc. **What would make you try a new local chicken burger place instead of ordering from your usual place?** **What price feels reasonable to you fo",
+      "context": "Thinking about opening a chicken burger joint in and around Madhapur or Nanakramguda— need honest local opinion",
+      "permalink": "https://www.reddit.com/r/hyderabad/comments/1wqjn9r/thinking_about_opening_a_chicken_burger_joint_in/",
+      "subreddit": "hyderabad",
+      "upvotes": 7,
+      "num_comments": 10,
+      "sentiment": -0.06024096385542168,
+      "reddit_post_id": "1wqjn9r",
+      "spot": "Consistency Speed",
+      "value": 55
+    },
+    {
+      "spot": "Pista House",
+      "source": "reddit",
+      "text": "Mehfil - chicken & mutton biryani Pista House - Zafrani chicken biriyani♥️",
+      "context": "Help me give my husband the best Hyderabadi biryani experience",
+      "permalink": "https://www.reddit.com/r/hyderabad/comments/1v8qnhw/help_me_give_my_husband_the_best_hyderabadi/p1hfcbm/",
+      "subreddit": "hyderabad",
+      "upvotes": 2,
+      "num_comments": 43,
+      "value": 55,
+      "sentiment": 0.0,
+      "reddit_post_id": "1v8qnhw",
+      "mention_count": 1
+    },
+    {
+      "spot": "Marag",
+      "source": "reddit",
+      "text": "Their mutton biryani was pretty good, the shikampuri mutton kebab. Marag was decent too.",
+      "context": "Help me give my husband the best Hyderabadi biryani experience",
+      "permalink": "https://www.reddit.com/r/hyderabad/comments/1v8qnhw/help_me_give_my_husband_the_best_hyderabadi/p0uadbb/",
+      "subreddit": "hyderabad",
+      "upvotes": 2,
+      "num_comments": 43,
+      "value": 55,
+      "sentiment": 0.0,
+      "reddit_post_id": "1v8qnhw",
+      "mention_count": 1
+    },
+    {
+      "spot": "Maks Kitchen",
+      "source": "reddit",
+      "text": "Maks Kitchen, Tolichowki. Heavenly biryani🤌🏻 The place also has pretty good ambience and hygiene. Apart from that, there's Biryani Souq. A small place in Film Nagar, but by far one of the best biryanis you could have in Hyderabad. 💯",
+      "context": "Help me give my husband the best Hyderabadi biryani experience",
+      "permalink": "https://www.reddit.com/r/hyderabad/comments/1v8qnhw/help_me_give_my_husband_the_best_hyderabadi/p096tsx/",
+      "subreddit": "hyderabad",
+      "upvotes": 2,
+      "num_comments": 43,
+      "value": 55,
+      "sentiment": 0.2564102564102564,
+      "reddit_post_id": "1v8qnhw",
+      "mention_count": 1
+    },
+    {
+      "spot": "Maks",
+      "source": "reddit",
+      "text": "Go to Maks kitchen at Mehdipatnam you will be served tasty boneless mutton biryani better than those \"authentic\" hotels which gives only bones in name of mutton .",
+      "context": "Help me give my husband the best Hyderabadi biryani experience",
+      "permalink": "https://www.reddit.com/r/hyderabad/comments/1v8qnhw/help_me_give_my_husband_the_best_hyderabadi/p0868ub/",
+      "subreddit": "hyderabad",
+      "upvotes": 2,
+      "num_comments": 43,
+      "value": 55,
+      "sentiment": 0.7407407407407407,
+      "reddit_post_id": "1v8qnhw",
+      "mention_count": 1
+    },
+    {
+      "spot": "Silver Salt",
+      "source": "reddit",
+      "text": "Silver Salt (Banjara Hills) — Mutton Rann Biryani Pakwaan (Manikonda) — Mutton Biryani Shah Ghouse (Shalibanda) — Chicken Biryani Tower of Nizam (Gandipet) — Zafrani Mutton Biryani Cafe Bahar (Hyderguda) — Double Mutton Biryani Amogh (Kachiguda) — Mutton Biryani",
+      "context": "Help me give my husband the best Hyderabadi biryani experience",
+      "permalink": "https://www.reddit.com/r/hyderabad/comments/1v8qnhw/help_me_give_my_husband_the_best_hyderabadi/p084hmu/",
+      "subreddit": "hyderabad",
+      "upvotes": 2,
+      "num_comments": 43,
+      "value": 55,
+      "sentiment": 0.0,
+      "reddit_post_id": "1v8qnhw",
+      "mention_count": 1
+    },
+    {
+      "spot": "Banjara Hills",
+      "source": "reddit",
+      "text": "Silver Salt (Banjara Hills) — Mutton Rann Biryani Pakwaan (Manikonda) — Mutton Biryani Shah Ghouse (Shalibanda) — Chicken Biryani Tower of Nizam (Gandipet) — Zafrani Mutton Biryani Cafe Bahar (Hyderguda) — Double Mutton Biryani Amogh (Kachiguda) — Mutton Biryani",
+      "context": "Help me give my husband the best Hyderabadi biryani experience",
+      "permalink": "https://www.reddit.com/r/hyderabad/comments/1v8qnhw/help_me_give_my_husband_the_best_hyderabadi/p084hmu/",
+      "subreddit": "hyderabad",
+      "upvotes": 2,
+      "num_comments": 43,
+      "value": 55,
+      "sentiment": 0.0,
+      "reddit_post_id": "1v8qnhw",
+      "mention_count": 1
+    },
+    {
+      "spot": "Nawaabs",
+      "source": "reddit",
+      "text": "Nawaabs is good as per my frnds who eat mutton",
+      "context": "Help me give my husband the best Hyderabadi biryani experience",
+      "permalink": "https://www.reddit.com/r/hyderabad/comments/1v8qnhw/help_me_give_my_husband_the_best_hyderabadi/p07ytdn/",
+      "subreddit": "hyderabad",
+      "upvotes": 2,
+      "num_comments": 43,
+      "value": 55,
+      "sentiment": 0.0,
+      "reddit_post_id": "1v8qnhw",
+      "mention_count": 1
+    },
+    {
+      "spot": "Palamuru",
+      "source": "reddit",
+      "text": "Palamuru grill Order live biryani and curry",
+      "context": "Help me give my husband the best Hyderabadi biryani experience",
+      "permalink": "https://www.reddit.com/r/hyderabad/comments/1v8qnhw/help_me_give_my_husband_the_best_hyderabadi/p07wv6x/",
+      "subreddit": "hyderabad",
+      "upvotes": 2,
+      "num_comments": 43,
+      "value": 55,
+      "sentiment": 0.0,
+      "reddit_post_id": "1v8qnhw",
+      "mention_count": 1
+    },
+    {
+      "spot": "Jain",
+      "source": "reddit",
+      "text": "Jain restaurant in Kukatpally,rajthali restaurant Jubilee hills for buffet , Gayathri home meals brahmana bhojanam -andhra pure veg meals(no onion garlic) Kukatpally Jain restaurant in Kondapur",
+      "context": "Struggling a lot with vegetarian food options",
+      "permalink": "https://www.reddit.com/r/hyderabad/comments/1sypls6/struggling_a_lot_with_vegetarian_food_options/omozvkf/",
+      "subreddit": "hyderabad",
+      "upvotes": 0,
+      "num_comments": 67,
+      "value": 60,
+      "sentiment": -0.21739130434782605,
+      "reddit_post_id": "1sypls6",
+      "mention_count": 2
+    },
+    {
+      "spot": "Taj Mahal",
+      "source": "reddit",
+      "text": "Veg hotels Go 1. Illu in Jubilee hills 2. Spice garden in secunderabad 3. The spicy venue in Jubilee hills 4. Ouvra in madhapur 5. Ahoo in Gachibowli 6. Flavours of Taj Mahal in Abids, Secunderabad 7. Ishtaa in Gachibowli, basheerbagh. 8. Itihaas in Kukatpally. Best ambience 9. Sri Kakatiya deluxe mess in ameerpet 10.Harsha Delux Mess in ameerpet 11. Hotel sweekar in Kachiguda. Everything is excellent here. 12. Ala liberty 13.Kamat hotel besides Rbi Bank",
+      "context": "Struggling a lot with vegetarian food options",
+      "permalink": "https://www.reddit.com/r/hyderabad/comments/1sypls6/struggling_a_lot_with_vegetarian_food_options/oiw17wk/",
+      "subreddit": "hyderabad",
+      "upvotes": 0,
+      "num_comments": 67,
+      "value": 55,
+      "sentiment": 0.3076923076923077,
+      "reddit_post_id": "1sypls6",
+      "mention_count": 1
+    },
+    {
+      "spot": "Sri Kakatiya",
+      "source": "reddit",
+      "text": "Veg hotels Go 1. Illu in Jubilee hills 2. Spice garden in secunderabad 3. The spicy venue in Jubilee hills 4. Ouvra in madhapur 5. Ahoo in Gachibowli 6. Flavours of Taj Mahal in Abids, Secunderabad 7. Ishtaa in Gachibowli, basheerbagh. 8. Itihaas in Kukatpally. Best ambience 9. Sri Kakatiya deluxe mess in ameerpet 10.Harsha Delux Mess in ameerpet 11. Hotel sweekar in Kachiguda. Everything is excellent here. 12. Ala liberty 13.Kamat hotel besides Rbi Bank",
+      "context": "Struggling a lot with vegetarian food options",
+      "permalink": "https://www.reddit.com/r/hyderabad/comments/1sypls6/struggling_a_lot_with_vegetarian_food_options/oiw17wk/",
+      "subreddit": "hyderabad",
+      "upvotes": 0,
+      "num_comments": 67,
+      "value": 55,
+      "sentiment": 0.3076923076923077,
+      "reddit_post_id": "1sypls6",
+      "mention_count": 1
+    },
+    {
+      "spot": "Harsha Delux Mess",
+      "source": "reddit",
+      "text": "Veg hotels Go 1. Illu in Jubilee hills 2. Spice garden in secunderabad 3. The spicy venue in Jubilee hills 4. Ouvra in madhapur 5. Ahoo in Gachibowli 6. Flavours of Taj Mahal in Abids, Secunderabad 7. Ishtaa in Gachibowli, basheerbagh. 8. Itihaas in Kukatpally. Best ambience 9. Sri Kakatiya deluxe mess in ameerpet 10.Harsha Delux Mess in ameerpet 11. Hotel sweekar in Kachiguda. Everything is excellent here. 12. Ala liberty 13.Kamat hotel besides Rbi Bank",
+      "context": "Struggling a lot with vegetarian food options",
+      "permalink": "https://www.reddit.com/r/hyderabad/comments/1sypls6/struggling_a_lot_with_vegetarian_food_options/oiw17wk/",
+      "subreddit": "hyderabad",
+      "upvotes": 0,
+      "num_comments": 67,
+      "value": 55,
+      "sentiment": 0.3076923076923077,
+      "reddit_post_id": "1sypls6",
+      "mention_count": 1
+    },
+    {
+      "spot": "Rbi Bank",
+      "source": "reddit",
+      "text": "Veg hotels Go 1. Illu in Jubilee hills 2. Spice garden in secunderabad 3. The spicy venue in Jubilee hills 4. Ouvra in madhapur 5. Ahoo in Gachibowli 6. Flavours of Taj Mahal in Abids, Secunderabad 7. Ishtaa in Gachibowli, basheerbagh. 8. Itihaas in Kukatpally. Best ambience 9. Sri Kakatiya deluxe mess in ameerpet 10.Harsha Delux Mess in ameerpet 11. Hotel sweekar in Kachiguda. Everything is excellent here. 12. Ala liberty 13.Kamat hotel besides Rbi Bank",
+      "context": "Struggling a lot with vegetarian food options",
+      "permalink": "https://www.reddit.com/r/hyderabad/comments/1sypls6/struggling_a_lot_with_vegetarian_food_options/oiw17wk/",
+      "subreddit": "hyderabad",
+      "upvotes": 0,
+      "num_comments": 67,
+      "value": 55,
+      "sentiment": 0.3076923076923077,
+      "reddit_post_id": "1sypls6",
+      "mention_count": 1
+    },
+    {
+      "spot": "Kamat",
+      "source": "reddit",
+      "text": "Veg hotels Go 1. Illu in Jubilee hills 2. Spice garden in secunderabad 3. The spicy venue in Jubilee hills 4. Ouvra in madhapur 5. Ahoo in Gachibowli 6. Flavours of Taj Mahal in Abids, Secunderabad 7. Ishtaa in Gachibowli, basheerbagh. 8. Itihaas in Kukatpally. Best ambience 9. Sri Kakatiya deluxe mess in ameerpet 10.Harsha Delux Mess in ameerpet 11. Hotel sweekar in Kachiguda. Everything is excellent here. 12. Ala liberty 13.Kamat hotel besides Rbi Bank Many options are there Kamat hotel, Kanchi cafe, ishtaa, and most telugu hotels have decent veg options.",
+      "context": "Struggling a lot with vegetarian food options",
+      "permalink": "https://www.reddit.com/r/hyderabad/comments/1sypls6/struggling_a_lot_with_vegetarian_food_options/oiw17wk/",
+      "subreddit": "hyderabad",
+      "upvotes": 0,
+      "num_comments": 67,
+      "value": 60,
+      "sentiment": 0.15384615384615385,
+      "reddit_post_id": "1sypls6",
+      "mention_count": 2
+    },
+    {
+      "spot": "Savla's",
+      "source": "reddit",
+      "text": "Google - Savla's home food.",
+      "context": "Struggling a lot with vegetarian food options",
+      "permalink": "https://www.reddit.com/r/hyderabad/comments/1sypls6/struggling_a_lot_with_vegetarian_food_options/oiw1343/",
+      "subreddit": "hyderabad",
+      "upvotes": 0,
+      "num_comments": 67,
+      "value": 55,
+      "sentiment": 0.0,
+      "reddit_post_id": "1sypls6",
+      "mention_count": 1
+    },
+    {
+      "spot": "Santosh Dhaba",
+      "source": "reddit",
+      "text": "I believe Hyderabad's beloved vegetarian good food option has been Santosh Dhaba. Their food hits the right spot, and you must try it!",
+      "context": "Struggling a lot with vegetarian food options",
+      "permalink": "https://www.reddit.com/r/hyderabad/comments/1sypls6/struggling_a_lot_with_vegetarian_food_options/oiw0apb/",
+      "subreddit": "hyderabad",
+      "upvotes": 0,
+      "num_comments": 67,
+      "value": 55,
+      "sentiment": 0.0,
+      "reddit_post_id": "1sypls6",
+      "mention_count": 1
+    },
+    {
+      "spot": "Kanchi",
+      "source": "reddit",
+      "text": "Many options are there Kamat hotel, Kanchi cafe, ishtaa, and most telugu hotels have decent veg options.",
+      "context": "Struggling a lot with vegetarian food options",
+      "permalink": "https://www.reddit.com/r/hyderabad/comments/1sypls6/struggling_a_lot_with_vegetarian_food_options/oiw013l/",
+      "subreddit": "hyderabad",
+      "upvotes": 0,
+      "num_comments": 67,
+      "value": 55,
+      "sentiment": 0.0,
+      "reddit_post_id": "1sypls6",
+      "mention_count": 1
+    },
+    {
+      "spot": "Swacch Nannayya Taaza Kitchen",
+      "source": "reddit",
+      "text": "I got a few options , but a bit away from kondapur BreakFast:- Swacch Nannayya Taaza Kitchen Panchakattu Buffet:- Ohri's Jiva Veg Vyanjan Sattvam",
+      "context": "Struggling a lot with vegetarian food options",
+      "permalink": "https://www.reddit.com/r/hyderabad/comments/1sypls6/struggling_a_lot_with_vegetarian_food_options/oivzrv5/",
+      "subreddit": "hyderabad",
+      "upvotes": 0,
+      "num_comments": 67,
+      "value": 55,
+      "sentiment": 0.0,
+      "reddit_post_id": "1sypls6",
+      "mention_count": 1
+    },
+    {
+      "spot": "Ohri's",
+      "source": "reddit",
+      "text": "I got a few options , but a bit away from kondapur BreakFast:- Swacch Nannayya Taaza Kitchen Panchakattu Buffet:- Ohri's Jiva Veg Vyanjan Sattvam",
+      "context": "Struggling a lot with vegetarian food options",
+      "permalink": "https://www.reddit.com/r/hyderabad/comments/1sypls6/struggling_a_lot_with_vegetarian_food_options/oivzrv5/",
+      "subreddit": "hyderabad",
+      "upvotes": 0,
+      "num_comments": 67,
+      "value": 55,
+      "sentiment": 0.0,
+      "reddit_post_id": "1sypls6",
+      "mention_count": 1
+    },
+    {
+      "spot": "Yellow Dhaba",
+      "source": "reddit",
+      "text": "Yellow Dhaba, Moinabad",
+      "context": "Hey folks, want to do a long drive and have lunch in the middle of farms. Any suggestions of places?",
+      "permalink": "https://www.reddit.com/r/hyderabad/comments/1oge0q8/hey_folks_want_to_do_a_long_drive_and_have_lunch/nlh6993/",
+      "subreddit": "hyderabad",
+      "upvotes": 7,
+      "num_comments": 5,
+      "value": 55,
+      "sentiment": 0.0,
+      "reddit_post_id": "1oge0q8",
+      "mention_count": 1
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Restaurants Kodi Chilli S",
+      "url": "https://www.facebook.com/people/Restaurants-Kodi-Chilli-S/pfbid0Zf8GjJkggVcmq3mUcjrKJsCLfPDh68yQwVLZp3XYQyt1VyZPffG8HrwH1nehY3PLl",
+      "text": "Facebook page: Restaurants Kodi Chilli S (https://www.facebook.com/people/Restaurants-Kodi-Chilli-S/pfbid0Zf8GjJkggVcmq3mUcjrKJsCLfPDh68yQwVLZp3XYQyt1VyZPffG8HrwH1nehY3PLl)",
+      "value": 60,
+      "scraped_at": "2026-10-26T07:45:40.791005"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Hyderabad Restaurant UAE Jazeera",
+      "url": "https://www.facebook.com/hyderabadrestaurantuaejazeera",
+      "text": "Facebook page: Hyderabad Restaurant UAE Jazeera (https://www.facebook.com/hyderabadrestaurantuaejazeera)",
+      "value": 60,
+      "scraped_at": "2026-10-26T07:45:40.791005"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "CIMAYA Restaurant at Hyderabad gate BHU",
+      "url": "https://www.facebook.com/Cimayarestarant",
+      "text": "Facebook page: CIMAYA Restaurant at Hyderabad gate BHU (https://www.facebook.com/Cimayarestarant)",
+      "value": 60,
+      "scraped_at": "2026-10-26T07:45:40.791005"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Hyderabadiz Restaurant Ajman",
+      "url": "https://www.facebook.com/hyderabadizrestaurantajman",
+      "text": "Facebook page: Hyderabadiz Restaurant Ajman (https://www.facebook.com/hyderabadizrestaurantajman)",
+      "value": 60,
+      "scraped_at": "2026-10-26T07:45:40.791005"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Hyderabadi restaurant",
+      "url": "https://www.facebook.com/hyderabadi.restaurant",
+      "text": "Facebook page: Hyderabadi restaurant (https://www.facebook.com/hyderabadi.restaurant)",
+      "value": 60,
+      "scraped_at": "2026-10-26T07:45:40.791005"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Ghungroo Restaurants Banquets",
+      "url": "https://www.facebook.com/ghungroorestaurantandbanquets",
+      "text": "Facebook page: Ghungroo Restaurants Banquets (https://www.facebook.com/ghungroorestaurantandbanquets)",
+      "value": 60,
+      "scraped_at": "2026-10-26T07:45:40.791005"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Falak Restaurants",
+      "url": "https://www.facebook.com/people/Falak-Restaurants/pfbid0feR1V2T6jmMUHpiNSWhkmCrDmdDjBJycqjPHjBmyw5V6DDBz2uBptJBDQNvQoFApl",
+      "text": "Facebook page: Falak Restaurants (https://www.facebook.com/people/Falak-Restaurants/pfbid0feR1V2T6jmMUHpiNSWhkmCrDmdDjBJycqjPHjBmyw5V6DDBz2uBptJBDQNvQoFApl)",
+      "value": 60,
+      "scraped_at": "2026-10-26T07:45:40.791005"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Bilwaa Restaurants",
+      "url": "https://www.facebook.com/people/Bilwaa-Restaurants/pfbid028Mfmx57xb9zf2zkem3tka6FwWeGHP7NUSUHQ5JxqHZrL8QDw1qYSE6rJkYLPSQdBl",
+      "text": "Facebook page: Bilwaa Restaurants (https://www.facebook.com/people/Bilwaa-Restaurants/pfbid028Mfmx57xb9zf2zkem3tka6FwWeGHP7NUSUHQ5JxqHZrL8QDw1qYSE6rJkYLPSQdBl)",
+      "value": 60,
+      "scraped_at": "2026-10-26T07:45:40.791005"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "IMPERIAL HYDERABAD RESTAURANT",
+      "url": "https://www.facebook.com/imperial.hyderabad.restaurant",
+      "text": "Facebook page: IMPERIAL HYDERABAD RESTAURANT (https://www.facebook.com/imperial.hyderabad.restaurant)",
+      "value": 60,
+      "scraped_at": "2026-10-26T07:45:40.791005"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Mrcb Restaurants Mandi",
+      "url": "https://www.facebook.com/mrcb.restaurantsmandi",
+      "text": "Facebook page: Mrcb Restaurants Mandi (https://www.facebook.com/mrcb.restaurantsmandi)",
+      "value": 60,
+      "scraped_at": "2026-10-26T07:45:47.843025"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Chohan Restaurants",
+      "url": "https://www.facebook.com/people/Chohan-Restaurants/pfbid02p8Wnw2PQYBGTXJjTmV78BriYNs6zggXXtKPJDymgQ96ZAHXcUqdYKkEqWSMhhrVvl",
+      "text": "Facebook page: Chohan Restaurants (https://www.facebook.com/people/Chohan-Restaurants/pfbid02p8Wnw2PQYBGTXJjTmV78BriYNs6zggXXtKPJDymgQ96ZAHXcUqdYKkEqWSMhhrVvl)",
+      "value": 60,
+      "scraped_at": "2026-10-26T07:45:47.843025"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Lucky Restaurants",
+      "url": "https://www.facebook.com/people/Lucky-Restaurants/pfbid086VMmtUM8spaUVrp7RNEbzMtkLEJ2AAVo1WZZhc938xT1BsS3L8DYakrjWSDdfucl",
+      "text": "Facebook page: Lucky Restaurants (https://www.facebook.com/people/Lucky-Restaurants/pfbid086VMmtUM8spaUVrp7RNEbzMtkLEJ2AAVo1WZZhc938xT1BsS3L8DYakrjWSDdfucl)",
+      "value": 60,
+      "scraped_at": "2026-10-26T07:45:47.843025"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Ameerpet Restaurants",
+      "url": "https://www.facebook.com/thalimpu",
+      "text": "Facebook page: Ameerpet Restaurants (https://www.facebook.com/thalimpu)",
+      "value": 60,
+      "scraped_at": "2026-10-26T07:45:47.843025"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Park View Restaurants",
+      "url": "https://www.facebook.com/suleman.my.94",
+      "text": "Facebook page: Park View Restaurants (https://www.facebook.com/suleman.my.94)",
+      "value": 60,
+      "scraped_at": "2026-10-26T07:45:47.843025"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Amaravathi Restaurants",
+      "url": "https://www.facebook.com/people/Amaravathi-Restaurants/pfbid02burEUgGkWScwtfuxx2WDc6fPMiWgG1Wp9ypZJviFqpmeY2vaJsiZd5BcqPYcFxCjl",
+      "text": "Facebook page: Amaravathi Restaurants (https://www.facebook.com/people/Amaravathi-Restaurants/pfbid02burEUgGkWScwtfuxx2WDc6fPMiWgG1Wp9ypZJviFqpmeY2vaJsiZd5BcqPYcFxCjl)",
+      "value": 60,
+      "scraped_at": "2026-10-26T07:45:47.843025"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Airportbawarchi Restaurants",
+      "url": "https://www.facebook.com/airportbawarchi.restaurants",
+      "text": "Facebook page: Airportbawarchi Restaurants (https://www.facebook.com/airportbawarchi.restaurants)",
+      "value": 60,
+      "scraped_at": "2026-10-26T07:45:54.749934"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Rahul Restaurants",
+      "url": "https://www.facebook.com/mangotree.restaurants",
+      "text": "Facebook page: Rahul Restaurants (https://www.facebook.com/mangotree.restaurants)",
+      "value": 60,
+      "scraped_at": "2026-10-26T07:45:54.749934"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Hyderabad Food Court",
+      "url": "https://www.facebook.com/hyderabad.food.court.2024",
+      "text": "Facebook page: Hyderabad Food Court (https://www.facebook.com/hyderabad.food.court.2024)",
+      "value": 60,
+      "scraped_at": "2026-10-26T07:46:01.427597"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Frozen Food Fantasy Hyderabad",
+      "url": "https://www.facebook.com/frozenfoodfantasyhyderabad",
+      "text": "Facebook page: Frozen Food Fantasy Hyderabad (https://www.facebook.com/frozenfoodfantasyhyderabad)",
+      "value": 60,
+      "scraped_at": "2026-10-26T07:46:01.427597"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Zulfiqar Lakhair (Food Inspector)",
+      "url": "https://www.facebook.com/zulfiqar.lakhair",
+      "text": "Facebook page: Zulfiqar Lakhair (Food Inspector) (https://www.facebook.com/zulfiqar.lakhair)",
+      "value": 60,
+      "scraped_at": "2026-10-26T07:46:01.427597"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Faria Junaid (Urban Food Corner)",
+      "url": "https://www.facebook.com/people/Faria-Junaid/pfbid0NFy8fbECAzdtEyiFojZvL1BfWro3dN1GgNJhgrDdSzLdctjNosAWwUFj21vWUjG7l",
+      "text": "Facebook page: Faria Junaid (Urban Food Corner) (https://www.facebook.com/people/Faria-Junaid/pfbid0NFy8fbECAzdtEyiFojZvL1BfWro3dN1GgNJhgrDdSzLdctjNosAWwUFj21vWUjG7l)",
+      "value": 60,
+      "scraped_at": "2026-10-26T07:46:01.427597"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Open Plots Plots (Food)",
+      "url": "https://www.facebook.com/open.plots.plots",
+      "text": "Facebook page: Open Plots Plots (Food) (https://www.facebook.com/open.plots.plots)",
+      "value": 60,
+      "scraped_at": "2026-10-26T07:46:01.427597"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Tayyab Foods Pk",
+      "url": "https://www.facebook.com/people/Tayyab-Foods-Pk/pfbid035r6DmTX7oMeamdZ7z5gjNtfTMHsVK11HL23t7mx5vF3EvQ6GMzFNVwuMAF7Ns9mvl",
+      "text": "Facebook page: Tayyab Foods Pk (https://www.facebook.com/people/Tayyab-Foods-Pk/pfbid035r6DmTX7oMeamdZ7z5gjNtfTMHsVK11HL23t7mx5vF3EvQ6GMzFNVwuMAF7Ns9mvl)",
+      "value": 60,
+      "scraped_at": "2026-10-26T07:46:01.427597"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Myra Home Foods",
+      "url": "https://www.facebook.com/myrahomefoods",
+      "text": "Facebook page: Myra Home Foods (https://www.facebook.com/myrahomefoods)",
+      "value": 60,
+      "scraped_at": "2026-10-26T07:46:01.427597"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Foodfeedingprograms India",
+      "url": "https://www.facebook.com/foodfeedingprograms",
+      "text": "Facebook page: Foodfeedingprograms India (https://www.facebook.com/foodfeedingprograms)",
+      "value": 60,
+      "scraped_at": "2026-10-26T07:46:01.427597"
+    },
+    {
+      "source": "facebook",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadrestaurants",
+      "text": "Hyderabad Classifieds Bookmystall · 2 days ago 2d · [https://www.bookmystall.in/stalls/63734/The-Little-Ceos-](https://www.bookmystall.in/stalls/63734/The-Little-Ceos-...) Event ID:63734 The Little Ceos 21st Nov 2026 From 01:39 PM - 05:30 PM THE JOINT - Bar.Cafe, Road Number 8, Zahara Nagar, Banjara Hills, Hyderabad, Telangana, India Contact: 628 1924 259 [#TheJoint](https://www.facebook.com/hashtag/thejoint?__eep__=6&__cft__[0]=AZir_mEZEpRJXiW8EIx6-WLyYKMoLJO5MQsyuhnn1SQryOet2gNgJMMBu39J-tklCnlWZ0_7rUeA_Dc_dMSJ3_KP5RSSEGIPZMX__xZklUDMCtXXAjzodIwPS8RsXBiezz-GyeisB30&__tn__=*NK-R) [#TheJointHyderabad](https://www.facebook.com/hashtag/thejointhyderabad?__eep__=6&__cft__[0]=AZir_mEZEpRJXiW8EIx6-WLyYKMoLJO5MQsyuhnn1SQryOet2gNgJMMBu39J-tklCnlWZ0_7rUeA_Dc_dMSJ3_KP5RSSEGIPZMX__xZklUDMCtXXAjzodIwPS8RsXBiezz-GyeisB30&__tn__=*NK-R) [#BanjaraHills](https://www.facebook.com/hashtag/banjarahills?__ee",
+      "value": 55,
+      "post_age_days": 2,
+      "scraped_at": "2026-10-26T07:46:57.687725"
+    },
+    {
+      "source": "facebook",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadfoodie",
+      "text": "Indian Foodie World June 21 · Tasty Chicken Fry #foodie #hyderabad #hyderabadifood #streetfood #indianstreetfood",
+      "value": 55,
+      "post_age_days": null,
+      "scraped_at": "2026-10-26T07:47:16.793824"
+    },
+    {
+      "source": "facebook",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadfood",
+      "text": "Foodie Taarun August 20 · Hyderabad Ki Famous Unlimited Thali! Itna Sab Kuch Ek Hi Plate Mein ​#HyderabadFood #UnlimitedThali #SouthIndianFood #StreetFoodIndia #FoodReels",
+      "value": 55,
+      "post_age_days": null,
+      "scraped_at": "2026-10-26T07:48:39.650755"
+    },
+    {
+      "source": "facebook",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadeats",
+      "text": "Flavours of India August 7 · Hyderabad Ki Famous TANDOORI CHAI! | Kulhad me jadoo hai Matke me banti hai, dhuein me banti hai, aur taste? Ekdum next level! Yeh normal chai nahi, yeh Tandoori tadka chai hai — Hyderabad ke streets ka emotion Ek kulhad = Full stress gone! Hyderabad Streets — Tandoori Chai Stall Tag your chai partner! Chai pe milte hain? . . #tandoorichai #hyderabadfooddairies #hyderabadstreetfood #chailovers #TandooriChaiHyderabad #kulhadchaii #streetfoodindia #hyderabaddiaries #chaitime #indianstreetfood #foodreels #hyderabadfoodie #chaireels #famouschai #telanganafood #HyderabadEats #kulhadwalichai",
+      "value": 55,
+      "post_age_days": null,
+      "scraped_at": "2026-10-26T07:48:58.798981"
+    },
+    {
+      "source": "facebook",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadfoodblogger",
+      "text": "Laxmi.priya.official 2 days ago 2d · Authentic Rayalaseema flavours Veg & Non-Veg Thalis must try at Mirayaa, Madhapur, Hyderabad! Perfect for family dining, weekend outings & private gatherings. Madhapur, Hyderabad Follow Laxmipriya Madishetty | లక్ష్మీ ప్రియ for more food & lifestyle recommendations For business promotions, brand collaborations, restaurant promotions & influencer marketing, DM me for paid promotions! Rayalaseema food Hyderabad, Mirayaa Madhapur, best restaurants in Madhapur, Telugu food, Andhra cuisine, Rayalaseema thali, veg thali Hyderabad, non veg thali Hyderabad, best food places Hyderabad, Hyderabad food blogger, Hyderabad food reels, food recommendations Hyderabad, family restaurants Hyderabad, catering services Hyderabad, banquet hall Madhapur, private party venues Hyderabad, restaurant promotion, restaurant marketing, influencer marketing Hyderabad, Hyderabad i",
+      "value": 55,
+      "post_age_days": 2,
+      "scraped_at": "2026-10-26T07:49:16.966653"
+    },
+    {
+      "source": "facebook",
+      "type": "hashtag_post",
+      "hashtag": "bestrestaurantshyderabad",
+      "text": "Vinod Kapri January 11 · Those Seven Days What more peaceful beginning to a New Year could there be than spending its first seven days in the land of one’s birth ! As I return from Hyderabad, my heart feels full, overflowing with calm, comfort, and a deep, wordless peace. It’s the same fulfillment one feels while returning from the Himalayas or rising from the depths of the ocean, when the soul feels nourished and complete. That is the feeling with which I am coming home. Seven days in my birthplace, Hyderabad. Seven days with my companion of thirty years my truest friend , my bestie through joy and sorrow, the one who understands the language of my soul without a word being spoken; my soulmate, #Raviprakash. Founder of TV9 Group and President of RTV. What must that feeling be like, when for seven straight days your friend ensures that your mornings begin with two hours at Hyderabad’s fi",
+      "value": 55,
+      "post_age_days": null,
+      "scraped_at": "2026-10-26T07:49:59.776839"
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "Exotica Banjara Hills",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: Exotica Banjara Hills - 5th Floor, 12th Square Building, NBT Nagar, Banjara Hills, Hyderabad, Telangana 500028 | 4.3 | 11236 (https://www.google.com/maps/place/Exotica+Banjara+Hills/data=!4m7!3m6!1s0x3bcb97614e0b460b:0x1f0e1cd374621396!8m2!3d17.4104255!4d78.4374572!16s%2Fg%2F11btvl7c4b!19sChIJC0YLTmGXyzsRlhNidNMcDh8?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 88,
+      "scraped_at": "2026-10-26T07:49:23.161232+00:00",
+      "address": "5th Floor, 12th Square Building, NBT Nagar, Banjara Hills, Hyderabad, Telangana 500028",
+      "rating": "4.3",
+      "reviews": "11236",
+      "place_url": "https://www.google.com/maps/place/Exotica+Banjara+Hills/data=!4m7!3m6!1s0x3bcb97614e0b460b:0x1f0e1cd374621396!8m2!3d17.4104255!4d78.4374572!16s%2Fg%2F11btvl7c4b!19sChIJC0YLTmGXyzsRlhNidNMcDh8?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "096521 15500",
+      "website": "https://exoticahyderabad.com/",
+      "hours": "",
+      "category": "North Indian restaurant",
+      "latitude": 17.4104255,
+      "longitude": 78.4374572
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "Cafe Bahar",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: Cafe Bahar - 3-5, 815/A, Old MLA Quarters Rd, Avanti Nagar, Himayatnagar, Hyderabad, Telangana 500029 | 4.2 | 50921 (https://www.google.com/maps/place/Cafe+Bahar/data=!4m7!3m6!1s0x3bcb99dedd100a5f:0x11db7ba676dd7b7!8m2!3d17.3997904!4d78.4785849!16s%2Fm%2F0h3m8qm!19sChIJXwoQ3d6ZyzsRt9dtZ7q3HQE?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 88,
+      "scraped_at": "2026-10-26T07:49:23.161232+00:00",
+      "address": "3-5, 815/A, Old MLA Quarters Rd, Avanti Nagar, Himayatnagar, Hyderabad, Telangana 500029",
+      "rating": "4.2",
+      "reviews": "50921",
+      "place_url": "https://www.google.com/maps/place/Cafe+Bahar/data=!4m7!3m6!1s0x3bcb99dedd100a5f:0x11db7ba676dd7b7!8m2!3d17.3997904!4d78.4785849!16s%2Fm%2F0h3m8qm!19sChIJXwoQ3d6ZyzsRt9dtZ7q3HQE?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "040 2324 3798",
+      "website": "",
+      "hours": "",
+      "category": "Hyderabadi restaurant",
+      "latitude": 17.3997904,
+      "longitude": 78.4785849
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "Blue Sea Restaurant",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: Blue Sea Restaurant - 4.4 | 9780 (https://www.google.com/maps/place/Blue+Sea+Restaurant/data=!4m7!3m6!1s0x3bcb99909642e9a5:0x7cff0e5a9a7a3477!8m2!3d17.3950912!4d78.4752221!16s%2Fg%2F11khnkyzv1!19sChIJpelClpCZyzsRdzR6mloO_3w?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 89,
+      "scraped_at": "2026-10-26T07:49:23.161232+00:00",
+      "address": "",
+      "rating": "4.4",
+      "reviews": "9780",
+      "place_url": "https://www.google.com/maps/place/Blue+Sea+Restaurant/data=!4m7!3m6!1s0x3bcb99909642e9a5:0x7cff0e5a9a7a3477!8m2!3d17.3950912!4d78.4752221!16s%2Fg%2F11khnkyzv1!19sChIJpelClpCZyzsRdzR6mloO_3w?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "",
+      "website": "",
+      "hours": "",
+      "category": "restaurants",
+      "latitude": 17.3950912,
+      "longitude": 78.4752221
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "Jewel Of Nizam- The Golkonda Hotel Banjara Hills",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: Jewel Of Nizam- The Golkonda Hotel Banjara Hills - D No. 10/1/124, The Golkonda Hotel, Saifabad Rd, Masab Tank, Hyderabad, Telangana 500004 | 4.1 | 3553 (https://www.google.com/maps/place/Jewel+Of+Nizam-+The+Golkonda+Hotel+Banjara+Hills/data=!4m7!3m6!1s0x3bcb97406a8572c3:0xafb924168c4c7def!8m2!3d17.4043674!4d78.4537669!16s%2Fg%2F1vp6yn6j!19sChIJw3KFakCXyzsR731MjBYkua8?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 87,
+      "scraped_at": "2026-10-26T07:49:23.161232+00:00",
+      "address": "D No. 10/1/124, The Golkonda Hotel, Saifabad Rd, Masab Tank, Hyderabad, Telangana 500004",
+      "rating": "4.1",
+      "reviews": "3553",
+      "place_url": "https://www.google.com/maps/place/Jewel+Of+Nizam-+The+Golkonda+Hotel+Banjara+Hills/data=!4m7!3m6!1s0x3bcb97406a8572c3:0xafb924168c4c7def!8m2!3d17.4043674!4d78.4537669!16s%2Fg%2F1vp6yn6j!19sChIJw3KFakCXyzsR731MjBYkua8?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "040 6611 0101",
+      "website": "http://www.thegolkondahotel.com/",
+      "hours": "",
+      "category": "Hyderabadi restaurant",
+      "latitude": 17.4043674,
+      "longitude": 78.4537669
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "Hotel Shadab",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: Hotel Shadab - Madina Circle, 21-1-140-144, High Court Rd, near High Court, Charminar, Ghansi Bazaar, Hyderabad, Telangana 500002 | 4.0 | 91003 (https://www.google.com/maps/place/Hotel+Shadab/data=!4m7!3m6!1s0x3bcb978822462c2b:0x6d4d9d21010f8f3d!8m2!3d17.368888!4d78.4755104!16s%2Fg%2F1v_vrcb6!19sChIJKyxGIoiXyzsRPY8PASGdTW0?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 86,
+      "scraped_at": "2026-10-26T07:49:23.161232+00:00",
+      "address": "Madina Circle, 21-1-140-144, High Court Rd, near High Court, Charminar, Ghansi Bazaar, Hyderabad, Telangana 500002",
+      "rating": "4.0",
+      "reviews": "91003",
+      "place_url": "https://www.google.com/maps/place/Hotel+Shadab/data=!4m7!3m6!1s0x3bcb978822462c2b:0x6d4d9d21010f8f3d!8m2!3d17.368888!4d78.4755104!16s%2Fg%2F1v_vrcb6!19sChIJKyxGIoiXyzsRPY8PASGdTW0?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "096424 21990",
+      "website": "http://www.shadab.ai/",
+      "hours": "",
+      "category": "Hyderabadi restaurant",
+      "latitude": 17.368888,
+      "longitude": 78.4755104
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "Ishtaa - Vegetarian Cuisine | Basheerbagh",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: Ishtaa - Vegetarian Cuisine | Basheerbagh - 5-10-173, VASANTHA CHAMBERS, Fateh Maidan Lane, Band Colony, Basheer Bagh, Hyderabad, Telangana 500004 | 4.6 | 12211 (https://www.google.com/maps/place/Ishtaa+-+Vegetarian+Cuisine+%7C+Basheerbagh/data=!4m7!3m6!1s0x3bcb97fb06ff7b99:0x9771a1dd7b964f8f!8m2!3d17.4013571!4d78.4722292!16s%2Fg%2F11v3cznbsg!19sChIJmXv_BvuXyzsRj0-We92hcZc?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 91,
+      "scraped_at": "2026-10-26T07:49:23.161232+00:00",
+      "address": "5-10-173, VASANTHA CHAMBERS, Fateh Maidan Lane, Band Colony, Basheer Bagh, Hyderabad, Telangana 500004",
+      "rating": "4.6",
+      "reviews": "12211",
+      "place_url": "https://www.google.com/maps/place/Ishtaa+-+Vegetarian+Cuisine+%7C+Basheerbagh/data=!4m7!3m6!1s0x3bcb97fb06ff7b99:0x9771a1dd7b964f8f!8m2!3d17.4013571!4d78.4722292!16s%2Fg%2F11v3cznbsg!19sChIJmXv_BvuXyzsRj0-We92hcZc?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "078158 63006",
+      "website": "https://ishtaa.in/index.php/basheerbagh/",
+      "hours": "",
+      "category": "Vegetarian restaurant",
+      "latitude": 17.4013571,
+      "longitude": 78.4722292
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "Illu The Restaurant",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: Illu The Restaurant - 775D, Masthan Nagar, CBI Colony, Jubilee Hills, Hyderabad, Telangana 500033 | 4.8 | 5226 (https://www.google.com/maps/place/Illu+The+Restaurant/@17.432174,78.3988215,17z/data=!3m1!4b1!4m6!3m5!1s0x3bcb916b2d393439:0x1b42cf3b58cdf68a!8m2!3d17.432174!4d78.3988215!16s%2Fg%2F11m5kc0t8l?authuser=0&hl=en&entry=ttu&g_ep=EgoyMDI2MTAyMC4wIKXMDSoASAFQAw%3D%3D)",
+      "value": 93,
+      "scraped_at": "2026-10-26T07:49:23.161232+00:00",
+      "address": "775D, Masthan Nagar, CBI Colony, Jubilee Hills, Hyderabad, Telangana 500033",
+      "rating": "4.8",
+      "reviews": "5226",
+      "place_url": "https://www.google.com/maps/place/Illu+The+Restaurant/@17.432174,78.3988215,17z/data=!3m1!4b1!4m6!3m5!1s0x3bcb916b2d393439:0x1b42cf3b58cdf68a!8m2!3d17.432174!4d78.3988215!16s%2Fg%2F11m5kc0t8l?authuser=0&hl=en&entry=ttu&g_ep=EgoyMDI2MTAyMC4wIKXMDSoASAFQAw%3D%3D",
+      "phone": "090324 35511",
+      "website": "https://www.instagram.com/illu_hyderabad?igsh=Z3VwdWZocTQ5Mm1y",
+      "hours": "",
+      "category": "Restaurant",
+      "latitude": 17.432174,
+      "longitude": 78.3988215
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "The Globe Grub | Buffet Restaurant",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: The Globe Grub | Buffet Restaurant - SECOND FLOOR, Apurupa Towers, H.NO. 8-2-293/82/A/245, Road No. 36, behind jathara restaurant, Jawahar Colony, Jubilee Hills, Hyderabad, Telangana 500033 | 4.7 | 5960 (https://www.google.com/maps/place/The+Globe+Grub+%7C+Buffet+Restaurant/@17.4303089,78.4115469,17z/data=!3m1!4b1!4m6!3m5!1s0x3bcb915be447c537:0x393130013c616756!8m2!3d17.4303089!4d78.4115469!16s%2Fg%2F11l5hc7ctb?authuser=0&hl=en&entry=ttu&g_ep=EgoyMDI2MTAyMC4wIKXMDSoASAFQAw%3D%3D)",
+      "value": 92,
+      "scraped_at": "2026-10-26T07:49:23.161232+00:00",
+      "address": "SECOND FLOOR, Apurupa Towers, H.NO. 8-2-293/82/A/245, Road No. 36, behind jathara restaurant, Jawahar Colony, Jubilee Hills, Hyderabad, Telangana 500033",
+      "rating": "4.7",
+      "reviews": "5960",
+      "place_url": "https://www.google.com/maps/place/The+Globe+Grub+%7C+Buffet+Restaurant/@17.4303089,78.4115469,17z/data=!3m1!4b1!4m6!3m5!1s0x3bcb915be447c537:0x393130013c616756!8m2!3d17.4303089!4d78.4115469!16s%2Fg%2F11l5hc7ctb?authuser=0&hl=en&entry=ttu&g_ep=EgoyMDI2MTAyMC4wIKXMDSoASAFQAw%3D%3D",
+      "phone": "083419 63277",
+      "website": "",
+      "hours": "",
+      "category": "North Indian restaurant",
+      "latitude": 17.4303089,
+      "longitude": 78.4115469
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "Mana Voori Kaaram The Authentic Telangana Spice Kitchen",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: Mana Voori Kaaram The Authentic Telangana Spice Kitchen - 1st Floor, Manorama House, KMD, opposite Pantaloons, above Reliance Trends, Bandlaguda Jagir, Hyderabad, Telangana 500091 | 4.6 | 760 (https://www.google.com/maps/place/Mana+Voori+Kaaram+The+Authentic+Telangana+Spice+Kitchen/@17.3592384,78.3870165,17z/data=!3m1!4b1!4m6!3m5!1s0x3bcb977f72f5ed5f:0x521f0625c18da37b!8m2!3d17.3592384!4d78.3870165!16s%2Fg%2F11yv436d19?authuser=0&hl=en&entry=ttu&g_ep=EgoyMDI2MTAyMC4wIKXMDSoASAFQAw%3D%3D)",
+      "value": 91,
+      "scraped_at": "2026-10-26T07:49:23.161232+00:00",
+      "address": "1st Floor, Manorama House, KMD, opposite Pantaloons, above Reliance Trends, Bandlaguda Jagir, Hyderabad, Telangana 500091",
+      "rating": "4.6",
+      "reviews": "760",
+      "place_url": "https://www.google.com/maps/place/Mana+Voori+Kaaram+The+Authentic+Telangana+Spice+Kitchen/@17.3592384,78.3870165,17z/data=!3m1!4b1!4m6!3m5!1s0x3bcb977f72f5ed5f:0x521f0625c18da37b!8m2!3d17.3592384!4d78.3870165!16s%2Fg%2F11yv436d19?authuser=0&hl=en&entry=ttu&g_ep=EgoyMDI2MTAyMC4wIKXMDSoASAFQAw%3D%3D",
+      "phone": "099126 99963",
+      "website": "",
+      "hours": "",
+      "category": "South Indian restaurant",
+      "latitude": 17.3592384,
+      "longitude": 78.3870165
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "Taaza Kitchen",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: Taaza Kitchen - Plot: 497, 100 Feet Rd, Ayyappa Society, Chanda Naik Nagar, Madhapur, Hyderabad, Telangana 500081 | 4.4 | 25567 (https://www.google.com/maps/place/Taaza+Kitchen/data=!4m7!3m6!1s0x3bcb91f08e54eb3f:0x3128d84171b9c1a0!8m2!3d17.4523845!4d78.3914379!16s%2Fg%2F11fm25gyg5!19sChIJP-tUjvCRyzsRoMG5cUHYKDE?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 89,
+      "scraped_at": "2026-10-26T07:49:23.161232+00:00",
+      "address": "Plot: 497, 100 Feet Rd, Ayyappa Society, Chanda Naik Nagar, Madhapur, Hyderabad, Telangana 500081",
+      "rating": "4.4",
+      "reviews": "25567",
+      "place_url": "https://www.google.com/maps/place/Taaza+Kitchen/data=!4m7!3m6!1s0x3bcb91f08e54eb3f:0x3128d84171b9c1a0!8m2!3d17.4523845!4d78.3914379!16s%2Fg%2F11fm25gyg5!19sChIJP-tUjvCRyzsRoMG5cUHYKDE?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "090148 16341",
+      "website": "https://taazakitchen.in/",
+      "hours": "",
+      "category": "Breakfast restaurant",
+      "latitude": 17.4523845,
+      "longitude": 78.3914379
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "Exotica Hitech City- North Indian Rooftop Restaurant",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: Exotica Hitech City- North Indian Rooftop Restaurant - 4.3 | 6249 (https://www.google.com/maps/place/Exotica+Hitech+City-+North+Indian+Rooftop+Restaurant/data=!4m7!3m6!1s0x3bcb9336745780ff:0x365a8f19b9500014!8m2!3d17.4562967!4d78.3765763!16s%2Fg%2F11j8f_jd06!19sChIJ_4BXdDaTyzsRFABQuRmPWjY?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 88,
+      "scraped_at": "2026-10-26T07:49:23.161232+00:00",
+      "address": "",
+      "rating": "4.3",
+      "reviews": "6249",
+      "place_url": "https://www.google.com/maps/place/Exotica+Hitech+City-+North+Indian+Rooftop+Restaurant/data=!4m7!3m6!1s0x3bcb9336745780ff:0x365a8f19b9500014!8m2!3d17.4562967!4d78.3765763!16s%2Fg%2F11j8f_jd06!19sChIJ_4BXdDaTyzsRFABQuRmPWjY?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "",
+      "website": "",
+      "hours": "",
+      "category": "restaurants",
+      "latitude": 17.4562967,
+      "longitude": 78.3765763
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "Hummus House - Hyderabad",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: Hummus House - Hyderabad - 4.6 | 961 (https://www.google.com/maps/place/Hummus+House+-+Hyderabad/data=!4m7!3m6!1s0x3bcb911288871781:0xf4aee9512773b144!8m2!3d17.4081158!4d78.4423958!16s%2Fg%2F11khrtcdqc!19sChIJgReHiBKRyzsRRLFzJ1HprvQ?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 91,
+      "scraped_at": "2026-10-26T07:49:23.161232+00:00",
+      "address": "",
+      "rating": "4.6",
+      "reviews": "961",
+      "place_url": "https://www.google.com/maps/place/Hummus+House+-+Hyderabad/data=!4m7!3m6!1s0x3bcb911288871781:0xf4aee9512773b144!8m2!3d17.4081158!4d78.4423958!16s%2Fg%2F11khrtcdqc!19sChIJgReHiBKRyzsRRLFzJ1HprvQ?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "",
+      "website": "",
+      "hours": "",
+      "category": "restaurants",
+      "latitude": 17.4081158,
+      "longitude": 78.4423958
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "Jewel of Nizam = The Minar",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: Jewel of Nizam = The Minar - The Golkonda Resort, Gandipet, Hyderabad, Telangana 500075 | 4.2 | 5188 (https://www.google.com/maps/place/Jewel+of+Nizam+%3D+The+Minar/data=!4m7!3m6!1s0x3bcb94e9ffbff083:0xdf7c427ebf766509!8m2!3d17.3886119!4d78.3162067!16s%2Fg%2F11bttd43g4!19sChIJg_C__-mUyzsRCWV2v35CfN8?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 88,
+      "scraped_at": "2026-10-26T07:49:23.161232+00:00",
+      "address": "The Golkonda Resort, Gandipet, Hyderabad, Telangana 500075",
+      "rating": "4.2",
+      "reviews": "5188",
+      "place_url": "https://www.google.com/maps/place/Jewel+of+Nizam+%3D+The+Minar/data=!4m7!3m6!1s0x3bcb94e9ffbff083:0xdf7c427ebf766509!8m2!3d17.3886119!4d78.3162067!16s%2Fg%2F11bttd43g4!19sChIJg_C__-mUyzsRCWV2v35CfN8?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "040 3501 0101",
+      "website": "https://golkondaresorts.com/dine.php",
+      "hours": "",
+      "category": "Hyderabadi restaurant",
+      "latitude": 17.3886119,
+      "longitude": 78.3162067
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "Verandah - The Park",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: Verandah - The Park - Wing, Lobby, The Park Hyderabad, North, 22, Raj Bhavan Rd, Somajiguda, Hyderabad, Telangana 500082 | 4.2 | 1828 (https://www.google.com/maps/place/Verandah+-+The+Park/data=!4m7!3m6!1s0x3bcb974c155555a1:0x2921d1e5c6659d40!8m2!3d17.4235493!4d78.4622996!16s%2Fg%2F1vxctwbk!19sChIJoVVVFUyXyzsRQJ1lxuXRISk?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 88,
+      "scraped_at": "2026-10-26T07:49:23.161232+00:00",
+      "address": "Wing, Lobby, The Park Hyderabad, North, 22, Raj Bhavan Rd, Somajiguda, Hyderabad, Telangana 500082",
+      "rating": "4.2",
+      "reviews": "1828",
+      "place_url": "https://www.google.com/maps/place/Verandah+-+The+Park/data=!4m7!3m6!1s0x3bcb974c155555a1:0x2921d1e5c6659d40!8m2!3d17.4235493!4d78.4622996!16s%2Fg%2F1vxctwbk!19sChIJoVVVFUyXyzsRQJ1lxuXRISk?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "091542 45122",
+      "website": "http://www.theparkhotels.com/",
+      "hours": "",
+      "category": "Buffet restaurant",
+      "latitude": 17.4235493,
+      "longitude": 78.4622996
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "Aish - The Park",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: Aish - The Park - The Park Hyderabad, 22, Raj Bhavan Rd, Somajiguda, Hyderabad, Telangana 500082 | 4.6 | 1050 (https://www.google.com/maps/place/Aish+-+The+Park/data=!4m7!3m6!1s0x3bcb97500d5c6c97:0x1a515d0c413a46af!8m2!3d17.4234823!4d78.4623153!16s%2Fg%2F11t75g4dcw!19sChIJl2xcDVCXyzsRr0Y6QQxdURo?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 91,
+      "scraped_at": "2026-10-26T07:49:23.161232+00:00",
+      "address": "The Park Hyderabad, 22, Raj Bhavan Rd, Somajiguda, Hyderabad, Telangana 500082",
+      "rating": "4.6",
+      "reviews": "1050",
+      "place_url": "https://www.google.com/maps/place/Aish+-+The+Park/data=!4m7!3m6!1s0x3bcb97500d5c6c97:0x1a515d0c413a46af!8m2!3d17.4234823!4d78.4623153!16s%2Fg%2F11t75g4dcw!19sChIJl2xcDVCXyzsRr0Y6QQxdURo?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "099082 66088",
+      "website": "https://www.theparkhotels.com/hyderabad/dining/aish.html",
+      "hours": "",
+      "category": "Hyderabadi restaurant",
+      "latitude": 17.4234823,
+      "longitude": 78.4623153
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "Barbeque Nation",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: Barbeque Nation - ANR Center, Ground Floor, Plot No.6-3 5, Road No. 1, Banjara Hills, Hyderabad, Telangana 500034 | 4.2 | 17934 (https://www.google.com/maps/place/Barbeque+Nation/data=!4m7!3m6!1s0x3bcb97379aec74b7:0xec7df74cba1ebf5b!8m2!3d17.4152102!4d78.4503027!16s%2Fg%2F1tdjvgrw!19sChIJt3TsmjeXyzsRW78eukz3few?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 88,
+      "scraped_at": "2026-10-26T07:49:23.161232+00:00",
+      "address": "ANR Center, Ground Floor, Plot No.6-3 5, Road No. 1, Banjara Hills, Hyderabad, Telangana 500034",
+      "rating": "4.2",
+      "reviews": "17934",
+      "place_url": "https://www.google.com/maps/place/Barbeque+Nation/data=!4m7!3m6!1s0x3bcb97379aec74b7:0xec7df74cba1ebf5b!8m2!3d17.4152102!4d78.4503027!16s%2Fg%2F1tdjvgrw!19sChIJt3TsmjeXyzsRW78eukz3few?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "080 6405 8003",
+      "website": "https://www.barbequenation.com/restaurants/hyderabad/banjara-hills?utm_source=google&utm_medium=organic&utm_campaign=gbp-listing&utm_content=hyderabad-banjara-hills",
+      "hours": "",
+      "category": "Buffet restaurant",
+      "latitude": 17.4152102,
+      "longitude": 78.4503027
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "Bidri",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: Bidri - Hyderabad Marriott Hotel & Convention Centre, Lake, Ground, Tank Bund Rd, Hussain Sagar, Secunderabad, Telangana 500080 | 4.4 | 935 (https://www.google.com/maps/place/Bidri/data=!4m7!3m6!1s0x3bcb99f76f05c795:0x261fdcd495370389!8m2!3d17.42411!4d78.48694!16s%2Fg%2F1260gw6wl!19sChIJlccFb_eZyzsRiQM3ldTcHyY?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 89,
+      "scraped_at": "2026-10-26T07:49:23.161232+00:00",
+      "address": "Hyderabad Marriott Hotel & Convention Centre, Lake, Ground, Tank Bund Rd, Hussain Sagar, Secunderabad, Telangana 500080",
+      "rating": "4.4",
+      "reviews": "935",
+      "place_url": "https://www.google.com/maps/place/Bidri/data=!4m7!3m6!1s0x3bcb99f76f05c795:0x261fdcd495370389!8m2!3d17.42411!4d78.48694!16s%2Fg%2F1260gw6wl!19sChIJlccFb_eZyzsRiQM3ldTcHyY?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "040 6652 2577",
+      "website": "http://www.marriott.com/hotels/hotel-information/restaurant/hydmc-hyderabad-marriott-hotel-and-convention-centre/",
+      "hours": "",
+      "category": "Hyderabadi restaurant",
+      "latitude": 17.42411,
+      "longitude": 78.48694
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "AB's - Absolute Barbecues | Banjara Hills, Hyderabad",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: AB's - Absolute Barbecues | Banjara Hills, Hyderabad - 2nd Floor, Survey No 129/70/283, 8-2-618/10-11, Krishe Amethyst, Road No. 1, Banjara Hills, Hyderabad, Telangana 500034 | 4.3 | 17576 (https://www.google.com/maps/place/AB%27s+-+Absolute+Barbecues+%7C+Banjara+Hills,+Hyderabad/data=!4m7!3m6!1s0x3bcb973831c57ce3:0xfd28d73af0612fdf!8m2!3d17.4121652!4d78.4493949!16s%2Fg%2F11c6w1_5ny!19sChIJ43zFMTiXyzsR3y9h8DrXKP0?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 88,
+      "scraped_at": "2026-10-26T07:49:23.161232+00:00",
+      "address": "2nd Floor, Survey No 129/70/283, 8-2-618/10-11, Krishe Amethyst, Road No. 1, Banjara Hills, Hyderabad, Telangana 500034",
+      "rating": "4.3",
+      "reviews": "17576",
+      "place_url": "https://www.google.com/maps/place/AB%27s+-+Absolute+Barbecues+%7C+Banjara+Hills,+Hyderabad/data=!4m7!3m6!1s0x3bcb973831c57ce3:0xfd28d73af0612fdf!8m2!3d17.4121652!4d78.4493949!16s%2Fg%2F11c6w1_5ny!19sChIJ43zFMTiXyzsR3y9h8DrXKP0?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "073373 83763",
+      "website": "https://www.absolutebarbecues.com/best-bbq-grill-restaurant-near-me/hyderabad/banjara-hills",
+      "hours": "",
+      "category": "Barbecue restaurant",
+      "latitude": 17.4121652,
+      "longitude": 78.4493949
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "Mekong",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: Mekong - 7-1-26 Greenlands Area, Begumpet Rd, Hyderabad, Telangana 500016 | 4.5 | 1251 (https://www.google.com/maps/place/Mekong/data=!4m7!3m6!1s0x3bcb90b7c1ce0a3d:0x17b33952c39151c0!8m2!3d17.4371818!4d78.454372!16s%2Fg%2F11bxfwxnbs!19sChIJPQrOwbeQyzsRwFGRw1I5sxc?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 90,
+      "scraped_at": "2026-10-26T07:49:23.161232+00:00",
+      "address": "7-1-26 Greenlands Area, Begumpet Rd, Hyderabad, Telangana 500016",
+      "rating": "4.5",
+      "reviews": "1251",
+      "place_url": "https://www.google.com/maps/place/Mekong/data=!4m7!3m6!1s0x3bcb90b7c1ce0a3d:0x17b33952c39151c0!8m2!3d17.4371818!4d78.454372!16s%2Fg%2F11bxfwxnbs!19sChIJPQrOwbeQyzsRwFGRw1I5sxc?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "099511 22214",
+      "website": "http://www.marigoldhotels.com/home",
+      "hours": "",
+      "category": "Pan-Asian restaurant",
+      "latitude": 17.4371818,
+      "longitude": 78.454372
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "Gufaa Ohri’s Cuisine Court",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: Gufaa Ohri’s Cuisine Court - 5-9-30/16-20, opposite Old Gandhi Medical College, New MLA Quarters, Basheer Bagh, Hyderabad, Telangana 500004 | 4.1 | 8949 (https://www.google.com/maps/place/Gufaa+Ohri%E2%80%99s+Cuisine+Court/data=!4m7!3m6!1s0x3bcb99e012e4d393:0x33ced656a5fd4fd8!8m2!3d17.4048636!4d78.4764442!16s%2Fg%2F1tdl952t!19sChIJk9PkEuCZyzsR2E_9pVbWzjM?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 87,
+      "scraped_at": "2026-10-26T07:49:23.161232+00:00",
+      "address": "5-9-30/16-20, opposite Old Gandhi Medical College, New MLA Quarters, Basheer Bagh, Hyderabad, Telangana 500004",
+      "rating": "4.1",
+      "reviews": "8949",
+      "place_url": "https://www.google.com/maps/place/Gufaa+Ohri%E2%80%99s+Cuisine+Court/data=!4m7!3m6!1s0x3bcb99e012e4d393:0x33ced656a5fd4fd8!8m2!3d17.4048636!4d78.4764442!16s%2Fg%2F1tdl952t!19sChIJk9PkEuCZyzsR2E_9pVbWzjM?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "099634 80703",
+      "website": "http://www.ohris.com/",
+      "hours": "",
+      "category": "North Indian restaurant",
+      "latitude": 17.4048636,
+      "longitude": 78.4764442
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "The BougainVillea Hyderabad",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: The BougainVillea Hyderabad - Road No: 31, Plot No 695, Aditya Enclave, Venkatagiri, Jubilee Hills, Hyderabad, Telangana 500033 | 4.4 | 1884 (https://www.google.com/maps/place/The+BougainVillea+Hyderabad/data=!4m7!3m6!1s0x3bcb91ebf2129631:0xfccde975cd55f6e7!8m2!3d17.4350863!4d78.4050105!16s%2Fg%2F11s93ldvwp!19sChIJMZYS8uuRyzsR5_ZVzXXpzfw?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 89,
+      "scraped_at": "2026-10-26T07:49:23.161232+00:00",
+      "address": "Road No: 31, Plot No 695, Aditya Enclave, Venkatagiri, Jubilee Hills, Hyderabad, Telangana 500033",
+      "rating": "4.4",
+      "reviews": "1884",
+      "place_url": "https://www.google.com/maps/place/The+BougainVillea+Hyderabad/data=!4m7!3m6!1s0x3bcb91ebf2129631:0xfccde975cd55f6e7!8m2!3d17.4350863!4d78.4050105!16s%2Fg%2F11s93ldvwp!19sChIJMZYS8uuRyzsR5_ZVzXXpzfw?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "091215 66600",
+      "website": "",
+      "hours": "",
+      "category": "Fine dining restaurant",
+      "latitude": 17.4350863,
+      "longitude": 78.4050105
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "MANDI @ 36 Arabian kitchen",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: MANDI @ 36 Arabian kitchen - 1125 1st Floor, Sami Complex, Road No. 36, above Cream Stone, Jubilee Hills, Hyderabad, Telangana 500033 | 4.1 | 28383 (https://www.google.com/maps/place/MANDI+@+36+Arabian+kitchen/data=!4m7!3m6!1s0x3bcb913616165c29:0xa00e7da1b47ff6ae!8m2!3d17.4306368!4d78.4079057!16s%2Fg%2F11dymdqdzl!19sChIJKVwWFjaRyzsRrvZ_tKF9DqA?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 87,
+      "scraped_at": "2026-10-26T07:49:23.161232+00:00",
+      "address": "1125 1st Floor, Sami Complex, Road No. 36, above Cream Stone, Jubilee Hills, Hyderabad, Telangana 500033",
+      "rating": "4.1",
+      "reviews": "28383",
+      "place_url": "https://www.google.com/maps/place/MANDI+@+36+Arabian+kitchen/data=!4m7!3m6!1s0x3bcb913616165c29:0xa00e7da1b47ff6ae!8m2!3d17.4306368!4d78.4079057!16s%2Fg%2F11dymdqdzl!19sChIJKVwWFjaRyzsRrvZ_tKF9DqA?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "099894 71113",
+      "website": "",
+      "hours": "",
+      "category": "Middle Eastern restaurant",
+      "latitude": 17.4306368,
+      "longitude": 78.4079057
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "Telangana Spice Kitchen Hitech City",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: Telangana Spice Kitchen Hitech City - Gate 7, Sattva Knowledge Park, Silpa Gram Craft Village, HITEC City, Hyderabad, Telangana 500032 | 4.4 | 1871 (https://www.google.com/maps/place/Telangana+Spice+Kitchen+Hitech+City/data=!4m7!3m6!1s0x3bcb93d021063119:0x5438c00658d04b3f!8m2!3d17.4304309!4d78.3788813!16s%2Fg%2F11wfy43t4s!19sChIJGTEGIdCTyzsRP0vQWAbAOFQ?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 89,
+      "scraped_at": "2026-10-26T07:49:23.161232+00:00",
+      "address": "Gate 7, Sattva Knowledge Park, Silpa Gram Craft Village, HITEC City, Hyderabad, Telangana 500032",
+      "rating": "4.4",
+      "reviews": "1871",
+      "place_url": "https://www.google.com/maps/place/Telangana+Spice+Kitchen+Hitech+City/data=!4m7!3m6!1s0x3bcb93d021063119:0x5438c00658d04b3f!8m2!3d17.4304309!4d78.3788813!16s%2Fg%2F11wfy43t4s!19sChIJGTEGIdCTyzsRP0vQWAbAOFQ?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "089883 58888",
+      "website": "",
+      "hours": "",
+      "category": "Modern Indian restaurant",
+      "latitude": 17.4304309,
+      "longitude": 78.3788813
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "Ming's Court",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: Ming's Court - 4.7 | 3762 (https://www.google.com/maps/place/Ming%27s+Court/data=!4m7!3m6!1s0x3bcb99e0095b378b:0x46e2e306427d2141!8m2!3d17.4049294!4d78.476417!16s%2Fg%2F1tfwhv3y!19sChIJizdbCeCZyzsRQSF9Qgbj4kY?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 92,
+      "scraped_at": "2026-10-26T07:49:23.161232+00:00",
+      "address": "",
+      "rating": "4.7",
+      "reviews": "3762",
+      "place_url": "https://www.google.com/maps/place/Ming%27s+Court/data=!4m7!3m6!1s0x3bcb99e0095b378b:0x46e2e306427d2141!8m2!3d17.4049294!4d78.476417!16s%2Fg%2F1tfwhv3y!19sChIJizdbCeCZyzsRQSF9Qgbj4kY?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "",
+      "website": "",
+      "hours": "",
+      "category": "restaurants",
+      "latitude": 17.4049294,
+      "longitude": 78.476417
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadrestaurants",
+      "text": "🔥 HYDERABAD, THIS IS NOT YOUR ORDINARY BIRYANI EXPERIENCE!\n\nImagine sitting in a royal Mini Chowmahalla-style ambience, enjoying an UNLIMITED Valima Ka Dawat… and then a moving trolley brings Zafrani Gosht Ki Biryani straight to your table!\n\nAt Abidis Restaurant, the feast includes 😍👇\n✨ Nalliyon Ka Shorba with Naan\n✨ Teen Goshta Haleem\n✨ Kheeme Ki Luqmi\n✨ Murgh Malai Kabab\n✨ Tatte Ki Macchi\n✨ Lehsuni Jhinga\n✨ Shadi Ki Laal Murgh\n✨ Assorted Bread Platter\n✨ Zafrani Gosht Ki Biryani\n🍮 Zafrani Kheer, Double Ka Meetha, Qubani Ka Meetha & more!\n\nThis is giving proper Hyderabad Muslim wedding / Valima food vibes! ❤️\n\n💾 SAVE this reel for your next family feast\n👥 TAG your Dawat partner\n📲 Share this with someone who LOVES Hyderabadi food!\n\nHyderabad Food | Valima Dawat | Muslim Wedding Food | Zafra",
+      "tag_description": "Watch short videos about hyderabadrestaurants from people around the world.",
+      "scraped_at": "2026-10-26T07:45:52.538892"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadrestaurants",
+      "text": "Had a lovely evening at The Nawaab’s Restaurant in Banjara Hills. ✨\n\nWarm lights, Soft music, and Cozy corners at,\nThe Nawaab’s, Banjara Hills\n\n@the.nawaabs.restaurant \n📍Banjara Hills,Hyd\n\nThe ambience was warm and inviting, with a relaxed setting that made the evening feel special.\n\nThe food was flavourful and satisfying, with a nice variety to enjoy.\nService was courteous and attentive, making it a pleasant overall dining experience. ❤️\n.\n.\n.\n[best restaurants in Banjara Hills Hyderabad,Nawaab’s restaurant Banjara Hills Road No 12,cozy dinner spots in Hyderabad with good ambience,Hyderabadi biryani and Mughlai food in Banjara Hills,late night dining places in Hyderabad,restaurants in Hyderabad with warm lights and soft music,family dinner restaurants Banjara Hills Hyderabad,attentive ser",
+      "tag_description": "Watch short videos about hyderabadrestaurants from people around the world.",
+      "scraped_at": "2026-10-26T07:45:52.538892"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadrestaurants",
+      "text": "Hyderabad foodies, Ming Ustad is calling! 🥢🔥\nA perfect spot for some delicious, flavour-packed Indo-Chinese food with friends & family. 🤤❤️\n\n📍 Jubilee Enclave, Madhapur, Hitech City, Hyderabad\n\nSave this place for your next Chinese food craving! 😍\n\n#MingUstad #HyderabadFood #HyderabadFoodies #HyderabadRestaurants #HyderabadEats HitechCity Madhapur IndoChinese ChineseFood Foodie FoodReels HyderabadFoodReels FoodLovers FoodieHyderabad HyderabadFoodGuide",
+      "tag_description": "Watch short videos about hyderabadrestaurants from people around the world.",
+      "scraped_at": "2026-10-26T07:45:52.538892"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadrestaurants",
+      "text": "Punjab in Hyderabad?! 🌾💚\n\nHyderabad actually has a real open-air dhaba where food is cooked on a traditional chulha and served while you sit on charpais under the open sky. 🥹\n\nThe whole experience instantly took me back to my trip to Punjab!\n\nI tried their tandoori roti with soya chaap masala, and the flavours were incredible — smoky, spicy and exactly what you’d expect from a proper roadside dhaba experience. 🔥\n\nAnd the best part? You don’t need to leave Hyderabad or spend a fortune for this experience!\n\nIf you’ve been craving that authentic Punjabi dhaba vibe, add this place to your list ASAP. 🌾\n\n📍Location: @lovelypunjabifamilydhaba, Bowenpally\n\n#HyderabadRestaurants #HyderabadStreetFood #HyderabadEats #HyderabadDiaries #HyderabadFoodBlogger ThingsToDoInHyderabad Hyderabad HyderabadFoodi",
+      "tag_description": "Watch short videos about hyderabadrestaurants from people around the world.",
+      "scraped_at": "2026-10-26T07:45:52.538892"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadrestaurants",
+      "text": "Al-Hamdulillah Hotel - A legacy of authentic taste and traditional flavours since 1990! ❤️✨ \n\nFor over three decades, we have been bringing the rich culinary heritage of Hyderabad to your table, with a commitment to quality, tradition and unforgettable taste 🍽️🔥\n\nEvery visit is more than just a meal. It’s an experience filled with authentic flavours, warm hospitality and timeless tradition ❤️\n\nFrom 1990 to today, our passion remains the same: serving a taste that generations continue to love 😍\n\nVisit Al-Hamdulillah Hotel and experience the true taste of tradition! ✨\n\n📞+91 89195 01251\n\n📍 Main Branch: Nampally, Hyderabad\n\n#AlHamdulillahHotel #AuthenticTaste #TraditionalFlavors #HyderabadRestaurants #HyderabadFoodies #Biryani #BiryaniLovers #Haleem #ChickenBiryani #MuttonBiryani #Foodie #Tast",
+      "tag_description": "Watch short videos about hyderabadrestaurants from people around the world.",
+      "scraped_at": "2026-10-26T07:45:52.538892"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadrestaurants",
+      "text": "Secunderabad chuttu pakka lo manchi food + super ambience kavali ante Lucky Bhasker Restaurant ki vellalsindhe! 🔥🍽️\n\n🍗 Lucky Bhasker Spl Biryani\n🍗 Tandoori Kebab Biryani\n🍗 Boneless Chicken Biryani\n🐔 Chicken Lollipop\n🐟 Apollo Fish\n🍤 Loose Prawns\n🍗 Chicken Drumstick\n\nPrathi item taste next level 🤌🔥 Pieces kuda perfect ga cooked & juicy ga unnayi. Veg & Non-Veg lo variety ki asalu takkuva ledu!\n\nFood lovers ayithe worth the visit ❤️\n\n📍 Padmarao Nagar, Parsigutta\n📌 Lucky Bhasker Restaurant\n\n#LuckyBhasker #SecunderabadFood #HyderabadFoodie #HyderabadRestaurants #BiryaniLovers Foodie HyderabadFood FoodReels Secunderabad",
+      "tag_description": "Watch short videos about hyderabadrestaurants from people around the world.",
+      "scraped_at": "2026-10-26T07:45:52.538892"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadrestaurants",
+      "text": "Khaana he mera piya hai\n\n#capitalmulticuisine #hyderabadfoodies #hyderabadrestaurants #banjarahills #foodieheaven",
+      "tag_description": "Watch short videos about hyderabadrestaurants from people around the world.",
+      "scraped_at": "2026-10-26T07:45:52.538892"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadrestaurants",
+      "text": "Comment for location 📍\n\n#hyderabadrestaurants #foodhyderabad #hyderabad",
+      "tag_description": "Watch short videos about hyderabadrestaurants from people around the world.",
+      "scraped_at": "2026-10-26T07:45:52.538892"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadrestaurants",
+      "text": "Good food, dreamy Mughal-garden ambience & thoughtful little extras! 🌿✨\n\nFrom juicy Kalmi Kebabs and Tandoori Prawns to Nizami Murg & Mughlai Special Biryani, Mughal Darbar, Jubilee Hills is a Mughlai lover’s delight! 😍\n\nDon’t miss the Apricot Delight, complimentary soup & complimentary cold drinks with any order! 🥤🍨\n\n#MughalDarbar #JubileeHills #HyderabadFoodie #MughlaiFood #HyderabadRestaurants",
+      "tag_description": "Watch short videos about hyderabadrestaurants from people around the world.",
+      "scraped_at": "2026-10-26T07:45:52.538892"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadrestaurants",
+      "text": "💢HERO RANA RESTAURANT 🤤\n.\n.\n.\n.\n.\n.\n.\n#Hero #RanaDaggubati #HyderabadFood #FoodReel #Foodie RestaurantReview FoodLover InstaFood TeluguFoodie ReelsInstagram ExplorePage ViralReels FoodVlog HyderabadRestaurants WeekendVibes\n@ranadaggubati @thesanctuarykitchenhyd",
+      "tag_description": "Watch short videos about hyderabadrestaurants from people around the world.",
+      "scraped_at": "2026-10-26T07:45:52.538892"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadrestaurants",
+      "text": "🍽️ Elite Arabia Restaurant, Shastripuram\n📞 707 554 0554\n\n📍 Location: https://maps.app.goo.gl/aP83JM5Z2oVb9snM6?g_st=ic\n\nA place where purkashish ambience, warm hospitality, and authentic Arabian flavours come together under one roof.\n\n🔥 ₹2500 – 6 Members Chowki Mandhi Combo\n✔️ Mandi Rice + Special Rice\n✔️ Mutton Fry\n✔️ Mutton Afghani\n✔️ Chicken 65\n✔️ Fish Fry\n✔️ Golden Prawns\n✔️ Chicken Sheekh Kebab\n✔️ Salad, Mayonnaise & Chutney\n\n🔥 ₹2150 – 6 Members Chowki Mandhi Combo\n✔️ Mandi Rice + Special Rice\n✔️ Chicken Fry\n✔️ Chicken Afghani\n✔️ Fish Fry Mandi\n✔️ Chicken Sheekh Kebab\n✔️ Chicken 65\n✔️ Fish Fry Starter\n✔️ Salad, Mayonnaise & Chutney\n\nPerfect for family gatherings, friends’ get-togethers, and weekend feasts. Experience authentic Arabian taste served with generous portions, premium quali",
+      "tag_description": "Watch short videos about hyderabadrestaurants from people around the world.",
+      "scraped_at": "2026-10-26T07:45:52.538892"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadrestaurants",
+      "text": "The place everyone’s talking about rn🪩✨\n.\n.\n.\n#macawbystories #fyp #hyderabadrestaurants #nightlife #viral",
+      "tag_description": "Watch short videos about hyderabadrestaurants from people around the world.",
+      "scraped_at": "2026-10-26T07:45:52.538892"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadrestaurants",
+      "text": "🚪❤️ The doors of Dallaspuram are OPEN!\n\nCome in for delicious food, authentic Telangana & Andhra flavours, Continental fusion, and a warm, pleasant dining experience. ✨🍽️\n\nBring your family & friends and make your next meal a memorable one at Dallaspuram! ❤️\n\n📍 LB Nagar, Hyderabad\n\n#Dallaspuram #DallaspuramHyderabad #LBnagar #LBNagarRestaurants #HyderabadRestaurants \n\n(HyderabadFood HyderabadFoodie TelanganaFood AndhraFood TelanganaCuisine AndhraCuisine AuthenticTelanganaFood ContinentalFusion FusionFood FamilyRestaurant BestRestaurantsInHyderabad Foodie FoodLovers HyderabadDining HyderabadEats RestaurantsInLBnagar FoodInHyderabad MustTryInHyderabad HyderabadFoodPlaces)",
+      "tag_description": "Watch short videos about hyderabadrestaurants from people around the world.",
+      "scraped_at": "2026-10-26T07:45:52.538892"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadrestaurants",
+      "text": "You told your friends you're broke... but somehow you're enjoying another feast at 𝐉𝐌 𝐉𝐚𝐲𝐝𝐞𝐯'𝐬 𝐑𝐞𝐬𝐭𝐚𝐮𝐫𝐚𝐧𝐭! Some cravings simply can't be ignored. Tag your foodie friend who's always \"saving money\" but never skips great food! 🍽️ Visit today!\n\n📍 Vidya Nagar Colony, Chanda Nagar, Hyderabad\n📞 8790754333 | 9032557333\n\n#JaydevRestaurant #FoodLovers #FoodCravings #BiryaniLovers #DeliciousFood #MustVisit #BestRestaurant #HyderabadRestaurants",
+      "tag_description": "Watch short videos about hyderabadrestaurants from people around the world.",
+      "scraped_at": "2026-10-26T07:45:52.538892"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadrestaurants",
+      "text": "A beautiful evening at The Citadel, Jubilee! 🍽️\n\nFrom its elegant ambience and inviting interiors to the delicious food on the table, this place makes for a great dining experience in Jubilee Hills. Whether you’re planning a casual meal, date night, or a dinner with friends, The Citadel Jubilee is definitely worth checking out. ❤️\n\n📍 The Citadel, Jubilee Hills, Hyderabad\n\n#TheCitadel #JubileeHills #HyderabadFood #HyderabadRestaurants #FoodieHyderabad",
+      "tag_description": "Watch short videos about hyderabadrestaurants from people around the world.",
+      "scraped_at": "2026-10-26T07:45:52.538892"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadrestaurants",
+      "text": "Comment for exact map location \n\n#manikonda #manikondablogger #hyderabad #hyderabadblogger #hyderabadrestaurants",
+      "tag_description": "Watch short videos about hyderabadrestaurants from people around the world.",
+      "scraped_at": "2026-10-26T07:45:52.538892"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadrestaurants",
+      "text": "A proper Rayalaseema feast with all the spice and comfort you’d expect 🌶️🍛\n\n📍MiRaaYa Rayalaseema Kitchen-Madhapur\n.\n.\n.\n.\n#restaurantsinhyderabad #hyderabadrestaurants #hyderabadfood #reels #rayalaseemafood",
+      "tag_description": "Watch short videos about hyderabadrestaurants from people around the world.",
+      "scraped_at": "2026-10-26T07:45:52.538892"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadrestaurants",
+      "text": "A view that makes you pause, a space that makes you stay, and food that makes you want to come back.\n\nThat’s Hólm for me. ✨\n\nWatching the Hyderabad skyline from above, surrounded by greenery and good food, felt like the perfect escape from the city’s rush.\n\n📍 Hólm, Nanakramguda\n\n#HolmHyderabad #HyderabadFoodie #HyderabadDiaries #HyderabadRestaurants #RooftopDining Nanakramguda HyderabadEats FoodBlogger Foodstagram HyderabadCafe LuxuryDining CityViews CocktailCulture ExploreHyderabad JourneyWithPuja",
+      "tag_description": "Watch short videos about hyderabadrestaurants from people around the world.",
+      "scraped_at": "2026-10-26T07:45:52.538892"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadrestaurants",
+      "text": "Hyderabad, have you ever experienced a restaurant with complete village-themed vibes, beautiful huts & a next-level ambience? 😍\nThis Independence Day, head to Frozen Village, Toli Chowki, Vrindavan Colony and enjoy their exclusive 15th, 16th & 17th August offers! 🇮🇳\n🍕 Chicken BBQ Pizza + Chicken BBQ Pasta → Mocktail + Strawberry Cone FREE\n🍗 Broasted Chicken Wings + Spaghetti Pasta → Mocktail + Vanilla Cone FREE\nDelicious food, quick service, friendly staff & an ambience you’ll absolutely love! ❤️\nOnly for 3 days — 15th, 16th & 17th August.\nSave this reel & tag your foodie squad! ✨\n.\n#FrozenVillage #ToliChowki #VrindavanColony #HyderabadFoodies #HyderabadRestaurants IndependenceDayOffers HyderabadFood FoodieHyderabad HyderabadReels FoodOffers HyderabadCafe",
+      "tag_description": "Watch short videos about hyderabadrestaurants from people around the world.",
+      "scraped_at": "2026-10-26T07:45:52.538892"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadrestaurants",
+      "text": "Behind every successful day at Sri Kanya there is a routine built on passion, discipline, and consistency.\n\n#srikanya #srikanyafamilyrestaurant #25yearscelebration #hyderabadrestaurants #happycustomers",
+      "tag_description": "Watch short videos about hyderabadrestaurants from people around the world.",
+      "scraped_at": "2026-10-26T07:45:52.538892"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadrestaurants",
+      "text": "POV: You just found Hyderabad’s most aesthetic restaurant. 🗿✨MOAI is where island vibes, stunning architecture, and great food come together. 🌴🤎\n\n📍MOAI | Financial District, Hyderabad\n\nWould you visit this place? 👇**\n\n#MOAI #MoaiRestaurant #Hyderabad #HyderabadFood #HyderabadFoodie HyderabadRestaurants FinancialDistrict LuxuryDining FoodReels ExploreHyderabad CafeHopping DateNight TrendingReels FoodLovers ReelItFeelIt",
+      "tag_description": "Watch short videos about hyderabadrestaurants from people around the world.",
+      "scraped_at": "2026-10-26T07:45:52.538892"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadrestaurants",
+      "text": "📍 5 VIRAL & SENSATIONAL PLACES IN HYDERABAD YOU NEED TO CHECK OUT! 🔥\n\nLooking for new, trending places to eat, chill & explore? Add these spots to your Hyderabad list! 👀✨\n\n1️⃣ Between — Financial District 📍\n2️⃣ Babylon — Financial District 📍\n3️⃣ Kooro — LB Nagar 📍\n4️⃣ Tansen — Financial District 📍\n5️⃣ SOCIAL — HITEC City 📍\n\nSave this post for your next Hyderabad outing! 👋❤️\n\nFollow for more trending places, food spots & things to explore in Hyderabad! 💓\n\n[ NEW PLACES • VIRAL SPOTS • BEST OF HYDERABAD • MUST-VISIT PLACES • TRENDING SPOTS • EXPLORE HYDERABAD ]\n\n#Hyderabad #HyderabadFood #HyderabadRestaurants #HyderabadSpots #ViralPlaces TrendingPlaces MustVisitHyderabad BestOfHyderabad HyderabadReels ExploreHyderabad RestaurantsInHyderabad FoodieHyderabad ReelsInstagram ExplorePage",
+      "tag_description": "Watch short videos about hyderabadrestaurants from people around the world.",
+      "scraped_at": "2026-10-26T07:45:52.538892"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadrestaurants",
+      "text": "A must-try Telugu restaurant in Hyderabad! 🌶️✨\n\nTelusa isn’t your usual Telugu food spot — the menu is packed with proper Telugu comfort food with a modern restaurant twist. 🤌🏻\n\n🍗 Avakaya Chicken Fried Rice\n🍗 Chicken Bandi Style Fried Rice\n🍛 Avakaya Mudda Pappu Annam\n🍗 Cream Chilli Chicken\n🔥 Golichina Mamsam\n🦐 Vellulli Royyala Vepudu\nFrom those spicy Andhra-style flavours… every dish feels like a celebration of Telugu cuisine. ❤️‍🔥\n\nIf you’re a Telugu food lover, SAVE THIS SPOT! 📍\n\n#Telusa #TeluguFood #HyderabadFoodie #HyderabadRestaurants #TeluguCuisine Foodie MustTryHyderabad",
+      "tag_description": "Watch short videos about hyderabadrestaurants from people around the world.",
+      "scraped_at": "2026-10-26T07:45:52.538892"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadrestaurants",
+      "text": "A little taste of Thailand right in the heart of Hi-Tech City! 🇹🇭✨\n\nFrom authentic Thai flavours to beautiful ambience, @baanphadthai.in is such a lovely spot for anyone who loves bold, aromatic and comforting Asian cuisine. 🍜🥢\n\nEvery bite felt like a mini getaway to Thailand! ❤️\n\n📍 Baan Padthai, Hi-Tech City, Hyderabad\n\n#BaanPadthai #HiTechCity #HyderabadFoodie #HyderabadRestaurants #ThaiFood ThaiCuisine HyderabadInfluencer FoodieDiaries FoodReels HyderabadFoodBloggers FoodLovers RestaurantReview HyderabadEats AsianCuisine Foodstagram InstaFood HyderabadLife",
+      "tag_description": "Watch short videos about hyderabadrestaurants from people around the world.",
+      "scraped_at": "2026-10-26T07:45:52.538892"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadrestaurants",
+      "text": "Good food, generous portions and options for every kind of craving 🤌🏻\n\nFrom their Chowki Mandi Combo for 6 people to Malai Chicken, Chicken Seekh Kebab, Paneer Butter Masala with Butter Naan, Mutton Biryani and Kunafa , there’s plenty to dig into! ❤️\n\nAnd personally, the Paneer Butter Masala + Butter Naan was my favourite. 😭🤌🏻\n\nPlanning a dinner with your family or friends? Save this spot for later! \n\n📍 @elitearabia_hyd , shastripuram , Hyderabad\n\n#EliteArabia #HyderabadFood #HyderabadFoodies #HyderabadRestaurants #explore",
+      "tag_description": "Watch short videos about hyderabadrestaurants from people around the world.",
+      "scraped_at": "2026-10-26T07:45:52.538892"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadrestaurants",
+      "text": "📍 ECIL, Sainikpuri, Dammaiguda, Moulali, Cherlapally or Secunderabad?\n\nFor an authentic Mandi feast, head straight to **Dishoom Jail Mandi, A.S. Rao Nagar! \n\nSmoky Alfaham, juicy Chicken & Mutton Mandi, Turkish, Seafood and Veg specials — there’s a Mandi for every craving! \n\nBring your gang and get Dishoomed! 😎🍽️\n\n📍 A.S. Rao Nagar\n\n[ Dishoom Jail Mandi, Best Mandi in Hyderabad, Mandi in A.S. Rao Nagar, Mandi near ECIL, Mandi near Sainikpuri, Mandi near Dammaiguda, Mandi near Moulali, Mandi near Cherlapally, Best Arabian Mandi Hyderabad, Hyderabad Food Places]\n\n#DishoomJailMandi #HyderabadFood #HyderabadFoodies #MandiLovers #MandiInHyderabad #BestMandiInHyderabad #ECILFood #ASRaoNagar #SainikpuriFood #DammaigudaFood #MoulaliFood #CherlapallyFood #SecunderabadFood #HyderabadRestaurants #Food",
+      "tag_description": "Watch short videos about hyderabadrestaurants from people around the world.",
+      "scraped_at": "2026-10-26T07:45:52.538892"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadrestaurants",
+      "text": "🙏✨ Celebrate Ganesh Chaturthi with the blessings of tradition and the taste of purity! ✨🙏\n\nThis Ganesh Chaturthi, bring home **traditional Prasadam from Missamma Family Restaurant**, prepared with care, authentic flavours and high standards of hygiene.\n\n🌿 Traditional & authentic preparation\n🪔 Made with quality ingredients\n✨ Hygienically prepared with care\n📦 Specially prepared for Ganesh Chaturthi\n📅 **Advance Booking Only**\n\nMake your festive celebrations more special with prasadam that brings together **tradition, taste and trust.** ❤️\nContact : 9642234333\n📍 **Missamma Family Restaurant – Moosapet, Hyderabad**\n\n📞 **Pre-book your Ganesh Chaturthi Prasadam today!**\n\n#ganeshchaturthi #ganeshchaturthi2026 #ganeshutsav #ganeshprasadam #prasadam #ganeshchaturthispecial #traditionalprasadam #home",
+      "tag_description": "Watch short videos about hyderabadrestaurants from people around the world.",
+      "scraped_at": "2026-10-26T07:45:52.538892"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadrestaurants",
+      "text": "Worth The Detour: MOAI, Hyderabad @moaikitchen.hyd \n\nPlaces worth actually leaving the house for starting with this one. A koi pond with 4,000 fish you cross on your way in, and a chef who trained in a Michelin-starred kitchen in Bangkok before opening this place @mohibfarooqui \n\nFourth visit. Six of us, Friday night.\n\nThe jhol chicken momos are swimming in a broth that’s spicy, warm, comforting, one of two dishes I’d go back just to reorder. The mutton nihari on toast is rich, slow-cooked nihari on crisp toast, completely unexpected. The falafel was good, but the hummus was the real star, and the pita broke apart like cotton candy.\n\n₹4.8k for six of us. Paid ₹3.8k after a discount comment “discount” and I’ll tell you exactly how.\n\nThere aren’t many places in Hyderabad I’d say this about. ",
+      "tag_description": "Watch short videos about hyderabadrestaurants from people around the world.",
+      "scraped_at": "2026-10-26T07:45:52.538892"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadrestaurants",
+      "text": "It was prepared. It was served. It was devoured. And now we’re already planning the next one. 👀🍽️\n\nFrom the first craving to an empty plate, Gaurang’s Kitchen has a way of leaving you thinking about your next visit before you’ve even left the table. ❤️\n\nOne meal down. Next craving loading… 😌\n\n📍 Plot 1147, Road No. 59, Jubilee Hills, Hyderabad – 500033\n\n[Gaurangs Kitchen, Hyderabad Foodies, Food Lovers Hyderabad, Restaurant Reels, Hyderabad Restaurants, Jubilee Hills Food, Food Cravings, Dining Experience]\n\n#GaurangsKitchen #HyderabadFoodies #FoodCravings #JubileeHills #HyderabadRestaurants",
+      "tag_description": "Watch short videos about hyderabadrestaurants from people around the world.",
+      "scraped_at": "2026-10-26T07:45:52.538892"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadrestaurants",
+      "text": "#AD\n\nThe Chicken Loaded Fries got my attention, but the Crispy Roll made me stay.\n\nTried both at the newly opened KEF Sriram Nagar and they definitely lived up to the hype.\n\n📍KEF, Sriram Nagar, Hyderabad\n\n#HyderabadFoodie #thejunegirl #hyderabadrestaurants  #foodblogger",
+      "tag_description": "Watch short videos about hyderabadrestaurants from people around the world.",
+      "scraped_at": "2026-10-26T07:45:52.538892"
+    },
+    {
+      "source": "instagram_ocr",
+      "type": "ocr_reel",
+      "hashtag": "hyderabadrestaurants",
+      "post_url": "https://www.instagram.com/reel/Db78xSzSkqQ/",
+      "spot": "Muslim Wedding Food",
+      "text": "Muslim Wedding Food",
+      "scraped_at": "2026-10-26T07:46:45.937234"
+    },
+    {
+      "source": "instagram_ocr",
+      "type": "ocr_reel",
+      "hashtag": "hyderabadrestaurants",
+      "post_url": "https://www.instagram.com/reel/Db78xSzSkqQ/",
+      "spot": "Place Lo Biryani",
+      "text": "Place Lo Biryani",
+      "scraped_at": "2026-10-26T07:46:45.937234"
+    },
+    {
+      "source": "instagram_ocr",
+      "type": "ocr_reel",
+      "hashtag": "hyderabadrestaurants",
+      "post_url": "https://www.instagram.com/reel/Db78xSzSkqQ/",
+      "spot": "Abhidis Varsa Restaurant",
+      "text": "Abhidis Varsa Restaurant",
+      "scraped_at": "2026-10-26T07:46:45.937234"
+    },
+    {
+      "source": "instagram_ocr",
+      "type": "ocr_reel",
+      "hashtag": "hyderabadrestaurants",
+      "post_url": "https://www.instagram.com/reel/Db78xSzSkqQ/",
+      "spot": "Quantity Of Food",
+      "text": "Quantity Of Food",
+      "scraped_at": "2026-10-26T07:46:45.937234"
+    },
+    {
+      "source": "instagram_ocr_llm",
+      "type": "ocr_reel",
+      "hashtag": "hyderabadrestaurants",
+      "post_url": "https://www.instagram.com/reel/Db78xSzSkqQ/",
+      "spot": "Goshta Halim",
+      "text": "Goshta Halim",
+      "scraped_at": "2026-10-26T07:46:45.937234"
+    },
+    {
+      "source": "instagram_ocr_llm",
+      "type": "ocr_reel",
+      "hashtag": "hyderabadrestaurants",
+      "post_url": "https://www.instagram.com/reel/Db78xSzSkqQ/",
+      "spot": "Hidra Muslim Wedding Food",
+      "text": "Hidra Muslim Wedding Food",
+      "scraped_at": "2026-10-26T07:46:45.937234"
+    },
+    {
+      "source": "instagram_ocr",
+      "type": "ocr_reel",
+      "hashtag": "hyderabadrestaurants",
+      "post_url": "https://www.instagram.com/reel/Db75qOQv5gh/",
+      "spot": "Indian Chinese",
+      "text": "Indian Chinese",
+      "scraped_at": "2026-10-26T07:48:37.334561"
+    },
+    {
+      "source": "instagram_ocr_llm",
+      "type": "ocr_reel",
+      "hashtag": "hyderabadrestaurants",
+      "post_url": "https://www.instagram.com/reel/Db75qOQv5gh/",
+      "spot": "Minggu Star",
+      "text": "Minggu Star",
+      "scraped_at": "2026-10-26T07:48:37.334561"
+    },
+    {
+      "source": "instagram_ocr_llm",
+      "type": "ocr_reel",
+      "hashtag": "hyderabadrestaurants",
+      "post_url": "https://www.instagram.com/reel/Db75qOQv5gh/",
+      "spot": "Mingusthad",
+      "text": "Mingusthad",
+      "scraped_at": "2026-10-26T07:48:37.334561"
+    },
+    {
+      "source": "instagram_ocr",
+      "type": "ocr_reel",
+      "hashtag": "hyderabadrestaurants",
+      "post_url": "https://www.instagram.com/reel/Dc0zuOOupR0/",
+      "spot": "And Serve Food",
+      "text": "And Serve Food",
+      "scraped_at": "2026-10-26T07:48:48.150651"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadfoodie",
+      "text": "Vadapav lovers, this one’s for you! ❤️🌶️\n\nCelebrate World Vadapav Day on August 23rd at Jay Bhavani with BUY 1 VADAPAV & GET 1 FREE on selected varieties! 😍\n\nStreet-style taste, clean & hygienic setup, and so many yummy options to try! 🤤\n\n#JayBhavani #WorldVadapavDay #VadapavLovers #Secunderabad #HyderabadFoodie Buy1Get1Free",
+      "tag_description": "Watch short videos about hyderabadfoodie from people around the world.",
+      "scraped_at": "2026-10-26T07:50:21.694013"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadfoodie",
+      "text": "🔥 KGF THOKKU BRIYANI 🍗🍚\nSpicy, juicy & packed with that ultimate Thokku flavour! 🤤🔥\n\nWould you try this KGF-style Briyani? 👀👇\n\n📍 Hyderabad | Chennai Food Lovers ❤️\n\n#KGFThokkuBriyani #KGFBriyani #ThokkuBriyani #Briyani #BiryaniLovers BiryaniAddict HyderabadFood HyderabadFoodie ChennaiFood ChennaiFoodie IndianFood Foodie FoodLovers FoodReels FoodBlogger StreetFood StreetFoodIndia DesiFood SpicyFood ChickenBiryani BiryaniReels FoodPhotography FoodViral ViralFood TrendingReels InstagramReels ReelsIndia FoodExplorer TheFoodExplosion7",
+      "tag_description": "Watch short videos about hyderabadfoodie from people around the world.",
+      "scraped_at": "2026-10-26T07:50:21.694013"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadfoodie",
+      "text": "🍕✨ A new foodie spot in Tolichowki!\n\nCraving delicious food without burning a hole in your pocket? 😍\nHead to Bakewell Patisserie & Kitchen for Chinese, Italian & Continental dishes under ₹250! 🤤\n\nFrom momos, pizzas & sandwiches to chicken strips and wraps — there’s something for every craving. ❤️‍🔥\n\n✨ Cozy ambience\n👨‍👩‍👧‍👦 Perfect for family & friends\n💰 Pocket-friendly prices\n\n📍 Bakewell Patisserie & Kitchen, Tolichowki — right beside Maharaja Bakewell.\n\nSave this spot for your next food outing! 📌\nTag your foodie gang & tell me what you’d try first! 👀🍴\n\n#BakewellPatisserie #Tolichowki #HyderabadFoodie #HyderabadEats #FoodieHyderabad HyderabadRestaurants BudgetEats FoodReels HyderabadFoodBlogs",
+      "tag_description": "Watch short videos about hyderabadfoodie from people around the world.",
+      "scraped_at": "2026-10-26T07:50:21.694013"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadfoodie",
+      "text": "Hyderabad Lingayyah Idly 😍🔥\nSoft idly + chutney combo asalu next level aa? 🤤\n\nMeeru already try chesara? 👀\nWorth the hype aa? YES or NO? 👇\n\n#LingayyahIdly #HyderabadFood #HyderabadFoodie #FoodReels #HyderabadReels",
+      "tag_description": "Watch short videos about hyderabadfoodie from people around the world.",
+      "scraped_at": "2026-10-26T07:50:21.694013"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadfoodie",
+      "text": "Free food 📍💥💥\nAt madhapur \n\nPlease follow for more .....✅🤌\n\n#hyderabadfoodie #hyderabad #hyderabadifoodvlogger #telugu #telangana",
+      "tag_description": "Watch short videos about hyderabadfoodie from people around the world.",
+      "scraped_at": "2026-10-26T07:50:21.694013"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadfoodie",
+      "text": "One of my favourite tiffin spots for small coin size idlys and South Indian tiffins \n\n📍Kavya Jyotika tiffin centre , Secunderabad \n\n#hyderabadblogger #hyderabadfoodie #hyderabadfoodblogger #southindiantiffins #secunderabad",
+      "tag_description": "Watch short videos about hyderabadfoodie from people around the world.",
+      "scraped_at": "2026-10-26T07:50:21.694013"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadfoodie",
+      "text": "Maheshwari Chaat — Hyderabad’s Chaat Destination!\n\nFrom classic ghee samosa chaat to refreshing shakes and loaded delights, Maheshwari Chaat brings authentic flavours with a delicious twist. 😋🔥\n\n✨ The taste Hyderabad keeps coming back for!\n🥘 Fresh • Delicious • Desi • Full of Flavour\n❤️ Serving happiness, one plate at a time!\n\n📍 Hyderabad\n#MaheshwariChaat #HyderabadFood #HyderabadFoodie #HyderabadEats #ChaatLovers StreetFoodIndia IndianStreetFood Foodie FoodReels HyderabadReels DesiFood SamosaChaat Chaat FoodLovers ViralFood HyderabadViral",
+      "tag_description": "Watch short videos about hyderabadfoodie from people around the world.",
+      "scraped_at": "2026-10-26T07:50:21.694013"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadfoodie",
+      "text": "Years of practice saar😌😂\n\nToday's non-veg tiffin lineup 👇\n🍖 Parotta with Paya\n🥘 Keema Dosa\n🍛 Poori with Chicken Curry\n\nKeema Dosa was the surprise for me 🤌🔥\n\nAlso, question 👇\nPaya lovers entha mandi unnaru? 😮‍💨\n\n📍Maa Bhojanam, KPHB 3rd Phase\n\n#HyderabadFoodie #NonVegTiffins #foodcompetion #payaparotta #goldmedalist",
+      "tag_description": "Watch short videos about hyderabadfoodie from people around the world.",
+      "scraped_at": "2026-10-26T07:50:21.694013"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadfoodie",
+      "text": "Found the BEST Bread Omelet & Egg Bajji in Hyderabad😍\n\n#explorepage #hyderabad #hyderabadstreetfood #hyderabadfoodie #telanganafood",
+      "tag_description": "Watch short videos about hyderabadfoodie from people around the world.",
+      "scraped_at": "2026-10-26T07:50:21.694013"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadfoodie",
+      "text": "📍Govind Ki Bandi, Veer Hanuman Complex, Gulzar Hauz, Ghansi Bazaar, Charminar, Hyderabad .\n\nIf you’re in Hyderabad, you’ve probably heard of Govind Dosa! 😍🔥\n\nCrispy dosa, loads of flavour, fresh chutneys and that perfect South Indian taste no wonder this place is so popular! 🤤\n\nDefinitely one of those spots you should try at least once when exploring Hyderabad. ❤️\n\nHave you tried it yet? 👀\n\n#delhifood #mumbaifood #explorepage #foodies #explorepage",
+      "tag_description": "Watch short videos about hyderabadfoodie from people around the world.",
+      "scraped_at": "2026-10-26T07:50:21.694013"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadfoodie",
+      "text": "📍One of the best bagar khana dalcha in Hyderabad in affordable price you guys can must vist and try 😍\n\nFollow & support us ❤️ We share what Hyderabadis truly love — no paid promotions, just real Hyderabad.\n\n#foodiehyderabad #hyderabad #telangana #hyderabadfoodie  #hyderabadmemes",
+      "tag_description": "Watch short videos about hyderabadfoodie from people around the world.",
+      "scraped_at": "2026-10-26T07:50:21.694013"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadfoodie",
+      "text": "Do visit @bhimavarambhojanalu \n#viral #hyderabadfoodie #hyderabad #foodies #treding \n[non veg combo bagara rice super]",
+      "tag_description": "Watch short videos about hyderabadfoodie from people around the world.",
+      "scraped_at": "2026-10-26T07:50:21.694013"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadfoodie",
+      "text": "Best Grill Chicken in Hyderabad At Siddique Kabab Centre in Tolichowki 🔥#grilledchicken #foodreels #grillchicken #tolichowki #hyderabadfoodie . . . .",
+      "tag_description": "Watch short videos about hyderabadfoodie from people around the world.",
+      "scraped_at": "2026-10-26T07:50:21.694013"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadfoodie",
+      "text": "Sky La Ban, Raghavendra Colony, Konda Pur — a sweet spot for creamy desserts, unique combinations, and indulgent flavours. 🍨✨\n\nFrom Pistachio Nutella Salankatia and Lotus Koushiri to Kinder Lou’a, Nutella Aseera, and the Aseera Cheese Bomb, every dish brings something different to the table.\n\nNo wonder it has become one of Saba’s favourite places to satisfy her sweet cravings. ❤️\n\n#SkyLaBan #KondaPur #HyderabadFood #HyderabadFoodie #DessertLovers\n\nSky La Ban, La Ban Hyderabad, Konda Pur, Raghavendra Colony, Hyderabad desserts, Hyderabad food, Hyderabad foodie, Hyderabad food blogger, dessert places Hyderabad, best desserts Hyderabad, dessert lovers, creamy desserts, Pistachio Nutella, Salankatia, Koushiri Lotus, Lotus dessert, Lou’a Kinder, Kinder dessert, Aseera Nutella, Aseera Cheese Bom",
+      "tag_description": "Watch short videos about hyderabadfoodie from people around the world.",
+      "scraped_at": "2026-10-26T07:50:21.694013"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadfoodie",
+      "text": "Best Grill Chicken in Hyderabad At Siddique Kabab Centre in Tolichowki 🔥#grilledchicken #foodreels #grillchicken #tolichowki #hyderabadfoodie \n.\n.\n.\n.\nFull Video Link :\n\nhttps://youtu.be/yp11enQuBuw?si=2ugsIiwcNNTTm8QM",
+      "tag_description": "Watch short videos about hyderabadfoodie from people around the world.",
+      "scraped_at": "2026-10-26T07:50:21.694013"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadfoodie",
+      "text": "what can i say…he’s got good taste👀😌💁🏻‍♀️\n\n@sartakitaki has lived in hyderabad for a decade and this time, i went there with him and stayed there for 10 days to see what his life was like in that city and why he loves it so much! 📍hyderabad is definitely different and has such much to offer, especially in terms of food!\n\nthis is me rating all of my fiancé’s favourite food spots in hyderabad, but there’s also another reel coming up on everything else i ate in hyderabad - so stay tuned for that as well⭐️\n\n#hyderabad #hyderabadfoodie #hyderabadfood #hyderabadfooddiaries #hyderabaddiaries \n\n[Hyderabad, Food, Recommendations, Favourites, Eateries, Where to eat, Things to do, Rating Hyderabad Food, Hyderabad What to Eat]",
+      "tag_description": "Watch short videos about hyderabadfoodie from people around the world.",
+      "scraped_at": "2026-10-26T07:50:21.694013"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadfoodie",
+      "text": "Stuff • MV Kulchas • Yolk Theory — Hyderabad 📍\n\nThree brands, three different styles, and plenty to explore under one roof.\n\nAt Stuff, we tried their Paneer Kheema Stuffed Idli, Chicken Kheema Stuffed Idli and Chicken Curry Dosa. \n\nThen came Yolk Theory’s creative, exclusive egg dishes — Egg Lollipop, Ek Jawani Do Deewani, Egg Batting and Egg Jam Jam Ki Jambo, each with its own unique twist.\n\nAdd in the stylish interiors, lively ambience and an interesting menu, and this makes for a fun food stop in Hyderabad.\n\n📍 Locations: Kondapur • Manikonda • DLF, Hyderabad\n\n#YolkTheory #MVKulchas #StuffHyderabad #hyderabadfoodblogger #hyderabadfoodie \n\nStuff Hyderabad, MV Kulchas, Yolk Theory, Manikonda restaurants, Kondapur restaurants, DLF Hyderabad, Manikonda food, Kondapur food, Hyderabad food, Hy",
+      "tag_description": "Watch short videos about hyderabadfoodie from people around the world.",
+      "scraped_at": "2026-10-26T07:50:21.694013"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadfoodie",
+      "text": "🍔🔥 Darbar The Air Lounge – A SOLID Hangout Cafe!\n\nCrazy cafe, crazier food combos! 😍\n\n💥 ₹399 Combo: 1 Rice Bowl + 1 Cranberry + Peri Peri Fries\n🔥 ₹999 Combo: 4 Smash Burgers + 4 Cranberries + Peri Peri Fries\n\n🚚 Order ₹999+ worth of items & get FREE delivery within 5 KM!\n\nAlso available: Chicken Rice Bowls, Cranberry Coffees, Mocktails & much more! ❤️\n\n📍 Opp. Pillar 100/101, Attapur Road\n📞 8801510342\n\n#DarbarTheAirLounge #HyderabadFood #HyderabadFoodie #smashburger",
+      "tag_description": "Watch short videos about hyderabadfoodie from people around the world.",
+      "scraped_at": "2026-10-26T07:50:21.694013"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadfoodie",
+      "text": "Non veg Combo Challenge 5 Minutes = ₹2000/-😱🥵 \n\nAuthentic Palnadu-style flavours, perfectly dum-cooked rice and juicy chicken 😋🍗\n\n📍 Palnadu Khichidi & Biryani’s\nNear Arjun Theatre, Opp. Sri Chaitanya College, Sri Madhuram Food Court, KPHB\n\nIf you’re a true biryani lover, this one is definitely a MUST TRY! 🔥😍\n\n#PalnaduBiryani #foodchallenge #hyderabadfoodie #foodblogger #DamakaFoodies",
+      "tag_description": "Watch short videos about hyderabadfoodie from people around the world.",
+      "scraped_at": "2026-10-26T07:50:21.694013"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadfoodie",
+      "text": "హైటెక్ సిటీలో ఒక పక్కా ట్రెడిషనల్ అన్‌లిమిటెడ్ విందు భోజనం చేయాలా? అయితే **’అలా దక్షిణాపరంలో’** రెస్టారెంట్‌కి వెళ్లాల్సిందే! 🌿\n\nరోజుకో కొత్త మెనూతో, 15 రకాల వంటకాలతో వీళ్ళు వడ్డించే **అన్‌లిమిటెడ్ అరటిఆకు భోజనం** నేను ట్రై చేశాను! కరకరలాడే పకోడీలు, వడలు, పూర్ణం బొండాల నుండి ముద్దపప్పు నెయ్యి, పచ్చడి, పులిహోర వరకు అన్నీ సూపర్ టేస్టీగా ఉన్నాయి. 🥰\n\nనాన్‌వెజ్ లవర్స్ కోసం వీళ్ళ **హాట్ చిల్లీ చికెన్**, **పచ్చిమిర్చి కోడి పలావ్** మస్త్ ట్రై ఆప్షన్స్! 🔥 తిన్న తర్వాత రిఫ్రెషింగ్ మోహిటోస్, అండ్ డెజర్ట్స్‌లో యాప్రికాట్ డిలైట్, కోకోనట్ పుడ్డింగ్‌తో నా లంచ్ అదిరిపోయింది. 🥭🥥\nL\n📍@aladakshinapuramlo హైటెక్ సిటీ, హైదరాబాద్.\nమీ గ్రూప్‌లో ఉన్న పెద్ద తిండిపోతుల్ని ఇప్పుడే ట్యాగ్ చేయండి, లంచ్ ప్లాన్ చేయండి! 👇\n\n#HyderabadFoodie #HiTechCity #AritakuBojanam #TeluguFood #HyderabadRestaurants TraditionalIndianFood",
+      "tag_description": "Watch short videos about hyderabadfoodie from people around the world.",
+      "scraped_at": "2026-10-26T07:50:21.694013"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadfoodie",
+      "text": "Hyderabadi’s Lunch 😋😍\n\nLocation: Blue Sea Restaurant, Abids 📍 \nTried their:\n1.  Mutton Sheekh Kebab - 460\n2.  Hyderabadi Tala Hua Gosht - 420\n3.  Chicken Masala - 340\n4.  Butter Garlic Naan - 50\n5.  Fish Tikka - 440\n6.  Cantonese Prawns - 420\n7.  Double Gosht Mutton Biryani - 520\n8.  Qurbani Ka Meetha - 140\n9.  Double Ka Meetha - 100\n\nKeep following @explorewith.ahad for more interesting content🙌🏻\n\n.\n.\n.\n#hyderabadfoodie #hyderabad #lunch #fyp #biryani",
+      "tag_description": "Watch short videos about hyderabadfoodie from people around the world.",
+      "scraped_at": "2026-10-26T07:50:21.694013"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadfoodie",
+      "text": "If you think a restaurant is just about the food… you need to experience @atkyma 👀✨\n\nDefinitely one for the list if you love discovering places that are as aesthetic as they are delicious. 🤌🏻❤️\n\n#Kyma #KymaRestaurant #Foodie #FoodReels #RestaurantReels DiningExperience FoodAndTravel FoodLovers RestaurantVibes DateNight HyderabadFoodie HyderabadRestaurants",
+      "tag_description": "Watch short videos about hyderabadfoodie from people around the world.",
+      "scraped_at": "2026-10-26T07:50:21.694013"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadfoodie",
+      "text": "Hyderabad mein Feel In Saudi Shawarma — Yakutpura! 👀🔥\n\nYahan daily 120 KG tak beef shawarma jaata hai! 😳🥩\nAur taste? Proper juicy, spicy aur full-loaded! 🤤\n\n🥙 Samoli Shawarma – ₹120\n🌯 Rumali Shawarma – ₹120\n\nTaste honestly great hai, especially agar aapko beef shawarma pasand hai! ❤️‍🔥\n\n📍 Feel In Saudi Shawarma\n#17-3-858/A, Yakutpura, Hyderabad\n\n💬 Aap Samoli loge ya Rumali? 👇\n\n#hyderabad #Yakutpura #HyderabadFood #HyderabadFoodie HyderabadEats BeefShawarma Shawarma OldCityHyderabad HyderabadStreetFood ChatpataHyderabadi",
+      "tag_description": "Watch short videos about hyderabadfoodie from people around the world.",
+      "scraped_at": "2026-10-26T07:50:21.694013"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadfoodie",
+      "text": "ONE MENU. UNLIMITED RICE. 🍚✨\n\nAt Continental by Mandi King, your meal just got better.\n\nFrom 1 PM to 7 PM, order anything from our menu and enjoy UNLIMITED RICE — because good food is meant to be enjoyed without limits. 🔥\n\nChoose your favourite dish.\nWe’ll keep the rice coming. 🍚\n\n⏰ 1 PM – 7 PM\n📍 Continental by Mandi King, Tolichowki\n🎥 by @beyondmedia.hyd \n☎️ 95051 80727\n\nCome hungry. Leave satisfied.\n\n#mandi #hyderabadfoodie #unlimitedrice #kebabs #tolichowki \n\n| Hyderabad | Mandi | Unlimited | lunch | chicken | kebabs | Foodies | Tolichowki",
+      "tag_description": "Watch short videos about hyderabadfoodie from people around the world.",
+      "scraped_at": "2026-10-26T07:50:21.694013"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadfoodie",
+      "text": "Kuchupuchu Biryani khilado na Hyderabadi biryani 🤭🤭\n\nTag your kuchu puchu biryani lover \n\n#hyderabadfoodie #hyderabad #foodie #viral #streetfood",
+      "tag_description": "Watch short videos about hyderabadfoodie from people around the world.",
+      "scraped_at": "2026-10-26T07:50:21.694013"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadfoodie",
+      "text": "Karimnagar’s Famous Badam Milk is Now in Mehdipatnam, Hyderabad! 🔥\n\nLooking for the perfect chilled badam milk in Mehdipatnam? 🥛✨\nWe recently came across this newly opened spot serving Karimnagar’s Special Badam Milk in Mehdipatnam, and the taste is absolutely next level!  \nServed chilled in classic glass bottles, it comes loaded with a thick creamy malai top and crunchy badam bits in every single sip. Not overly sweet, perfectly balanced, and loved by both adults and kids alike!  \nIf you are around Mehdipatnam, don't miss trying this refreshing drink! 🙌\n\n#HyderabadFoodie #Mehdipatnam #HyderabadStreetFood #BadamMilk #HyderabadFoodBlogger KarimnagarSpecial FoodReels MustVisitHyderabad HyderabadCafes StreetFoodIndia",
+      "tag_description": "Watch short videos about hyderabadfoodie from people around the world.",
+      "scraped_at": "2026-10-26T07:50:21.694013"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadfoodie",
+      "text": "🤤🔥 Making of Hyderabad’s favourite Kheer Puri!\n\nAaj dekho Meraj Bakery ki Kheer Puri ki making — traditional taste, fresh preparation aur woh desi flavours jo ek bite mein dil jeet lete hain! ❤️\n\n🍮 Creamy & rich Kheer\n🥯 Freshly prepared Puri\n✨ Authentic Hyderabadi taste\n\nAgar aapne abhi tak Kheer Puri try nahi ki, toh Meraj Bakery ka yeh combo definitely try karna! 😍\n\n📍 Meraj Bakery\n• Fateh Darwaza X Road\n• Kishan Bagh Branch, Hyderabad\n\n👇 Tag your Kheer Puri partner!\n📌 Save this reel for your next Hyderabad food hunt.\n\n#KheerPuri #MerajBakery #HyderabadFood #HyderabadiFood #HyderabadFoodie HyderabadReels OldCityHyderabad TraditionalFood FoodReels HyderabadFoodVlog DesiFood FoodLovers MustTryHyderabad\n\nKeywords: Kheer Puri Hyderabad, Meraj Bakery Kheer Puri, best kheer puri Hyderabad, Hyde",
+      "tag_description": "Watch short videos about hyderabadfoodie from people around the world.",
+      "scraped_at": "2026-10-26T07:50:21.694013"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadfoodie",
+      "text": "Hyderabadi’s Fav Grill chicken 🍗 \n.\n.\n.\n.\n.\n#grillchicken #chicken #kababs #hyderabadfoodie #foodies",
+      "tag_description": "Watch short videos about hyderabadfoodie from people around the world.",
+      "scraped_at": "2026-10-26T07:50:21.694013"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadfoodie",
+      "text": "Gongura Mutton Mandi?! 👀🔥\nCame for the mandi… but that dessert had me doing a whole celebration dance 😂🍰\n\nHonestly, this was such a fun food experience with my sister! ❤️\n\nBut I need to know 👇\nWould you try Gongura Mutton Mandi or are you sticking to classic mandi? 👀\n\n📍 Hiyya Mandi, Kukatpally, Hyderabad\n\n#HyderabadFood #HyderabadFoodie #HyderabadEats #Kukatpally #KukatpallyFood HyderabadRestaurants Mandi GonguraMutton FoodReels HyderabadReels TeluguReels Foodie",
+      "tag_description": "Watch short videos about hyderabadfoodie from people around the world.",
+      "scraped_at": "2026-10-26T07:50:21.694013"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadfoodie",
+      "text": "Aesthetic Lune Cafe ✨🤍 @lunecafe.in\nA little dreamy, a little cozy, and totally worth the visit. ☕🌙\n\n📍 Lune Cafe, Malakpet\n#LuneCafe #AestheticCafe #Malakpet #HyderabadCafes #CafeVibes HyderabadFoodie CafeHopping ExploreHyderabad HyderabadReels FoodReels ReelsIndia ExplorePage",
+      "tag_description": "Watch short videos about hyderabadfoodie from people around the world.",
+      "scraped_at": "2026-10-26T07:50:21.695111"
+    },
+    {
+      "source": "instagram_ocr_llm",
+      "type": "ocr_reel",
+      "hashtag": "hyderabadfoodie",
+      "post_url": "https://www.instagram.com/reel/Dd1GmkdhkFK/",
+      "spot": "Benpula Puri",
+      "text": "Benpula Puri",
+      "scraped_at": "2026-10-26T07:51:57.610789"
+    },
+    {
+      "source": "instagram_ocr_llm",
+      "type": "ocr_reel",
+      "hashtag": "hyderabadfoodie",
+      "post_url": "https://www.instagram.com/reel/DdYyo6rzqzj/",
+      "spot": "Esa Patisserie",
+      "text": "Esa Patisserie",
+      "scraped_at": "2026-10-26T07:52:21.502653"
+    },
+    {
+      "source": "instagram_ocr_llm",
+      "type": "ocr_reel",
+      "hashtag": "hyderabadfoodie",
+      "post_url": "https://www.instagram.com/reel/DdYyo6rzqzj/",
+      "spot": "Ching Tachoo",
+      "text": "Ching Tachoo",
+      "scraped_at": "2026-10-26T07:52:21.502653"
+    },
+    {
+      "source": "instagram_ocr_llm",
+      "type": "ocr_reel",
+      "hashtag": "hyderabadfoodie",
+      "post_url": "https://www.instagram.com/reel/DdYyo6rzqzj/",
+      "spot": "Bole To Chinese",
+      "text": "Bole To Chinese",
+      "scraped_at": "2026-10-26T07:52:21.502653"
+    },
+    {
+      "source": "instagram_ocr_llm",
+      "type": "ocr_reel",
+      "hashtag": "hyderabadfoodie",
+      "post_url": "https://www.instagram.com/reel/DdYyo6rzqzj/",
+      "spot": "Toli Choki Mek",
+      "text": "Toli Choki Mek",
+      "scraped_at": "2026-10-26T07:52:21.502653"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadeats",
+      "text": "POV: When someone brings fork & knife to a dosa fight 😭🍽️\n\nSir, this is an Indian restaurant.\nHands are mandatory.\nJudgement is free. 😌😂\n\nNo dosa was harmed…but a few traditions were definitely questioned.\n\n📍 Gaurang’s Kitchen, Plot 1147, Road No. 59, Jubilee Hills, Hyderabad\n\n#GaurangsKitchen #DosaDrama #IndianFoodRules #FoodHumour\n\n[Gaurang’s Kitchen, South Indian Food, Dosa Lovers, Hyderabad Eats]",
+      "tag_description": "Watch short videos about hyderabadeats from people around the world.",
+      "scraped_at": "2026-10-26T07:54:46.584116"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadeats",
+      "text": "The perfect slurp that hugs your soul, comforting hot black bean ramen @mirell.restaurant 🍜\n\nFor reservations, call: +91 96181 03666\n\n[Vegetarian Restaurant In Hyderabad, Mirell, Ramen, Ramen Bowl, Best Ramen in Hyderabad, Black Bean Ramen Hyderabad Food, Hyderabad Vegetarian, Food Trends, Trending Reel, Viral Food Content, Food Aesthetic, Modern Asian Cuisine, Veg Asian Fusion, Gourmet Vegetarian, Hyderabad Eats, Food Lovers, Must Try Vegetarian, Love At First Bite, Reel Trend]\n\n#Mirell #VegetarianVoyage #VegetarianFood #VegetarianRestaurantsInHyderabad #Ramen",
+      "tag_description": "Watch short videos about hyderabadeats from people around the world.",
+      "scraped_at": "2026-10-26T07:54:46.584116"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadeats",
+      "text": "Traditional recipes, rich spices, and flavours that tell a story.\n\nExperience authentic Telangana delicacies at Anthe Kitchen. ✨🍛🌶️\n\nAnthe Kitchen | Catering | Buffet \n📍Mindspace, Hitech City, Hyderabad \n📲 +91 92549 45454\n\nHyderabad Food, Hyderabad Cuisine, Telangana Delicacies, Authentic Telangana Food, Hyderabad Eats, Hyderabad Food Bloggers, Hyderabad Restaurants, Foodies In Hyderabad, Mindspace Restaurants, Spicy Food Lovers \n\n#AntheKitchen #Mindspace #IndianFood",
+      "tag_description": "Watch short videos about hyderabadeats from people around the world.",
+      "scraped_at": "2026-10-26T07:54:46.584116"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadeats",
+      "text": "Our live counter specials are where every order comes freshly prepared, packed with flavour, and served just the way you like it. \n\nBuffet ka best part? Watching your favourite dish’s from chaat to tandoor dishes being made live just for you. 🍽️\n\nVisit Sahibs Barbeque and indulge in all your Indian favourites ✨\n📲 For Reservations:\n+91 76750 43686 | +91 88970 55366 | +91 99595 53723\n📍 4th Floor, Cyber Grub, Hitech City.\n\nSahibs Barbeque, Live Counter Specials, Live Grill Buffet Hyderabad, Best Buffet in Hyderabad, Hitech City Restaurants, Unlimited Buffet Hyderabad, Hyderabad Food, Live Food Counters, Family Buffet Hyderabad, Hyderabad Foodies, Chaat Favourites, Tandoor Counter, Live Counters For Buffet, Hyderabad Eats \n\n#SahibsBarbeque #HyderabadFood #BuffetExperience",
+      "tag_description": "Watch short videos about hyderabadeats from people around the world.",
+      "scraped_at": "2026-10-26T07:54:46.584116"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadeats",
+      "text": "🚨📢New Menu Alert at Meraj Fried Chicken!\nThey've added some amazing new items to the menu and they're absolutely worth trying!literally 😍 😋 👌 \n\n🍝New Pasta Range:\n•White Alfredo Pasta\n•Red Hot Saucy Pasta\n•Pesto Pasta\n\n🍝Also Available:\n•Olive Oil Spaghetti\n•Pink Sauce Spaghetti\nMaggi😋\n\n🥗Fresh Salads:\nChicken Salad\nCrispy Chicken Salad\nTandoori Chicken Salad\n\nTheir Broast Chicken is a must Try 😋 🙌 \n\nPlus, enjoy Pizza, Burgers, Wraps, Sandwiches, Bakery Items, Mocktails, and their Special Double Ka Meetha.\n\n📍Meraj Fried Chicken\nKishan Bagh X Road, Hyderabad\n\nHyderabad food, Hyderabad food blogger, Meraj Fried Chicken, Kishan Bagh, Broast Chicken, Alfredo Pasta, Red Sauce Pasta, Pesto Pasta,\nSpaghetti, Chicken Salad, Crispy Chicken, Pizza, Burger, Wraps,\nSandwiches, Mocktails, Desserts, Double",
+      "tag_description": "Watch short videos about hyderabadeats from people around the world.",
+      "scraped_at": "2026-10-26T07:54:46.584116"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadeats",
+      "text": "Your Hyderabad food bucket list starts here \n\n#hyderabadfood #hyderabadmusteats #explore #fyp #food\n\n[Hyderabad, Hyderabad Food, Foodie, Food Reels, Must Try Food, Hyderabad Eats, Cafe Hopping, Food Blogger, Food Lovers, Hyderabad cafes, Food Guide, Viral Food, Hyderabad sandos, chicken sando, Nashville fries Hyderabad, explore, fyp, Hyderabad guide ]",
+      "tag_description": "Watch short videos about hyderabadeats from people around the world.",
+      "scraped_at": "2026-10-26T07:54:46.584116"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadeats",
+      "text": "Nepali Momos in Hyderabad\n\nLocation - Bahadur Momos\n📍DLF Hyderabad\n\nNepali Momos Hyderabad, Best Momos in Hyderabad, Authentic Nepali Food, Jhol Momos, Chicken Momos, Steamed Momos, Fried Momos, Spicy Momos, Himalayan Food, Nepali Cuisine, Dumplings, Street Food Hyderabad, Hyderabad Food, Hyderabad Foodie, Hyderabad Food Blogger, Hyderabad Eats, Hidden Gems Hyderabad, Budget Food Hyderabad, Must Try in Hyderabad, Momos Lover, Food Reels, Food Vlog, Insta Food, Explore Hyderabad, Hyderabad Restaurants, Foodie Finds, Weekend Food Hunt, Taste of Nepal, Hyderabad Street Food, Viral Food Hyderabad, Hyderabad Cafes, Hyderabad Food Spots\n\n#hyderabad #foodstagram #foodie #foodblogger",
+      "tag_description": "Watch short videos about hyderabadeats from people around the world.",
+      "scraped_at": "2026-10-26T07:54:46.584116"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadeats",
+      "text": "Hyderabad Street Food Diaries – **Episode Five** 🍗🔥\n\nMalakpet lo legendary food spot ni explore chesam! 🤩\n\nNiagara Hotel lo famous **Murg Musallam** taste chesam... rich Hyderabadi masala, juicy whole chicken, thick flavourful gravy... first bite nunchi last bite varaku complete royal experience! 😍\n\nMeeru authentic Hyderabadi food lover ayithe, ee place ni definitely try cheyyandi.\n\n📍Comment **\"LOCATION\"** and we'll send you the exact location.\n\n👇 Mee area lo ilanti hidden food gems unte comments lo cheppandi. We might feature it in our next episode!\n\n#HyderabadStreetFood #HyderabadFood #ThinkHyd #FoodieHyderabad #MurgMusallam\n\nHyderabad Street Food, Hyderabad Food, Malakpet Food, Niagara Hotel Hyderabad, Murg Musallam, Best Murg Musallam Hyderabad, Hyderabadi Food, Authentic Hyderabadi Cu",
+      "tag_description": "Watch short videos about hyderabadeats from people around the world.",
+      "scraped_at": "2026-10-26T07:54:46.584116"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadeats",
+      "text": "Nothing like this at Sainikpuri 🔥🤌\n\nFollow @ohthatfoodguy for more!\n\nEerababu Palaav opened a new branch with a fully open kitchen. Everything is made fresh daily and they completely sell out every single night! We tried the crispy Chicken Pakodi, the tangy Fish Pulusu, and their iconic Joint Palaav.\n\nIt gets extremely crowded, so get there early to grab a table!\n\n📍 Location: Eerababu Palaav, Sainikpuri\n💵 Price: ₹500 for two approx\n\n{Eerababu Palaav, Sainikpuri Food, Hyderabad Foodie, Chicken Pakodi, Fish Pulusu, Joint Palaav, Open Kitchen, Sold Out, Hyderabad Eats, Spicy Food, South Indian Food, Eerababu}\n\n#EerababuPalaav #Sainikpuri #HyderabadFoodie #OhThatFoodGuy #TeluguFood Palaav",
+      "tag_description": "Watch short videos about hyderabadeats from people around the world.",
+      "scraped_at": "2026-10-26T07:54:46.584116"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadeats",
+      "text": "🔥 Peremo Megastar... place emo Disaster? 😳\nChiranjeevi Dhaba ani hype tho vellanu...\nCrowd chusi expectations inka perigayi 🔥\nKani food daggara na experience enti? 🤔🍗\nRamba Chicken | Egg Keema Curry | Pulka try chesa...\nWatch till the end for my honest verdict 😋\n\n#thevamsitalks #Hyderabad #streetfood #foodie #food \n\nChiranjeevi Dhaba, Chiranjeevi Dhaba Hyderabad, Hyderabad Food, Hyderabad Foodie, Hyderabad Food Vlog, Hyderabad Restaurants, Hyderabad Eats, Hyderabad Food Review, Telugu Food Vlogger, Telugu Food Review, Food Review, Dhaba Food, Ramba Chicken, Egg Keema Curry, Pulka, Chicken Curry, Non Veg Food, Andhra Food, Telangana Food, Indian Food, Food Reels, Hyderabad Reels, Viral Food, Honest Food Review, Worth The Hype, Hyderabad Cafe, Best Food Hyderabad, Food Blogger, Explore Hyder",
+      "tag_description": "Watch short videos about hyderabadeats from people around the world.",
+      "scraped_at": "2026-10-26T07:54:46.584116"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadeats",
+      "text": "🎉 Hyderabad Foodies, this one’s MASSIVE! 🍔🔥\n\nYour next meal could literally win you an iPhone 17 📱, a Hero X Pulse Bike 🏍️, a Smart TV, Refrigerator, Washing Machine, and 2000+ mega prizes! 🤯🎁 @sarathcitycapitalmall @applerestaurantshyd \n\nAll you have to do is dine for ₹499 at the Apple Restaurants Food Court — located on the 4th Floor and Lower Ground Floor of Sarath City Capital Mall, Hyderabad! 🏙️\n\nWith 87+ cuisines under one roof, this is your chance to eat, celebrate, and win! 🍕🍣🍔\n\nEvery bill gives you a Lucky Draw Coupon, and the Mega Lucky Draw happens on 23rd December! 🗓️🎊\n\nSo tag your foodie gang, head to Sarath City Capital Mall, and don’t miss the biggest foodie giveaway of the year! 🙌\n\n⸻\n\nBig News Hyderabad, Eat Win Repeat, Sarath City Capital Mall, Biggest Lucky Draw, Foodie H",
+      "tag_description": "Watch short videos about hyderabadeats from people around the world.",
+      "scraped_at": "2026-10-26T07:54:46.584116"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadeats",
+      "text": "When words fail, food steps in. 😌🍽️\nFrom comforting bites to full-on cravings, this is our way of saying everything will be okay.\n\nBecause good food doesn’t argue, it just makes everyone smile. ✨\nAnd honestly, that solves most problems.\n\n📍 Gaurang’s Kitchen, Plot 1147, Road No. 59, Jubilee Hills, Hyderabad\n\n#GaurangsKitchen #FoodThatFeelsLikeHome #SoulfulBites #ComfortOnAPlate #HyderabadFoodies\n\n[Gaurang’s Kitchen, Indian Food, Comfort Food, Jubilee Hills, Hyderabad Eats]",
+      "tag_description": "Watch short videos about hyderabadeats from people around the world.",
+      "scraped_at": "2026-10-26T07:54:46.584116"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadeats",
+      "text": "First meal back? Obviously biryani from @bawarchisince1994 \n\n[Hyderabad, Hyderabad Diaries, Hyderabad Food, Bawarchi, Bawarchi Biryani, Chicken Biryani, Hyderabadi Biryani, Foodie, Food Lover, Biryani Lover, Homecoming, Back to Hyderabad, Travel Reel, Travel Diaries, Weekend Vibes, Indian Food, Hyderabad Eats, Food Reel, Travel Content, Desi Vibes, Comfort Food, First Stop, City of Nizams, Food Journey, Explore Hyderabad, Reels India, Viral Reels, Hyderabad Life, Taste of Hyderabad, Home Sweet Home]\n#fypppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp #trending #biryani #travel #explore",
+      "tag_description": "Watch short videos about hyderabadeats from people around the world.",
+      "scraped_at": "2026-10-26T07:54:46.584116"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadeats",
+      "text": "‼️Opens 24/7 ‼️ @breakfeastcafe \nCraving A Delicious Non-Veg Tiffin? 🍗🍛 Open 24/7, Order Now On Swiggy & Zomato! 🚀 \nSatisfy Your Non-Veg Cravings With Breakfeast Cafe’s Mouth-Watering Tiffins! 🍖 Our Hyderabad-Special Menu Is Packed With Flavor. Visit Us Today For A Hearty Non-Veg Feast! 🌟 \n#nonveglovers #hyderabadeats \n\n#nonvegtiffins #HyderabadFood  #breakfeastcafe #kukatpally #breakfast #tiffin \n\n[ Non-Veg Tiffin, Hyderabad Food, Breakfeast Cafe, 24/7 Restaurant, Swiggy Delivery, Zomato Delivery, Chicken Biryani, Mutton Curry, Hyderabad Eats, Non-Veg Meals, ]",
+      "tag_description": "Watch short videos about hyderabadeats from people around the world.",
+      "scraped_at": "2026-10-26T07:54:46.584116"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadeats",
+      "text": "Tolichowki ke dessert lovers, save this spot! 🤤✨\n @feel_laban_hyderabad \nFrom the dreamy Nutella Pistachio Kinder 💚🍫 to the rich & soft Heeba Cake Kinder and the royal Lawaziyah with kaju 🤌🏻 — every bite at Feel Laban is pure indulgence! ❤️\n\nCreamy, chocolaty, rich & absolutely drool-worthy… this dessert stop deserves a place on your must-try list! 😍\n\n📍 Feel Laban, Tolichowki\nTag your dessert partner & plan your sweet escape! 🍰✨\n\n[Feel Laban, Tolichowki, Hyderabad Food, Hyderabad Foodies, Hyderabad Desserts, Dessert Lovers, Foodie Hyderabad, Hyderabad Eats, Dessert Lovers, Food Reels, Hyderabad Reels]\n.\n.\n.\n.\n#viralpost #fypppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp #contentcreator #virelreels #growth",
+      "tag_description": "Watch short videos about hyderabadeats from people around the world.",
+      "scraped_at": "2026-10-26T07:54:46.584116"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadeats",
+      "text": "📍Banjara Hills (opposite GVK Mall)\n.\nHyderabad | Affordable Cafe | Cafe Vibes | Cafe Lovers | Foodie Life | Budget Friendly Eats | Cafe Goals | Food On A Budget | Foodstagram | Cafe Addict | Hyderabad Eats\n.\n.\n#affordablecafe #cafevibes #cafelovers #foodielife #budgetfriendlyeats #cafegoals #foodonabudget #foodstagram #cafeaddict #hyderabadeats #hyderabad",
+      "tag_description": "Watch short videos about hyderabadeats from people around the world.",
+      "scraped_at": "2026-10-26T07:54:46.584116"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadeats",
+      "text": "🤔 Why is everyone talking about this Biryani? Is it really worth the hype? 🍛🔥\n\nI finally visited one of the most talked-about food spots in KPHB to find out if the hype is actually real.\n\nHere’s what I tried:\n🍗 Chicken Lollipop\n🍄 Mushroom Garlic\n🫓 Chapati with Methi Chaman\n🍛 Chicken Biryani\n\nDid it live up to the expectations, or was it overrated? 👀\n\nWatch till the end for the final verdict!\n\n📍 Padma Villas\nOpposite Netaji Park, Road No. 2, KPHB\n\n👇 Have you been here yet? Drop your rating out of 10 in the comments!\n\n❤️ Save this reel for your next food hunt.\n📤 Share it with your biryani-loving friends.\n\n{Padma Villas, KPHB, Hyderabad Food, Hyderabad Foodie, Hyderabad Restaurants, Biryani, Chicken Biryani, Best Biryani in Hyderabad, Biryani Lovers, Chicken Lollipop, Mushroom Garlic, Methi C",
+      "tag_description": "Watch short videos about hyderabadeats from people around the world.",
+      "scraped_at": "2026-10-26T07:54:46.584116"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadeats",
+      "text": "Hyderabad has been hiding this one. And I’m not sure I should be telling you. 🤫\n\nA place in Banjara Hills where Indian artisanal food meets patisserie, viennoiserie, and a breakfast menu that feels like it belongs in a different city entirely … yet is unmistakably, unapologetically rooted here.\n\nThe interiors alone are worth the visit. But the food is what will make you stay. ☕🥐\n\nDrop a 🫶 if you already know this place.\nComment “WHERE” if you need to know. 👇\n\nNew breakfast spot in Banjara Hills Hyderabad, Hyderabad Café, Banjara Hills Café, Hyderabad Breakfast, Indian Artisanal Café, Indian Patisserie, Hyderabad Foodie, Cafes of Hyderabad, Premium and Luxury Café Hyderabad, Hidden Gems Hyderabad, Hyderabad Eats, Breakfast Hyderabad, Premium Café Hyderabad, Hyderabad Lifestyle, Aesthetic ca",
+      "tag_description": "Watch short videos about hyderabadeats from people around the world.",
+      "scraped_at": "2026-10-26T07:54:46.584116"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadeats",
+      "text": "The art of enjoying the moment 🎨\nNo filter needed when the food hits this good. Every dish, every bite, every reaction — Completely unscripted and absolutely worth it.\nThis is what we do at Bun Wigi. Good food, good people, and zero reasons to be anywhere else right now. Come find your dish.\n\n(Bun Wigi Bistro, Good Food Good Vibes, Hangout Spot, Chill Vibes, Hyderabad Eats, Stay Awhile, Bun Wigi Effect)\n\n#BunWigi #GoodFoodGoodVibes #HydFoodies #ChillAndEat  #HangoutHyd",
+      "tag_description": "Watch short videos about hyderabadeats from people around the world.",
+      "scraped_at": "2026-10-26T07:54:46.584116"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadeats",
+      "text": "Triple the chocolate. Triple the temptation. 🤎🍫\n\nRich, decadent & irresistibly chocolatey — the kind of dessert you *have* to try at least once. \n\nTag your chocolate-loving bestie! 👇\n\nTriple Chocolate, Chocolate Lovers, Chocolate Dessert, Dessert Lovers, Pastry Lovers, Dessert Reels, Food Reels, Hyderabad Food, Hyderabad Foodie, Hyderabad Eats, Cafe in Hyderabad, Dessert in Hyderabad, Foodie, Dessert Time, Chocolate Cake, Foodstagram, Insta Food, Reels India, Trending Reels, Fyp, Global\n#patisserie18 #fypppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp #banjarahills #bakewithlove #viralreels",
+      "tag_description": "Watch short videos about hyderabadeats from people around the world.",
+      "scraped_at": "2026-10-26T07:54:46.584116"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadeats",
+      "text": "🌟 Hyderabadi Mandi 📍Anna Nagar 🌟\n.\n.\n\nShop Location 📍 : https://g.co/kgs/ND46jPw\n\n.\n.\nFollow @eatsoholic\nFollow @eatsoholic\nFollow @eatsoholic\n.\n.\n.\n\n[ Hyderabadi Mandi, Hyderabad Food, Mandi Lover, Hyderabadi Cuisine, Authentic Mandi, Hyderabad Eats, Foodie Hyderabad, Mandi Time, Hyderabadi Biryani, Arabian Flavors, Mandi Plate, Middle Eastern Food, Hyderabad Foodie, Foodies of Hyderabad, Hyderabadi Tastes, Mandi Vibes, Arabic Cuisine, Delicious Mandi, Hyderabadi Khaana, Mandi Goals, Hyderabad Street Food, Hyderabadi Spices, Mandi Addict, Food Heaven, Hyderabadi Culture, Zesty Hyderabad, Royal Mandi, Authentic Arabian Food, Taste of Arabia, Hyderabadi Feast , Chennai ]\n\n**************************************\n\n#Foodie, #FoodLover, #FoodBlogger, #FoodStagram, #FoodPhotography,#explore #Yumm",
+      "tag_description": "Watch short videos about hyderabadeats from people around the world.",
+      "scraped_at": "2026-10-26T07:54:46.584116"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadeats",
+      "text": "Craving haleem any time of the year? Head to @kritanagar in Financial District — they’ve got it 365 days! ♥️\n\nFamous for their crowd-favorite haleem\nNew mango specials: Alphonso Mango Milkshake, Mango Curd Rice & more\nBiryani here is a top seller — rich, flavorful & a must-try\nEnd your meal with their comforting Umm Ali\nIf you’re in the Financial District and want solid Indian food, this spot delivers!\n\n[Kritanagar, Financial District, Haleem, Mango Specials, Biryani, Alphonso Mango, Mango Milkshake, Indian Food, Umm Ali, Hyderabad Eats]\n\n#Kritanagar #FinancialDistrictEats #HaleemLovers #MangoSeason #BiryaniGoals #365DaysOfHaleem #HyderabadFoodie #IndianFoodCravings #HiddenGemsHyd #UmmAliMagic",
+      "tag_description": "Watch short videos about hyderabadeats from people around the world.",
+      "scraped_at": "2026-10-26T07:54:46.584116"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadeats",
+      "text": "Boba drink🥤date ki Podhaama ?\n\nFollow for more such content✨\n\n[Hyderabad Street Food, Budget Eats Hyderabad, Cheap Eats Hyderabad, Hyderabad Foodie, Hyderabadi Biryani, Charminar Food, DLF Food Court, Sindhi Colony Food, Hyderabadi Kebab, Street Food India, Pocket Friendly Food, Hyderabad Reels, Food Reels Hyderabad, Hyderabad Eats, Must Try Hyderabad]\n\n#ınstagood #hyderabadblogger #instagram #fyp #corporatelife",
+      "tag_description": "Watch short videos about hyderabadeats from people around the world.",
+      "scraped_at": "2026-10-26T07:54:46.584116"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadeats",
+      "text": "Azaadi ke is 80th saal mein, Blue Sea ka har bite hai desh ke naam. 🇮🇳❤️\n\n#independenceday🇮🇳 #azadi #indianflag #15thaugustspecial🇮🇳❤️ #hyderabad\n\n{Blue Sea Restaurant, Happy Independence Day, Independence Day 2026, 15 August, Hyderabad Restaurant, Hyderabad Food, Hyderabadi Food, Hyderabad Eats, Food in Hyderabad, Indian Food, Desi Food, Restaurant in Hyderabad, Blue Sea Hyderabad, Taste of Hyderabad, Since 1989, Hyderabad Foodies, Best Restaurants in Hyderabad, Independence Day Hyderabad, independence day, azadi, 1947}",
+      "tag_description": "Watch short videos about hyderabadeats from people around the world.",
+      "scraped_at": "2026-10-26T07:54:46.584116"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadeats",
+      "text": "Found this amazing buffet in Hyd 🔥\n\nSo many options under one roof, from sizzling favourites to desserts, this is definitely one for the Hyderabad food bucket list. 🍽️\n\n📍Lava Stone Fire World, Gachibowli.\n.\n.\n.\n.\n.\n[Hyderabad Food, Buffet, Gachibowli, Foodie, Food Reels, Unlimited Buffet, Live Grill, Multi-Cuisine, Food Hunt, Restaurant, Food Lovers, Hyderabad Eats, Dining, Weekend Plans, Must Try]\n.\n.\n#hyderabadfoodies #buffet #gachibowli #newlyopened #fypp",
+      "tag_description": "Watch short videos about hyderabadeats from people around the world.",
+      "scraped_at": "2026-10-26T07:54:46.584116"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadeats",
+      "text": "❤️HYDERABAD EDITION❤️\nIf you’re from Sainikpuri, this one’s for you 👀✨\n📍C! Gusta, Opp Coffee Cup, Sainikpuri\n\nHere’s what we tried at C! Gusta ⬇️\n🍛 Curried Coconut Cottage Cheese – ₹499\n🍟 Mac & Cheese Fries – ₹409 (absolute comfort food 🤌)\n🍝 Spaghetti – ₹579\n🍨 Ferrero Gelato Shake – ₹359 (in love with this one!)\nCozy vibes, delicious food & house-made gelatos — what more do you need?\n📍 Save & share this for your next café plan.\n\nSainikpuri, Sainikpuri Food, Hyderabad Eats, Hyderabad Cafes, Gelato Lovers, Sainikpuri is the next Jubilee Hills, Hidden Gems , Cafes in Sainikpuri, Places to eat in Hyderabad\n\n#Sainikpuri #hyderabadblogger #instafoodie #Foodies",
+      "tag_description": "Watch short videos about hyderabadeats from people around the world.",
+      "scraped_at": "2026-10-26T07:54:46.584116"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadeats",
+      "text": "₹40 lo ila untundaa?! 😱🔥\n\nYour favourite biryani spot just made your mornings legendary. Athidi Biryani House has launched a full South Indian breakfast menu — Italy Vada Dosa, Mysore Bajji and more. Fresh, hygienic, authentic and starting at just ₹40. Students, professionals, families — this one is for all of you. 🍽️\n\nOrder on 🟠 Swiggy or 🔴 Zomato — Search Athidi Biryani House\n\nDrop a 🙋🏽 if you’re trying this tomorrow!\n.\n.\n.\nFollow @theexplorepassport for more such food spots\n.\n.\n.\n#food #foodies #vanasthalipuram #hyderabad #explore \n.\n.\n.\n[Athidi Biryani House, South Indian Breakfast, Hyderabad Eats, Budget Eats, Affordable Food, Swiggy Finds, Zomato Eats, Breakfast Lovers, Authentic South Indian, Local Food Gems, Student Food, Hyderabad Foodie, Food Reels India, Hidden Gems, Must Try, T",
+      "tag_description": "Watch short videos about hyderabadeats from people around the world.",
+      "scraped_at": "2026-10-26T07:54:46.584116"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadeats",
+      "text": "Bandi style fried rice aythe sett undhi🍜🔥\n.\n.\n@bigfat.chinese \n.\n.\n{Big Fat Chinese, Big Fat Chinese Madhapur, Madhapur Food, Madhapur Street Food, Hyderabad Food, Hyderabad Street Food, Chinese Food, Authentic Chinese, Bandi Style Chinese, Bandi Style Fried Rice, Bandi Style Noodles, Schezwan Fried Rice, Veg Fried Rice, Hakka Noodles, Chinese Noodles, Chinese Fried Rice, Street Drive In, Street Food Hyderabad, Food Reels, Hyderabad Food Blogger, Hyderabad Foodies, Foodie Hyderabad, Best Chinese in Hyderabad, Best Chinese in Madhapur, Late Night Food Hyderabad, Drive In Food, Chinese Lovers, Food Hunt Hyderabad, Must Try in Hyderabad, Viral Food Hyderabad, Spicy Chinese, Indo Chinese, Delicious Food, Budget Eats Hyderabad, Food Vlog, Hyderabad Eats, Madhapur Eats, Food Content, Reel Trendi",
+      "tag_description": "Watch short videos about hyderabadeats from people around the world.",
+      "scraped_at": "2026-10-26T07:54:46.584116"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadeats",
+      "text": "POV: You found unlimited buffet @ ₹999 🤯\n\nVeg + Non-veg + desserts 🍨\n25% OFF (Anniversary Special) 🎉\n📍 Gachibowli\n\n📍 3rd Floor, before AIG Hospital, opposite Meenakshi Bamboos Road, P Janardhan Reddy Nagar, Gachibowli, Hyderabad\n\n[Unlimited Buffet ₹999 | Gachibowli Food | Hyderabad Eats | Veg & Non-Veg | Buffet Vibes | 25% Off | Anniversary Special | Team Lunch Spot | Family Dining]\n\n#gachibowli #buffet #foodies #fyp #rasyumm",
+      "tag_description": "Watch short videos about hyderabadeats from people around the world.",
+      "scraped_at": "2026-10-26T07:54:46.584116"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadeats",
+      "text": "✨ Looking for the best rooftop dining in Hyderabad? 🌃🍽️\n@the_whitecashew brings you breathtaking skyline views, cozy ambience & a flavour-packed menu that makes every dinner unforgettable! 🤍\n\nWe tried their 4-course set menu — and it’s a must-try! 😍\n🍢 Starter: North Indian Platter bursting with authentic flavors.\n🍸 Mocktail: Chef’s special Blueberry Bliss with a whisper of rosemary 🫐\n🍛 Mains: Butter Naan, Mewadi Dal, Peshwari Veg, Paneer Makhani & Veg Dum Rice — pure perfection! 🤩\n🍥 Sushi: For sushi lovers, their new launch is a delight! 🍣\n🍰 Desserts: Don’t miss the Tiramisu & Bull’s Eye — the perfect sweet ending! 🍫\n\nIf you love rooftop dining, luxury ambience & candlelight vibes, The White Cashew in Sainikpuri is the place to be! ✨\n\n📍White Cashew Rooftop, Sainikpuri, Hyderabad\n💫 Perfect ",
+      "tag_description": "Watch short videos about hyderabadeats from people around the world.",
+      "scraped_at": "2026-10-26T07:54:46.584116"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadfood",
+      "text": "Good food makes for even better conversations and that’s exactly what happens at Roast! 😋🍰\n\n{café Hyderabad, Roast Café, food lovers, Hyderabad food, brunch café}",
+      "tag_description": "Watch short videos about hyderabadfood from people around the world.",
+      "scraped_at": "2026-10-26T07:56:33.475179"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadfood",
+      "text": "Hyderabad Food ♥️😋\n\n Most famous 💥\nMalai paya (Maya Masala)\n\nLocation : Hotel Nayaab ,Nayapul Rd, Nassir Complex, Chatta Bazar, Hyderabad\n\n#hyderabad\n#hydrabaad_diaries\n#hyderabadfoodie #malai #malaipaya #tandoori #roti",
+      "tag_description": "Watch short videos about hyderabadfood from people around the world.",
+      "scraped_at": "2026-10-26T07:56:33.475179"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadfood",
+      "text": "Mandi lovers, isko dekh ke bhook lagi ya nahi? 😍”\n\nLovers | Foodie | Food Reels | Hyderabad Food | Desi Food | Indian Food | Food Vlog\n\nHyderabadFood #HyderabadFoodie #Foodie #FoodReels #FoodVlog #hyderabad",
+      "tag_description": "Watch short videos about hyderabadfood from people around the world.",
+      "scraped_at": "2026-10-26T07:56:33.475179"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadfood",
+      "text": "Always and forever 🤌🏻💗\n.\n.\n.\n(food, foodie, food lover, food blogger, food content, food photography, food reels, food review, food recommendations, food spots, must try food, Hyderabad food, Hyderabad foodie,Telangana food,Telugu food,best food, delicious food, tasty food, food discovery, local food, street food, restaurant review, cafe hopping, hidden gems, food places, Hyderabad food, Hyderabad foodies, Hyderabad eats, Hyderabad restaurants, Hyderabad cafes, must try Hyderabad food, food cravings, food heaven, foodie life, food journey, food inspiration, yummy food, mouthwatering, delicious eats, foodstagram, foodgram, food reels India, Indian food, culinary experience, food exploration, food creator, digital creator, food influencer)\n.\n.\n#fyppppppppppppppppppppppppppppppppppppppppppppp",
+      "tag_description": "Watch short videos about hyderabadfood from people around the world.",
+      "scraped_at": "2026-10-26T07:56:33.475179"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadfood",
+      "text": "UNLIMITED NON-VEG THALI @ 399/-🤯😱\n.\nDo Follow @foodieadddict For More Such Content♥️\n.\nLocation📌\nMentioned In The Above Reel 👍\n.\nUnlimited Buffet\nNon-veg Thali\nHyderabad Food\nHyderabad Restaurant \nBudget Friendly Restaurant \nHyderabad \n.\n#unlimitedthali #nonvegbuffet #miyapur #hyderabad #pulav #biryani #nonveg #biryani #nonvegfood #unlimitedfood #hyderabadfoodie #chickenstarters #muttoncurry #seafood #eggcurry #combo #budgetfreindly #hyderabadblogger #foodporn #reels #foodie #pulavrecipe #muttonbiryani #chickenbiryani #biryanilove #chickenjoint #chickencurry #follow #explore #foodiegram",
+      "tag_description": "Watch short videos about hyderabadfood from people around the world.",
+      "scraped_at": "2026-10-26T07:56:33.475179"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadfood",
+      "text": "Order now from @piza_extreme ♥️. \n\n|yummy food, Hyderabad food|\n\n#viralreels #reelitfeelit #trending #saniashahid #food",
+      "tag_description": "Watch short videos about hyderabadfood from people around the world.",
+      "scraped_at": "2026-10-26T07:56:33.475179"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadfood",
+      "text": "@ hyd fam - what did I miss? 🫢\n.\n.\n.\n{Hyderabad food, food to eat Hyderabad, things to do, Kanchi cafe, Mysore bonda, international student, Hyderabadi food, South Indian food}",
+      "tag_description": "Watch short videos about hyderabadfood from people around the world.",
+      "scraped_at": "2026-10-26T07:56:33.475179"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadfood",
+      "text": "Hyderabad food  900 + 100 members 🧑‍🍳\n.\n.\n#trending #explore #hyderabad #instagram #reels #food #instagood #workout #wedding",
+      "tag_description": "Watch short videos about hyderabadfood from people around the world.",
+      "scraped_at": "2026-10-26T07:56:33.475179"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadfood",
+      "text": "Hyderabad gandipet ka magarmach parade liye\nHyderabad funny food video\nHyderabad food\n\n#hyderabad #foodies #goviral\n#explore",
+      "tag_description": "Watch short videos about hyderabadfood from people around the world.",
+      "scraped_at": "2026-10-26T07:56:33.475179"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadfood",
+      "text": "What happens when the spicy Brazilian duo taste Telugu delicacies? 🥵\n\nWatch Vitor and Paulo taste the best of Hyderabad food along with the Black Hawks 😋\n\n#HyderabadBlackHawks #PrimeVolley #AsliVolley",
+      "tag_description": "Watch short videos about hyderabadfood from people around the world.",
+      "scraped_at": "2026-10-26T07:56:33.475179"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadfood",
+      "text": "If it’s biryani, it’s always Hyderabad\n.\n\n.\n.\n.\n\n(Hyderabad food, biryani reels, food influencers,viralboomrangvideo ) #knockknock #explorepage #boomrang",
+      "tag_description": "Watch short videos about hyderabadfood from people around the world.",
+      "scraped_at": "2026-10-26T07:56:33.475179"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadfood",
+      "text": "‼️HYDERABAD FOOD‼️🤯😱#hyderabad #explorepage✨ #telangana #alhamdulillah #foryou",
+      "tag_description": "Watch short videos about hyderabadfood from people around the world.",
+      "scraped_at": "2026-10-26T07:56:33.475179"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadfood",
+      "text": "I love love love 🤤🥰😋\n\n[Hyderabad food , Feranoz cafe , croissant French toast , desserts ]",
+      "tag_description": "Watch short videos about hyderabadfood from people around the world.",
+      "scraped_at": "2026-10-26T07:56:33.475179"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadfood",
+      "text": "🌶️ Hyderabad Street Food at Khairathabad! 😋🔥\nTasty street food, local vibes & full-on Hyderabad flavour! ❤️\n\n📍 Khairathabad, Hyderabad\n🍴 Street Food | Hyderabad Food | Local Food\n\nHave you tried this place? 👀👇\nTag your food partner! 😍\n\n#Khairathabad #KhairathabadStreetFood #HyderabadStreetFood #HyderabadFood #HyderabadFoodie StreetFood StreetFoodIndia TelanganaFood Foodie FoodReels HyderabadReels InstaFood FoodLovers IndianStreetFood Hyderabad",
+      "tag_description": "Watch short videos about hyderabadfood from people around the world.",
+      "scraped_at": "2026-10-26T07:56:33.475179"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadfood",
+      "text": "Best Palav Centre in KPHB\n\nLocation :\nKphb , ramya ground road lo \nAnji babu palav centre\n\nHyderabad, Food, KPHB, Hyderabad Food, Pulav, Food Places in Hyderabad, Chicken, Lulu Mall, Anji Babu Palav Centre \n\n#hyderabad #food #kphb #pulav #chicken",
+      "tag_description": "Watch short videos about hyderabadfood from people around the world.",
+      "scraped_at": "2026-10-26T07:56:33.475179"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadfood",
+      "text": "Mana Pakka Telangana Tour 2 Loading…\n\n👉 Stay tuned…Next level content loading.\n\n[ Pakka Telangana, Telangana Authentic Food, Hyderabad Food, Telangana Ruchi, Village Style Food Telangana, Bapamma Special, Telugu Food Content,Local Food Hyderabad, Traditional Telangana Recipes ] \n\n#PakkaTelangana #AuthenticTelangana #SRNagar #ExplorePage #NextEpisode",
+      "tag_description": "Watch short videos about hyderabadfood from people around the world.",
+      "scraped_at": "2026-10-26T07:56:33.475179"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadfood",
+      "text": "@mr.taster exploring Hyderabad food\nFor full video follow him instagram and Subscribe to his channel on YouTube \n\nDay 1 Visited @hotel_nayaab @subhanbakeryofficial @aazebo_official \n\n#hyderabadi_influencer #hyderabadfoodblogger #indiafoodbloggers #foodinhyderabad #mrtaster",
+      "tag_description": "Watch short videos about hyderabadfood from people around the world.",
+      "scraped_at": "2026-10-26T07:56:33.475179"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadfood",
+      "text": "Tahzeeb Rooftop Cafe At Tolichowki Hyderabad \n.\n.\n#tolichowki #hyderabadfoodblogger #hyderabadis #hyderabadifood #rooftopcafe \n.\n.\nTolichowki Restaurants\nBest Restaurant in Tolichowki\nBest Biryani in Tolichowki\nMandi in Tolichowki\nArabian Restaurant Hyderabad\nFamily Restaurant Tolichowki\nBest Food Near Me\nHyderabad Foodies\nHyderabadi Biryani\nChicken Mandi Hyderabad\nBest Mandi Near Me\nKebabs in Tolichowki\nBest Shawarma Tolichowki\nGrilled Chicken Hyderabad\nAuthentic Arabian Food\nBest Dinner in Tolichowki\nBest Lunch in Tolichowki\nRestaurant in Hyderabad\nFood Delivery Tolichowki\nTakeaway Food Hyderabad\nLate Night Food Tolichowki\nSignature Dishes Hyderabad\nFine Dining Hyderabad\nRestaurant Offers Hyderabad\nFood Lovers Hyderabad\nExplore Hyderabad Food\nWeekend Dining Hyderabad\nBest Family Dining H",
+      "tag_description": "Watch short videos about hyderabadfood from people around the world.",
+      "scraped_at": "2026-10-26T07:56:33.475179"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadfood",
+      "text": "Bandi style fried rice aythe sett undhi🍜🔥\n.\n.\n@bigfat.chinese \n.\n.\n{Big Fat Chinese, Big Fat Chinese Madhapur, Madhapur Food, Madhapur Street Food, Hyderabad Food, Hyderabad Street Food, Chinese Food, Authentic Chinese, Bandi Style Chinese, Bandi Style Fried Rice, Bandi Style Noodles, Schezwan Fried Rice, Veg Fried Rice, Hakka Noodles, Chinese Noodles, Chinese Fried Rice, Street Drive In, Street Food Hyderabad, Food Reels, Hyderabad Food Blogger, Hyderabad Foodies, Foodie Hyderabad, Best Chinese in Hyderabad, Best Chinese in Madhapur, Late Night Food Hyderabad, Drive In Food, Chinese Lovers, Food Hunt Hyderabad, Must Try in Hyderabad, Viral Food Hyderabad, Spicy Chinese, Indo Chinese, Delicious Food, Budget Eats Hyderabad, Food Vlog, Hyderabad Eats, Madhapur Eats, Food Content, Reel Trendi",
+      "tag_description": "Watch short videos about hyderabadfood from people around the world.",
+      "scraped_at": "2026-10-26T07:56:33.475179"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadfood",
+      "text": "Street food you can’t miss on a rainy Day⛈️🤍\n\n#guzzlewithsneha #hyderabad #streetfood #rainydayfoodhyd #hyderabadrains \n\n{Hyderabad street food, Hyderabad food, Rainy day food Hyderabad, rainy day street food Hyderabad, momos Hyderabad, dosa Hyderabad, aloo tikki chaat Hyderabad, Hyderabad food, Hyderabad street food}",
+      "tag_description": "Watch short videos about hyderabadfood from people around the world.",
+      "scraped_at": "2026-10-26T07:56:33.475179"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadfood",
+      "text": "Free Cooldrink 🔥\n\nFree Cooldrink Limited Time Offer \n\nAddress :- Annapurna Devi, Tiffins & Fastfood \nnear area hospital, yellamma temple backside\nVanasthalipuram, Hyderabad \n\nHyderabad Food , Vanasthalipuram \n\n#fastfood #foodlover #foodgasm #hyderabad #trendingreels #foodie #reelsinstagram #food #foodblogger #foodies #instadaily #streetfood #explore #hyderabadinsta",
+      "tag_description": "Watch short videos about hyderabadfood from people around the world.",
+      "scraped_at": "2026-10-26T07:56:33.475179"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadfood",
+      "text": "POV: You finally found a café worth posting 😭✨ @mirosacafe \n.\n[Hyderabad, Telugu, Hyderabad food, Hyderabad cafe, cafe, Hyderabad restaurant, Hyderabad cafes, Hyderabad aesthetics, foodie, cafe hopping, grwm, fitcheck, outfit, ugc, trending reel, trending audio, viral reel, viral audio, Telugu songs, Tollywood, medschool, med life, Hyderabad life, bestcafes in Hyderabad, explorepage]\n.\n.\n#Hyderabad #hyderabadcafes #telugu #hyderabadfood #fypppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp",
+      "tag_description": "Watch short videos about hyderabadfood from people around the world.",
+      "scraped_at": "2026-10-26T07:56:33.475179"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadfood",
+      "text": "Bengaluru Food V/s Hyderabad Food!🥶🤯 RCB vs SRH?\n.\n.\n.\n#viralreels #foodchallenge #foodlover #ipl #rcbvssrh",
+      "tag_description": "Watch short videos about hyderabadfood from people around the world.",
+      "scraped_at": "2026-10-26T07:56:33.475179"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadfood",
+      "text": "One city, endless flavors… my 24hr Hyderabad food guide 🫶🍛\n\n[ Hyderabad food, 24 hours food guide, food vlog, foodie, cafe hopping, best food, street food , explore page]\n#hyderabadfood #24hoursfoodguide #foodreel #explorepage✨ #hyderabad #foodguide #travelandfood #foodie",
+      "tag_description": "Watch short videos about hyderabadfood from people around the world.",
+      "scraped_at": "2026-10-26T07:56:33.475179"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadfood",
+      "text": "🌟 Hyderabadi Mandi 📍Anna Nagar 🌟\n.\n.\n\nShop Location 📍 : https://g.co/kgs/ND46jPw\n\n.\n.\nFollow @eatsoholic\nFollow @eatsoholic\nFollow @eatsoholic\n.\n.\n.\n\n[ Hyderabadi Mandi, Hyderabad Food, Mandi Lover, Hyderabadi Cuisine, Authentic Mandi, Hyderabad Eats, Foodie Hyderabad, Mandi Time, Hyderabadi Biryani, Arabian Flavors, Mandi Plate, Middle Eastern Food, Hyderabad Foodie, Foodies of Hyderabad, Hyderabadi Tastes, Mandi Vibes, Arabic Cuisine, Delicious Mandi, Hyderabadi Khaana, Mandi Goals, Hyderabad Street Food, Hyderabadi Spices, Mandi Addict, Food Heaven, Hyderabadi Culture, Zesty Hyderabad, Royal Mandi, Authentic Arabian Food, Taste of Arabia, Hyderabadi Feast , Chennai ]\n\n**************************************\n\n#Foodie, #FoodLover, #FoodBlogger, #FoodStagram, #FoodPhotography,#explore #Yumm",
+      "tag_description": "Watch short videos about hyderabadfood from people around the world.",
+      "scraped_at": "2026-10-26T07:56:33.475179"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadfood",
+      "text": "Guess where ?\n\n[biryani, Hyderabad, Hyderabad food, pot biryani, buffet, gachibowli]",
+      "tag_description": "Watch short videos about hyderabadfood from people around the world.",
+      "scraped_at": "2026-10-26T07:56:33.475179"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadfood",
+      "text": "Visit Now , contact : 9281448148\n@gongurasbygarudarestaurent \nvineeth_vandhan_adapa \n#Foodie  #Hyderabad food #Viralreel #Foodbloggers hyderabadrestaurant",
+      "tag_description": "Watch short videos about hyderabadfood from people around the world.",
+      "scraped_at": "2026-10-26T07:56:33.475179"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadfood",
+      "text": "Adopt me @thesteamypot_ \nLove the food 🍜🌮🥪\n\n#explorepage✨ #foryou #foodreelpakistan #hyderabadfoodie \n#trendingreels\n\n[Food, Hyderabad food , food blogger, food reviews, the steamy pot , mehran walk , Hyderabad, Pakistan, influencer, best spot in Hyderabad to try]",
+      "tag_description": "Watch short videos about hyderabadfood from people around the world.",
+      "scraped_at": "2026-10-26T07:56:33.475179"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadfood",
+      "text": "Why is the waiter confused? What’s your guess? 👀\n\n@kritanagar \n\nKrita nagar restaurants, Hyderabad food, Hyderabad restaurants, restaurant life, waiter confusion, funny restaurant moment, food vlog Hyderabad",
+      "tag_description": "Watch short videos about hyderabadfood from people around the world.",
+      "scraped_at": "2026-10-26T07:56:33.475179"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabadfood",
+      "text": "viral tissue bread\n🤎🤎\n.\n📍daak coffee house\n.\n[tissue bread, tissue bread Hyderabad, Hyderabad food, Hyderabad food spots, cafe hopping, cafe food, margarita pizza, chocolate dip, hot chocolate, chocolate lovers, dessert cravings, food review, food tasting, food vlog, food reels, cafe vibes, must try food, limited menu, unique food, foodie Hyderabad, Hyderabad foodie, food recommendations, dessert lovers, lifestyle creator]#trending #viral #reels #love #fyp",
+      "tag_description": "Watch short videos about hyderabadfood from people around the world.",
+      "scraped_at": "2026-10-26T07:56:33.475179"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bestrestaurantshyderabad",
+      "text": "Contact Uploading & Non-Users",
+      "tag_description": "",
+      "scraped_at": "2026-10-26T07:58:25.907319"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "hyderabaddining",
+      "text": "Contact Uploading & Non-Users",
+      "tag_description": "",
+      "scraped_at": "2026-10-26T07:58:44.926059"
+    }
+  ]
+}
