@@ -1,4 +1,5 @@
 {
+  "actorSpecification": 1,
   "name": "social-media-places-scraper",
   "title": "Social Media Places Scraper",
   "description": "Scrapes trending places and spots from Instagram, Facebook, Google Trends, and OSM for any category and location. Returns verified physical venues with trend scores.",
