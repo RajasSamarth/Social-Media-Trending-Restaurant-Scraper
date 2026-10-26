@@ -6,7 +6,7 @@
   "version": "1.0.0",
   "templateId": "python-scraper",
   "entryPoint": "apify_main.py",
-  "dockerfile": "Dockerfile",
+  "dockerfile": "../Dockerfile",
   "displayName": "Social Media Places Scraper",
   "descriptionLong": "A multi-source trending places scraper that discovers verified physical establishments from Instagram hashtags, Facebook posts, Google Trends, and OpenStreetMap. Outputs ranked spots with trend scores and source attribution.",
   "groupId": "scrapers",
@@ -15,8 +15,8 @@
     "useApifyProxy": true
   },
   "networkPackages": ["playwright"],
-  "resources": {
-    "memoryMbytes": 2048
-  },
+  "minMemoryMbytes": 1024,
+  "maxMemoryMbytes": 8192,
+  "defaultMemoryMbytes": 2048,
   "input": "input_schema.json"
 }
