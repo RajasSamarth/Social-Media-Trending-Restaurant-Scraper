@@ -131,11 +131,11 @@ class GoogleMapsSpider(scrapy.Spider):
         self.seen = set()
         self.count = 0
         self.pause_sec = 1.0      # human-ish pause after load
-        self.scroll_delay = 1.2   # feed scroll interval
-        self.detail_pause = 0.5   # pause before detail enrichment
-        self.click_timeout = 12000
-        self.detail_timeout = 12000
-        self.concurrency = 3      # parallel detail tabs
+        self.scroll_delay = 0.8   # feed scroll interval
+        self.detail_pause = 0.3   # pause before detail enrichment
+        self.click_timeout = 10000
+        self.detail_timeout = 10000
+        self.concurrency = 4      # parallel detail tabs
 
     # ------------------------------------------------------------------
     # Entry point - regular Scrapy request (Playwright launched manually)

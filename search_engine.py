@@ -155,6 +155,21 @@ def run_spot_search(
             ("reddit", lambda: RedditScraper(config).run_sync(category=cat_display, location=location))
         )
 
+    # Per-source hard timeout (seconds).  On Apify the actor timeout is usually
+    # 3600 s; we guard each scraper individually so one slow source cannot block
+    # the rest.  Instagram / Facebook / Google Maps browser scrapes are the most
+    # likely to hang (datacenter IP blocks, consent pages, etc.).
+    _SOURCE_TIMEOUT = {
+        "instagram": 120,
+        "facebook":  90,
+        "google_maps": 180,
+        "google":     60,
+        "venues":     60,
+        "reddit":     60,
+        "overpass":   60,
+    }
+    _DEFAULT_TIMEOUT = 90
+
     # Run independent scrapers concurrently (max 4 workers to respect rate limits).
     with ThreadPoolExecutor(max_workers=min(4, len(source_jobs) or 1)) as executor:
         future_to_name = {
@@ -162,12 +177,15 @@ def run_spot_search(
         }
         for future in as_completed(future_to_name):
             name = future_to_name[future]
+            timeout = _SOURCE_TIMEOUT.get(name, _DEFAULT_TIMEOUT)
             try:
-                records = future.result()
+                records = future.result(timeout=timeout)
                 if records:
                     all_raw_records.extend(records)
                     print(f"[green]✔ {name}: collected {len(records)} records.[/green]")
                 print()
+            except TimeoutError:
+                print(f"[!] {name} scraper timed out after {timeout}s — skipping.")
             except Exception as e:
                 print(f"[!] {name} scraper notice: {e}")
 

@@ -29,12 +29,12 @@
       "{location}gourmet",
       "{location}foodie"
     ],
-    "max_posts_per_hashtag": 30,
-    "use_ocr": true,
-    "ocr_max_posts": 5,
-    "ocr_frames": 5,
-    "use_whisper": true,
-    "whisper_model": "base",
+    "max_posts_per_hashtag": 20,
+    "use_ocr": false,
+    "ocr_max_posts": 0,
+    "ocr_frames": 3,
+    "use_whisper": false,
+    "whisper_model": null,
     "whisper_language": null,
     "cookies_file": null,
     "debug": false
@@ -62,15 +62,15 @@
       "best biryani {location}",
       "{location} food recommendations"
     ],
-    "max_posts_per_query": 20,
-    "max_hashtags": 6,
-    "max_directory_queries": 4,
-    "scrolls": 4,
+    "max_posts_per_query": 10,
+    "max_hashtags": 4,
+    "max_directory_queries": 2,
+    "scrolls": 2,
     "headless": true,
     "locale": "en_US",
     "storage_state": null,
     "enrich_pages": false,
-    "max_page_enrich": 5,
+    "max_page_enrich": 3,
     "max_post_age_days": 14
   },
   "reddit": {
@@ -114,16 +114,16 @@
     "csv_filename": "places_all.csv"
   },
   "rate_limits": {
-    "delay_between_requests_sec": 3,
-    "delay_between_scrapers_sec": 10
+    "delay_between_requests_sec": 1,
+    "delay_between_scrapers_sec": 2
   },
   "google_maps": {
-    "max_results": 25,
+    "max_results": 10,
     "enabled": true,
     "headless": true,
     "user_data_dir": null,
-    "timeout_sec": 0,
-    "note": "Browser-based Google Maps scraper via Playwright/Scrapy. timeout_sec=0 auto-scales from max_results (240s minimum). Set headless=false on desktop Windows if you want a visible window."
+    "timeout_sec": 120,
+    "note": "Browser-based Google Maps scraper via Playwright/Scrapy. timeout_sec=120 hard cap. Set headless=false on desktop Windows if you want a visible window."
   },
   "reference_files": {
     "global": "data/ref_restaurant_names.csv",

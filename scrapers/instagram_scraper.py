@@ -212,13 +212,13 @@ class InstagramScraper:
         console.print(f"  → Instagram #{hashtag}: {url}")
 
         try:
-            await page.goto(url, wait_until="domcontentloaded", timeout=25000)
-            await asyncio.sleep(random.uniform(3.0, 4.5))
+            await page.goto(url, wait_until="domcontentloaded", timeout=20000)
+            await asyncio.sleep(random.uniform(1.5, 2.5))
 
             # Scroll multiple times to load more posts (reels + images)
-            for _ in range(4):
+            for _ in range(2):
                 await page.keyboard.press("End")
-                await asyncio.sleep(random.uniform(2.0, 3.0))
+                await asyncio.sleep(random.uniform(1.0, 1.5))
 
             content = await page.content()
             soup = BeautifulSoup(content, "html.parser")
@@ -389,7 +389,9 @@ class InstagramScraper:
                             await page.context.close()
 
                         if i < len(hashtags) - 1:
-                            await asyncio.sleep(delay)
+                            # Short inter-hashtag pause (rate-limit respect without
+                            # blowing the actor time budget).
+                            await asyncio.sleep(min(delay, 2))
                 finally:
                     await browser.close()
         except Exception as e:

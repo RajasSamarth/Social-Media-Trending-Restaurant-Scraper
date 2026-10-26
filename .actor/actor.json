@@ -18,5 +18,6 @@
   "minMemoryMbytes": 1024,
   "maxMemoryMbytes": 8192,
   "defaultMemoryMbytes": 2048,
+  "timeout": 600,
   "input": "input_schema.json"
 }

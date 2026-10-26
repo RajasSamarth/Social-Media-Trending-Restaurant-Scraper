@@ -29,19 +29,20 @@
       "editor": "select",
       "items": {
         "type": "string",
-        "enum": ["venues", "google", "google_maps", "instagram", "facebook", "overpass"],
+        "enum": ["venues", "google", "google_maps", "instagram", "facebook", "overpass", "reddit"],
         "enumTitles": [
           "OSM Nominatim & Wikipedia (static POIs)",
           "Google Trends & Autocomplete",
           "Google Maps (browser scraping)",
           "Instagram hashtags & reels (top priority)",
           "Facebook public posts & check-ins",
-          "OpenStreetMap Overpass API"
+          "OpenStreetMap Overpass API",
+          "Reddit posts & comments"
         ]
       },
-      "default": ["instagram", "facebook", "google"],
-      "prefill": ["instagram", "facebook", "google"],
-      "example": ["instagram", "facebook", "google"]
+      "default": ["instagram", "facebook", "google", "reddit"],
+      "prefill": ["instagram", "facebook", "google", "reddit"],
+      "example": ["instagram", "facebook", "google", "reddit"]
     },
     "pipeline": {
       "title": "Pipeline",
