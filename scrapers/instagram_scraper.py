@@ -89,8 +89,8 @@ class InstagramScraper:
         # Optional LLM extractor for messy OCR/Whisper text (opt-in).
         # use_llm from the caller overrides the config-level enabled flag,
         # so the dashboard checkbox can enable/disable LLM per request.
-        self.use_llm = use_llm or self.llm_extractor.enabled
         self.llm_extractor = LLMExtractor(config)
+        self.use_llm = use_llm or self.llm_extractor.enabled
         # Shared across hashtags: a Reel tagged with 4 hashtags must only be
         # downloaded/OCR'd once.
         self._seen_media_urls = set()

@@ -1,0 +1,80 @@
+name: CI/CD - Social Media Places Scraper
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+env:
+  PYTHON_VERSION: "3.12"
+
+jobs:
+  validate-and-test:
+    name: Validate & Test
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python ${{ env.PYTHON_VERSION }}
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+          cache: "pip"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+          pip install jsonschema pytest
+
+      - name: Install Playwright Chromium
+        run: |
+          python -m playwright install chromium --with-deps
+
+      - name: Run unit tests (offline, no network)
+        run: python test_reddit_unit.py
+
+      - name: Validate .actor/actor.json against Apify v1 schema
+        run: |
+          python - <<'PY'
+          import json, urllib.request, jsonschema
+          with open(".actor/actor.json", encoding="utf-8") as f:
+              actor = json.load(f)
+          with open(".actor/input_schema.json", encoding="utf-8") as f:
+              inp = json.load(f)
+          actor_schema = json.load(urllib.request.urlopen("https://apify.com/schemas/v1/actor.json"))
+          input_schema = json.load(urllib.request.urlopen("https://apify.com/schemas/v1/input.json"))
+          Draft7 = jsonschema.Draft7Validator
+          Draft7(actor_schema).validate(actor)
+          Draft7(input_schema).validate(inp)
+          print("actor.json and input_schema.json are valid against Apify v1 schemas.")
+          PY
+
+  deploy-to-apify:
+    name: Deploy to Apify
+    needs: validate-and-test
+    runs-on: ubuntu-latest
+    if: github.ref == 'refs/heads/main' && secrets.APIFY_TOKEN != ''
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python ${{ env.PYTHON_VERSION }}
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+
+      - name: Install Apify CLI
+        run: |
+          npm install -g apify-cli
+
+      - name: Log in to Apify
+        run: |
+          apify login --token "${{ secrets.APIFY_TOKEN }}"
+
+      - name: Push Actor to Apify
+        run: |
+          apify push
