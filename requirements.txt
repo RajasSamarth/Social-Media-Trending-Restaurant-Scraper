@@ -16,22 +16,23 @@ rich==13.7.1
 python-dotenv==1.0.1
 fake-useragent==1.5.1
 aiofiles==23.2.1
-pydantic==2.7.4
+pydantic>=2.11.0,<3.0.0
 scrapy==2.12.0
 scrapy-playwright==0.0.48
 w3lib==2.4.1
-apify-sdk==0.2.5
+apify>=2.0.0
 
 # Reddit scraping uses the Arctic Shift archive API (httpx) with Reddit RSS as
 # a fallback. No PRAW, no Playwright, no OAuth credentials needed.
 # praw==7.8.0  # removed — no longer required
 
 # Optional OCR / media dependencies (Instagram Reels OCR)
-# pip install -r requirements.txt  (base)
-# pip install easyocr pytesseract pillow yt-dlp opencv-python-headless openai-whisper  (OCR)
-easyocr==1.7.1
+# Note: Heavy PyTorch-based packages (easyocr, openai-whisper) are excluded from the
+# base image to prevent build failures (setuptools pkg_resources) and container OOM.
+# The code handles their absence gracefully with fallback logic.
+# easyocr==1.7.1
+# openai-whisper==20240930
 pytesseract==0.3.13
 Pillow==10.4.0
 yt-dlp==2024.8.6
 opencv-python-headless==4.10.0.84
-openai-whisper==20240930

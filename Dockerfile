@@ -7,11 +7,10 @@ WORKDIR /usr/src/app
 # Install Python dependencies first (better Docker layer caching).
 COPY requirements.txt ./
 RUN pip install --no-cache-dir --upgrade pip && \
-    pip install --no-cache-dir -r requirements.txt && \
-    python -m playwright install chromium --with-deps
+    pip install --no-cache-dir -r requirements.txt
 
 # Copy the project code.
 COPY . ./
 
 # The Apify Python runner calls `main()` from the entry point file.
-CMD python apify_main.py
+CMD ["python", "apify_main.py"]

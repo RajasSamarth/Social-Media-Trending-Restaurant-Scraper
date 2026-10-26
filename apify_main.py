@@ -55,8 +55,8 @@ def _validate_input(input_data: Dict[str, Any]) -> Dict[str, Any]:
     max_spots = max(1, min(max_spots, 200))
 
     return {
-        "category": category.strip(),
-        "location": location.strip(),
+        "category": str(category).strip(),
+        "location": str(location).strip(),
         "sources": sources,
         "pipeline": pipeline,
         "max_spots": max_spots,
@@ -66,7 +66,7 @@ def _validate_input(input_data: Dict[str, Any]) -> Dict[str, Any]:
 async def main() -> None:
     """Apify Actor entry point."""
     if Actor is None:
-        print("apify-sdk not installed. Run: pip install apify-sdk")
+        print("apify is not installed. Run: pip install apify")
         sys.exit(1)
 
     async with Actor:
@@ -101,8 +101,22 @@ async def main() -> None:
                 "spots": spots,
             }
 
-            # Push to Apify Dataset (downloadable as JSON, CSV, XML, Excel)
-            await Actor.push_data(output_record)
+            # Push items to default dataset (tabular format for clean CSV/Excel/JSON export)
+            if spots:
+                dataset_records = [
+                    {
+                        "search_category": params["category"],
+                        "search_location": params["location"],
+                        **spot,
+                    }
+                    for spot in spots
+                ]
+                await Actor.push_data(dataset_records)
+            else:
+                await Actor.push_data(output_record)
+
+            # Also persist full summary to default Key-Value Store under 'OUTPUT'
+            await Actor.set_value("OUTPUT", output_record)
 
             Actor.log.info(
                 f"Search complete: {len(spots)} spots found for "
