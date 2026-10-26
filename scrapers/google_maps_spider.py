@@ -110,6 +110,11 @@ class GoogleMapsSpider(scrapy.Spider):
         "FEED_EXPORT_ENCODING": "utf-8",
         "LOG_LEVEL": "WARNING",
         "RETRY_TIMES": 2,
+        "USER_AGENT": (
+            "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+            "AppleWebKit/537.36 (KHTML, like Gecko) "
+            "Chrome/126.0.0.0 Safari/537.36"
+        ),
     }
 
     def __init__(self, category="restaurants", location="India", max_results=25, headless=True, user_data_dir=None, *args, **kwargs):
@@ -143,7 +148,14 @@ class GoogleMapsSpider(scrapy.Spider):
             url,
             callback=self.parse_listing,
             errback=self.errback,
-            headers={"Accept-Language": "en-US,en;q=0.9"},
+            headers={
+                "User-Agent": (
+                    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+                    "AppleWebKit/537.36 (KHTML, like Gecko) "
+                    "Chrome/126.0.0.0 Safari/537.36"
+                ),
+                "Accept-Language": "en-US,en;q=0.9",
+            },
         )
 
     # ------------------------------------------------------------------

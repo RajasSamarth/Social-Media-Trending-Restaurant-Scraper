@@ -135,6 +135,9 @@ class GoogleMapsScraper:
             return []
 
         # Scrapy -o writes a JSON array (or [] when empty).
+        if not tmp_path.exists():
+            return []
+
         try:
             with open(tmp_path, "r", encoding="utf-8") as f:
                 content = f.read().strip()
@@ -142,7 +145,7 @@ class GoogleMapsScraper:
                 return []
             data = json.loads(content)
             return data if isinstance(data, list) else []
-        except (json.JSONDecodeError, ValueError) as e:
+        except (json.JSONDecodeError, ValueError, FileNotFoundError) as e:
             console.print(f"[yellow]  ! Failed to parse scrapy output JSON: {e}[/yellow]")
             return []
         finally:

@@ -274,6 +274,43 @@ def extract_speech_from_video(
 # ---------------------------------------------------------------------------
 # Download
 # ---------------------------------------------------------------------------
+_INSTAGRAM_DOWNLOAD_RATE_LIMITED = False
+
+
+class _SilentYTDLPLogger:
+    """Suppress yt-dlp stderr noise (e.g. login required / rate limits)."""
+    def debug(self, msg): pass
+    def info(self, msg): pass
+    def warning(self, msg): pass
+    def error(self, msg): pass
+
+
+def is_whisper_available() -> bool:
+    global _WHISPER_FAILED
+    if _WHISPER_FAILED:
+        return False
+    try:
+        import whisper  # type: ignore
+        return True
+    except ImportError:
+        _WHISPER_FAILED = True
+        return False
+
+
+def is_ocr_available() -> bool:
+    global _EASYOCR_FAILED
+    try:
+        import easyocr  # type: ignore
+        return True
+    except ImportError:
+        pass
+    try:
+        import pytesseract  # type: ignore
+        return True
+    except ImportError:
+        return False
+
+
 def download_instagram_reel(url: str, cookies_file: Optional[str] = None) -> Optional[str]:
     """
     Download audio from an Instagram Reel/Post using yt-dlp.
@@ -283,6 +320,10 @@ def download_instagram_reel(url: str, cookies_file: Optional[str] = None) -> Opt
     without needing ffmpeg pipe decoding, which fails on Windows with
     VP9 video codecs ("Output file does not contain any stream").
     """
+    global _INSTAGRAM_DOWNLOAD_RATE_LIMITED
+    if _INSTAGRAM_DOWNLOAD_RATE_LIMITED:
+        return None
+
     try:
         import yt_dlp  # type: ignore
     except ImportError:
@@ -300,8 +341,9 @@ def download_instagram_reel(url: str, cookies_file: Optional[str] = None) -> Opt
         "quiet": True,
         "no_warnings": True,
         "noplaylist": True,
-        "retries": 2,
-        "socket_timeout": 30,
+        "retries": 1,
+        "socket_timeout": 15,
+        "logger": _SilentYTDLPLogger(),
         "postprocessors": [
             {
                 "key": "FFmpegExtractAudio",
@@ -324,7 +366,13 @@ def download_instagram_reel(url: str, cookies_file: Optional[str] = None) -> Opt
                 if not f.endswith(".part"):
                     return os.path.join(tmp_dir, f)
     except Exception as e:
-        console.print(f"[yellow]  ! yt-dlp download error: {e}[/yellow]")
+        err_msg = str(e).lower()
+        if "login required" in err_msg or "rate-limit" in err_msg or "requested content is not available" in err_msg:
+            if not _INSTAGRAM_DOWNLOAD_RATE_LIMITED:
+                _INSTAGRAM_DOWNLOAD_RATE_LIMITED = True
+                console.print("[dim]  ℹ Instagram reel download requires login cookies; skipping reel media downloads.[/dim]")
+        else:
+            console.print(f"[dim]  ! yt-dlp notice: {e}[/dim]")
 
     return None
 
@@ -358,6 +406,10 @@ def extract_text_from_instagram_post(
     The downloaded media file is always deleted after processing.
     """
     texts: List[str] = []
+
+    # If neither Whisper nor OCR engine is installed, or if reel downloads are rate-limited, skip immediately.
+    if (not is_whisper_available() and not is_ocr_available()) or _INSTAGRAM_DOWNLOAD_RATE_LIMITED:
+        return texts
 
     media_path: Optional[str] = None
     tmp_dir: Optional[str] = None
