@@ -68,12 +68,36 @@ class GoogleMapsScraper:
     def run(self, category: str = "restaurants", location: str = "India") -> List[Dict[str, Any]]:
         cat = (category or "restaurants").strip()
         loc = (location or "India").strip()
-        console.print(f"[cyan]🗺️  Google Maps (Scrapy): '{cat}' in '{loc}'[/cyan]")
+        console.print(f"[cyan]🗺️  Google Maps: '{cat}' in '{loc}'[/cyan]")
 
         records = self._run_spider(cat, loc)
-        normalized = [self._normalize_record(r) for r in records]
-        console.print(f"[green]✔ Google Maps (Scrapy): collected {len(normalized)} places.[/green]")
+        if not records:
+            # Fallback to direct Playwright scrape if Scrapy subprocess produced no records
+            records = self._run_playwright_direct(cat, loc)
+
+        normalized = [self._normalize_record(r) for r in records if r]
+        console.print(f"[green]✔ Google Maps: collected {len(normalized)} places.[/green]")
         return normalized
+
+    def _run_playwright_direct(self, category: str, location: str) -> List[Dict[str, Any]]:
+        """Direct Playwright scraper fallback if Scrapy subprocess yields no records."""
+        try:
+            import asyncio
+            from urllib.parse import quote
+            from scrapers.google_maps_spider import GoogleMapsSpider
+            spider = GoogleMapsSpider(
+                category=category,
+                location=location,
+                max_results=self.max_results,
+                headless=self.headless,
+                user_data_dir=self.user_data_dir,
+            )
+            query = quote(f"{category} in {location}")
+            target_url = f"https://www.google.com/maps/search/{query}/"
+            return asyncio.run(spider._scrape_with_playwright(target_url))
+        except Exception as exc:
+            console.print(f"[dim]  ! Google Maps direct scrape notice: {exc}[/dim]")
+            return []
 
     # ------------------------------------------------------------------
     # Subprocess execution

@@ -386,6 +386,48 @@ def _cleanup_temp_dir(dir_path: Optional[str]) -> None:
             pass
 
 
+def fetch_instagram_embed_data(url: str) -> Dict[str, Any]:
+    """
+    Extract caption text and poster image from Instagram's captioned embed.
+    This works reliably even when anonymous video downloads are blocked by login walls.
+    """
+    out = {"caption": "", "image_url": "", "username": ""}
+    m = re.search(r"/(?:reel|p)/([A-Za-z0-9_-]+)", url)
+    if not m:
+        return out
+    shortcode = m.group(1)
+    embed_url = f"https://www.instagram.com/reel/{shortcode}/embed/captioned/"
+    try:
+        import httpx
+        with httpx.Client(timeout=10, follow_redirects=True) as client:
+            resp = client.get(
+                embed_url,
+                headers={
+                    "User-Agent": (
+                        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+                        "AppleWebKit/537.36 (KHTML, like Gecko) "
+                        "Chrome/126.0.0.0 Safari/537.36"
+                    ),
+                    "Accept-Language": "en-US,en;q=0.9",
+                },
+            )
+            if resp.status_code == 200:
+                from bs4 import BeautifulSoup
+                soup = BeautifulSoup(resp.text, "html.parser")
+                caption_div = soup.find("div", class_="Caption")
+                if caption_div:
+                    out["caption"] = caption_div.get_text(separator=" ", strip=True)
+                username_a = soup.find("a", class_="CaptionUsername")
+                if username_a:
+                    out["username"] = username_a.get_text(strip=True)
+                img = soup.find("img", class_="EmbeddedMediaImage")
+                if img and img.get("src"):
+                    out["image_url"] = img["src"]
+    except Exception:
+        pass
+    return out
+
+
 def extract_text_from_instagram_post(
     url: str,
     sample_frames: int = 5,
@@ -394,56 +436,63 @@ def extract_text_from_instagram_post(
     whisper_model: Optional[str] = None,
     whisper_language: Optional[str] = None,
     debug: bool = False,
+    cookies_file: Optional[str] = None,
 ) -> List[str]:
     """
-    Download Instagram Reel/Post audio and extract text via OCR + Speech-to-Text.
-    Returns list of text segments found in the media.
-
-    Downloads audio-only (m4a) for Whisper compatibility. OCR requires video
-    frames; if no video is available, OCR returns empty and Whisper still runs
-    on the audio file.
-
-    The downloaded media file is always deleted after processing.
+    Extract text from an Instagram Reel/Post via:
+    1. Direct captioned embed (fast, caption + author + poster image OCR, no login required)
+    2. Video/Audio download via yt-dlp (with optional cookies) + Whisper / OCR if available.
     """
     texts: List[str] = []
-
-    # If neither Whisper nor OCR engine is installed, or if reel downloads are rate-limited, skip immediately.
-    if (not is_whisper_available() and not is_ocr_available()) or _INSTAGRAM_DOWNLOAD_RATE_LIMITED:
-        return texts
-
-    media_path: Optional[str] = None
     tmp_dir: Optional[str] = None
 
-    try:
-        media_path = download_instagram_reel(url)
-        if not media_path:
-            return texts
+    # Step 1: Always extract embed metadata (captions, hashtags, author)
+    embed_data = fetch_instagram_embed_data(url)
+    if embed_data.get("caption"):
+        texts.append(embed_data["caption"])
+    if embed_data.get("username"):
+        texts.append(embed_data["username"])
 
-        tmp_dir = os.path.dirname(media_path)
+    # If poster image is present and OCR is requested, run OCR on the poster frame
+    if use_ocr and embed_data.get("image_url") and is_ocr_available():
+        try:
+            import httpx
+            tmp_img_dir = os.path.join(media_tmp_dir(), f"img_{os.getpid()}_{abs(hash(url)) % 10**8}")
+            os.makedirs(tmp_img_dir, exist_ok=True)
+            img_path = os.path.join(tmp_img_dir, "poster.jpg")
+            with httpx.Client(timeout=10, follow_redirects=True) as client:
+                r = client.get(embed_data["image_url"])
+                if r.status_code == 200:
+                    with open(img_path, "wb") as f:
+                        f.write(r.content)
+                    texts.extend(extract_text_from_image_ocr(img_path))
+            _cleanup_temp_dir(tmp_img_dir)
+        except Exception:
+            pass
 
-        # OCR on video frames — only works if we have a video file.
-        # Audio-only downloads return empty for OCR (handled gracefully).
-        if use_ocr:
-            texts.extend(
-                extract_text_from_video_ocr(
-                    media_path, sample_frames=sample_frames, debug=debug
-                )
-            )
-
-        # Speech-to-Text on the audio file.
-        if use_whisper:
-            texts.extend(
-                extract_speech_from_video(
-                    media_path, model_size=whisper_model, language=whisper_language, debug=debug
-                )
-            )
-
-    except Exception as e:
-        console.print(f"[yellow]  ! Media processing error: {e}[/yellow]")
-
-    finally:
-        # Always clean up the whole download dir (audio + any frames).
-        _cleanup_temp_dir(tmp_dir)
+    # Step 2: Full audio/video download if Whisper or video OCR is requested
+    if (use_whisper and is_whisper_available()) or (use_ocr and is_ocr_available()):
+        if not _INSTAGRAM_DOWNLOAD_RATE_LIMITED:
+            try:
+                media_path = download_instagram_reel(url, cookies_file=cookies_file)
+                if media_path:
+                    tmp_dir = os.path.dirname(media_path)
+                    if use_ocr and not media_path.endswith((".m4a", ".mp3", ".wav", ".aac", ".ogg", ".opus")):
+                        texts.extend(
+                            extract_text_from_video_ocr(
+                                media_path, sample_frames=sample_frames, debug=debug
+                            )
+                        )
+                    if use_whisper and is_whisper_available():
+                        texts.extend(
+                            extract_speech_from_video(
+                                media_path, model_size=whisper_model, language=whisper_language, debug=debug
+                            )
+                        )
+            except Exception as e:
+                console.print(f"[yellow]  ! Media processing error: {e}[/yellow]")
+            finally:
+                _cleanup_temp_dir(tmp_dir)
 
     return texts
 

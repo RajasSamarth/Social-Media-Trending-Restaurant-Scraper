@@ -147,7 +147,9 @@ class GoogleMapsSpider(scrapy.Spider):
         yield scrapy.Request(
             url,
             callback=self.parse_listing,
-            errback=self.errback,
+            errback=self.parse_listing,
+            dont_filter=True,
+            meta={"handle_httpstatus_all": True, "target_url": url},
             headers={
                 "User-Agent": (
                     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
@@ -163,9 +165,10 @@ class GoogleMapsSpider(scrapy.Spider):
     # ------------------------------------------------------------------
     def parse_listing(self, response):
         """Synchronous entry: runs the async Playwright scrape via asyncio.run()."""
-        search_url = response.url
+        query = quote(f"{self.category} in {self.location}")
+        target_url = f"https://www.google.com/maps/search/{query}/"
         try:
-            records = asyncio.run(self._scrape_with_playwright(search_url))
+            records = asyncio.run(self._scrape_with_playwright(target_url))
         except Exception as exc:
             self.logger.error(
                 "google_maps_spider: Playwright scrape failed: %s", exc

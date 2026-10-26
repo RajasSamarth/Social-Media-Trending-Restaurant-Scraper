@@ -85,7 +85,7 @@ class InstagramScraper:
         self.whisper_model = self.config.get("whisper_model") or None
         self.whisper_language = self.config.get("whisper_language") or None
         self.debug = self.config.get("debug", False)
-        self.media_cookies = self.config.get("cookies_file") or None
+        self.media_cookies = self.config.get("cookies_file") or os.environ.get("INSTAGRAM_COOKIES_FILE") or None
         # Optional LLM extractor for messy OCR/Whisper text (opt-in).
         # use_llm from the caller overrides the config-level enabled flag,
         # so the dashboard checkbox can enable/disable LLM per request.
@@ -309,6 +309,7 @@ class InstagramScraper:
                             whisper_model=self.whisper_model,
                             whisper_language=self.whisper_language,
                             debug=self.debug,
+                            cookies_file=self.media_cookies,
                         )
                         ocr_names = extract_restaurant_names_from_texts(media_texts)
                         # Optional LLM pass: catch names the hardcoded filter

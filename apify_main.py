@@ -74,6 +74,28 @@ async def main() -> None:
         actor_input = await Actor.get_input() or {}
         params = _validate_input(actor_input)
 
+        # Configure Instagram cookies if provided
+        ig_cookies = actor_input.get("instagram_cookies")
+        if ig_cookies and str(ig_cookies).strip():
+            cookies_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "instagram_cookies.txt")
+            os.makedirs(os.path.dirname(cookies_path), exist_ok=True)
+            with open(cookies_path, "w", encoding="utf-8") as f:
+                f.write(str(ig_cookies).strip())
+            os.environ["INSTAGRAM_COOKIES_FILE"] = cookies_path
+            Actor.log.info("Instagram cookies configured for authenticated Reel downloads.")
+
+        # Setup Apify proxy if available to avoid IP blocks
+        try:
+            proxy_cfg = await Actor.create_proxy_configuration()
+            if proxy_cfg:
+                proxy_url = await proxy_cfg.new_url()
+                if proxy_url:
+                    os.environ["HTTP_PROXY"] = proxy_url
+                    os.environ["HTTPS_PROXY"] = proxy_url
+                    Actor.log.info("Apify proxy configured for scraping requests.")
+        except Exception:
+            pass
+
         Actor.log.info(f"Starting search: {params['category']} in {params['location']}")
         Actor.log.info(f"Pipeline: {params['pipeline']}, Sources: {params['sources']}")
 

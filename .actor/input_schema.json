@@ -68,6 +68,15 @@
       "example": 50,
       "minimum": 1,
       "maximum": 200
+    },
+    "instagram_cookies": {
+      "title": "Instagram Cookies (Optional)",
+      "type": "string",
+      "description": "Optional Netscape cookies.txt or sessionid cookie to allow authenticated reel video downloads.",
+      "editor": "textarea",
+      "prefill": "",
+      "example": "sessionid=123456789%3A...",
+      "sectionCaption": "Authentication"
     }
   },
   "required": ["category", "location"]
