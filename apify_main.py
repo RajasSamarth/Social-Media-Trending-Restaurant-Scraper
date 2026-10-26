@@ -28,6 +28,9 @@ except ImportError:
 
 from search_engine import run_spot_search
 
+# Detect whether we are running on the Apify platform (vs local CLI).
+IS_AT_HOME = os.environ.get("APIFY_IS_AT_HOME", "").lower() == "true"
+
 
 def _validate_input(input_data: Dict[str, Any]) -> Dict[str, Any]:
     """Validate and normalize Actor input."""
@@ -66,7 +69,7 @@ def _validate_input(input_data: Dict[str, Any]) -> Dict[str, Any]:
 async def main() -> None:
     """Apify Actor entry point."""
     if Actor is None:
-        print("apify is not installed. Run: pip install apify")
+        print("apify-sdk not installed. Run: pip install apify-sdk")
         sys.exit(1)
 
     async with Actor:
@@ -77,22 +80,28 @@ async def main() -> None:
         # Configure Instagram cookies if provided
         ig_cookies = actor_input.get("instagram_cookies")
         if ig_cookies and str(ig_cookies).strip():
-            cookies_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "instagram_cookies.txt")
+            cookies_path = os.path.join(
+                os.path.dirname(os.path.abspath(__file__)), "data", "instagram_cookies.txt"
+            )
             os.makedirs(os.path.dirname(cookies_path), exist_ok=True)
             with open(cookies_path, "w", encoding="utf-8") as f:
                 f.write(str(ig_cookies).strip())
             os.environ["INSTAGRAM_COOKIES_FILE"] = cookies_path
             Actor.log.info("Instagram cookies configured for authenticated Reel downloads.")
 
-        # Setup Apify proxy if available to avoid IP blocks
+        # Setup Apify proxy if available.
+        # IMPORTANT: Do NOT set HTTP_PROXY/HTTPS_PROXY globally here — that causes
+        # the apify_client to route its own API requests through the proxy, which
+        # fails with "Access to private IP addresses is not allowed." Instead, expose
+        # the URL via APP_PROXY_URL so individual Playwright scrapers can opt in.
+        proxy_url = None
         try:
             proxy_cfg = await Actor.create_proxy_configuration()
             if proxy_cfg:
                 proxy_url = await proxy_cfg.new_url()
                 if proxy_url:
-                    os.environ["HTTP_PROXY"] = proxy_url
-                    os.environ["HTTPS_PROXY"] = proxy_url
-                    Actor.log.info("Apify proxy configured for scraping requests.")
+                    os.environ["APP_PROXY_URL"] = proxy_url
+                    Actor.log.info("Apify proxy URL exposed via APP_PROXY_URL for scrapers.")
         except Exception:
             pass
 
@@ -100,12 +109,15 @@ async def main() -> None:
         Actor.log.info(f"Pipeline: {params['pipeline']}, Sources: {params['sources']}")
 
         try:
-            # Run the existing search engine pipeline
+            # Run the existing search engine pipeline.
+            # On Apify, skip local disk writes (ephemeral container) — results go
+            # to the Apify Dataset via push_data() instead.
             result = run_spot_search(
                 category=params["category"],
                 location=params["location"],
                 sources=params["sources"],
                 pipeline=params["pipeline"],
+                save_to_disk=not IS_AT_HOME,
             )
 
             # Cap results to max_spots
@@ -123,22 +135,29 @@ async def main() -> None:
                 "spots": spots,
             }
 
-            # Push items to default dataset (tabular format for clean CSV/Excel/JSON export)
-            if spots:
-                dataset_records = [
-                    {
-                        "search_category": params["category"],
-                        "search_location": params["location"],
-                        **spot,
-                    }
-                    for spot in spots
-                ]
-                await Actor.push_data(dataset_records)
-            else:
-                await Actor.push_data(output_record)
+            # Push items to default dataset (tabular format for clean CSV/Excel/JSON export).
+            # Wrap in try/except so a storage/network hiccup never crashes the actor.
+            try:
+                if spots:
+                    dataset_records = [
+                        {
+                            "search_category": params["category"],
+                            "search_location": params["location"],
+                            **spot,
+                        }
+                        for spot in spots
+                    ]
+                    await Actor.push_data(dataset_records)
+                else:
+                    await Actor.push_data(output_record)
+            except Exception as push_exc:
+                Actor.log.warning(f"push_data failed (non-fatal): {push_exc}")
 
-            # Also persist full summary to default Key-Value Store under 'OUTPUT'
-            await Actor.set_value("OUTPUT", output_record)
+            # Persist full summary to default Key-Value Store under 'OUTPUT'
+            try:
+                await Actor.set_value("OUTPUT", output_record)
+            except Exception as kv_exc:
+                Actor.log.warning(f"set_value OUTPUT failed (non-fatal): {kv_exc}")
 
             Actor.log.info(
                 f"Search complete: {len(spots)} spots found for "

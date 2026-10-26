@@ -212,7 +212,7 @@ class InstagramScraper:
         console.print(f"  → Instagram #{hashtag}: {url}")
 
         try:
-            await page.goto(url, wait_until="domcontentloaded", timeout=20000)
+            await page.goto(url, wait_until="domcontentloaded", timeout=60000)
             await asyncio.sleep(random.uniform(1.5, 2.5))
 
             # Scroll multiple times to load more posts (reels + images)

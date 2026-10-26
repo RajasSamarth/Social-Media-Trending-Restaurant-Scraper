@@ -67,6 +67,7 @@ def run_spot_search(
     sources: Optional[List[str]] = None,
     pipeline: str = "social",
     use_llm: bool = False,
+    save_to_disk: bool = True,
 ) -> Dict[str, Any]:
     """
     Executes a complete dynamic search for trending spots matching
@@ -197,15 +198,22 @@ def run_spot_search(
         location=location,
     )
 
-    # 6. Save Results
-    storage = DataStorage(config)
-    paths = storage.save_search_run(
-        spots=ranked_spots,
-        raw_records=all_raw_records,
-        category=cat_display,
-        location=loc_display,
-        sources=sources,
-    )
+    # 6. Save Results (skip local disk writes when running on Apify — ephemeral container)
+    if save_to_disk:
+        try:
+            storage = DataStorage(config)
+            paths = storage.save_search_run(
+                spots=ranked_spots,
+                raw_records=all_raw_records,
+                category=cat_display,
+                location=loc_display,
+                sources=sources,
+            )
+        except Exception as storage_exc:
+            print(f"[!] Local disk save notice (non-fatal): {storage_exc}")
+            paths = {}
+    else:
+        paths = {}
 
     # Clean up any leftover temp files from OCR/video processing
     cleanup_all_temp_files()

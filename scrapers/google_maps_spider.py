@@ -250,7 +250,7 @@ class GoogleMapsSpider(scrapy.Spider):
 
                 try:
                     await page.goto(
-                        search_url, wait_until="domcontentloaded", timeout=45000
+                        search_url, wait_until="domcontentloaded", timeout=60000
                     )
                     # Human-like pause after page load
                     await asyncio.sleep(self.pause_sec)
@@ -413,7 +413,7 @@ class GoogleMapsSpider(scrapy.Spider):
                         dpage = await context.new_page()
                         try:
                             await dpage.goto(
-                                href, wait_until="domcontentloaded", timeout=30000
+                                href, wait_until="domcontentloaded", timeout=45000
                             )
                             try:
                                 await dpage.wait_for_selector(

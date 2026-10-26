@@ -349,7 +349,7 @@ class FacebookScraper:
         console.print(f"  → Facebook #{hashtag}")
 
         try:
-            await page.goto(url, wait_until="domcontentloaded", timeout=35000)
+            await page.goto(url, wait_until="domcontentloaded", timeout=60000)
             await asyncio.sleep(random.uniform(2.5, 3.5))
             await self._dismiss_popups(page)
             await self._scroll(page)
@@ -428,7 +428,7 @@ class FacebookScraper:
         console.print(f"  → Facebook public directory: {slug}")
 
         try:
-            await page.goto(url, wait_until="domcontentloaded", timeout=35000)
+            await page.goto(url, wait_until="domcontentloaded", timeout=60000)
             await asyncio.sleep(random.uniform(2.0, 3.0))
             await self._dismiss_popups(page)
 
@@ -485,7 +485,7 @@ class FacebookScraper:
         """Attach og:title/og:description and visible intro text to a page."""
         try:
             await page.goto(record["url"] + f"?locale={self.locale}",
-                            wait_until="domcontentloaded", timeout=30000)
+                            wait_until="domcontentloaded", timeout=45000)
             await asyncio.sleep(random.uniform(1.2, 2.0))
             metas = {}
             for prop in ("og:title", "og:description", "description"):
@@ -509,7 +509,7 @@ class FacebookScraper:
         console.print(f"  → Facebook post search: '{query}'")
 
         try:
-            await page.goto(url, wait_until="domcontentloaded", timeout=35000)
+            await page.goto(url, wait_until="domcontentloaded", timeout=60000)
             await asyncio.sleep(random.uniform(2.5, 3.5))
             body = (await page.evaluate("() => document.body ? document.body.innerText : ''")) or ""
 

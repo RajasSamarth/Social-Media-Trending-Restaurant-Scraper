@@ -1,6 +1,6 @@
 {
   "category": "restaurants",
-  "location": "Ahmedabad",
+  "location": "Nagpur",
   "sources": [
     "instagram",
     "facebook",
@@ -8,659 +8,437 @@
     "google_maps",
     "google"
   ],
-  "scraped_at": "2026-10-26T08:47:10.242751",
-  "total_spots": 50,
+  "scraped_at": "2026-10-26T11:22:58.084454",
+  "total_spots": 33,
   "spots": [
     {
       "rank": 1,
-      "spot": "Araby's Restaurant",
+      "spot": "Food Junxion - Multi Cuisine Restaurant In",
       "category": "restaurants",
-      "location": "Ahmedabad",
+      "location": "Nagpur",
       "mention_count": 1,
       "trend_score": 85,
       "sources": [
         "google_maps"
       ],
-      "sample_context": "Google Maps place: Araby's Restaurant - Opp. Dinbai Tower, Old City, Gheekanta, Lal Darwaja, Ahmedabad, Gujarat 380001 | 4.4 | 2801 (https://www.google.com/maps/place/Araby%27s+Restaurant/data=!4m7!3m6!1s0x395e844fb7f7a1f9:0xca311899f63f3f2a!8m2!3d23.0278115!4d72.5814564!16s%2Fg%2F11c1tdglmb!19sChIJ-aH3t0-EXjkRKj8_9pkYMco?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
-      "extracted_at": "2026-10-26T08:47:10.183452"
+      "sample_context": "Google Maps place: Food Junxion - Multi Cuisine Restaurant In Nagpur - 4, Wardha Rd, Ajni Square, Samarth Nagar East, Nagpur, Maharashtra 440015 | 4.7 | 580 (https://www.google.com/maps/place/Food+Junxion+-+Multi+Cuisine+Restaurant+In+Nagpur/data=!4m7!3m6!1s0x3bd4bf95e80e1a03:0x302866c06b7f8478!8m2!3d21.1183964!4d79.0724419!16s%2Fg%2F11k9dvrvzg!19sChIJAxoO6JW_1DsReIR_a8BmKDA?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "extracted_at": "2026-10-26T11:22:58.057645"
     },
     {
       "rank": 2,
-      "spot": "Nini's Kitchen - Panchvati",
+      "spot": "Tattwam Restaurant",
       "category": "restaurants",
-      "location": "Ahmedabad",
-      "mention_count": 2,
+      "location": "Nagpur",
+      "mention_count": 1,
+      "trend_score": 84,
+      "sources": [
+        "google_maps"
+      ],
+      "sample_context": "Google Maps place: Tattwam Restaurant - Manomay Plaza, 101, Ramdaspeth, Nagpur, Maharashtra 440010 | 4.1 | 3632 (https://www.google.com/maps/place/Tattwam+Restaurant/data=!4m7!3m6!1s0x3bd4c1fa2339a1f7:0xbdbe66729dfabd8d!8m2!3d21.1325874!4d79.069781!16s%2Fg%2F11m422fwm1!19sChIJ96E5I_rB1DsRjb36nXJmvr0?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "extracted_at": "2026-10-26T11:22:58.057645"
+    },
+    {
+      "rank": 3,
+      "spot": "Mustard Restro Lounge & Bar",
+      "category": "restaurants",
+      "location": "Nagpur",
+      "mention_count": 1,
+      "trend_score": 84,
+      "sources": [
+        "google_maps"
+      ],
+      "sample_context": "Google Maps place: Mustard Restro Lounge & Bar - Vijay arcade, Plot no. 16, N Ambazari Rd, Shankar Nagar, Dharampeth, Nagpur, Maharashtra 440010 | 4.1 | 1985 (https://www.google.com/maps/place/Mustard+Restro+Lounge+%26+Bar/data=!4m7!3m6!1s0x3bd4c0eed8955555:0xd91fb344f8d0ff80!8m2!3d21.1356202!4d79.0592369!16s%2Fg%2F1td4y9h8!19sChIJVVWV2O7A1DsRgP_Q-ESzH9k?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "extracted_at": "2026-10-26T11:22:58.057645"
+    },
+    {
+      "rank": 4,
+      "spot": "Retreat Cafe And Eatery (previously Momma’s Cafe)",
+      "category": "restaurants",
+      "location": "Nagpur",
+      "mention_count": 1,
       "trend_score": 83,
       "sources": [
         "google_maps"
       ],
-      "sample_context": "Google Maps place: Nini's Kitchen - Panchvati - First Floor, Majestic Plaza, D and C, Panchvati Cir, Ahmedabad, Gujarat 380006 | 4.3 | 6203 (https://www.google.com/maps/place/Nini%27s+Kitchen+-+Panchvati/data=!4m7!3m6!1s0x395e84c27e5741ed:0x7c7d0a3d3547315e!8m2!3d23.024044!4d72.5580825!16s%2Fg%2F11f04cfd8q!19sChIJ7UFXfsKEXjkRXjFHNT0KfXw?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
-      "extracted_at": "2026-10-26T08:47:10.183452"
-    },
-    {
-      "rank": 3,
-      "spot": "Vishalla Restaurant",
-      "category": "restaurants",
-      "location": "Ahmedabad",
-      "mention_count": 1,
-      "trend_score": 81,
-      "sources": [
-        "web_trends",
-        "google_maps"
-      ],
-      "sample_context": "Google Maps place: Vishalla restaurant - Opp APMC Market Vishala, Circle, Vasna, Ahmedabad, Gujarat 380055 | 4.2 | 6550 (https://www.google.com/maps/place/Vishalla+restaurant/data=!4m7!3m6!1s0x395e853c48a25205:0x7e32ec93f9765c84!8m2!3d22.9934786!4d72.5356142!16s%2Fg%2F1tg4zttm!19sChIJBVKiSDyFXjkRhFx2-ZPsMn4?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
-      "extracted_at": "2026-10-26T08:47:10.183452"
-    },
-    {
-      "rank": 4,
-      "spot": "Rungg Premium Dining",
-      "category": "restaurants",
-      "location": "Ahmedabad",
-      "mention_count": 1,
-      "trend_score": 81,
-      "sources": [
-        "google_maps"
-      ],
-      "sample_context": "Google Maps place: Rungg Premium Dining - East Wing 416, 417 4th Floor Atrium, Stratum @Venus Grounds Jhansi Ki Rani Surendra mangaldas road, Satellite Rd, Nehru Nagar, Ahmedabad, Gujarat 380015 | 4.8 | 1245 (https://www.google.com/maps/place/Rungg+Premium+Dining/data=!4m7!3m6!1s0x395e85005377a7a7:0x9880ab4caae35b82!8m2!3d23.0221063!4d72.537561!16s%2Fg%2F11wxklt1vy!19sChIJp6d3UwCFXjkRglvjqkyrgJg?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
-      "extracted_at": "2026-10-26T08:47:10.183452"
+      "sample_context": "Google Maps place: Retreat Cafe and Eatery (previously Momma’s Cafe) - Shop No. 3, Plot 43, Central Bazar Road, next to Anna Restaurant, Bajaj Nagar, Nagpur, Maharashtra 440010 | 4.6 | 214 (https://www.google.com/maps/place/Retreat+Cafe+and+Eatery+%28previously+Momma%E2%80%99s+Cafe%29/data=!4m7!3m6!1s0x3bd4c19e347225f1:0x9a86de86e2c04bc4!8m2!3d21.1288652!4d79.058619!16s%2Fg%2F11lm4vcwjj!19sChIJ8SVyNJ7B1DsRxEvA4obehpo?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "extracted_at": "2026-10-26T11:22:58.057645"
     },
     {
       "rank": 5,
-      "spot": "Spiceville Restaurant - By Hotel Nalanda",
+      "spot": "The Grand Cuisines (TGC)",
       "category": "restaurants",
-      "location": "Ahmedabad",
+      "location": "Nagpur",
       "mention_count": 1,
-      "trend_score": 80,
+      "trend_score": 83,
       "sources": [
         "google_maps"
       ],
-      "sample_context": "Google Maps place: Spiceville Restaurant - By Hotel Nalanda - HOTEL NALANDA, Mithakhali Six Rd, Maharashtra Society, Ellisbridge, Ahmedabad, Gujarat 380006 | 4.8 | 771 (https://www.google.com/maps/place/Spiceville+Restaurant+-+By+Hotel+Nalanda/data=!4m7!3m6!1s0x395e84f53fffffff:0x661f981b1a349fd7!8m2!3d23.0305308!4d72.5640707!16s%2Fg%2F1tnk_t6_!19sChIJ____P_WEXjkR1580GhuYH2Y?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
-      "extracted_at": "2026-10-26T08:47:10.183452"
+      "sample_context": "Google Maps place: The Grand Cuisines (TGC) - Chowk, Bajaj Nagar, Nagpur, Maharashtra 440010 | 4.1 | 1386 (https://www.google.com/maps/place/The+Grand+Cuisines+%28TGC%29/data=!4m7!3m6!1s0x3bd4c1dde62156ad:0xb5452887a6d08f9d!8m2!3d21.1305484!4d79.0630771!16s%2Fg%2F11t5jdxh5z!19sChIJrVYh5t3B1DsRnY_QpocoRbU?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "extracted_at": "2026-10-26T11:22:58.057645"
     },
     {
       "rank": 6,
-      "spot": "Prime Dine Restaurant",
+      "spot": "Meeting Point- Multi Cuisine Restaurant",
       "category": "restaurants",
-      "location": "Ahmedabad",
+      "location": "Nagpur",
       "mention_count": 1,
-      "trend_score": 80,
+      "trend_score": 83,
       "sources": [
         "google_maps"
       ],
-      "sample_context": "Google Maps place: Prime Dine Restaurant - 1st Floor, Sachet-4, Prernatirth Derasar Rd, opposite Satyam Complex, Jodhpur Village, Ahmedabad, Gujarat 380015 | 4.2 | 5868 (https://www.google.com/maps/place/Prime+Dine+Restaurant/data=!4m7!3m6!1s0x395e9b2cdf8722b9:0xbce87952aba005bd!8m2!3d23.0190808!4d72.5194116!16s%2Fg%2F124t52vbt!19sChIJuSKH3yybXjkRvQWgq1J56Lw?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
-      "extracted_at": "2026-10-26T08:47:10.183452"
+      "sample_context": "Google Maps place: Meeting Point- Multi Cuisine Restaurant - Ground floor Floor, Hotel Centre Point, 24, Central Bazar Road, Ramdaspeth, Nagpur, Maharashtra 440010 | 4.4 | 592 (https://www.google.com/maps/place/Meeting+Point-+Multi+Cuisine+Restaurant/data=!4m7!3m6!1s0x3bd4c08fbfd307fd:0xfe0e5ad0d71f69ee!8m2!3d21.1349043!4d79.0764899!16s%2Fg%2F11hc_v448q!19sChIJ_QfTv4_A1DsR7mkf19BaDv4?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "extracted_at": "2026-10-26T11:22:58.057645"
     },
     {
       "rank": 7,
-      "spot": "Jungle Bhookh Restaurant",
+      "spot": "Two Joes Gastro Bar",
       "category": "restaurants",
-      "location": "Ahmedabad",
+      "location": "Nagpur",
       "mention_count": 1,
       "trend_score": 80,
       "sources": [
         "google_maps"
       ],
-      "sample_context": "Google Maps place: Jungle Bhookh Restaurant - Gujrat College, 103/B, Shahid Veer Kinariwala Marg, opp. Orient Club, Ellisbridge, Ahmedabad, Gujarat 380006 | 4.1 | 7355 (https://www.google.com/maps/place/Jungle+Bhookh+Restaurant/data=!4m7!3m6!1s0x395e84f9377603bf:0xf18788992ee4e099!8m2!3d23.0240295!4d72.5677963!16s%2Fg%2F1trpjlx5!19sChIJvwN2N_mEXjkRmeDkLpmIh_E?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
-      "extracted_at": "2026-10-26T08:47:10.183452"
+      "sample_context": "Google Maps place: Two Joes Gastro Bar - 81, Abhyankar Nagar Rd, Abhyankar Nagar, Nagpur, Maharashtra 440010 | 4.4 | 2003 (https://www.google.com/maps/place/Two+Joes+Gastro+Bar/@21.1263513,79.0582341,17z/data=!3m1!4b1!4m6!3m5!1s0x3bd4c15f80954687:0x573be84b9ffbdfe7!8m2!3d21.1263513!4d79.0582341!16s%2Fg%2F11rg0tr0gl?authuser=0&hl=en&entry=ttu&g_ep=EgoyMDI2MTAyMC4wIKXMDSoASAFQAw%3D%3D)",
+      "extracted_at": "2026-10-26T11:22:58.057645"
     },
     {
       "rank": 8,
-      "spot": "TG'S -The Oriental Grill - Hyatt",
+      "spot": "Anna The Restaurant",
       "category": "restaurants",
-      "location": "Ahmedabad",
+      "location": "Nagpur",
       "mention_count": 1,
-      "trend_score": 79,
+      "trend_score": 77,
       "sources": [
         "google_maps"
       ],
-      "sample_context": "Google Maps place: TG'S -The Oriental Grill - Hyatt Ahmedabad - TGS, First Floor, Hyatt Ahmedabad, Lake, Plot no.216, Town Planning Rd, near Vastrapur, Scheme 1, Vastrapur, Ahmedabad, Gujarat 380054 | 4.5 | 603 (https://www.google.com/maps/place/TG%27S+-The+Oriental+Grill+-+Hyatt+Ahmedabad/data=!4m7!3m6!1s0x395e84b73e6319af:0x4eaab7b4a5325d41!8m2!3d23.0393205!4d72.5305048!16s%2Fg%2F11ggzlvzrd!19sChIJrxljPreEXjkRQV0ypbS3qk4?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
-      "extracted_at": "2026-10-26T08:47:10.183452"
+      "sample_context": "Google Maps place: Anna The Restaurant - Shop No.1, Universal Complex, Plot No.43, Central Bazar Road, Bajaj Nagar, Nagpur, Maharashtra 440010 | 3.9 | 962 (https://www.google.com/maps/place/Anna+The+Restaurant/data=!4m7!3m6!1s0x3bd4c07c45555555:0x99c7e28739a4e555!8m2!3d21.128921!4d79.0585644!16s%2Fg%2F1tjtgqws!19sChIJVVVVRXzA1DsRVeWkOYfix5k?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "extracted_at": "2026-10-26T11:22:58.057645"
     },
     {
       "rank": 9,
-      "spot": "Foodinn Restaurant",
+      "spot": "Hotel Hayat Restaurant",
       "category": "restaurants",
-      "location": "Ahmedabad",
-      "mention_count": 1,
-      "trend_score": 79,
-      "sources": [
-        "google_maps"
-      ],
-      "sample_context": "Google Maps place: Foodinn Restaurant - Bhadra Marg, near Electricity House, opposite Sidi Saiyed Jali, Old City, Gheekanta, Lal Darwaja, Ahmedabad, Gujarat 380001 | 4.3 | 2169 (https://www.google.com/maps/place/Foodinn+Restaurant/data=!4m7!3m6!1s0x395e848ac8a7faf3:0x10be2dea6ae0b790!8m2!3d23.0267932!4d72.5815043!16s%2Fg%2F1th2261y!19sChIJ8_qnyIqEXjkRkLfgauotvhA?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
-      "extracted_at": "2026-10-26T08:47:10.183452"
-    },
-    {
-      "rank": 10,
-      "spot": "Alpine Restaurant Banquet",
-      "category": "restaurants",
-      "location": "Ahmedabad",
-      "mention_count": 1,
-      "trend_score": 78,
-      "sources": [
-        "google_maps"
-      ],
-      "sample_context": "Google Maps place: Alpine Restaurant Banquet - Paldi Rd, opp. V.S. Hospital, Madalpur Gam, Ellisbridge, Ahmedabad, Gujarat 380006 | 4.0 | 1812 (https://www.google.com/maps/place/Alpine+Restaurant+Banquet/data=!4m7!3m6!1s0x395e8455b8d125eb:0xc1224c41bde42cc5!8m2!3d23.0202991!4d72.5697281!16s%2Fg%2F11f3zyp82n!19sChIJ6yXRuFWEXjkRxSzkvUFMIsE?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
-      "extracted_at": "2026-10-26T08:47:10.183452"
-    },
-    {
-      "rank": 11,
-      "spot": "Burger King’S New Peri Peri Fest",
-      "category": "restaurants",
-      "location": "Ahmedabad",
+      "location": "Nagpur",
       "mention_count": 5,
-      "trend_score": 57,
+      "trend_score": 52,
       "sources": [
         "instagram"
       ],
-      "sample_context": "Burger King’s NEW Peri Peri Fest is LIVE! 🌶️✨\n\nIf you’re a fan of spicy, saucy and seriously addictive flavours, Burger...",
-      "extracted_at": "2026-10-26T08:47:10.183452"
+      "sample_context": "Hotel Hayat Teka – Taste Bhi, Ambiance Bhi! ❤️\n\n📞 For Table Booking & Details call: 8788065259\n\n📍 Hotel Hayat Restaurant...",
+      "extracted_at": "2026-10-26T11:22:58.057645"
     },
     {
-      "rank": 12,
-      "spot": "Shree Padnambham Cafe",
+      "rank": 10,
+      "spot": "ORO's",
       "category": "restaurants",
-      "location": "Ahmedabad",
+      "location": "Nagpur",
       "mention_count": 1,
       "trend_score": 50,
       "sources": [
         "reddit"
       ],
-      "sample_context": "Naivedyam, Shree Padnambham Cafe, Dakshination, Radhika's Authentic South Indian, Udupi Cafe",
-      "extracted_at": "2026-10-26T08:47:10.183452"
+      "sample_context": "I've had proper Neapolitan pizza in a few places outside India (mainly in Vietnam and Bali), and I've been craving that authentic taste ever since. Trust me, once you have a real Neapolitan-style pizza with that perfect light, airy crust, you can never go back to the regular, heavy pizza we usually get here. For the longest time, the only place in Nagpur that even came close to that international standard was Lalamama Brewery—their Italian Margherita was my absolute go-to. But I recently tried a new spot called ORO's, and their Margherita pizza is amazing. It has officially taken the number one spot for me in the city. I know a lot of people hype up Marco's (I've tried them too), but if I had to rank the best Neapolitan spots in Nagpur right now, ORO's is easily sitting on top, with Lalamama as a very close second. If you're a pizza fan and want the real deal, you have to check out ORO's",
+      "extracted_at": "2026-10-26T11:22:58.057645"
+    },
+    {
+      "rank": 11,
+      "spot": "Shree Aalaya",
+      "category": "restaurants",
+      "location": "Nagpur",
+      "mention_count": 1,
+      "trend_score": 50,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "Best to I don't know yaar.. Maybe you could visit \\`Shree Aalaya\\` near brewin cafe at laxmi nagar or maybe try \\`Dakshin Sutra\\` near Bakken Frisk. I heard their chutneys & sambhar taste good. Again, I won't say it's the best, and I've never tried either of them. But I did try the \\`Mysore pak halwa\\` from Dakshin Sutra, and it was 🤌 Best samosa and poha sach me idea nahi but laxmi naar corner me acha decent sa mil jata hai poha and samosa..",
+      "extracted_at": "2026-10-26T11:22:58.057645"
+    },
+    {
+      "rank": 12,
+      "spot": "Diamond Green Chilli Restaurant VV Nagar",
+      "category": "restaurants",
+      "location": "Nagpur",
+      "mention_count": 1,
+      "trend_score": 50,
+      "sources": [
+        "facebook"
+      ],
+      "sample_context": "Facebook page: Diamond Green Chilli Restaurant VV Nagar (https://www.facebook.com/diamond.green.chilli.restaurant.vv.nagar)",
+      "extracted_at": "2026-10-26T11:22:58.057645"
     },
     {
       "rank": 13,
-      "spot": "The Podi Cafe",
+      "spot": "Saoji Darbar",
       "category": "restaurants",
-      "location": "Ahmedabad",
-      "mention_count": 2,
-      "trend_score": 47,
+      "location": "Nagpur",
+      "mention_count": 1,
+      "trend_score": 50,
       "sources": [
-        "reddit"
+        "instagram"
       ],
-      "sample_context": "The Podi Cafe, personal favorite.",
-      "extracted_at": "2026-10-26T08:47:10.183452"
+      "sample_context": "Follow to Explore Nagpur Food😍\n\nOffer - 31st Dec - 5th Jan✌️\n\nShare with Saoji Lover’s🌶️😍\n\n⭐️In Frame⭐️\n~Saoji kheema ka...",
+      "extracted_at": "2026-10-26T11:22:58.057645"
     },
     {
       "rank": 14,
-      "spot": "Udipi Cafe",
+      "spot": "Abdullah Hotel",
       "category": "restaurants",
-      "location": "Ahmedabad",
-      "mention_count": 2,
-      "trend_score": 47,
+      "location": "Nagpur",
+      "mention_count": 3,
+      "trend_score": 48,
       "sources": [
-        "reddit"
+        "instagram"
       ],
-      "sample_context": "Kovallam, Udipi Cafe (Paldi),Ishtaa",
-      "extracted_at": "2026-10-26T08:47:10.183452"
+      "sample_context": "Abdullah Hotel = a full-on feast for non-veg lovers! 🔥🍗\n\nFrom Chicken Kali Mirch, Chicken Panko, Hyderabadi Tikka, Tando...",
+      "extracted_at": "2026-10-26T11:22:58.057645"
     },
     {
       "rank": 15,
-      "spot": "Natural's Ice Cream",
+      "spot": "Deendayal Nagar",
       "category": "restaurants",
-      "location": "Ahmedabad",
+      "location": "Nagpur",
       "mention_count": 2,
       "trend_score": 47,
       "sources": [
-        "reddit"
+        "instagram"
       ],
-      "sample_context": "Gidima, above Natural's Ice Cream, SBR",
-      "extracted_at": "2026-10-26T08:47:10.183452"
+      "sample_context": "Snacks ke naam par lunch kar liya🤷🏻‍♀️\n.\n📍 @newpakodewala , Deendayal Nagar, Nagpur!\n.\n[ Nagpur, Nagpur Food, Nagpur foo...",
+      "extracted_at": "2026-10-26T11:22:58.057645"
     },
     {
       "rank": 16,
-      "spot": "Radhika's Authentic South",
+      "spot": "Lalamama Brewery",
       "category": "restaurants",
-      "location": "Ahmedabad",
-      "mention_count": 2,
-      "trend_score": 47,
+      "location": "Nagpur",
+      "mention_count": 1,
+      "trend_score": 45,
       "sources": [
         "reddit"
       ],
-      "sample_context": "Naivedyam, Shree Padnambham Cafe, Dakshination, Radhika's Authentic South Indian, Udupi Cafe",
-      "extracted_at": "2026-10-26T08:47:10.183452"
+      "sample_context": "I've had proper Neapolitan pizza in a few places outside India (mainly in Vietnam and Bali), and I've been craving that authentic taste ever since. Trust me, once you have a real Neapolitan-style pizza with that perfect light, airy crust, you can never go back to the regular, heavy pizza we usually get here. For the longest time, the only place in Nagpur that even came close to that international standard was Lalamama Brewery—their Italian Margherita was my absolute go-to. But I recently tried a new spot called ORO's, and their Margherita pizza is amazing. It has officially taken the number one spot for me in the city. I know a lot of people hype up Marco's (I've tried them too), but if I had to rank the best Neapolitan spots in Nagpur right now, ORO's is easily sitting on top, with Lalamama as a very close second. If you're a pizza fan and want the real deal, you have to check out ORO's",
+      "extracted_at": "2026-10-26T11:22:58.057645"
     },
     {
       "rank": 17,
-      "spot": "SP Ringroad",
+      "spot": "Marco's",
       "category": "restaurants",
-      "location": "Ahmedabad",
-      "mention_count": 2,
-      "trend_score": 47,
+      "location": "Nagpur",
+      "mention_count": 1,
+      "trend_score": 45,
       "sources": [
         "reddit"
       ],
-      "sample_context": "We used to go Shivshakti Dhaba on SG Highway and SP Ringroad. Maybe the Shivshakti Dhaba on SG highway is closed or replace by another Dhaba. Near Gota there are better options like Khodiyar Kathiyavadi, Gopi Dalbati etc, For premium you can visit TamJam or Tinsel Town for unlimited and multicusine options on sbr.",
-      "extracted_at": "2026-10-26T08:47:10.183452"
+      "sample_context": "I've had proper Neapolitan pizza in a few places outside India (mainly in Vietnam and Bali), and I've been craving that authentic taste ever since. Trust me, once you have a real Neapolitan-style pizza with that perfect light, airy crust, you can never go back to the regular, heavy pizza we usually get here. For the longest time, the only place in Nagpur that even came close to that international standard was Lalamama Brewery—their Italian Margherita was my absolute go-to. But I recently tried a new spot called ORO's, and their Margherita pizza is amazing. It has officially taken the number one spot for me in the city. I know a lot of people hype up Marco's (I've tried them too), but if I had to rank the best Neapolitan spots in Nagpur right now, ORO's is easily sitting on top, with Lalamama as a very close second. If you're a pizza fan and want the real deal, you have to check out ORO's",
+      "extracted_at": "2026-10-26T11:22:58.057645"
     },
     {
       "rank": 18,
-      "spot": "Danny's Coffee",
+      "spot": "Whisk Taker",
       "category": "restaurants",
-      "location": "Ahmedabad",
-      "mention_count": 2,
-      "trend_score": 47,
+      "location": "Nagpur",
+      "mention_count": 1,
+      "trend_score": 45,
       "sources": [
         "reddit"
       ],
-      "sample_context": "I've been born and brought up in Ahmedabad, so I've seen the city's food culture change quite a bit. Prices are going up, but the quality and authenticity don't always seem to keep pace. I still miss the old taste many restaurants and cafés used to have. Take Crush Coffee near SP Ring Road. It was my go-to place 6–7 years ago, when the café culture was taking off. It used to be packed, especially on weekends. I remember their frappe costing ₹170–190; today it's ₹400+. Yet the same Saturday-night crowd seems to have disappeared. A few kilometres away, Danny's Coffee opposite K's Charcoal still ",
-      "extracted_at": "2026-10-26T08:47:10.183452"
+      "sample_context": "&#x200B; Hi everyone! I'm back with a tiny update from my home bakery, **Whisk Taker**! 🥹💗 We have a few servings of our homemade desserts available, and I'd love for them to find their way to some of you! ☕ **Tiramisu -8 servings available** Creamy, coffee-soaked layers of dessert goodness. 2- eggless servings available 🫐 **Blueberry Lemon Cheesecake just 1 serving available!** A creamy cheesecake with a cookie base, with the perfect balance of blueberry and lemon. Everything is made in small batches with lots of love. Since these are very limited quantities, they'll be available on a first-come, first-served basis! 📩 **DM me to order!** Delivery charges are borne by the customer, and delivery will be arranged via Porter. Thank you so much for all the love and support you've shown my little home bakery. It genuinely means a lot! 🥹 — Whisk Taker 🧁 Reviews-",
+      "extracted_at": "2026-10-26T11:22:58.057645"
     },
     {
       "rank": 19,
-      "spot": "Mrs Jha's",
+      "spot": "Mont Blanc",
       "category": "restaurants",
-      "location": "Ahmedabad",
-      "mention_count": 2,
-      "trend_score": 47,
+      "location": "Nagpur",
+      "mention_count": 1,
+      "trend_score": 45,
       "sources": [
         "reddit"
       ],
-      "sample_context": "Sato Ramen in Naroda. Japanese korean place. Mrs Jha's kitchen near Satelite. Also Korean place but has ramen",
-      "extracted_at": "2026-10-26T08:47:10.183452"
+      "sample_context": "Yep, we do have a good coffee culture in Nagpur, but we don't have good coffee on the east side. However, I found out about **Perkleaf from Instagram**, and it has never disappointed it now They have good menu options **My go-to drinks are:** • Iced Americano (9/10) • Cranberry Cold Brew (8.5/10) • Mont Blanc (7.5/10) • Orange Cold Brew (8/10) • Spanish Iced Latte (8.5/10) Location is also near VR Mall and GMC medical college Beside nathe publication",
+      "extracted_at": "2026-10-26T11:22:58.057645"
     },
     {
       "rank": 20,
-      "spot": "Hotel Privilon Iscon",
+      "spot": "Perkleaf",
       "category": "restaurants",
-      "location": "Ahmedabad",
+      "location": "Nagpur",
       "mention_count": 1,
       "trend_score": 45,
       "sources": [
         "reddit"
       ],
-      "sample_context": "See, I have been living in Ahmedabad for 1 year and realized that Ahmedabad is not suitable for dating. I mean, people are quite Judgemental and they stare whenever we are walking together laughing and enjoying. Even I feel uncomfortable in these situations. So I am asking for help from you guys, Suggest me some Best affordable hotels in which we can spend time together without the fear of anything yknow like Police suddenly barging in and started asking and forcing us to call our parents and all. I fear all these things. I tell you guys, we both are Adults and have jobs we met and fell for each other. Moreover the picture above is from Hotel Privilon Iscon.",
-      "extracted_at": "2026-10-26T08:47:10.183452"
+      "sample_context": "Yep, we do have a good coffee culture in Nagpur, but we don't have good coffee on the east side. However, I found out about **Perkleaf from Instagram**, and it has never disappointed it now They have good menu options **My go-to drinks are:** • Iced Americano (9/10) • Cranberry Cold Brew (8.5/10) • Mont Blanc (7.5/10) • Orange Cold Brew (8/10) • Spanish Iced Latte (8.5/10) Location is also near VR Mall and GMC medical college Beside nathe publication",
+      "extracted_at": "2026-10-26T11:22:58.057645"
     },
     {
       "rank": 21,
-      "spot": "Myself Dhruv",
+      "spot": "Saffron",
       "category": "restaurants",
-      "location": "Ahmedabad",
+      "location": "Nagpur",
       "mention_count": 1,
       "trend_score": 45,
       "sources": [
         "reddit"
       ],
-      "sample_context": "Hey everyone, Myself Dhruv. I have been living in ahemdabad for more than 5 years and I am a big time foodie. I always wanted to start a food vlogging instagram page from the time when I moved here but never got courage. Now that I have started the page finally and made 4-5 videos till now. I am here looking for people who would like to join me for tasting different cuisines from new resturants/cafes accross the city.",
-      "extracted_at": "2026-10-26T08:47:10.183452"
+      "sample_context": "I recently opened an restaurant called Saffron & Spices, it's located at Rajapeth, Nagpur. I need people for these positions. 1. Waiter x2 Work time : 5 pm to 12 am (7 hours shift) Meal and accommodation (if required) included. Salary : 8k starting Contact number : +91 9923211185 : +91 9372589626 Location: Rajapeth, Hudkeswar road, Nagpur - 440034.",
+      "extracted_at": "2026-10-26T11:22:58.057645"
     },
     {
       "rank": 22,
-      "spot": "Chai Sutta Bar",
+      "spot": "Asli Coffee Co",
       "category": "restaurants",
-      "location": "Ahmedabad",
+      "location": "Nagpur",
       "mention_count": 1,
       "trend_score": 45,
       "sources": [
         "reddit"
       ],
-      "sample_context": "If anyone's up for a short hangout over chai/coffee, DM me. Place - Gurukrupa / Chai Sutta Bar / Teapost All near Vastrapur. Before anyone asks -- I'm M 29",
-      "extracted_at": "2026-10-26T08:47:10.183452"
+      "sample_context": "Today's weather was just too good to ignore, so I decided to step out and treat myself to an iced americano from Asli Coffee Co. The moment I took the first sip, the sky turned even more dramatic — clouds rolling in with that perfect pre-rain vibe. I headed over to a flyover nearby, parked for a bit, and just enjoyed the view with my coffee. Within minutes, the rain started pouring lightly, and honestly, it made the whole moment feel cinematic. Cold drink in hand, raindrops everywhere, and that fresh monsoon smell… it turned into such a simple yet perfect break. Sometimes, the best memories come from unplanned stops. 🌧️☕✨ . . #RainyDayVibes #CoffeeBreak #AsliCoffee #IcedAmericano #MonsoonMagic #CloudySkies #CityViews #SimpleJoys #UnplannedMoments #CoffeeLovers #UrbanVibes #ChasingClouds #BrewAndView #RainTherapy #PerfectPause",
+      "extracted_at": "2026-10-26T11:22:58.057645"
     },
     {
       "rank": 23,
-      "spot": "Teapost All",
+      "spot": "Yello",
       "category": "restaurants",
-      "location": "Ahmedabad",
+      "location": "Nagpur",
       "mention_count": 1,
       "trend_score": 45,
       "sources": [
         "reddit"
       ],
-      "sample_context": "If anyone's up for a short hangout over chai/coffee, DM me. Place - Gurukrupa / Chai Sutta Bar / Teapost All near Vastrapur. Before anyone asks -- I'm M 29",
-      "extracted_at": "2026-10-26T08:47:10.183452"
+      "sample_context": "Yello cafe walkers",
+      "extracted_at": "2026-10-26T11:22:58.057645"
     },
     {
       "rank": 24,
-      "spot": "Southern Tale",
+      "spot": "Dakshin Sutra",
       "category": "restaurants",
-      "location": "Ahmedabad",
+      "location": "Nagpur",
       "mention_count": 1,
       "trend_score": 45,
       "sources": [
         "reddit"
       ],
-      "sample_context": "I'd definitely recommend Vaani – A Southern Tale. Their dosas are super crispy, made fresh to order, and the Benne Dosa is a must-try if you enjoy authentic South Indian flavors. The chutneys and sambar are excellent too. Worth checking out! 😊 [",
-      "extracted_at": "2026-10-26T08:47:10.183452"
+      "sample_context": "Best to I don't know yaar.. Maybe you could visit \\`Shree Aalaya\\` near brewin cafe at laxmi nagar or maybe try \\`Dakshin Sutra\\` near Bakken Frisk. I heard their chutneys & sambhar taste good. Again, I won't say it's the best, and I've never tried either of them. But I did try the \\`Mysore pak halwa\\` from Dakshin Sutra, and it was 🤌 Best samosa and poha sach me idea nahi but laxmi naar corner me acha decent sa mil jata hai poha and samosa..",
+      "extracted_at": "2026-10-26T11:22:58.057645"
     },
     {
       "rank": 25,
-      "spot": "Paniyaram",
+      "spot": "Bakken Frisk",
       "category": "restaurants",
-      "location": "Ahmedabad",
+      "location": "Nagpur",
       "mention_count": 1,
       "trend_score": 45,
       "sources": [
         "reddit"
       ],
-      "sample_context": "Paniyaram is my go to place and cheese paper dosa is a must try 😋😋",
-      "extracted_at": "2026-10-26T08:47:10.183452"
+      "sample_context": "Best to I don't know yaar.. Maybe you could visit \\`Shree Aalaya\\` near brewin cafe at laxmi nagar or maybe try \\`Dakshin Sutra\\` near Bakken Frisk. I heard their chutneys & sambhar taste good. Again, I won't say it's the best, and I've never tried either of them. But I did try the \\`Mysore pak halwa\\` from Dakshin Sutra, and it was 🤌 Best samosa and poha sach me idea nahi but laxmi naar corner me acha decent sa mil jata hai poha and samosa..",
+      "extracted_at": "2026-10-26T11:22:58.057645"
     },
     {
       "rank": 26,
-      "spot": "Maldhari Complex",
+      "spot": "Mithai Tea Stall",
       "category": "restaurants",
-      "location": "Ahmedabad",
+      "location": "Nagpur",
       "mention_count": 1,
       "trend_score": 45,
       "sources": [
         "reddit"
       ],
-      "sample_context": "Bhagavati Dosa, Maldhari Complex, Odhav Variety of options available and are really awesome",
-      "extracted_at": "2026-10-26T08:47:10.183452"
+      "sample_context": "The name is Mithai Tea Stall near Sen Sebastian Cafe.. ✌️ it's near the signal 🚦.",
+      "extracted_at": "2026-10-26T11:22:58.057645"
     },
     {
       "rank": 27,
-      "spot": "Odhav Variety",
+      "spot": "Sen Sebastian Cafe",
       "category": "restaurants",
-      "location": "Ahmedabad",
+      "location": "Nagpur",
       "mention_count": 1,
       "trend_score": 45,
       "sources": [
         "reddit"
       ],
-      "sample_context": "Bhagavati Dosa, Maldhari Complex, Odhav Variety of options available and are really awesome",
-      "extracted_at": "2026-10-26T08:47:10.183452"
+      "sample_context": "The name is Mithai Tea Stall near Sen Sebastian Cafe.. ✌️ it's near the signal 🚦.",
+      "extracted_at": "2026-10-26T11:22:58.057645"
     },
     {
       "rank": 28,
-      "spot": "Irani Cafe",
+      "spot": "Calcutta Restaurants",
       "category": "restaurants",
-      "location": "Ahmedabad",
+      "location": "Nagpur",
       "mention_count": 1,
       "trend_score": 45,
       "sources": [
-        "reddit"
+        "facebook"
       ],
-      "sample_context": "New Irani Cafe /s",
-      "extracted_at": "2026-10-26T08:47:10.183452"
+      "sample_context": "Facebook page: Calcutta Restaurants Nagpur (https://www.facebook.com/calcutta.restaurantsnagpur)",
+      "extracted_at": "2026-10-26T11:22:58.057645"
     },
     {
       "rank": 29,
-      "spot": "Panch Dakshin",
+      "spot": "Nupur Restaurant",
       "category": "restaurants",
-      "location": "Ahmedabad",
+      "location": "Nagpur",
       "mention_count": 1,
       "trend_score": 45,
       "sources": [
-        "reddit"
+        "facebook"
       ],
-      "sample_context": "Panch Dakshin in Gota, 10/10 food and authentic af",
-      "extracted_at": "2026-10-26T08:47:10.183452"
+      "sample_context": "Facebook page: Nupur Restaurant (https://www.facebook.com/nupur.restaurant)",
+      "extracted_at": "2026-10-26T11:22:58.057645"
     },
     {
       "rank": 30,
-      "spot": "Dakshin Bhojnam",
+      "spot": "Ashvaryum Restaurant",
       "category": "restaurants",
-      "location": "Ahmedabad",
+      "location": "Nagpur",
       "mention_count": 1,
       "trend_score": 45,
       "sources": [
-        "reddit"
+        "facebook"
       ],
-      "sample_context": "Dakshin Bhojnam and Cafe Ramashrayam",
-      "extracted_at": "2026-10-26T08:47:10.183452"
+      "sample_context": "Facebook page: Ashvaryum Restaurant (https://www.facebook.com/ashvaryumrestaurant)",
+      "extracted_at": "2026-10-26T11:22:58.057645"
     },
     {
       "rank": 31,
-      "spot": "Cafe Ramashrayam",
+      "spot": "Ashtavinayak Restaurants",
       "category": "restaurants",
-      "location": "Ahmedabad",
+      "location": "Nagpur",
       "mention_count": 1,
       "trend_score": 45,
       "sources": [
-        "reddit"
+        "facebook"
       ],
-      "sample_context": "Dakshin Bhojnam and Cafe Ramashrayam",
-      "extracted_at": "2026-10-26T08:47:10.183452"
+      "sample_context": "Facebook page: Ashtavinayak Restaurants (https://www.facebook.com/ashtavinayak.restaurants)",
+      "extracted_at": "2026-10-26T11:22:58.057645"
     },
     {
       "rank": 32,
-      "spot": "Udupi Cafe",
+      "spot": "Teka Restaurant",
       "category": "restaurants",
-      "location": "Ahmedabad",
+      "location": "Nagpur",
       "mention_count": 1,
       "trend_score": 45,
       "sources": [
-        "reddit"
+        "instagram"
       ],
-      "sample_context": "Naivedyam, Shree Padnambham Cafe, Dakshination, Radhika's Authentic South Indian, Udupi Cafe",
-      "extracted_at": "2026-10-26T08:47:10.183452"
+      "sample_context": "Hotel Hayat Teka – Taste Bhi, Ambiance Bhi! ❤️\n\n📞 For Table Booking & Details call: 8788065259\n\n📍 Hotel Hayat Restaurant...",
+      "extracted_at": "2026-10-26T11:22:58.057645"
     },
     {
       "rank": 33,
-      "spot": "Sambhar Cafe",
+      "spot": "Laxmi Nagar",
       "category": "restaurants",
-      "location": "Ahmedabad",
+      "location": "Nagpur",
       "mention_count": 1,
       "trend_score": 45,
       "sources": [
-        "reddit"
+        "facebook"
       ],
-      "sample_context": "Sambhar Cafe",
-      "extracted_at": "2026-10-26T08:47:10.183452"
-    },
-    {
-      "rank": 34,
-      "spot": "Do Air",
-      "category": "restaurants",
-      "location": "Ahmedabad",
-      "mention_count": 1,
-      "trend_score": 45,
-      "sources": [
-        "reddit"
-      ],
-      "sample_context": "Do Air bnb or any good hotel from booking.com as per your budget. Check reviews. If you both are 18+ and both have consent you are doing nothing wrong. Just make sure you book the hotel from her account. And don't go to shobha reality air bnb this couple named ankita or akshita behaved rudely to my fiance and told her she's call police 🤷🏻‍♂️ just because I was negotiating for price. Rest are good and friendly.",
-      "extracted_at": "2026-10-26T08:47:10.183452"
-    },
-    {
-      "rank": 35,
-      "spot": "Ginger",
-      "category": "restaurants",
-      "location": "Ahmedabad",
-      "mention_count": 1,
-      "trend_score": 45,
-      "sources": [
-        "reddit"
-      ],
-      "sample_context": "Go for Ginger hotel, they are big , usually 3 stat, not shady and still reasonably priced.",
-      "extracted_at": "2026-10-26T08:47:10.183452"
-    },
-    {
-      "rank": 36,
-      "spot": "Polo Forest",
-      "category": "restaurants",
-      "location": "Ahmedabad",
-      "mention_count": 1,
-      "trend_score": 45,
-      "sources": [
-        "reddit"
-      ],
-      "sample_context": "Go to some resort near by like Polo Forest.. trip bhi ho jayega aur jungle mein mangal.",
-      "extracted_at": "2026-10-26T08:47:10.183452"
-    },
-    {
-      "rank": 37,
-      "spot": "Hotel Mahavir",
-      "category": "restaurants",
-      "location": "Ahmedabad",
-      "mention_count": 1,
-      "trend_score": 45,
-      "sources": [
-        "reddit"
-      ],
-      "sample_context": "Hotel Mahavir, Old High court Metro. Affordable, safe and good quality.",
-      "extracted_at": "2026-10-26T08:47:10.183452"
-    },
-    {
-      "rank": 38,
-      "spot": "Take Crush Coffee",
-      "category": "restaurants",
-      "location": "Ahmedabad",
-      "mention_count": 1,
-      "trend_score": 45,
-      "sources": [
-        "reddit"
-      ],
-      "sample_context": "I've been born and brought up in Ahmedabad, so I've seen the city's food culture change quite a bit. Prices are going up, but the quality and authenticity don't always seem to keep pace. I still miss the old taste many restaurants and cafés used to have. Take Crush Coffee near SP Ring Road. It was my go-to place 6–7 years ago, when the café culture was taking off. It used to be packed, especially on weekends. I remember their frappe costing ₹170–190; today it's ₹400+. Yet the same Saturday-night crowd seems to have disappeared. A few kilometres away, Danny's Coffee opposite K's Charcoal still ",
-      "extracted_at": "2026-10-26T08:47:10.183452"
-    },
-    {
-      "rank": 39,
-      "spot": "K's Charcoal",
-      "category": "restaurants",
-      "location": "Ahmedabad",
-      "mention_count": 1,
-      "trend_score": 45,
-      "sources": [
-        "reddit"
-      ],
-      "sample_context": "I've been born and brought up in Ahmedabad, so I've seen the city's food culture change quite a bit. Prices are going up, but the quality and authenticity don't always seem to keep pace. I still miss the old taste many restaurants and cafés used to have. Take Crush Coffee near SP Ring Road. It was my go-to place 6–7 years ago, when the café culture was taking off. It used to be packed, especially on weekends. I remember their frappe costing ₹170–190; today it's ₹400+. Yet the same Saturday-night crowd seems to have disappeared. A few kilometres away, Danny's Coffee opposite K's Charcoal still ",
-      "extracted_at": "2026-10-26T08:47:10.183452"
-    },
-    {
-      "rank": 40,
-      "spot": "Prices",
-      "category": "restaurants",
-      "location": "Ahmedabad",
-      "mention_count": 1,
-      "trend_score": 45,
-      "sources": [
-        "reddit"
-      ],
-      "sample_context": "I've been born and brought up in Ahmedabad, so I've seen the city's food culture change quite a bit. Prices are going up, but the quality and authenticity don't always seem to keep pace. I still miss the old taste many restaurants and cafés used to have. Take Crush Coffee near SP Ring Road. It was my go-to place 6–7 years ago, when the café culture was taking off. It used to be packed, especially on weekends. I remember their frappe costing ₹170–190; today it's ₹400+. Yet the same Saturday-night crowd seems to have disappeared. A few kilometres away, Danny's Coffee opposite K's Charcoal still ",
-      "extracted_at": "2026-10-26T08:47:10.183452"
-    },
-    {
-      "rank": 41,
-      "spot": "Govardhan Thal",
-      "category": "restaurants",
-      "location": "Ahmedabad",
-      "mention_count": 1,
-      "trend_score": 45,
-      "sources": [
-        "reddit"
-      ],
-      "sample_context": "Skip the upscale fusion hubs and stick to foundational spots like Agashiye, Govardhan Thal, or Toran Dining Hall for an absolute feast that offers true value for money.",
-      "extracted_at": "2026-10-26T08:47:10.183452"
-    },
-    {
-      "rank": 42,
-      "spot": "Toran Dining Hall",
-      "category": "restaurants",
-      "location": "Ahmedabad",
-      "mention_count": 1,
-      "trend_score": 45,
-      "sources": [
-        "reddit"
-      ],
-      "sample_context": "Skip the upscale fusion hubs and stick to foundational spots like Agashiye, Govardhan Thal, or Toran Dining Hall for an absolute feast that offers true value for money.",
-      "extracted_at": "2026-10-26T08:47:10.183452"
-    },
-    {
-      "rank": 43,
-      "spot": "Shivshakti Dhaba",
-      "category": "restaurants",
-      "location": "Ahmedabad",
-      "mention_count": 1,
-      "trend_score": 45,
-      "sources": [
-        "reddit"
-      ],
-      "sample_context": "We used to go Shivshakti Dhaba on SG Highway and SP Ringroad. Maybe the Shivshakti Dhaba on SG highway is closed or replace by another Dhaba. Near Gota there are better options like Khodiyar Kathiyavadi, Gopi Dalbati etc, For premium you can visit TamJam or Tinsel Town for unlimited and multicusine options on sbr.",
-      "extracted_at": "2026-10-26T08:47:10.183452"
-    },
-    {
-      "rank": 44,
-      "spot": "SG Highway",
-      "category": "restaurants",
-      "location": "Ahmedabad",
-      "mention_count": 1,
-      "trend_score": 45,
-      "sources": [
-        "reddit"
-      ],
-      "sample_context": "We used to go Shivshakti Dhaba on SG Highway and SP Ringroad. Maybe the Shivshakti Dhaba on SG highway is closed or replace by another Dhaba. Near Gota there are better options like Khodiyar Kathiyavadi, Gopi Dalbati etc, For premium you can visit TamJam or Tinsel Town for unlimited and multicusine options on sbr.",
-      "extracted_at": "2026-10-26T08:47:10.183452"
-    },
-    {
-      "rank": 45,
-      "spot": "Near Gota",
-      "category": "restaurants",
-      "location": "Ahmedabad",
-      "mention_count": 1,
-      "trend_score": 45,
-      "sources": [
-        "reddit"
-      ],
-      "sample_context": "We used to go Shivshakti Dhaba on SG Highway and SP Ringroad. Maybe the Shivshakti Dhaba on SG highway is closed or replace by another Dhaba. Near Gota there are better options like Khodiyar Kathiyavadi, Gopi Dalbati etc, For premium you can visit TamJam or Tinsel Town for unlimited and multicusine options on sbr.",
-      "extracted_at": "2026-10-26T08:47:10.183452"
-    },
-    {
-      "rank": 46,
-      "spot": "Khodiyar Kathiyavadi",
-      "category": "restaurants",
-      "location": "Ahmedabad",
-      "mention_count": 1,
-      "trend_score": 45,
-      "sources": [
-        "reddit"
-      ],
-      "sample_context": "We used to go Shivshakti Dhaba on SG Highway and SP Ringroad. Maybe the Shivshakti Dhaba on SG highway is closed or replace by another Dhaba. Near Gota there are better options like Khodiyar Kathiyavadi, Gopi Dalbati etc, For premium you can visit TamJam or Tinsel Town for unlimited and multicusine options on sbr.",
-      "extracted_at": "2026-10-26T08:47:10.183452"
-    },
-    {
-      "rank": 47,
-      "spot": "Gopi Dalbati",
-      "category": "restaurants",
-      "location": "Ahmedabad",
-      "mention_count": 1,
-      "trend_score": 45,
-      "sources": [
-        "reddit"
-      ],
-      "sample_context": "We used to go Shivshakti Dhaba on SG Highway and SP Ringroad. Maybe the Shivshakti Dhaba on SG highway is closed or replace by another Dhaba. Near Gota there are better options like Khodiyar Kathiyavadi, Gopi Dalbati etc, For premium you can visit TamJam or Tinsel Town for unlimited and multicusine options on sbr.",
-      "extracted_at": "2026-10-26T08:47:10.183452"
-    },
-    {
-      "rank": 48,
-      "spot": "Maruti Nandan Pakwan Char",
-      "category": "restaurants",
-      "location": "Ahmedabad",
-      "mention_count": 1,
-      "trend_score": 45,
-      "sources": [
-        "reddit"
-      ],
-      "sample_context": "Go to any highway side dhaba. Maruti Nandan Pakwan Char Rasta had nice outdoor sitting area.",
-      "extracted_at": "2026-10-26T08:47:10.183452"
-    },
-    {
-      "rank": 49,
-      "spot": "Navrangpura Sushito",
-      "category": "restaurants",
-      "location": "Ahmedabad",
-      "mention_count": 1,
-      "trend_score": 45,
-      "sources": [
-        "reddit"
-      ],
-      "sample_context": "Non veg Noburu, Navrangpura Sushito, Bopal Veg Bento B, Bopal Itemashi, SBR",
-      "extracted_at": "2026-10-26T08:47:10.183452"
-    },
-    {
-      "rank": 50,
-      "spot": "Bopal Itemashi",
-      "category": "restaurants",
-      "location": "Ahmedabad",
-      "mention_count": 1,
-      "trend_score": 45,
-      "sources": [
-        "reddit"
-      ],
-      "sample_context": "Non veg Noburu, Navrangpura Sushito, Bopal Veg Bento B, Bopal Itemashi, SBR",
-      "extracted_at": "2026-10-26T08:47:10.183452"
+      "sample_context": "Two Scoops 5 hours ago 5h · ﻿Tauba Tumhare Ishare · Abhijeet · Day 19 of finding Nagpur’s BEST Tari Poha in 30 Days! Mit...",
+      "extracted_at": "2026-10-26T11:22:58.057645"
     }
   ]
 }

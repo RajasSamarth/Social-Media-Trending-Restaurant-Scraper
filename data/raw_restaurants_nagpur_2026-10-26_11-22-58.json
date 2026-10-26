@@ -1,0 +1,1411 @@
+{
+  "category": "restaurants",
+  "location": "Nagpur",
+  "sources": [
+    "instagram",
+    "facebook",
+    "reddit",
+    "google_maps",
+    "google"
+  ],
+  "scraped_at": "2026-10-26_11-22-58",
+  "count": 145,
+  "records": [
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Nagpur",
+      "query": "best restaurants in nagpur",
+      "rank": 1,
+      "value": 100,
+      "scraped_at": "2026-10-26T11:21:34.239166"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Nagpur",
+      "query": "best restaurants in nagpur for family",
+      "rank": 2,
+      "value": 95,
+      "scraped_at": "2026-10-26T11:21:34.239166"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Nagpur",
+      "query": "best restaurants in nagpur for dinner",
+      "rank": 3,
+      "value": 90,
+      "scraped_at": "2026-10-26T11:21:34.239166"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Nagpur",
+      "query": "best restaurants in nagpur for family dinner",
+      "rank": 4,
+      "value": 85,
+      "scraped_at": "2026-10-26T11:21:34.239166"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Nagpur",
+      "query": "best restaurants in nagpur for couples",
+      "rank": 5,
+      "value": 80,
+      "scraped_at": "2026-10-26T11:21:34.239166"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Nagpur",
+      "query": "best restaurants in nagpur near me",
+      "rank": 6,
+      "value": 75,
+      "scraped_at": "2026-10-26T11:21:34.239166"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Nagpur",
+      "query": "best restaurants in nagpur for lunch",
+      "rank": 7,
+      "value": 70,
+      "scraped_at": "2026-10-26T11:21:34.239166"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Nagpur",
+      "query": "best restaurants in nagpur for birthday celebration",
+      "rank": 8,
+      "value": 65,
+      "scraped_at": "2026-10-26T11:21:34.239166"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Nagpur",
+      "query": "best restaurants in nagpur veg",
+      "rank": 9,
+      "value": 60,
+      "scraped_at": "2026-10-26T11:21:34.239166"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "best restaurants in Nagpur",
+      "query": "best restaurants in nagpur reddit",
+      "rank": 10,
+      "value": 55,
+      "scraped_at": "2026-10-26T11:21:34.239166"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Nagpur",
+      "query": "famous restaurants in nagpur",
+      "rank": 1,
+      "value": 100,
+      "scraped_at": "2026-10-26T11:21:34.596334"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Nagpur",
+      "query": "best restaurants in nagpur",
+      "rank": 2,
+      "value": 95,
+      "scraped_at": "2026-10-26T11:21:34.596334"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Nagpur",
+      "query": "best restaurants in nagpur for family",
+      "rank": 3,
+      "value": 90,
+      "scraped_at": "2026-10-26T11:21:34.596334"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Nagpur",
+      "query": "best restaurants in nagpur for dinner",
+      "rank": 4,
+      "value": 85,
+      "scraped_at": "2026-10-26T11:21:34.596334"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Nagpur",
+      "query": "top restaurants in nagpur",
+      "rank": 5,
+      "value": 80,
+      "scraped_at": "2026-10-26T11:21:34.596334"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Nagpur",
+      "query": "best restaurants in nagpur for family dinner",
+      "rank": 6,
+      "value": 75,
+      "scraped_at": "2026-10-26T11:21:34.596334"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Nagpur",
+      "query": "best restaurants in nagpur for couples",
+      "rank": 7,
+      "value": 70,
+      "scraped_at": "2026-10-26T11:21:34.596334"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Nagpur",
+      "query": "best restaurants in nagpur for lunch",
+      "rank": 8,
+      "value": 65,
+      "scraped_at": "2026-10-26T11:21:34.596334"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Nagpur",
+      "query": "famous places to eat in nagpur",
+      "rank": 9,
+      "value": 60,
+      "scraped_at": "2026-10-26T11:21:34.596334"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "famous restaurants in Nagpur",
+      "query": "best restaurants in nagpur for family with price",
+      "rank": 10,
+      "value": 55,
+      "scraped_at": "2026-10-26T11:21:34.596334"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Nagpur",
+      "query": "top restaurants in nagpur",
+      "rank": 1,
+      "value": 100,
+      "scraped_at": "2026-10-26T11:21:34.971460"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Nagpur",
+      "query": "top restaurants in nagpur for dinner",
+      "rank": 2,
+      "value": 95,
+      "scraped_at": "2026-10-26T11:21:34.971460"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Nagpur",
+      "query": "top restaurants in nagpur for lunch",
+      "rank": 3,
+      "value": 90,
+      "scraped_at": "2026-10-26T11:21:34.971460"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Nagpur",
+      "query": "best restaurants in nagpur",
+      "rank": 4,
+      "value": 85,
+      "scraped_at": "2026-10-26T11:21:34.971460"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Nagpur",
+      "query": "best restaurants in nagpur for family",
+      "rank": 5,
+      "value": 80,
+      "scraped_at": "2026-10-26T11:21:34.971460"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Nagpur",
+      "query": "good restaurants in nagpur",
+      "rank": 6,
+      "value": 75,
+      "scraped_at": "2026-10-26T11:21:34.971460"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Nagpur",
+      "query": "best restaurants in nagpur for family dinner",
+      "rank": 7,
+      "value": 70,
+      "scraped_at": "2026-10-26T11:21:34.971460"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Nagpur",
+      "query": "best restaurants in nagpur for couples",
+      "rank": 8,
+      "value": 65,
+      "scraped_at": "2026-10-26T11:21:34.971460"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Nagpur",
+      "query": "fine dining restaurants in nagpur",
+      "rank": 9,
+      "value": 60,
+      "scraped_at": "2026-10-26T11:21:34.971460"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "top restaurants in Nagpur",
+      "query": "best restaurants in nagpur for lunch",
+      "rank": 10,
+      "value": 55,
+      "scraped_at": "2026-10-26T11:21:34.971460"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "must visit restaurants in Nagpur",
+      "query": "must visit restaurants in nagpur",
+      "rank": 1,
+      "value": 100,
+      "scraped_at": "2026-10-26T11:21:35.376494"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "must visit restaurants in Nagpur",
+      "query": "must eat restaurants in nagpur",
+      "rank": 2,
+      "value": 95,
+      "scraped_at": "2026-10-26T11:21:35.376494"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Nagpur",
+      "query": "popular restaurants in nagpur",
+      "rank": 1,
+      "value": 100,
+      "scraped_at": "2026-10-26T11:21:35.731143"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Nagpur",
+      "query": "best restaurants in nagpur",
+      "rank": 2,
+      "value": 95,
+      "scraped_at": "2026-10-26T11:21:35.731143"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Nagpur",
+      "query": "best restaurants in nagpur for family",
+      "rank": 3,
+      "value": 90,
+      "scraped_at": "2026-10-26T11:21:35.731143"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Nagpur",
+      "query": "best restaurants in nagpur for dinner",
+      "rank": 4,
+      "value": 85,
+      "scraped_at": "2026-10-26T11:21:35.731143"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Nagpur",
+      "query": "top restaurants in nagpur",
+      "rank": 5,
+      "value": 80,
+      "scraped_at": "2026-10-26T11:21:35.731143"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Nagpur",
+      "query": "famous restaurants in nagpur",
+      "rank": 6,
+      "value": 75,
+      "scraped_at": "2026-10-26T11:21:35.731143"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Nagpur",
+      "query": "best restaurants in nagpur for family dinner",
+      "rank": 7,
+      "value": 70,
+      "scraped_at": "2026-10-26T11:21:35.731143"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Nagpur",
+      "query": "best restaurants in nagpur for couples",
+      "rank": 8,
+      "value": 65,
+      "scraped_at": "2026-10-26T11:21:35.731143"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Nagpur",
+      "query": "best restaurants in nagpur for lunch",
+      "rank": 9,
+      "value": 60,
+      "scraped_at": "2026-10-26T11:21:35.731143"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "popular restaurants in Nagpur",
+      "query": "best restaurants in nagpur for family with price",
+      "rank": 10,
+      "value": 55,
+      "scraped_at": "2026-10-26T11:21:35.731143"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "trending restaurants in Nagpur",
+      "query": "trending restaurants in nagpur",
+      "rank": 1,
+      "value": 100,
+      "scraped_at": "2026-10-26T11:21:36.098352"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "trending restaurants in Nagpur",
+      "query": "popular restaurants in nagpur",
+      "rank": 2,
+      "value": 95,
+      "scraped_at": "2026-10-26T11:21:36.098352"
+    },
+    {
+      "source": "google_trends",
+      "type": "live_suggestion",
+      "keyword": "trending restaurants in Nagpur",
+      "query": "most popular restaurants in nagpur",
+      "rank": 3,
+      "value": 90,
+      "scraped_at": "2026-10-26T11:21:36.098352"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous restaurants in Nagpur",
+      "text": "Dining in Nagpur , Nagpur District: See 6,318 Tripadvisor traveller reviews of 842 Nagpur restaurants and search by cuisine, price, location, and more.",
+      "scraped_at": "2026-10-26T11:21:37.078709"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous restaurants in Nagpur",
+      "text": "Best Dining in Nagpur District, Maharashtra: See 6,544 Tripadvisor traveler reviews of 906 Nagpur District restaurants and search by cuisine, price, location, and more.",
+      "scraped_at": "2026-10-26T11:21:37.078709"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous restaurants in Nagpur",
+      "text": "Discover the best restaurants in Nagpur for family dining, vegetarian food, Asian cuisine, buffets, and fine dining. Explore Nagpur Today's independent 2026 rankings.",
+      "scraped_at": "2026-10-26T11:21:37.078709"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous restaurants in Nagpur",
+      "text": "Best Dinner Restaurants in Nagpur , Nagpur District: Find Tripadvisor traveler reviews of THE BEST Nagpur Dinner Restaurants and search by price, location, and more.",
+      "scraped_at": "2026-10-26T11:21:37.078709"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous restaurants in Nagpur",
+      "text": "Dining in Nagpur District, Maharashtra: See 6,544 Tripadvisor traveller reviews of 906 Nagpur District restaurants and search by cuisine, price, location, and more.",
+      "scraped_at": "2026-10-26T11:21:37.078709"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous restaurants in Nagpur",
+      "text": "Check out the list of all the best dining restaurants near you in Nagpur . View Menus, Pictures, Ratings, Reviews & book through Zomato to get various offers.",
+      "scraped_at": "2026-10-26T11:21:37.078709"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous restaurants in Nagpur",
+      "text": "Best Dining in Nagpur , Nagpur District: See 6 318 Tripadvisor traveller reviews of 842 Nagpur restaurants and search by cuisine, price, location, and more.",
+      "scraped_at": "2026-10-26T11:21:37.078709"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous restaurants in Nagpur",
+      "text": "Best Dining in Nagpur , Nagpur District: See 6,318 Tripadvisor traveller reviews of 842 Nagpur restaurants and search by cuisine, price, location, and more.",
+      "scraped_at": "2026-10-26T11:21:37.078709"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous restaurants in Nagpur",
+      "text": "Looking for the best places to eat in Nagpur ? Check out our top 20 restaurant picks, featuring a range of delicious dishes and cuisines to suit all tastes.",
+      "scraped_at": "2026-10-26T11:21:37.078709"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_snippet",
+      "keyword": "top best famous restaurants in Nagpur",
+      "text": "Restaurants in Nagpur ; Nagpur Restaurants - Menus, Reviews, Photos for Restaurants , Pubs, Lounges, and Bars in Nagpur",
+      "scraped_at": "2026-10-26T11:21:37.078709"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous restaurants in Nagpur",
+      "text": "www.tripadvisor.in/Restaurants-g662323-Nagpur_Nagpur_District_Maharashtra.html",
+      "scraped_at": "2026-10-26T11:21:37.080722"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous restaurants in Nagpur",
+      "text": "www.tripadvisor.com/Restaurants-g11983559-Nagpur_District_Maharashtra.html",
+      "scraped_at": "2026-10-26T11:21:37.080722"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous restaurants in Nagpur",
+      "text": "www.nagpurtoday.in/best-restaurants-in-nagpur/",
+      "scraped_at": "2026-10-26T11:21:37.080722"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous restaurants in Nagpur",
+      "text": "www.tripadvisor.com/Restaurants-g662323-zfp58-Nagpur_Nagpur_District_Maharashtra.html",
+      "scraped_at": "2026-10-26T11:21:37.080722"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous restaurants in Nagpur",
+      "text": "www.tripadvisor.in/Restaurants-g11983559-Nagpur_District_Maharashtra.html",
+      "scraped_at": "2026-10-26T11:21:37.080722"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous restaurants in Nagpur",
+      "text": "www.zomato.com/nagpur/dine-out",
+      "scraped_at": "2026-10-26T11:21:37.080722"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous restaurants in Nagpur",
+      "text": "www.tripadvisor.co.za/Restaurants-g662323-Nagpur_Nagpur_District_Maharashtra.html",
+      "scraped_at": "2026-10-26T11:21:37.080722"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous restaurants in Nagpur",
+      "text": "www.tripadvisor.co.uk/Restaurants-g662323-Nagpur_Nagpur_District_Maharashtra.html",
+      "scraped_at": "2026-10-26T11:21:37.080722"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous restaurants in Nagpur",
+      "text": "www.crazymasalafood.com/top-20-best-restaurants-nagpur/",
+      "scraped_at": "2026-10-26T11:21:37.080722"
+    },
+    {
+      "source": "web_trends",
+      "type": "search_title",
+      "keyword": "top best famous restaurants in Nagpur",
+      "text": "www.zomato.com/nagpur/best-restaurants",
+      "scraped_at": "2026-10-26T11:21:37.080722"
+    },
+    {
+      "source": "reddit",
+      "text": "I've had proper Neapolitan pizza in a few places outside India (mainly in Vietnam and Bali), and I've been craving that authentic taste ever since. Trust me, once you have a real Neapolitan-style pizza with that perfect light, airy crust, you can never go back to the regular, heavy pizza we usually get here. For the longest time, the only place in Nagpur that even came close to that international standard was Lalamama Brewery—their Italian Margherita was my absolute go-to. But I recently tried a new spot called ORO's, and their Margherita pizza is amazing. It has officially taken the number one spot for me in the city. I know a lot of people hype up Marco's (I've tried them too), but if I had to rank the best Neapolitan spots in Nagpur right now, ORO's is easily sitting on top, with Lalamama as a very close second. If you're a pizza fan and want the real deal, you have to check out ORO's",
+      "context": "Finally found the best Neapolitan Pizza in Nagpur! 🍕",
+      "permalink": "https://www.reddit.com/r/nagpur/comments/1xez8vx/finally_found_the_best_neapolitan_pizza_in_nagpur/",
+      "subreddit": "nagpur",
+      "upvotes": 4,
+      "num_comments": 5,
+      "sentiment": 0.1075268817204301,
+      "reddit_post_id": "1xez8vx",
+      "spot": "Lalamama Brewery",
+      "value": 55
+    },
+    {
+      "source": "reddit",
+      "text": "I've had proper Neapolitan pizza in a few places outside India (mainly in Vietnam and Bali), and I've been craving that authentic taste ever since. Trust me, once you have a real Neapolitan-style pizza with that perfect light, airy crust, you can never go back to the regular, heavy pizza we usually get here. For the longest time, the only place in Nagpur that even came close to that international standard was Lalamama Brewery—their Italian Margherita was my absolute go-to. But I recently tried a new spot called ORO's, and their Margherita pizza is amazing. It has officially taken the number one spot for me in the city. I know a lot of people hype up Marco's (I've tried them too), but if I had to rank the best Neapolitan spots in Nagpur right now, ORO's is easily sitting on top, with Lalamama as a very close second. If you're a pizza fan and want the real deal, you have to check out ORO's",
+      "context": "Finally found the best Neapolitan Pizza in Nagpur! 🍕",
+      "permalink": "https://www.reddit.com/r/nagpur/comments/1xez8vx/finally_found_the_best_neapolitan_pizza_in_nagpur/",
+      "subreddit": "nagpur",
+      "upvotes": 4,
+      "num_comments": 5,
+      "sentiment": 0.1075268817204301,
+      "reddit_post_id": "1xez8vx",
+      "spot": "ORO's",
+      "value": 55
+    },
+    {
+      "source": "reddit",
+      "text": "I've had proper Neapolitan pizza in a few places outside India (mainly in Vietnam and Bali), and I've been craving that authentic taste ever since. Trust me, once you have a real Neapolitan-style pizza with that perfect light, airy crust, you can never go back to the regular, heavy pizza we usually get here. For the longest time, the only place in Nagpur that even came close to that international standard was Lalamama Brewery—their Italian Margherita was my absolute go-to. But I recently tried a new spot called ORO's, and their Margherita pizza is amazing. It has officially taken the number one spot for me in the city. I know a lot of people hype up Marco's (I've tried them too), but if I had to rank the best Neapolitan spots in Nagpur right now, ORO's is easily sitting on top, with Lalamama as a very close second. If you're a pizza fan and want the real deal, you have to check out ORO's",
+      "context": "Finally found the best Neapolitan Pizza in Nagpur! 🍕",
+      "permalink": "https://www.reddit.com/r/nagpur/comments/1xez8vx/finally_found_the_best_neapolitan_pizza_in_nagpur/",
+      "subreddit": "nagpur",
+      "upvotes": 4,
+      "num_comments": 5,
+      "sentiment": 0.1075268817204301,
+      "reddit_post_id": "1xez8vx",
+      "spot": "Marco's",
+      "value": 55
+    },
+    {
+      "source": "reddit",
+      "text": "&#x200B; Hi everyone! I'm back with a tiny update from my home bakery, **Whisk Taker**! 🥹💗 We have a few servings of our homemade desserts available, and I'd love for them to find their way to some of you! ☕ **Tiramisu -8 servings available** Creamy, coffee-soaked layers of dessert goodness. 2- eggless servings available 🫐 **Blueberry Lemon Cheesecake just 1 serving available!** A creamy cheesecake with a cookie base, with the perfect balance of blueberry and lemon. Everything is made in small batches with lots of love. Since these are very limited quantities, they'll be available on a first-come, first-served basis! 📩 **DM me to order!** Delivery charges are borne by the customer, and delivery will be arranged via Porter. Thank you so much for all the love and support you've shown my little home bakery. It genuinely means a lot! 🥹 — Whisk Taker 🧁 Reviews-",
+      "context": "Whisk Taker is back with another dessert drop",
+      "permalink": "https://www.reddit.com/r/nagpur/comments/1xewqih/whisk_taker_is_back_with_another_dessert_drop/",
+      "subreddit": "nagpur",
+      "upvotes": 17,
+      "num_comments": 25,
+      "sentiment": 0.14184397163120566,
+      "reddit_post_id": "1xewqih",
+      "spot": "Whisk Taker",
+      "value": 55
+    },
+    {
+      "source": "reddit",
+      "text": "Chinese Hub opp The Ashok at 8 Rasta chowk",
+      "context": "Sad to report that my favorite Chicken fried rice’s price was increased by 20rs to 140rs .",
+      "permalink": "https://www.reddit.com/r/nagpur/comments/1wp8ekr/sad_to_report_that_my_favorite_chicken_fried/",
+      "subreddit": "nagpur",
+      "upvotes": 27,
+      "num_comments": 8,
+      "sentiment": 0.0,
+      "reddit_post_id": "1wp8ekr",
+      "spot": "The Ashok",
+      "value": 55
+    },
+    {
+      "source": "reddit",
+      "text": "Yep, we do have a good coffee culture in Nagpur, but we don't have good coffee on the east side. However, I found out about **Perkleaf from Instagram**, and it has never disappointed it now They have good menu options **My go-to drinks are:** • Iced Americano (9/10) • Cranberry Cold Brew (8.5/10) • Mont Blanc (7.5/10) • Orange Cold Brew (8/10) • Spanish Iced Latte (8.5/10) Location is also near VR Mall and GMC medical college Beside nathe publication",
+      "context": "Found my go to coffee place near vr mall",
+      "permalink": "https://www.reddit.com/r/nagpur/comments/1xero5j/found_my_go_to_coffee_place_near_vr_mall/",
+      "subreddit": "nagpur",
+      "upvotes": 32,
+      "num_comments": 10,
+      "sentiment": -0.2816901408450704,
+      "reddit_post_id": "1xero5j",
+      "spot": "Mont Blanc",
+      "value": 55
+    },
+    {
+      "source": "reddit",
+      "text": "Yep, we do have a good coffee culture in Nagpur, but we don't have good coffee on the east side. However, I found out about **Perkleaf from Instagram**, and it has never disappointed it now They have good menu options **My go-to drinks are:** • Iced Americano (9/10) • Cranberry Cold Brew (8.5/10) • Mont Blanc (7.5/10) • Orange Cold Brew (8/10) • Spanish Iced Latte (8.5/10) Location is also near VR Mall and GMC medical college Beside nathe publication",
+      "context": "Found my go to coffee place near vr mall",
+      "permalink": "https://www.reddit.com/r/nagpur/comments/1xero5j/found_my_go_to_coffee_place_near_vr_mall/",
+      "subreddit": "nagpur",
+      "upvotes": 32,
+      "num_comments": 10,
+      "sentiment": -0.2816901408450704,
+      "reddit_post_id": "1xero5j",
+      "spot": "Perkleaf",
+      "value": 55
+    },
+    {
+      "source": "reddit",
+      "text": "I recently opened an restaurant called Saffron & Spices, it's located at Rajapeth, Nagpur. I need people for these positions. 1. Waiter x2 Work time : 5 pm to 12 am (7 hours shift) Meal and accommodation (if required) included. Salary : 8k starting Contact number : +91 9923211185 : +91 9372589626 Location: Rajapeth, Hudkeswar road, Nagpur - 440034.",
+      "context": "Need Waiter for my restaurant",
+      "permalink": "https://www.reddit.com/r/nagpur/comments/1sy3qun/need_waiter_for_my_restaurant/",
+      "subreddit": "nagpur",
+      "upvotes": 2,
+      "num_comments": 0,
+      "sentiment": 0.0,
+      "reddit_post_id": "1sy3qun",
+      "spot": "Saffron",
+      "value": 55
+    },
+    {
+      "source": "reddit",
+      "text": "Today's weather was just too good to ignore, so I decided to step out and treat myself to an iced americano from Asli Coffee Co. The moment I took the first sip, the sky turned even more dramatic — clouds rolling in with that perfect pre-rain vibe. I headed over to a flyover nearby, parked for a bit, and just enjoyed the view with my coffee. Within minutes, the rain started pouring lightly, and honestly, it made the whole moment feel cinematic. Cold drink in hand, raindrops everywhere, and that fresh monsoon smell… it turned into such a simple yet perfect break. Sometimes, the best memories come from unplanned stops. 🌧️☕✨ . . #RainyDayVibes #CoffeeBreak #AsliCoffee #IcedAmericano #MonsoonMagic #CloudySkies #CityViews #SimpleJoys #UnplannedMoments #CoffeeLovers #UrbanVibes #ChasingClouds #BrewAndView #RainTherapy #PerfectPause",
+      "context": "Rain, Coffee & Unexpected Bliss",
+      "permalink": "https://www.reddit.com/r/nagpur/comments/1oeyr1j/rain_coffee_unexpected_bliss/",
+      "subreddit": "nagpur",
+      "upvotes": 11,
+      "num_comments": 5,
+      "sentiment": 0.08,
+      "reddit_post_id": "1oeyr1j",
+      "spot": "Asli Coffee Co",
+      "value": 55
+    },
+    {
+      "source": "reddit",
+      "text": "&#x200B; The dessert gods have left us with exactly: **2 servings of TIRAMISU** **1 serving of CHEESECAKE** And then… it's curtains. The end. No more dessert. 🥹💔 If you've been waiting for a sign to treat yourself, THIS IS IT. Freshly made with lots of love (and a slightly unhealthy obsession with desserts 🤭). 📩 **DM to claim yours before someone else does!** 100gm tub of Tiramisu for 200 (excluding delivery charges) 100gm blueberry lemon cheesecake for Rupees 250 ( excluding delivery charges) Delivery will be made via Porter Love, **Whisk Taker**",
+      "context": "The Dessert emergency is real",
+      "permalink": "https://www.reddit.com/r/nagpur/comments/1xf87ma/the_dessert_emergency_is_real/",
+      "subreddit": "nagpur",
+      "upvotes": 1,
+      "num_comments": 0,
+      "sentiment": 0.11764705882352941,
+      "reddit_post_id": "1xf87ma",
+      "spot": "Whisk Taker",
+      "value": 55
+    },
+    {
+      "spot": "Yello",
+      "source": "reddit",
+      "text": "Yello cafe walkers",
+      "context": "Where can I get authentic pineapple juice ?",
+      "permalink": "https://www.reddit.com/r/nagpur/comments/1xeunem/where_can_i_get_authentic_pineapple_juice/19rmc30dshxdu/",
+      "subreddit": "nagpur",
+      "upvotes": 0,
+      "num_comments": 23,
+      "value": 55,
+      "sentiment": 0.0,
+      "reddit_post_id": "1xeunem",
+      "mention_count": 1
+    },
+    {
+      "spot": "Bhai Food",
+      "source": "reddit",
+      "text": "Bhai Food is good… Ambiance thoda 5/10 hai..",
+      "context": "⁠Are there any good ramen or Asian food spots in Nagpur 🍜⁠?",
+      "permalink": "https://www.reddit.com/r/nagpur/comments/1v81bwe/are_there_any_good_ramen_or_asian_food_spots_in/p09dmhx/",
+      "subreddit": "nagpur",
+      "upvotes": 2,
+      "num_comments": 20,
+      "value": 55,
+      "sentiment": 0.0,
+      "reddit_post_id": "1v81bwe",
+      "mention_count": 1
+    },
+    {
+      "spot": "Shree Aalaya",
+      "source": "reddit",
+      "text": "Best to I don't know yaar.. Maybe you could visit \\`Shree Aalaya\\` near brewin cafe at laxmi nagar or maybe try \\`Dakshin Sutra\\` near Bakken Frisk. I heard their chutneys & sambhar taste good. Again, I won't say it's the best, and I've never tried either of them. But I did try the \\`Mysore pak halwa\\` from Dakshin Sutra, and it was 🤌 Best samosa and poha sach me idea nahi but laxmi naar corner me acha decent sa mil jata hai poha and samosa..",
+      "context": "Recommend some breakfast spots",
+      "permalink": "https://www.reddit.com/r/nagpur/comments/1xemmaw/recommend_some_breakfast_spots/19rman86cjeht/",
+      "subreddit": "nagpur",
+      "upvotes": 7,
+      "num_comments": 15,
+      "value": 55,
+      "sentiment": -0.24096385542168672,
+      "reddit_post_id": "1xemmaw",
+      "mention_count": 1
+    },
+    {
+      "spot": "Dakshin Sutra",
+      "source": "reddit",
+      "text": "Best to I don't know yaar.. Maybe you could visit \\`Shree Aalaya\\` near brewin cafe at laxmi nagar or maybe try \\`Dakshin Sutra\\` near Bakken Frisk. I heard their chutneys & sambhar taste good. Again, I won't say it's the best, and I've never tried either of them. But I did try the \\`Mysore pak halwa\\` from Dakshin Sutra, and it was 🤌 Best samosa and poha sach me idea nahi but laxmi naar corner me acha decent sa mil jata hai poha and samosa..",
+      "context": "Recommend some breakfast spots",
+      "permalink": "https://www.reddit.com/r/nagpur/comments/1xemmaw/recommend_some_breakfast_spots/19rman86cjeht/",
+      "subreddit": "nagpur",
+      "upvotes": 7,
+      "num_comments": 15,
+      "value": 55,
+      "sentiment": -0.24096385542168672,
+      "reddit_post_id": "1xemmaw",
+      "mention_count": 1
+    },
+    {
+      "spot": "Bakken Frisk",
+      "source": "reddit",
+      "text": "Best to I don't know yaar.. Maybe you could visit \\`Shree Aalaya\\` near brewin cafe at laxmi nagar or maybe try \\`Dakshin Sutra\\` near Bakken Frisk. I heard their chutneys & sambhar taste good. Again, I won't say it's the best, and I've never tried either of them. But I did try the \\`Mysore pak halwa\\` from Dakshin Sutra, and it was 🤌 Best samosa and poha sach me idea nahi but laxmi naar corner me acha decent sa mil jata hai poha and samosa..",
+      "context": "Recommend some breakfast spots",
+      "permalink": "https://www.reddit.com/r/nagpur/comments/1xemmaw/recommend_some_breakfast_spots/19rman86cjeht/",
+      "subreddit": "nagpur",
+      "upvotes": 7,
+      "num_comments": 15,
+      "value": 55,
+      "sentiment": -0.24096385542168672,
+      "reddit_post_id": "1xemmaw",
+      "mention_count": 1
+    },
+    {
+      "spot": "Mithai Tea Stall",
+      "source": "reddit",
+      "text": "The name is Mithai Tea Stall near Sen Sebastian Cafe.. ✌️ it's near the signal 🚦.",
+      "context": "Recommend some breakfast spots",
+      "permalink": "https://www.reddit.com/r/nagpur/comments/1xemmaw/recommend_some_breakfast_spots/19rma1j8d3tb7/",
+      "subreddit": "nagpur",
+      "upvotes": 7,
+      "num_comments": 15,
+      "value": 55,
+      "sentiment": 0.0,
+      "reddit_post_id": "1xemmaw",
+      "mention_count": 1
+    },
+    {
+      "spot": "Sen Sebastian Cafe",
+      "source": "reddit",
+      "text": "The name is Mithai Tea Stall near Sen Sebastian Cafe.. ✌️ it's near the signal 🚦.",
+      "context": "Recommend some breakfast spots",
+      "permalink": "https://www.reddit.com/r/nagpur/comments/1xemmaw/recommend_some_breakfast_spots/19rma1j8d3tb7/",
+      "subreddit": "nagpur",
+      "upvotes": 7,
+      "num_comments": 15,
+      "value": 55,
+      "sentiment": 0.0,
+      "reddit_post_id": "1xemmaw",
+      "mention_count": 1
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "Kiana- Best Restaurant In Nagpur",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: Kiana- Best Restaurant In Nagpur - G-2, Rameera House, next to Axis Bank, Bajaj Nagar, Nagpur, Maharashtra 440010 | 4.2 | 668 (https://www.google.com/maps/place/Kiana-+Best+Restaurant+In+Nagpur/data=!4m7!3m6!1s0x3bd4c1436e6b78b3:0x33eeb9e21644b356!8m2!3d21.1294376!4d79.0609305!16s%2Fg%2F11vbrxfl45!19sChIJs3hrbkPB1DsRVrNEFuK57jM?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 88,
+      "scraped_at": "2026-10-26T11:22:08.180943+00:00",
+      "address": "G-2, Rameera House, next to Axis Bank, Bajaj Nagar, Nagpur, Maharashtra 440010",
+      "rating": "4.2",
+      "reviews": "668",
+      "place_url": "https://www.google.com/maps/place/Kiana-+Best+Restaurant+In+Nagpur/data=!4m7!3m6!1s0x3bd4c1436e6b78b3:0x33eeb9e21644b356!8m2!3d21.1294376!4d79.0609305!16s%2Fg%2F11vbrxfl45!19sChIJs3hrbkPB1DsRVrNEFuK57jM?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "098343 92140",
+      "website": "http://www.kianarestaurant.com/",
+      "hours": "",
+      "category": "North Indian restaurant",
+      "latitude": 21.1294376,
+      "longitude": 79.0609305
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "Angel's N Devil's Restro, Lounge & Bar - Best Family Restaurant | Highway Restaurant | Dining Restaurant In Nagpur",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: Angel's N Devil's Restro, Lounge & Bar - Best Family Restaurant | Highway Restaurant | Dining Restaurant In Nagpur - Hingna T Point Road, beside FDCM Office, near Subhash Nagar Metro Station, Trimurti Nagar, Nagpur, Maharashtra 440036 | 4.4 | 1012 (https://www.google.com/maps/place/Angel%27s+N+Devil%27s+Restro,+Lounge+%26+Bar+-+Best+Family+Restaurant+%7C+Highway+Restaurant+%7C+Dining+Restaurant+In+Nagpur/data=!4m7!3m6!1s0x3bd4c1e9d0831595:0x89ddd54431366e00!8m2!3d21.1229566!4d79.0366158!16s%2Fg%2F11mw0n6dhl!19sChIJlRWD0OnB1DsRAG42MUTV3Yk?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 89,
+      "scraped_at": "2026-10-26T11:22:08.180943+00:00",
+      "address": "Hingna T Point Road, beside FDCM Office, near Subhash Nagar Metro Station, Trimurti Nagar, Nagpur, Maharashtra 440036",
+      "rating": "4.4",
+      "reviews": "1012",
+      "place_url": "https://www.google.com/maps/place/Angel%27s+N+Devil%27s+Restro,+Lounge+%26+Bar+-+Best+Family+Restaurant+%7C+Highway+Restaurant+%7C+Dining+Restaurant+In+Nagpur/data=!4m7!3m6!1s0x3bd4c1e9d0831595:0x89ddd54431366e00!8m2!3d21.1229566!4d79.0366158!16s%2Fg%2F11mw0n6dhl!19sChIJlRWD0OnB1DsRAG42MUTV3Yk?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "088560 89554",
+      "website": "",
+      "hours": "",
+      "category": "North Indian restaurant",
+      "latitude": 21.1229566,
+      "longitude": 79.0366158
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "Two Joes Gastro Bar",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: Two Joes Gastro Bar - 81, Abhyankar Nagar Rd, Abhyankar Nagar, Nagpur, Maharashtra 440010 | 4.4 | 2003 (https://www.google.com/maps/place/Two+Joes+Gastro+Bar/@21.1263513,79.0582341,17z/data=!3m1!4b1!4m6!3m5!1s0x3bd4c15f80954687:0x573be84b9ffbdfe7!8m2!3d21.1263513!4d79.0582341!16s%2Fg%2F11rg0tr0gl?authuser=0&hl=en&entry=ttu&g_ep=EgoyMDI2MTAyMC4wIKXMDSoASAFQAw%3D%3D)",
+      "value": 89,
+      "scraped_at": "2026-10-26T11:22:08.180943+00:00",
+      "address": "81, Abhyankar Nagar Rd, Abhyankar Nagar, Nagpur, Maharashtra 440010",
+      "rating": "4.4",
+      "reviews": "2003",
+      "place_url": "https://www.google.com/maps/place/Two+Joes+Gastro+Bar/@21.1263513,79.0582341,17z/data=!3m1!4b1!4m6!3m5!1s0x3bd4c15f80954687:0x573be84b9ffbdfe7!8m2!3d21.1263513!4d79.0582341!16s%2Fg%2F11rg0tr0gl?authuser=0&hl=en&entry=ttu&g_ep=EgoyMDI2MTAyMC4wIKXMDSoASAFQAw%3D%3D",
+      "phone": "072765 41656",
+      "website": "https://www.instagram.com/invites/contact/?i=mj8vnbeih5qp&utm_content=m2glsmt",
+      "hours": "",
+      "category": "Eclectic restaurant",
+      "latitude": 21.1263513,
+      "longitude": 79.0582341
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "Food Junxion - Multi Cuisine Restaurant In Nagpur",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: Food Junxion - Multi Cuisine Restaurant In Nagpur - 4, Wardha Rd, Ajni Square, Samarth Nagar East, Nagpur, Maharashtra 440015 | 4.7 | 580 (https://www.google.com/maps/place/Food+Junxion+-+Multi+Cuisine+Restaurant+In+Nagpur/data=!4m7!3m6!1s0x3bd4bf95e80e1a03:0x302866c06b7f8478!8m2!3d21.1183964!4d79.0724419!16s%2Fg%2F11k9dvrvzg!19sChIJAxoO6JW_1DsReIR_a8BmKDA?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 92,
+      "scraped_at": "2026-10-26T11:22:08.180943+00:00",
+      "address": "4, Wardha Rd, Ajni Square, Samarth Nagar East, Nagpur, Maharashtra 440015",
+      "rating": "4.7",
+      "reviews": "580",
+      "place_url": "https://www.google.com/maps/place/Food+Junxion+-+Multi+Cuisine+Restaurant+In+Nagpur/data=!4m7!3m6!1s0x3bd4bf95e80e1a03:0x302866c06b7f8478!8m2!3d21.1183964!4d79.0724419!16s%2Fg%2F11k9dvrvzg!19sChIJAxoO6JW_1DsReIR_a8BmKDA?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "083800 48876",
+      "website": "https://www.instagram.com/foodjunxionrestaurant/",
+      "hours": "",
+      "category": "Restaurant",
+      "latitude": 21.1183964,
+      "longitude": 79.0724419
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "Mustard Restro Lounge & Bar",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: Mustard Restro Lounge & Bar - Vijay arcade, Plot no. 16, N Ambazari Rd, Shankar Nagar, Dharampeth, Nagpur, Maharashtra 440010 | 4.1 | 1985 (https://www.google.com/maps/place/Mustard+Restro+Lounge+%26+Bar/data=!4m7!3m6!1s0x3bd4c0eed8955555:0xd91fb344f8d0ff80!8m2!3d21.1356202!4d79.0592369!16s%2Fg%2F1td4y9h8!19sChIJVVWV2O7A1DsRgP_Q-ESzH9k?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 87,
+      "scraped_at": "2026-10-26T11:22:08.180943+00:00",
+      "address": "Vijay arcade, Plot no. 16, N Ambazari Rd, Shankar Nagar, Dharampeth, Nagpur, Maharashtra 440010",
+      "rating": "4.1",
+      "reviews": "1985",
+      "place_url": "https://www.google.com/maps/place/Mustard+Restro+Lounge+%26+Bar/data=!4m7!3m6!1s0x3bd4c0eed8955555:0xd91fb344f8d0ff80!8m2!3d21.1356202!4d79.0592369!16s%2Fg%2F1td4y9h8!19sChIJVVWV2O7A1DsRgP_Q-ESzH9k?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "",
+      "website": "",
+      "hours": "",
+      "category": "North Indian restaurant",
+      "latitude": 21.1356202,
+      "longitude": 79.0592369
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "The Grand Cuisines (TGC)",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: The Grand Cuisines (TGC) - Chowk, Bajaj Nagar, Nagpur, Maharashtra 440010 | 4.1 | 1386 (https://www.google.com/maps/place/The+Grand+Cuisines+%28TGC%29/data=!4m7!3m6!1s0x3bd4c1dde62156ad:0xb5452887a6d08f9d!8m2!3d21.1305484!4d79.0630771!16s%2Fg%2F11t5jdxh5z!19sChIJrVYh5t3B1DsRnY_QpocoRbU?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 87,
+      "scraped_at": "2026-10-26T11:22:08.180943+00:00",
+      "address": "Chowk, Bajaj Nagar, Nagpur, Maharashtra 440010",
+      "rating": "4.1",
+      "reviews": "1386",
+      "place_url": "https://www.google.com/maps/place/The+Grand+Cuisines+%28TGC%29/data=!4m7!3m6!1s0x3bd4c1dde62156ad:0xb5452887a6d08f9d!8m2!3d21.1305484!4d79.0630771!16s%2Fg%2F11t5jdxh5z!19sChIJrVYh5t3B1DsRnY_QpocoRbU?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "",
+      "website": "",
+      "hours": "",
+      "category": "Indian restaurant",
+      "latitude": 21.1305484,
+      "longitude": 79.0630771
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "Meeting Point- Multi Cuisine Restaurant",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: Meeting Point- Multi Cuisine Restaurant - Ground floor Floor, Hotel Centre Point, 24, Central Bazar Road, Ramdaspeth, Nagpur, Maharashtra 440010 | 4.4 | 592 (https://www.google.com/maps/place/Meeting+Point-+Multi+Cuisine+Restaurant/data=!4m7!3m6!1s0x3bd4c08fbfd307fd:0xfe0e5ad0d71f69ee!8m2!3d21.1349043!4d79.0764899!16s%2Fg%2F11hc_v448q!19sChIJ_QfTv4_A1DsR7mkf19BaDv4?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 89,
+      "scraped_at": "2026-10-26T11:22:08.180943+00:00",
+      "address": "Ground floor Floor, Hotel Centre Point, 24, Central Bazar Road, Ramdaspeth, Nagpur, Maharashtra 440010",
+      "rating": "4.4",
+      "reviews": "592",
+      "place_url": "https://www.google.com/maps/place/Meeting+Point-+Multi+Cuisine+Restaurant/data=!4m7!3m6!1s0x3bd4c08fbfd307fd:0xfe0e5ad0d71f69ee!8m2!3d21.1349043!4d79.0764899!16s%2Fg%2F11hc_v448q!19sChIJ_QfTv4_A1DsR7mkf19BaDv4?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "092669 23456",
+      "website": "http://cpgh.in/",
+      "hours": "",
+      "category": "Mughlai restaurant",
+      "latitude": 21.1349043,
+      "longitude": 79.0764899
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "Tattwam Restaurant",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: Tattwam Restaurant - Manomay Plaza, 101, Ramdaspeth, Nagpur, Maharashtra 440010 | 4.1 | 3632 (https://www.google.com/maps/place/Tattwam+Restaurant/data=!4m7!3m6!1s0x3bd4c1fa2339a1f7:0xbdbe66729dfabd8d!8m2!3d21.1325874!4d79.069781!16s%2Fg%2F11m422fwm1!19sChIJ96E5I_rB1DsRjb36nXJmvr0?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 87,
+      "scraped_at": "2026-10-26T11:22:08.180943+00:00",
+      "address": "Manomay Plaza, 101, Ramdaspeth, Nagpur, Maharashtra 440010",
+      "rating": "4.1",
+      "reviews": "3632",
+      "place_url": "https://www.google.com/maps/place/Tattwam+Restaurant/data=!4m7!3m6!1s0x3bd4c1fa2339a1f7:0xbdbe66729dfabd8d!8m2!3d21.1325874!4d79.069781!16s%2Fg%2F11m422fwm1!19sChIJ96E5I_rB1DsRjb36nXJmvr0?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "080808 95171",
+      "website": "",
+      "hours": "",
+      "category": "restaurants",
+      "latitude": 21.1325874,
+      "longitude": 79.069781
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "Retreat Cafe and Eatery (previously Momma’s Cafe)",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: Retreat Cafe and Eatery (previously Momma’s Cafe) - Shop No. 3, Plot 43, Central Bazar Road, next to Anna Restaurant, Bajaj Nagar, Nagpur, Maharashtra 440010 | 4.6 | 214 (https://www.google.com/maps/place/Retreat+Cafe+and+Eatery+%28previously+Momma%E2%80%99s+Cafe%29/data=!4m7!3m6!1s0x3bd4c19e347225f1:0x9a86de86e2c04bc4!8m2!3d21.1288652!4d79.058619!16s%2Fg%2F11lm4vcwjj!19sChIJ8SVyNJ7B1DsRxEvA4obehpo?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 91,
+      "scraped_at": "2026-10-26T11:22:08.180943+00:00",
+      "address": "Shop No. 3, Plot 43, Central Bazar Road, next to Anna Restaurant, Bajaj Nagar, Nagpur, Maharashtra 440010",
+      "rating": "4.6",
+      "reviews": "214",
+      "place_url": "https://www.google.com/maps/place/Retreat+Cafe+and+Eatery+%28previously+Momma%E2%80%99s+Cafe%29/data=!4m7!3m6!1s0x3bd4c19e347225f1:0x9a86de86e2c04bc4!8m2!3d21.1288652!4d79.058619!16s%2Fg%2F11lm4vcwjj!19sChIJ8SVyNJ7B1DsRxEvA4obehpo?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "093704 30479",
+      "website": "",
+      "hours": "",
+      "category": "Cafe",
+      "latitude": 21.1288652,
+      "longitude": 79.058619
+    },
+    {
+      "source": "google_maps",
+      "type": "place_venue",
+      "spot": "Anna The Restaurant",
+      "venue_type": "Google Maps Place",
+      "text": "Google Maps place: Anna The Restaurant - Shop No.1, Universal Complex, Plot No.43, Central Bazar Road, Bajaj Nagar, Nagpur, Maharashtra 440010 | 3.9 | 962 (https://www.google.com/maps/place/Anna+The+Restaurant/data=!4m7!3m6!1s0x3bd4c07c45555555:0x99c7e28739a4e555!8m2!3d21.128921!4d79.0585644!16s%2Fg%2F1tjtgqws!19sChIJVVVVRXzA1DsRVeWkOYfix5k?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "value": 85,
+      "scraped_at": "2026-10-26T11:22:08.180943+00:00",
+      "address": "Shop No.1, Universal Complex, Plot No.43, Central Bazar Road, Bajaj Nagar, Nagpur, Maharashtra 440010",
+      "rating": "3.9",
+      "reviews": "962",
+      "place_url": "https://www.google.com/maps/place/Anna+The+Restaurant/data=!4m7!3m6!1s0x3bd4c07c45555555:0x99c7e28739a4e555!8m2!3d21.128921!4d79.0585644!16s%2Fg%2F1tjtgqws!19sChIJVVVVRXzA1DsRVeWkOYfix5k?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1",
+      "phone": "084469 68777",
+      "website": "",
+      "hours": "",
+      "category": "Biryani restaurant",
+      "latitude": 21.128921,
+      "longitude": 79.0585644
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "nagpurrestaurants",
+      "text": "Dinner inside a cave?! 🪨😍 Nagpur, this one’s for the foodies! 🍽️✨ Cave Dine In brings a unique dining experience with cave vibes, delicious food & the perfect aesthetic setting. Definitely adding this to the Nagpur foodie bucket list! 🔥\n\n📍Cave Dine In - Outer Ring Road, Nagpur @cave_dine_in \n.\n(Cave Dine In Nagpur | Nagpur food | Nagpur restaurants | Nagpur foodies | Nagpur cafe | unique restaurants in Nagpur | best restaurants in Nagpur | Nagpur dining | food places in Nagpur | Nagpur hidden gems | Nagpur date night | Nagpur weekend plans | things to do in Nagpur | food vlog | food blogger | foodie | restaurant hopping | aesthetic restaurants | unique dining experience | viral food reels | trending reels | Instagram Reels | Nagpur reels)\n.\n#nagpurfoodies #nagpurrestaurants #nagpurfoodlove",
+      "tag_description": "Watch short videos about nagpurrestaurants from people around the world.",
+      "scraped_at": "2026-10-26T11:21:56.531360"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "nagpurrestaurants",
+      "text": "Your next food stop starts here🍕✨\n\n📍 Location:\nShop No. 03, Plot No. 116, Hudkeshwar Rd, Opp. Gandhibagh Urban Bank, Mhalgi Nagar, Nagpur, Maharashtra 440024\n\n🍽️ What I Tried:\n\n* 🍕 Veg Delight Pizza\n* 🌿 Veggie Paradise Banjo\n* 🧀 Cheesy Loaded Nachos\n* 🍫 Walnut Brownie\n* 🥟 Paneer Momos\n* 🍔 Classic Veg Burger\n* 🥤 KitKat Shake\n* ☕ Iced Americano\n\n.\n\n.\n\n.\n\n.\n\n.\n(Nagpur food, Nagpur cafes, Nagpur restaurants, Banjos Nagpur, best cafe in Nagpur, budget food Nagpur, affordable food Nagpur, pizza in Nagpur, best pizza Nagpur, cheesy nachos, loaded nachos, veg burger, paneer momos, KitKat shake, iced americano, walnut brownie, chocolate brownie, dessert in Nagpur, cafe hopping, food reels, food blogger, Nagpur food blogger, food review, honest food review, vegetarian food, cheesy pizza, café recomm",
+      "tag_description": "Watch short videos about nagpurrestaurants from people around the world.",
+      "scraped_at": "2026-10-26T11:21:56.531360"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "nagpurrestaurants",
+      "text": "🔥 ₹199 MEIN UNLIMITED THALI! 🔥\n\nShravan mein ghar ke chulhe wale swaad ka maza ab Nagpur mein! 😍🍛\n\nYaha milegi ₹199 mein unlimited pure veg thali, aur sabse khaas baat—khana banta hai traditional chulhe par, jiski wajah se taste mein milta hai ekdum desi aur authentic feel! ❤️‍🔥\n\nThali ke alawa menu mein aur bhi kaafi saare options available hain. 😋\n\n⏰ Timing: 12 PM – 11 PM\n📍 Manish Nagar, Besa Pipla Road, Nagpur\n📞 7559206277\n\nTag karo us dost ko jiske saath unlimited thali ka plan pakka hai! 👇🔥\n\n#instagood #viral #fyp #reelitfeelit #reelkarofeelkaro \n\nNagpur food, Nagpur food blogger, Nagpur foodies, Nagpur restaurants, Nagpur thali, unlimited thali Nagpur, ₹199 thali, 199 unlimited thali, pure veg restaurant Nagpur, chulhe ka khana, desi food Nagpur, ghar jaisa khana, dhaba style food, d",
+      "tag_description": "Watch short videos about nagpurrestaurants from people around the world.",
+      "scraped_at": "2026-10-26T11:21:56.531360"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "nagpurrestaurants",
+      "text": "Real experiences. Real love. ❤️\n\nFrom the food to the ambience and the service, hear it straight from the people who’ve experienced Mahaba. \n\nBecause when our guests say it, it means even more! ✨\n\nCome experience the Mahaba magic yourself.\nआजच Mahaba ला भेट द्या आणि तुमचा अनुभव आम्हाला सांगा! ❤️\n\n#Mahaba #NagpurFood #NagpurRestaurants #FoodieNagpur #BengaliCuisine\n\n(Mahaba Nagpur, Bengali food, Bengali restaurant, Nagpur food, Nagpur restaurants, customer testimonials, food experience, dining experience, authentic flavours, Bengali cuisine, comfort food, food lovers, food recommendations, restaurant review, food review, ambience, great service, delicious food, foodie, Nagpur foodies",
+      "tag_description": "Watch short videos about nagpurrestaurants from people around the world.",
+      "scraped_at": "2026-10-26T11:21:56.531360"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "nagpurrestaurants",
+      "text": "Nagpur's newest pure veg destination is here! 🌿✨ \n.\n.\nNagpur is truly becoming the city’s ultimate food destination!\n.\nNew Restaurant in Nagpur | Pure Veg Restaurant | Family Restaurant Nagpur | Kids Play Area | Banquet Hall | Best Veg Food | Nagpur Food | Nagpur Restaurants\n.\n.\n#nagpur #explore #trending #nagpurfood #weekendlife",
+      "tag_description": "Watch short videos about nagpurrestaurants from people around the world.",
+      "scraped_at": "2026-10-26T11:21:56.531360"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "nagpurrestaurants",
+      "text": "Assal Saoji jevan ani chulivarchi garma garam bhakri 😍🔥\n\n📍Mohadikar Saoji Wada, Lokhandi Kuti, Symbiosis College Rd, Tarodi, Nagpur\n\nMust try\nSaoji prawn 🍤 \nKhur\nkheema Kaleji\nPaneer Butter Masala\nDal Kanda\n\nMarketed by: @dhanda_di \n\n#nagpur #reelsinstagram #nagpurfoodies #nagpurcity #nagpurian \n\n[nagpur, nagpurian, saoji food, assal saoji, saoji prawn’s, saoji chicken, saoji mutton, saoji kheema kaleji, saoji khur, Bhakri, paneer, saoji paneer, pathwadi, dal kanda, mumbai, mumbai foods, marathi, mumbaifoodlife, eats, delhifoodies, delhi food, nagpurisongs, Nagpur food blogger, foodie, Nagpur restaurants, Nagpur family garden restaurant, trending, reels Instagram, reelkarofeelkaro]",
+      "tag_description": "Watch short videos about nagpurrestaurants from people around the world.",
+      "scraped_at": "2026-10-26T11:21:56.531360"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "nagpurrestaurants",
+      "text": "Some places serve food. Some serve a whole vibe!!!✨\n\nSarang is where the people, the plates, the aesthetics and the energy come together!!\n\nया vibe चा भाग व्हा. आजच Sarang ला भेट द्या! ❤️\n\n#Sarang #SarangNagpur #NagpurFood #NagpurRestaurants #MaharashtrianFood\n\n(Sarang, Sarang Nagpur, Nagpur, Nagpur food, Nagpur restaurants, fine dine, Maharashtrian cuisine, Maharashtrian food, authentic flavours, Indian cuisine, food lovers, food experience, dining experience, restaurant vibes, restaurant aesthetic, premium dining, food photography, foodie, Nagpur foodie, Maharashtra)",
+      "tag_description": "Watch short videos about nagpurrestaurants from people around the world.",
+      "scraped_at": "2026-10-26T11:21:56.531360"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "nagpurrestaurants",
+      "text": "Nagpur deserved more than just North Indian food.\n\nIt deserved the feeling of Punjab on a plate.\n\nWhat started as a simple question turned into months of research, countless trials, and an obsession with getting every flavour just right. \n\nFrom authentic recipes to carefully selected spices, Veggietude was built to bring you the rich, comforting, and unforgettable taste of North India.\n\nBecause great food isn’t just about filling your stomach.\nIt’s about creating an experience you’ll keep coming back for.\n\nCome experience North India, the way it’s meant to be. ❤️\n\n📍 Visit Veggietude today and taste the difference for yourself.\n\n(North Indian food, Veggietude, Nagpur restaurants, authentic Punjabi food, Dal Makhani, Butter Naan, food lovers, vegetarian restaurant, Nagpur food, Punjabi cuisi",
+      "tag_description": "Watch short videos about nagpurrestaurants from people around the world.",
+      "scraped_at": "2026-10-26T11:21:56.531360"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "nagpurrestaurants",
+      "text": "Life keeps going left to right…\nour cravings keep pointing to @thecitydhhaba \n\n📍 Nandanvan, Azamshah Layout, Nagpur\n📞 97305 20966\n\n[Nagpur Food | TCD | The City Dhabha | Food Cravings | Nagpur Foodies | Dhaba Food | Nagpur Restaurants | Indian Food]",
+      "tag_description": "Watch short videos about nagpurrestaurants from people around the world.",
+      "scraped_at": "2026-10-26T11:21:56.531360"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "nagpurrestaurants",
+      "text": "Hotel Hayat Teka – Taste Bhi, Ambiance Bhi! ❤️\n\n📞 For Table Booking & Details call: 8788065259\n\n📍 Hotel Hayat Restaurant, Teka, Nagpur\n\nYahan sirf food hi nahi, poori vibe hi next level hai. Family dinner ho, friends ke saath outing ho ya reels aur photos click karni ho – har cheez ke liye perfect place. ❤️\n\n✨ Special Offer\n✅ 3 Starters\n✅ Chicken Handi\n✅ Unlimited Mutton Biryani\n✅ 1 Sweet\n\n💰 Sirf ₹499 per person\n\nAgar aap Nagpur mein ho, to is offer ko ek baar zarur try karna! Save this reel & tag your food partner! ❤️🍗\n\n[ Hotel Hayat Nagpur, Hotel Hayat Teka, Teka Nagpur Restaurant, Nagpur Food, Nagpur Foodie, Nagpur Restaurants, Best Restaurant in Nagpur, Best Biryani Nagpur, Mutton Biryani Nagpur, Chicken Handi Nagpur, Unlimited Biryani Nagpur, Budget Food Nagpur, Family Restaurant Nagp",
+      "tag_description": "Watch short videos about nagpurrestaurants from people around the world.",
+      "scraped_at": "2026-10-26T11:21:56.531360"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "nagpurrestaurants",
+      "text": "Abdullah Hotel = a full-on feast for non-veg lovers! 🔥🍗\n\nFrom Chicken Kali Mirch, Chicken Panko, Hyderabadi Tikka, Tandoori Chicken & Delhi Tandoori to Mutton Biryani, Chicken Biryani, Nargis Chicken & Green Chicken — every dish was packed with flavour! 🤤\n\nIf you genuinely love good non-veg food, Abdullah Hotel is definitely worth a visit. ❤️‍🔥\n\n[Abdullah Hotel, Nagpur Food, Nagpur Foodie, Non Veg Feast, Chicken Lovers, Mutton Biryani, Chicken Biryani, Chicken Tikka, Tandoori Chicken, Food Review, Nagpur Restaurants, Best Non Veg, Food Reels, Nagpur Food Blogger, Indian Food]\n\n#nagpur #chicken #mutton #food #biryani",
+      "tag_description": "Watch short videos about nagpurrestaurants from people around the world.",
+      "scraped_at": "2026-10-26T11:21:56.531360"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "nagpurrestaurants",
+      "text": "@dastarkhwannagpur  best open garden restaurant 😍\n\nMust-try dishes:\n\nChicken Rosali Tikka, Chicken Sathe\n\nCrispy Veg, Crispy American Corn\n\n✔ Chicken Lahudar, Mutton Lahori\n\n✔ Veg Banjara Masala, Paneer Punjabi\n\nChicken Biryani, Mutton Biryani\n\nSahi Tukda\n\n+++ Highlights:\n\nLocation: Beside KRC Celebration\n\n14 alag-alag seating options - indoor & outdoor\n\nTiming: 12 PM - 12 AM\n\nhai! Weekends pe table zarur book karein, warna lambi waiting\n#NagpurEats\n\n#NagpurFoodie\n\n#FoodieLife\n\n#NonVegLovers\n\n#Nagpur Restaurants\n\n#FoodMania\n\n#Nagpur Biryani\n\n#FoodBloggers\n\n#ChickenLovers\n\n#MustTryNagpur\n\n#NagpurFoodScene\n\n#FoodiesOfInstagram\n\n#StreetToFineDine",
+      "tag_description": "Watch short videos about nagpurrestaurants from people around the world.",
+      "scraped_at": "2026-10-26T11:21:56.531360"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "nagpurrestaurants",
+      "text": "Khana badhiya, price kam & vibe top-class! 🌿✨ Carnival Delite ne literally dil jeet liya 😍❤️\n\nCarnival Delite Nagpur, Nagpur food vlog, Nagpur restaurants, Budget-friendly food Nagpur, Garden restaurant Nagpur, Greenery vibes, Veg food Nagpur, Affordable dinner Nagpur, Paneer lababdar, Weekend dinner spot\n\n#NagpurFoodie #CarnivalDeliteNagpur #NagpurDiaries #BudgetEatsNagpur",
+      "tag_description": "Watch short videos about nagpurrestaurants from people around the world.",
+      "scraped_at": "2026-10-26T11:21:56.531360"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "nagpurrestaurants",
+      "text": "Looking for the best pure veg restaurant in Nagpur that won’t break the bank? 🍛✨ \n\nFinding affordable food in Nagpur just got easier...\n\n📍 Save this for your next Nagpur food crawl!\n\n#nagpurfood #purevegrestaurant #nagpurfoodblogger #foodreviewer #explorefood \n\n( Nagpur Pure Veg Restaurant, Affordable Restaurant Nagpur, Veg Thali, Nagpur Restaurants, Budget Friendly Thali, Thali, Cheapest Food Nagpur, Nagpur Street Food, Two Scoops )",
+      "tag_description": "Watch short videos about nagpurrestaurants from people around the world.",
+      "scraped_at": "2026-10-26T11:21:56.531360"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "nagpurrestaurants",
+      "text": "📌 Now Enjoy Unlimited Pure Vegetarian Buffet meals at just 280/- PP \n\nLa Feria has recently introduced buffet meals in their menu where you can enjoy Lunch & Dinner on weekdays at just 280/- PP with all day different menu concept.\n\nIt includes 2 starters, 2 main-course ( 1 paneer , 1 seasonal Veg), Dal Fry, Jeera rice, Sweet, Salad & Papad.\n\nAlso they're offering flat 10% off on Ala Carte menu on bill above 1999/- \n\nTrust me, Taste is good and totally value for money.\n\nBirthday,Kitty and anniversary party packages starts from 350/- PP with private space.\n\n📍 La feria cafe and restro,Pratap Nagar\n📞 7083570230\n\n[Best Vegetarian Restaurant in Nagpur, Pure vegetarian Restaurants in Nagpur, Buffet lunch in Nagpur, Buffet dinner in Nagpur, Cafe & Restro, Nagpur Cafe, Nagpur Restaurants]\n\n#nagpur ",
+      "tag_description": "Watch short videos about nagpurrestaurants from people around the world.",
+      "scraped_at": "2026-10-26T11:21:56.531360"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "nagpurrestaurants",
+      "text": "One of my favourite restaurants @millo.nagpur is now in Nagpur, and I couldn’t be more excited!\n.\n.\n.\n[Nagpur restaurants]\n#mumbaifood #nagpur #reelsindia",
+      "tag_description": "Watch short videos about nagpurrestaurants from people around the world.",
+      "scraped_at": "2026-10-26T11:21:56.531360"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "nagpurrestaurants",
+      "text": "NEW ROOFTOP PLACE ALERT 🚨 \nNagpur ke outskirts mein ek naya spacious spot 🌿😍\n@eatandhut \nSave for later✅\n.\nPlace:Eat and Hut, Outer Ring Road, Khasala, Kamptee(Nagpur)\n-Spacious Ambience with Open-air ground seating, rooftop & indoor dining space\n-Veg & non-veg starters, Tandoor, Chinese, Indian main course & fusion options\n-Party Ready place with Separate mini stage for DJ parties, birthdays & mini functions \n.\nShehar ke usual chaos se thoda door,family dinner,get-together ya friends ke saath chill karne ke liye kaafi sahi spot hai!\n\nSave this for your next outing & share it with your people!🤗\n\nNagpur food, Nagpur restaurants, new restaurant in Nagpur, rooftop restaurant Nagpur, rooftop dining Nagpur, restaurants near Nagpur, restaurants on Nagpur outskirts, family dining Nagpur, family d",
+      "tag_description": "Watch short videos about nagpurrestaurants from people around the world.",
+      "scraped_at": "2026-10-26T11:21:56.531360"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "nagpurrestaurants",
+      "text": "Kiana wishes all its patrons a Happy Guru Nanak Jayanti! \n#kiananagpur\n.\n.\n.\n\nGurunanakji, Nagpur, Nagpur Restaurants, Guru Purab, Guru Nanak Jayanti, Family Restaurant, Indian Festival] \n.\n.\n.\n\n.\n#nagpurfood #nagpurfoodies #nagpur #nagpurian #nagpurcity #nagpurdiaries #foodphotography #food #foodstagram #nagpurnews #nagpurmetro #explore #fyp #festival #gurugobindsinghji #gurupurab #gurunanakdevji #gurunanakjayanti #family #familylife",
+      "tag_description": "Watch short videos about nagpurrestaurants from people around the world.",
+      "scraped_at": "2026-10-26T11:21:56.531360"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "nagpurrestaurants",
+      "text": "Adulting the best way possible 🤍 #solodate#adulting#instagram#reels#fyp[ solo date,table for one, solo dining, romanticizing life,self love era, peaceful moments, adulting diaries, independent woman, enjoying my own company, self care ritual, main character energy,healing era,learning to be alone, simple pleasures, little joys of life, romanticizing the ordinary, aesthetic living, calm energy, Trending, viral, Explore, fyp, Rassaum Nagpur, Benne Masala Dosa, South Indian Cuisine, Nagpur Restaurants, Vachindamma, Instagram, Reels]",
+      "tag_description": "Watch short videos about nagpurrestaurants from people around the world.",
+      "scraped_at": "2026-10-26T11:21:56.531360"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "nagpurrestaurants",
+      "text": "Kasbaa Hill 🌿✨\nHilltop vibes, good food, live music & city views 🌃 \n17 km from Zero Mile on Amravati Road,Nagpur\n\nWhat to expect:\nFood: Multicuisine - North Indian, Chinese, Continental, Italian 🍝 \n\nVibe: Indoor + Outdoor seating, Live DJ, Live Sports 🎶 \nWhen: 4 PM to 12 AM Daily \nFor 2: ₹1000-1500\n\nTag your foodie gang and plan this monsoon! ☔ \n#NagpurRestaurants #KasbaaHill #NagpurFoodie #NagpurRestroandBars #NagpurReels \n\nNagpur Restaurants, Kasbaa Hill, Hilltop View, Hilltop Vibes, Nagpurreels, Nagpur foodie, Nagpur Blog, Nagpur Restro and Bars, Nagpur Dinning, Nagpur Foodspot, Explore Nagpur, Nagpur City, Nagpur Influencer, Nagpur Dinner Date, dinner night, weekendPlan, Rooftop Cafes, LiveMusic Nagpur, ZeroMiles, Nagpur Good Food, Live Music, NagpurBlog",
+      "tag_description": "Watch short videos about nagpurrestaurants from people around the world.",
+      "scraped_at": "2026-10-26T11:21:56.531360"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "nagpurfoodie",
+      "text": "Contact Uploading & Non-Users",
+      "tag_description": "",
+      "scraped_at": "2026-10-26T11:22:06.140952"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "nagpureats",
+      "text": "Contact Uploading & Non-Users",
+      "tag_description": "",
+      "scraped_at": "2026-10-26T11:22:13.614100"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "nagpurfood",
+      "text": "Nagpur Ki Gandi Wali Baarish🤯\n\n[ Nagpur Food , Nagpur Cafe , Nagpur , Nagpur Street Food , Nagpur Reels , Nagpur Restaurant , Mumbai Street Food , Mumbai Food , Vegetarian, Street Food , Mumbai , Indian Street Food , Unlimited Nagpur , Unlimited Food Nagpur , Pizza , Woodfire Pizza ]",
+      "tag_description": "Watch short videos about nagpurfood from people around the world.",
+      "scraped_at": "2026-10-26T11:22:20.845823"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "nagpurfood",
+      "text": "Nagpur’s very own comfort snack sambar vadi 🤌\n\n.\n#nagpurfood #nagpurfoodies \n(Nagpur food, sambar vadi, Nagpur’s famous street food)",
+      "tag_description": "Watch short videos about nagpurfood from people around the world.",
+      "scraped_at": "2026-10-26T11:22:20.845823"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "nagpurfood",
+      "text": "Follow to Explore Nagpur Food😍\n\nOffer - 31st Dec - 5th Jan✌️\n\nShare with Saoji Lover’s🌶️😍\n\n⭐️In Frame⭐️\n~Saoji kheema kaleji \n~Saoji khur \n~Saoji motton\n~Saoji zinga\n~Saoji sundari \n~Bheja fry\n~Saoji gavrani chicken \n~Patodi rassa\n~Tandoori Chicken🍗 \n\n📍Saoji Darbar , Kharbi , Nagpur\n\n#saoji #saojichicken #spicy #nagpurfoodies #foodstagram #trendingreels #explore #mutton #reels #viral",
+      "tag_description": "Watch short videos about nagpurfood from people around the world.",
+      "scraped_at": "2026-10-26T11:22:20.845823"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "nagpurfood",
+      "text": "📌So Creamyy \n\n#reelsinstagram #reelkarofeelkaro #nagpur #nagpurfoodies#nagpurcity \n\n[Nagpur, Nagpur City, Nagpur Food, Nagpur Cafe, Nagpur Street Food, Nagpur Reels, Nagpur Restaurant, Mumbai Street Food, Chicken Recipe , Street Food, Mumbai, Indian Street Food, Non Veg Recipes, Unlimited Nagpur, Unlimited",
+      "tag_description": "Watch short videos about nagpurfood from people around the world.",
+      "scraped_at": "2026-10-26T11:22:20.845823"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "nagpurfood",
+      "text": "Best sizzler in Nagpur \n📍FSB \n\n(Nagpur food, sizzler’s, Nagpur foodies, pure veg restaurant, Nagpur, food blogs) \n\n#reelkarofeelkaro #notjustchapatti #nagpurfoodies #sizzler #pureveg",
+      "tag_description": "Watch short videos about nagpurfood from people around the world.",
+      "scraped_at": "2026-10-26T11:22:20.845823"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "nagpurfood",
+      "text": "Nagpur food will always bring you home 🏡❣️\n\n--\n\nKeep supporting @khate_raho_dilse\nKeep supporting @khate_raho_dilse",
+      "tag_description": "Watch short videos about nagpurfood from people around the world.",
+      "scraped_at": "2026-10-26T11:22:20.845823"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "nagpurfood",
+      "text": "नागपुर की Top 5 पानीपुरी में आपकी favourite जगह कौन-सी है?\n\nNagpur Pani Puri, Best Pani Puri in Nagpur, Nagpur Street Food, Nagpur Food, Pani Puri Nagpur, Nagpur Food Blogger, Top 5 Pani Puri Nagpur, Nagpur Foodies\n\n#nagpur #streetfoodindia #panipuri #instagramreels #viralreels",
+      "tag_description": "Watch short videos about nagpurfood from people around the world.",
+      "scraped_at": "2026-10-26T11:22:20.845823"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "nagpurfood",
+      "text": "Your next go-to place in Nagpur ✨🤍\n.\n.\n#nagpur #explore #trending #nagpurfood #weekendlife\n.\n[ Nagpur, Nagpur City, Nagpur Food, Nagpur Cafe, Nagpur Street Food, Nagpur Reels, Nagpur Restaurant, Garden Restaurant, New place In Nagpur, Nagpur's Best Dessert, Unlimited Nagpur, Unlimited Food Nagpur, Nagpur Dessert Place, Coffee, New In Nagpur, Nagpur Dinner Place ]",
+      "tag_description": "Watch short videos about nagpurfood from people around the world.",
+      "scraped_at": "2026-10-26T11:22:20.845823"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "nagpurfood",
+      "text": "Have you tried it? \n\n(Nagpur, Nagpur foodies, Nagpur food, travel, trending, relatable, explore)\n#fypppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp #travel #nagpur #nagpurfoodies",
+      "tag_description": "Watch short videos about nagpurfood from people around the world.",
+      "scraped_at": "2026-10-26T11:22:20.845823"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "nagpurfood",
+      "text": "DCM day 48/100\nNagpur Food What I Eat in a Day\n#NagpurCity\n#OrangeCity\n#NagpurFood\n#MaharashtraFood\n#FoodieIndia\nNagpur Tarri Poha\nMaharashtra Food Vlog\nSaoji Food Nagpur\nNagpur Street Food\nWhat I Eat in a Day Nagpur Version",
+      "tag_description": "Watch short videos about nagpurfood from people around the world.",
+      "scraped_at": "2026-10-26T11:22:20.845823"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "nagpurfood",
+      "text": "Nagpur Food & Travel Vlog \nHotel Amritsar Punjabi Near Jalna \n.\n.\n.\n#beed #aurangabad #jalna #punjabi #punjabi_tadka #travel #food #foodie #foodstagram #instagram #love #ilyaskhan303 #cnsfitness #khanakhazana #tastyfood #taste #samruddhiexpressway",
+      "tag_description": "Watch short videos about nagpurfood from people around the world.",
+      "scraped_at": "2026-10-26T11:22:20.845823"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "nagpurfood",
+      "text": "देसी matcha?🍵\n\n#reelsinstagram #reelkarofeelkaro #nagpur #nagpurfoodies #nagpurcity\n\n[ Nagpur Food , Nagpur Cafe , Nagpur , Nagpur Street Food , Nagpur Reels , Nagpur Restaurant , Mumbai Street Food , Mumbai Food , Chicken Recipe , Chicken Korma , Vegetarian, Street Food , Mumbai , Chicken Sabzi , Chicken , Indian Street Food , Non Veg Recipes , Non Veg , Biryani , Chicken Biryani , Mutton Biryani]",
+      "tag_description": "Watch short videos about nagpurfood from people around the world.",
+      "scraped_at": "2026-10-26T11:22:20.845823"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "nagpurfood",
+      "text": "Snacks ke naam par lunch kar liya🤷🏻‍♀️\n.\n📍 @newpakodewala , Deendayal Nagar, Nagpur!\n.\n[ Nagpur, Nagpur Food, Nagpur foodies, Nagpur street food, Nagpurians, Snacks , Farsan, sweets, Shree heera sweets, Deendayal Nagar, Cousins, Cousins fun, vlogs , Daily vlogs, Pakodewala ]\n.\n#nagpur #pakodewalanagpur #vlogs #nagpurvlogs",
+      "tag_description": "Watch short videos about nagpurfood from people around the world.",
+      "scraped_at": "2026-10-26T11:22:20.845823"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "nagpurfood",
+      "text": "Classes available in nagpur food and accommodation is available for more details. Call or WhatsApp 9764851666. \n#nagpurmakeupartist #nagpurmua #makeupartistnagpur #indianmakeupartist #bhandaramakeupartist #wrdhamakeupartist #amravatimakeupartist",
+      "tag_description": "Watch short videos about nagpurfood from people around the world.",
+      "scraped_at": "2026-10-26T11:22:20.845823"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "nagpurfood",
+      "text": "Authentic Matka Roti\n.\nNagpur Food Explore\n.\nShatabdi chowk , Nagpur \n.\nPrice : 5/-\n.\n#raipurfoodielove #reelkarofeelkaro #reelitfeelit",
+      "tag_description": "Watch short videos about nagpurfood from people around the world.",
+      "scraped_at": "2026-10-26T11:22:20.845823"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "nagpurfood",
+      "text": "‼️French Fries Bhel Nagpur‼️\n\n#sakshimood #fries #bhel \n#reelsinstagram #reelkarofeelkaro #nagpur\n#nagpurfoodies #nagpurcity #nagpurisong #nagpurian\n#nagpurphotography #nagpurdiaries #nagpurkar\n#nagpurfood #nagpurblogger #nagpurivideo\n#nagpurireels #nagpurmemes #nagpuri #nagpuritadka\n#nagpurmemes #delhifoodie #eeeeeats #mumbaifoodie\n#nagpurrestaurant #viral #trending #biryani\n\n[Nagpur, Nagpur Food, Nagpur Cafe, Nagpur Nagpur Street Food, Nagpur Reels, Nagpur Restaurant, Mumbai Street Food, Mumbai Food, Vegetarian, Street Food, Mumbai, Indian Street Food, Veg Recipes, Veg Biryani, Paneer Biryani )",
+      "tag_description": "Watch short videos about nagpurfood from people around the world.",
+      "scraped_at": "2026-10-26T11:22:20.845823"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "nagpurfood",
+      "text": "Nagpur Food trail you need to check out 😍✨\n\nSave & Share with your friends & family💕\n\n#nagpur #nagpurfood #nagpurfoodie #nagpurdiaries \n\nNagpur food tour | Nagpur foodie| Things I ate in Nagpur",
+      "tag_description": "Watch short videos about nagpurfood from people around the world.",
+      "scraped_at": "2026-10-26T11:22:20.845823"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "nagpurfood",
+      "text": "Delicious chicken curry in the middle of the Jungle😍🔥 Yes, do check out @penchjunglecamp in you are planning a wildlife adventure in Pench. @junglecampsindia @yuvi.rajput21 \n.\n#chickencurry #Chickenmasala #streetfood #foodie #foodporn #foodreels #reelsindia #Spiceitupwithsam  #explore #spiceitupwithsam \n.\n[Chicken Curry, Street food, Best restaurants, Nagpur food, Food lover, Food recommendations, Food guide, New Delhi]",
+      "tag_description": "Watch short videos about nagpurfood from people around the world.",
+      "scraped_at": "2026-10-26T11:22:20.845823"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "nagpurfood",
+      "text": "Tag your Maharashtrian friends🤝\n\nNagpur, vidharbh, Nagpur Lover, Nagpur Food, Maharashtra, Marathi food, Nagpur love\n\n#fyppppppppppppppppp #nagpurfood #nagpurians #vidharbh #fypge",
+      "tag_description": "Watch short videos about nagpurfood from people around the world.",
+      "scraped_at": "2026-10-26T11:22:20.845823"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "nagpurfood",
+      "text": "Mashhoor Egg Half Fry in Javeed Bhau Ande Wala In Mominpura Chowk Nagpur | Evening Street Food in Nagpur | Nagpur Food \n\nLocation 📍 Jawed Bhai Andewala Mominpura near MLA Canteen Chowk Nagpuri\n\n#nonveg #egglover #halffry #nagpuri #nagpur \n\nThank you 🙏🙏",
+      "tag_description": "Watch short videos about nagpurfood from people around the world.",
+      "scraped_at": "2026-10-26T11:22:20.845823"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "bestrestaurantsnagpur",
+      "text": "Contact Uploading & Non-Users",
+      "tag_description": "",
+      "scraped_at": "2026-10-26T11:22:27.344412"
+    },
+    {
+      "source": "instagram",
+      "type": "hashtag_post",
+      "hashtag": "nagpurdining",
+      "text": "Contact Uploading & Non-Users",
+      "tag_description": "",
+      "scraped_at": "2026-10-26T11:22:34.609532"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Calcutta Restaurants Nagpur",
+      "url": "https://www.facebook.com/calcutta.restaurantsnagpur",
+      "text": "Facebook page: Calcutta Restaurants Nagpur (https://www.facebook.com/calcutta.restaurantsnagpur)",
+      "value": 60,
+      "scraped_at": "2026-10-26T11:21:53.198624"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Nupur Restaurant",
+      "url": "https://www.facebook.com/nupur.restaurant",
+      "text": "Facebook page: Nupur Restaurant (https://www.facebook.com/nupur.restaurant)",
+      "value": 60,
+      "scraped_at": "2026-10-26T11:21:53.198624"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Diamond Green Chilli Restaurant VV Nagar",
+      "url": "https://www.facebook.com/diamond.green.chilli.restaurant.vv.nagar",
+      "text": "Facebook page: Diamond Green Chilli Restaurant VV Nagar (https://www.facebook.com/diamond.green.chilli.restaurant.vv.nagar)",
+      "value": 60,
+      "scraped_at": "2026-10-26T11:21:53.198624"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Ashvaryum Restaurant",
+      "url": "https://www.facebook.com/ashvaryumrestaurant",
+      "text": "Facebook page: Ashvaryum Restaurant (https://www.facebook.com/ashvaryumrestaurant)",
+      "value": 60,
+      "scraped_at": "2026-10-26T11:21:53.198624"
+    },
+    {
+      "source": "facebook",
+      "type": "facebook_page",
+      "spot": "Ashtavinayak Restaurants",
+      "url": "https://www.facebook.com/ashtavinayak.restaurants",
+      "text": "Facebook page: Ashtavinayak Restaurants (https://www.facebook.com/ashtavinayak.restaurants)",
+      "value": 60,
+      "scraped_at": "2026-10-26T11:21:53.198624"
+    },
+    {
+      "source": "facebook",
+      "type": "hashtag_post",
+      "hashtag": "nagpurrestaurants",
+      "text": "Harsimar Singh 2 days ago 2d · ﻿Happy Days · Giulio Cercato · Nagpur CA Road par aa chuka hai aapka naya Mughlai food destination – Jannat Zaeka! Yahan ke must-try dishes mein hain Chicken Starter Platter, Chicken Lollipop Biryani, Mutton Black Pepper aur Chicken 79! Aur bhai, agar aap apni Kitty Party, Birthday Party ya kisi bhi special event ke liye planning kar rahe ho, toh yahan sirf ₹499 mein Unlimited Food ka option bhi available hai! Bas iske liye aapko pehle se pre-order karna hoga. Jannat Zaeka Opposite Shivaji School, Seva Sadan Chowk, CA Road, Nagpur. Tag karo apne us foodie dost ko jiske saath yahan jaana banta hai! #JannatZaeka #NagpurFoodies #NagpurRestaurants #MughlaiFood #NagpurFoodBloggers",
+      "value": 55,
+      "post_age_days": 2,
+      "scraped_at": "2026-10-26T11:22:12.562398"
+    },
+    {
+      "source": "facebook",
+      "type": "hashtag_post",
+      "hashtag": "nagpurfoodie",
+      "text": "Tejas Thakkar October 15 at 8:08 PM · Nagpur ka trending South Indian spot finally try kiya! The Karam Appe was a solid 10/10 Sambar Vada & Idli bhi definitely worth trying! Have you tried this place yet? #NagpurFood #NagpurFoodie #NagpurEats #NagpurFoodBloggers #NagpurFoodBlog SouthIndianFood SouthIndianFoodLovers KaramAppe SambarVada Idli NagpurRestaurants NagpurCity FoodieIndia FoodReels FoodBlogger ReelsIndia TrendingReels",
+      "value": 55,
+      "post_age_days": null,
+      "scraped_at": "2026-10-26T11:22:24.588326"
+    },
+    {
+      "source": "facebook",
+      "type": "hashtag_post",
+      "hashtag": "nagpurfood",
+      "text": "Two Scoops 5 hours ago 5h · ﻿Tauba Tumhare Ishare · Abhijeet · Day 19 of finding Nagpur’s BEST Tari Poha in 30 Days! Mithai Tea Stall, Laxmi Nagar, Nagpur Itni bheed dekhkar expectations high thi, but honestly, tari poha ka taste aur quantity price justify nahi kar paaye. Authentic Nagpuri-style tari poha bhi feel nahi hua! #nagpurfoodblogger #nagpurfood #foodreviews #streetfood #explorefood Aapne yahan ka tari poha try kiya hai? Bheed taste ki wajah se hai ya sirf hype? Comment karo! ( Best tari poha in Nagpur, Nagpur tari poha, Mithai Tea Stall Nagpur, Mithai Tea Stall Laxmi Nagar, Laxmi Nagar Nagpur food, Nagpur breakfast places, famous poha in Nagpur, authentic Nagpuri poha, Nagpur street food, best breakfast in Nagpur, Nagpur food review, Nagpur food blogger, Tari Poha Nagpur, Viral food Nagpur, Nagpur Street food, Two Scoops )",
+      "value": 55,
+      "post_age_days": 0,
+      "scraped_at": "2026-10-26T11:22:36.105287"
+    },
+    {
+      "source": "facebook",
+      "type": "hashtag_post",
+      "hashtag": "nagpureats",
+      "text": "Tejas Thakkar September 11 · Authentic Saoji taste of Nagpur Note: One of my friends tried the Veg Patodi, but we personally didn’t enjoy the taste much, so we didn’t include it in the video. You can still give it a try and see how you like it We tried: Veg Patodi Chicken Mutton Egg Masala Comment “LOCATION” for this iconic Saoji spot #Saoji #NagpurFoodies #NagpurFood #SaojiChicken #HiddenGem NagpurEats SpicyFood FoodBlogger NagpurStreetFood FoodReels",
+      "value": 55,
+      "post_age_days": null,
+      "scraped_at": "2026-10-26T11:22:48.610935"
+    }
+  ]
+}

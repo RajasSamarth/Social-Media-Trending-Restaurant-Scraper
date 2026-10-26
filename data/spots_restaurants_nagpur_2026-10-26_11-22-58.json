@@ -1,0 +1,444 @@
+{
+  "category": "restaurants",
+  "location": "Nagpur",
+  "sources": [
+    "instagram",
+    "facebook",
+    "reddit",
+    "google_maps",
+    "google"
+  ],
+  "scraped_at": "2026-10-26T11:22:58.084454",
+  "total_spots": 33,
+  "spots": [
+    {
+      "rank": 1,
+      "spot": "Food Junxion - Multi Cuisine Restaurant In",
+      "category": "restaurants",
+      "location": "Nagpur",
+      "mention_count": 1,
+      "trend_score": 85,
+      "sources": [
+        "google_maps"
+      ],
+      "sample_context": "Google Maps place: Food Junxion - Multi Cuisine Restaurant In Nagpur - 4, Wardha Rd, Ajni Square, Samarth Nagar East, Nagpur, Maharashtra 440015 | 4.7 | 580 (https://www.google.com/maps/place/Food+Junxion+-+Multi+Cuisine+Restaurant+In+Nagpur/data=!4m7!3m6!1s0x3bd4bf95e80e1a03:0x302866c06b7f8478!8m2!3d21.1183964!4d79.0724419!16s%2Fg%2F11k9dvrvzg!19sChIJAxoO6JW_1DsReIR_a8BmKDA?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "extracted_at": "2026-10-26T11:22:58.057645"
+    },
+    {
+      "rank": 2,
+      "spot": "Tattwam Restaurant",
+      "category": "restaurants",
+      "location": "Nagpur",
+      "mention_count": 1,
+      "trend_score": 84,
+      "sources": [
+        "google_maps"
+      ],
+      "sample_context": "Google Maps place: Tattwam Restaurant - Manomay Plaza, 101, Ramdaspeth, Nagpur, Maharashtra 440010 | 4.1 | 3632 (https://www.google.com/maps/place/Tattwam+Restaurant/data=!4m7!3m6!1s0x3bd4c1fa2339a1f7:0xbdbe66729dfabd8d!8m2!3d21.1325874!4d79.069781!16s%2Fg%2F11m422fwm1!19sChIJ96E5I_rB1DsRjb36nXJmvr0?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "extracted_at": "2026-10-26T11:22:58.057645"
+    },
+    {
+      "rank": 3,
+      "spot": "Mustard Restro Lounge & Bar",
+      "category": "restaurants",
+      "location": "Nagpur",
+      "mention_count": 1,
+      "trend_score": 84,
+      "sources": [
+        "google_maps"
+      ],
+      "sample_context": "Google Maps place: Mustard Restro Lounge & Bar - Vijay arcade, Plot no. 16, N Ambazari Rd, Shankar Nagar, Dharampeth, Nagpur, Maharashtra 440010 | 4.1 | 1985 (https://www.google.com/maps/place/Mustard+Restro+Lounge+%26+Bar/data=!4m7!3m6!1s0x3bd4c0eed8955555:0xd91fb344f8d0ff80!8m2!3d21.1356202!4d79.0592369!16s%2Fg%2F1td4y9h8!19sChIJVVWV2O7A1DsRgP_Q-ESzH9k?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "extracted_at": "2026-10-26T11:22:58.057645"
+    },
+    {
+      "rank": 4,
+      "spot": "Retreat Cafe And Eatery (previously Momma’s Cafe)",
+      "category": "restaurants",
+      "location": "Nagpur",
+      "mention_count": 1,
+      "trend_score": 83,
+      "sources": [
+        "google_maps"
+      ],
+      "sample_context": "Google Maps place: Retreat Cafe and Eatery (previously Momma’s Cafe) - Shop No. 3, Plot 43, Central Bazar Road, next to Anna Restaurant, Bajaj Nagar, Nagpur, Maharashtra 440010 | 4.6 | 214 (https://www.google.com/maps/place/Retreat+Cafe+and+Eatery+%28previously+Momma%E2%80%99s+Cafe%29/data=!4m7!3m6!1s0x3bd4c19e347225f1:0x9a86de86e2c04bc4!8m2!3d21.1288652!4d79.058619!16s%2Fg%2F11lm4vcwjj!19sChIJ8SVyNJ7B1DsRxEvA4obehpo?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "extracted_at": "2026-10-26T11:22:58.057645"
+    },
+    {
+      "rank": 5,
+      "spot": "The Grand Cuisines (TGC)",
+      "category": "restaurants",
+      "location": "Nagpur",
+      "mention_count": 1,
+      "trend_score": 83,
+      "sources": [
+        "google_maps"
+      ],
+      "sample_context": "Google Maps place: The Grand Cuisines (TGC) - Chowk, Bajaj Nagar, Nagpur, Maharashtra 440010 | 4.1 | 1386 (https://www.google.com/maps/place/The+Grand+Cuisines+%28TGC%29/data=!4m7!3m6!1s0x3bd4c1dde62156ad:0xb5452887a6d08f9d!8m2!3d21.1305484!4d79.0630771!16s%2Fg%2F11t5jdxh5z!19sChIJrVYh5t3B1DsRnY_QpocoRbU?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "extracted_at": "2026-10-26T11:22:58.057645"
+    },
+    {
+      "rank": 6,
+      "spot": "Meeting Point- Multi Cuisine Restaurant",
+      "category": "restaurants",
+      "location": "Nagpur",
+      "mention_count": 1,
+      "trend_score": 83,
+      "sources": [
+        "google_maps"
+      ],
+      "sample_context": "Google Maps place: Meeting Point- Multi Cuisine Restaurant - Ground floor Floor, Hotel Centre Point, 24, Central Bazar Road, Ramdaspeth, Nagpur, Maharashtra 440010 | 4.4 | 592 (https://www.google.com/maps/place/Meeting+Point-+Multi+Cuisine+Restaurant/data=!4m7!3m6!1s0x3bd4c08fbfd307fd:0xfe0e5ad0d71f69ee!8m2!3d21.1349043!4d79.0764899!16s%2Fg%2F11hc_v448q!19sChIJ_QfTv4_A1DsR7mkf19BaDv4?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "extracted_at": "2026-10-26T11:22:58.057645"
+    },
+    {
+      "rank": 7,
+      "spot": "Two Joes Gastro Bar",
+      "category": "restaurants",
+      "location": "Nagpur",
+      "mention_count": 1,
+      "trend_score": 80,
+      "sources": [
+        "google_maps"
+      ],
+      "sample_context": "Google Maps place: Two Joes Gastro Bar - 81, Abhyankar Nagar Rd, Abhyankar Nagar, Nagpur, Maharashtra 440010 | 4.4 | 2003 (https://www.google.com/maps/place/Two+Joes+Gastro+Bar/@21.1263513,79.0582341,17z/data=!3m1!4b1!4m6!3m5!1s0x3bd4c15f80954687:0x573be84b9ffbdfe7!8m2!3d21.1263513!4d79.0582341!16s%2Fg%2F11rg0tr0gl?authuser=0&hl=en&entry=ttu&g_ep=EgoyMDI2MTAyMC4wIKXMDSoASAFQAw%3D%3D)",
+      "extracted_at": "2026-10-26T11:22:58.057645"
+    },
+    {
+      "rank": 8,
+      "spot": "Anna The Restaurant",
+      "category": "restaurants",
+      "location": "Nagpur",
+      "mention_count": 1,
+      "trend_score": 77,
+      "sources": [
+        "google_maps"
+      ],
+      "sample_context": "Google Maps place: Anna The Restaurant - Shop No.1, Universal Complex, Plot No.43, Central Bazar Road, Bajaj Nagar, Nagpur, Maharashtra 440010 | 3.9 | 962 (https://www.google.com/maps/place/Anna+The+Restaurant/data=!4m7!3m6!1s0x3bd4c07c45555555:0x99c7e28739a4e555!8m2!3d21.128921!4d79.0585644!16s%2Fg%2F1tjtgqws!19sChIJVVVVRXzA1DsRVeWkOYfix5k?authuser=0&hl=en&g_ep=EgoyMDI2MTAyMC4wIJJjKgBIAVAD&rclk=1)",
+      "extracted_at": "2026-10-26T11:22:58.057645"
+    },
+    {
+      "rank": 9,
+      "spot": "Hotel Hayat Restaurant",
+      "category": "restaurants",
+      "location": "Nagpur",
+      "mention_count": 5,
+      "trend_score": 52,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "Hotel Hayat Teka – Taste Bhi, Ambiance Bhi! ❤️\n\n📞 For Table Booking & Details call: 8788065259\n\n📍 Hotel Hayat Restaurant...",
+      "extracted_at": "2026-10-26T11:22:58.057645"
+    },
+    {
+      "rank": 10,
+      "spot": "ORO's",
+      "category": "restaurants",
+      "location": "Nagpur",
+      "mention_count": 1,
+      "trend_score": 50,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "I've had proper Neapolitan pizza in a few places outside India (mainly in Vietnam and Bali), and I've been craving that authentic taste ever since. Trust me, once you have a real Neapolitan-style pizza with that perfect light, airy crust, you can never go back to the regular, heavy pizza we usually get here. For the longest time, the only place in Nagpur that even came close to that international standard was Lalamama Brewery—their Italian Margherita was my absolute go-to. But I recently tried a new spot called ORO's, and their Margherita pizza is amazing. It has officially taken the number one spot for me in the city. I know a lot of people hype up Marco's (I've tried them too), but if I had to rank the best Neapolitan spots in Nagpur right now, ORO's is easily sitting on top, with Lalamama as a very close second. If you're a pizza fan and want the real deal, you have to check out ORO's",
+      "extracted_at": "2026-10-26T11:22:58.057645"
+    },
+    {
+      "rank": 11,
+      "spot": "Shree Aalaya",
+      "category": "restaurants",
+      "location": "Nagpur",
+      "mention_count": 1,
+      "trend_score": 50,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "Best to I don't know yaar.. Maybe you could visit \\`Shree Aalaya\\` near brewin cafe at laxmi nagar or maybe try \\`Dakshin Sutra\\` near Bakken Frisk. I heard their chutneys & sambhar taste good. Again, I won't say it's the best, and I've never tried either of them. But I did try the \\`Mysore pak halwa\\` from Dakshin Sutra, and it was 🤌 Best samosa and poha sach me idea nahi but laxmi naar corner me acha decent sa mil jata hai poha and samosa..",
+      "extracted_at": "2026-10-26T11:22:58.057645"
+    },
+    {
+      "rank": 12,
+      "spot": "Diamond Green Chilli Restaurant VV Nagar",
+      "category": "restaurants",
+      "location": "Nagpur",
+      "mention_count": 1,
+      "trend_score": 50,
+      "sources": [
+        "facebook"
+      ],
+      "sample_context": "Facebook page: Diamond Green Chilli Restaurant VV Nagar (https://www.facebook.com/diamond.green.chilli.restaurant.vv.nagar)",
+      "extracted_at": "2026-10-26T11:22:58.057645"
+    },
+    {
+      "rank": 13,
+      "spot": "Saoji Darbar",
+      "category": "restaurants",
+      "location": "Nagpur",
+      "mention_count": 1,
+      "trend_score": 50,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "Follow to Explore Nagpur Food😍\n\nOffer - 31st Dec - 5th Jan✌️\n\nShare with Saoji Lover’s🌶️😍\n\n⭐️In Frame⭐️\n~Saoji kheema ka...",
+      "extracted_at": "2026-10-26T11:22:58.057645"
+    },
+    {
+      "rank": 14,
+      "spot": "Abdullah Hotel",
+      "category": "restaurants",
+      "location": "Nagpur",
+      "mention_count": 3,
+      "trend_score": 48,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "Abdullah Hotel = a full-on feast for non-veg lovers! 🔥🍗\n\nFrom Chicken Kali Mirch, Chicken Panko, Hyderabadi Tikka, Tando...",
+      "extracted_at": "2026-10-26T11:22:58.057645"
+    },
+    {
+      "rank": 15,
+      "spot": "Deendayal Nagar",
+      "category": "restaurants",
+      "location": "Nagpur",
+      "mention_count": 2,
+      "trend_score": 47,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "Snacks ke naam par lunch kar liya🤷🏻‍♀️\n.\n📍 @newpakodewala , Deendayal Nagar, Nagpur!\n.\n[ Nagpur, Nagpur Food, Nagpur foo...",
+      "extracted_at": "2026-10-26T11:22:58.057645"
+    },
+    {
+      "rank": 16,
+      "spot": "Lalamama Brewery",
+      "category": "restaurants",
+      "location": "Nagpur",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "I've had proper Neapolitan pizza in a few places outside India (mainly in Vietnam and Bali), and I've been craving that authentic taste ever since. Trust me, once you have a real Neapolitan-style pizza with that perfect light, airy crust, you can never go back to the regular, heavy pizza we usually get here. For the longest time, the only place in Nagpur that even came close to that international standard was Lalamama Brewery—their Italian Margherita was my absolute go-to. But I recently tried a new spot called ORO's, and their Margherita pizza is amazing. It has officially taken the number one spot for me in the city. I know a lot of people hype up Marco's (I've tried them too), but if I had to rank the best Neapolitan spots in Nagpur right now, ORO's is easily sitting on top, with Lalamama as a very close second. If you're a pizza fan and want the real deal, you have to check out ORO's",
+      "extracted_at": "2026-10-26T11:22:58.057645"
+    },
+    {
+      "rank": 17,
+      "spot": "Marco's",
+      "category": "restaurants",
+      "location": "Nagpur",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "I've had proper Neapolitan pizza in a few places outside India (mainly in Vietnam and Bali), and I've been craving that authentic taste ever since. Trust me, once you have a real Neapolitan-style pizza with that perfect light, airy crust, you can never go back to the regular, heavy pizza we usually get here. For the longest time, the only place in Nagpur that even came close to that international standard was Lalamama Brewery—their Italian Margherita was my absolute go-to. But I recently tried a new spot called ORO's, and their Margherita pizza is amazing. It has officially taken the number one spot for me in the city. I know a lot of people hype up Marco's (I've tried them too), but if I had to rank the best Neapolitan spots in Nagpur right now, ORO's is easily sitting on top, with Lalamama as a very close second. If you're a pizza fan and want the real deal, you have to check out ORO's",
+      "extracted_at": "2026-10-26T11:22:58.057645"
+    },
+    {
+      "rank": 18,
+      "spot": "Whisk Taker",
+      "category": "restaurants",
+      "location": "Nagpur",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "&#x200B; Hi everyone! I'm back with a tiny update from my home bakery, **Whisk Taker**! 🥹💗 We have a few servings of our homemade desserts available, and I'd love for them to find their way to some of you! ☕ **Tiramisu -8 servings available** Creamy, coffee-soaked layers of dessert goodness. 2- eggless servings available 🫐 **Blueberry Lemon Cheesecake just 1 serving available!** A creamy cheesecake with a cookie base, with the perfect balance of blueberry and lemon. Everything is made in small batches with lots of love. Since these are very limited quantities, they'll be available on a first-come, first-served basis! 📩 **DM me to order!** Delivery charges are borne by the customer, and delivery will be arranged via Porter. Thank you so much for all the love and support you've shown my little home bakery. It genuinely means a lot! 🥹 — Whisk Taker 🧁 Reviews-",
+      "extracted_at": "2026-10-26T11:22:58.057645"
+    },
+    {
+      "rank": 19,
+      "spot": "Mont Blanc",
+      "category": "restaurants",
+      "location": "Nagpur",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "Yep, we do have a good coffee culture in Nagpur, but we don't have good coffee on the east side. However, I found out about **Perkleaf from Instagram**, and it has never disappointed it now They have good menu options **My go-to drinks are:** • Iced Americano (9/10) • Cranberry Cold Brew (8.5/10) • Mont Blanc (7.5/10) • Orange Cold Brew (8/10) • Spanish Iced Latte (8.5/10) Location is also near VR Mall and GMC medical college Beside nathe publication",
+      "extracted_at": "2026-10-26T11:22:58.057645"
+    },
+    {
+      "rank": 20,
+      "spot": "Perkleaf",
+      "category": "restaurants",
+      "location": "Nagpur",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "Yep, we do have a good coffee culture in Nagpur, but we don't have good coffee on the east side. However, I found out about **Perkleaf from Instagram**, and it has never disappointed it now They have good menu options **My go-to drinks are:** • Iced Americano (9/10) • Cranberry Cold Brew (8.5/10) • Mont Blanc (7.5/10) • Orange Cold Brew (8/10) • Spanish Iced Latte (8.5/10) Location is also near VR Mall and GMC medical college Beside nathe publication",
+      "extracted_at": "2026-10-26T11:22:58.057645"
+    },
+    {
+      "rank": 21,
+      "spot": "Saffron",
+      "category": "restaurants",
+      "location": "Nagpur",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "I recently opened an restaurant called Saffron & Spices, it's located at Rajapeth, Nagpur. I need people for these positions. 1. Waiter x2 Work time : 5 pm to 12 am (7 hours shift) Meal and accommodation (if required) included. Salary : 8k starting Contact number : +91 9923211185 : +91 9372589626 Location: Rajapeth, Hudkeswar road, Nagpur - 440034.",
+      "extracted_at": "2026-10-26T11:22:58.057645"
+    },
+    {
+      "rank": 22,
+      "spot": "Asli Coffee Co",
+      "category": "restaurants",
+      "location": "Nagpur",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "Today's weather was just too good to ignore, so I decided to step out and treat myself to an iced americano from Asli Coffee Co. The moment I took the first sip, the sky turned even more dramatic — clouds rolling in with that perfect pre-rain vibe. I headed over to a flyover nearby, parked for a bit, and just enjoyed the view with my coffee. Within minutes, the rain started pouring lightly, and honestly, it made the whole moment feel cinematic. Cold drink in hand, raindrops everywhere, and that fresh monsoon smell… it turned into such a simple yet perfect break. Sometimes, the best memories come from unplanned stops. 🌧️☕✨ . . #RainyDayVibes #CoffeeBreak #AsliCoffee #IcedAmericano #MonsoonMagic #CloudySkies #CityViews #SimpleJoys #UnplannedMoments #CoffeeLovers #UrbanVibes #ChasingClouds #BrewAndView #RainTherapy #PerfectPause",
+      "extracted_at": "2026-10-26T11:22:58.057645"
+    },
+    {
+      "rank": 23,
+      "spot": "Yello",
+      "category": "restaurants",
+      "location": "Nagpur",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "Yello cafe walkers",
+      "extracted_at": "2026-10-26T11:22:58.057645"
+    },
+    {
+      "rank": 24,
+      "spot": "Dakshin Sutra",
+      "category": "restaurants",
+      "location": "Nagpur",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "Best to I don't know yaar.. Maybe you could visit \\`Shree Aalaya\\` near brewin cafe at laxmi nagar or maybe try \\`Dakshin Sutra\\` near Bakken Frisk. I heard their chutneys & sambhar taste good. Again, I won't say it's the best, and I've never tried either of them. But I did try the \\`Mysore pak halwa\\` from Dakshin Sutra, and it was 🤌 Best samosa and poha sach me idea nahi but laxmi naar corner me acha decent sa mil jata hai poha and samosa..",
+      "extracted_at": "2026-10-26T11:22:58.057645"
+    },
+    {
+      "rank": 25,
+      "spot": "Bakken Frisk",
+      "category": "restaurants",
+      "location": "Nagpur",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "Best to I don't know yaar.. Maybe you could visit \\`Shree Aalaya\\` near brewin cafe at laxmi nagar or maybe try \\`Dakshin Sutra\\` near Bakken Frisk. I heard their chutneys & sambhar taste good. Again, I won't say it's the best, and I've never tried either of them. But I did try the \\`Mysore pak halwa\\` from Dakshin Sutra, and it was 🤌 Best samosa and poha sach me idea nahi but laxmi naar corner me acha decent sa mil jata hai poha and samosa..",
+      "extracted_at": "2026-10-26T11:22:58.057645"
+    },
+    {
+      "rank": 26,
+      "spot": "Mithai Tea Stall",
+      "category": "restaurants",
+      "location": "Nagpur",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "The name is Mithai Tea Stall near Sen Sebastian Cafe.. ✌️ it's near the signal 🚦.",
+      "extracted_at": "2026-10-26T11:22:58.057645"
+    },
+    {
+      "rank": 27,
+      "spot": "Sen Sebastian Cafe",
+      "category": "restaurants",
+      "location": "Nagpur",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "reddit"
+      ],
+      "sample_context": "The name is Mithai Tea Stall near Sen Sebastian Cafe.. ✌️ it's near the signal 🚦.",
+      "extracted_at": "2026-10-26T11:22:58.057645"
+    },
+    {
+      "rank": 28,
+      "spot": "Calcutta Restaurants",
+      "category": "restaurants",
+      "location": "Nagpur",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "facebook"
+      ],
+      "sample_context": "Facebook page: Calcutta Restaurants Nagpur (https://www.facebook.com/calcutta.restaurantsnagpur)",
+      "extracted_at": "2026-10-26T11:22:58.057645"
+    },
+    {
+      "rank": 29,
+      "spot": "Nupur Restaurant",
+      "category": "restaurants",
+      "location": "Nagpur",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "facebook"
+      ],
+      "sample_context": "Facebook page: Nupur Restaurant (https://www.facebook.com/nupur.restaurant)",
+      "extracted_at": "2026-10-26T11:22:58.057645"
+    },
+    {
+      "rank": 30,
+      "spot": "Ashvaryum Restaurant",
+      "category": "restaurants",
+      "location": "Nagpur",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "facebook"
+      ],
+      "sample_context": "Facebook page: Ashvaryum Restaurant (https://www.facebook.com/ashvaryumrestaurant)",
+      "extracted_at": "2026-10-26T11:22:58.057645"
+    },
+    {
+      "rank": 31,
+      "spot": "Ashtavinayak Restaurants",
+      "category": "restaurants",
+      "location": "Nagpur",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "facebook"
+      ],
+      "sample_context": "Facebook page: Ashtavinayak Restaurants (https://www.facebook.com/ashtavinayak.restaurants)",
+      "extracted_at": "2026-10-26T11:22:58.057645"
+    },
+    {
+      "rank": 32,
+      "spot": "Teka Restaurant",
+      "category": "restaurants",
+      "location": "Nagpur",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "instagram"
+      ],
+      "sample_context": "Hotel Hayat Teka – Taste Bhi, Ambiance Bhi! ❤️\n\n📞 For Table Booking & Details call: 8788065259\n\n📍 Hotel Hayat Restaurant...",
+      "extracted_at": "2026-10-26T11:22:58.057645"
+    },
+    {
+      "rank": 33,
+      "spot": "Laxmi Nagar",
+      "category": "restaurants",
+      "location": "Nagpur",
+      "mention_count": 1,
+      "trend_score": 45,
+      "sources": [
+        "facebook"
+      ],
+      "sample_context": "Two Scoops 5 hours ago 5h · ﻿Tauba Tumhare Ishare · Abhijeet · Day 19 of finding Nagpur’s BEST Tari Poha in 30 Days! Mit...",
+      "extracted_at": "2026-10-26T11:22:58.057645"
+    }
+  ]
+}
