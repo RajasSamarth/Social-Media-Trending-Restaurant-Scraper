@@ -1,47 +1,80 @@
 # Trending Places & Spots Scraper
 
-Find out **which restaurants, cafes, attractions and event venues are actually trending** in any city — not just what a static directory lists. This Actor reads public social posts, search trends and verified map data, then returns a ranked list of real places with trend scores, addresses, ratings and coordinates.
+Trending Places & Spots Scraper turns a category and location into a clean, structured dataset of verified restaurants, cafes, parks, attractions and event venues you can filter, export, and monitor.
 
-Give it a category (`restaurants`, `cafes`, `parks`, `garba events`, `gyms`, …) and a location (`Nagpur`, `Mumbai`, `Goa`, `Dubai`, …) and it returns structured data you can export to JSON, CSV, Excel or use through the Apify API.
+Give it a category (for example `restaurants`, `cafes`, `parks`, `garba events`) and a location (for example `Nagpur`, `Mumbai`, `Goa`, `Dubai`) and it returns one row per place with the name, trend score, address, rating, review count, Google Maps link, phone, website, opening hours and coordinates where available.
 
-## What can this Actor do?
-
-- **Discover places people are talking about** from Instagram hashtags, Facebook posts and Reddit discussions.
-- **Ground every result in a real venue** using OpenStreetMap Nominatim, Google Maps ratings (optional) and Google Trends search signals.
-- **Deduplicate and rank** mentions with NLP into a 0–100 trend score, so the same cafe named 20 times ranks above a one-off mention.
-- **Return contact and location details** — address, rating, review count, Google Maps link, phone, website, opening hours and latitude/longitude where available.
-- **Work for almost any category** — food, nightlife, tourism, events, fitness, salons, shopping and more.
-- **Run at scale on Apify** — schedule it, call it from the API, chain it with other Actors, or connect it to Google Sheets, Zapier, Make or your own app.
+It combines Instagram hashtags, Facebook public posts, Google Trends search signals and OpenStreetMap verified POIs, then uses NLP to deduplicate and rank real venues by how often and where they are mentioned. Because it runs on Apify, you also get scheduling, run monitoring, proxy rotation, an API and integrations without maintaining a server.
 
 ## What data can you extract?
 
-| Field | Description |
-|---|---|
-| `rank` | Position in the result list |
-| `spot` | Verified place name |
-| `category`, `location` | Search context |
-| `trend_score` | 0–100 ranking score |
-| `mention_count` | How often the place appeared across sources |
-| `sources` | Which sources mentioned it (Instagram, Facebook, Google Trends, OpenStreetMap, …) |
-| `verified` | Whether a verified place source confirmed the venue |
-| `address` | Street address when available |
-| `rating`, `review_count` | Google Maps rating and review count when enabled |
-| `maps_url` | Google Maps link when available |
-| `phone`, `website`, `opening_hours` | Contact details when available |
-| `latitude`, `longitude` | Coordinates when available |
-| `sample_context` | Snippet of the post or listing that mentioned the place |
+| Field | Example | Meaning |
+|-------|---------|---------|
+| rank | 1 | Position in the ranked result list |
+| spot | Tandoori Villa | Verified place name |
+| category | restaurants | Search category |
+| location | Nagpur | Search location |
+| trend_score | 86 | 0–100 ranking score (higher = more trending) |
+| mention_count | 4 | How often the place appeared across sources |
+| sources | verified_poi, instagram, google_trends | Which sources mentioned the place |
+| source_count | 3 | Number of distinct sources |
+| verified | true | Whether a verified place source confirmed the venue |
+| address | West High Court Road, Dharampeth, Nagpur | Street address when available |
+| rating | 4.2 | Google Maps rating when available |
+| review_count | 669 | Google Maps review count when available |
+| maps_url | https://www.google.com/maps/place/... | Google Maps link when available |
+| phone | +91 98765 43210 | Phone number when available |
+| website | https://example.com | Website when available |
+| opening_hours | Mon–Sun: 11:00–23:00 | Opening hours when available |
+| venue_type | Restaurant | Type of venue |
+| latitude | 21.1381 | Latitude when available |
+| longitude | 79.0558 | Longitude when available |
+| sample_context | Verified venue: Tandoori Villa (Restaurant) located in Nagpur | Snippet from the source that mentioned the place |
+| extracted_at | 2026-10-27T10:15:42+00:00 | When the spot was extracted |
+
+Each run also writes:
+
+- **Dataset** — one row per place, ready for CSV, Excel, Sheets, BigQuery or an API.
+- **SUMMARY** — search metadata, total spots found, source breakdown and raw record count.
+- **OUTPUT** — the same dataset rows, stored in the key-value store for easy download.
+
+## Why use this Actor?
+
+- **Real places, not directory spam.** OpenStreetMap and Google Maps verify that every result is a real physical venue, not just a platform name like Zomato or Tripadvisor.
+- **Social trend signals.** Instagram hashtags and Facebook posts show what people are recommending right now, not what a static directory lists.
+- **Live search context.** Google Trends and autocomplete show what people are actively searching for in your location.
+- **NLP trend score.** Mentions are deduplicated and weighted by source reliability, so a cafe named on Instagram *and* confirmed by OpenStreetMap ranks above a one-off mention.
+- **Rich contact details.** Address, rating, reviews, phone, website, opening hours and coordinates where available.
+- **Excel ready.** Every run saves a clean dataset you can download as CSV, Excel or JSON, or pull through the Apify API.
+- **Apify Proxy on by default.** Browser traffic is routed through Apify Proxy, the main lever against Instagram and Google Maps returning empty results to datacenter IPs.
+- **Any category, any city.** Works for restaurants, cafes, street food, parks, tourist attractions, garba events, gyms, salons and more.
+- **No login required.** Public hashtag and directory data is collected without any Instagram or Facebook account. Cookies are optional and only needed for authenticated Reel downloads.
 
 ## How to use it
 
-1. Open the Actor and click **Start**.
-2. Enter a **category** (for example `restaurants`) and a **location** (for example `Nagpur`).
-3. Keep the default **sources** (`Instagram`, `Facebook`, `Google Trends`, `OpenStreetMap`) or add `Reddit`.
-4. Set **Maximum places** (default 50) and run.
-5. Download the dataset as JSON, CSV or Excel, or open the **Output** tab for a table view.
+1. Enter a **category** (for example `restaurants`) and a **location** (for example `Nagpur`).
+2. Keep the default **sources** (Instagram, Facebook, Google Trends, OpenStreetMap) or add Reddit and optional Google Maps.
+3. Set **Maximum places** (default 50) and run.
+4. Open the **Dataset** tab, or download the results as JSON, CSV or Excel.
+5. For monitoring, attach a **schedule** and a **webhook** so you get notified when new trending places appear.
 
-A typical run takes **2–5 minutes**, depending on the number of sources and how responsive the social platforms are. You can save the input as a **task** and schedule it daily or weekly to track changes over time.
+No Instagram or Facebook login, and no API key, is required.
 
-## Input example
+## Inputs
+
+| Input | Type | What it does |
+|-------|------|--------------|
+| category | string | Type of place to find, e.g. restaurants, cafes, parks, garba events |
+| location | string | City, region or country, e.g. Nagpur, Mumbai, Goa, Dubai, India |
+| sources | array | Instagram, Facebook, Google Trends, OpenStreetMap, Reddit, Google Maps, Overpass |
+| pipeline | enum | social (recommended), optimized or google_maps |
+| max_spots | integer | 1–200 places to return in the dataset |
+| proxyConfiguration | object | Apify Proxy settings; Apify Proxy is used by default |
+| instagram_cookies | string | Optional Instagram session cookies for authenticated Reel downloads |
+
+## Example inputs
+
+### Restaurants in Nagpur (default, social-first)
 
 ```json
 {
@@ -53,35 +86,69 @@ A typical run takes **2–5 minutes**, depending on the number of sources and ho
 }
 ```
 
-### Input fields
-
-| Field | Required | Description |
-|---|---|---|
-| `category` | Yes | Type of place to find |
-| `location` | Yes | City, region or country |
-| `sources` | No | Instagram, Facebook, Google Trends, OpenStreetMap, Reddit, Google Maps, Overpass |
-| `pipeline` | No | `social` (recommended), `optimized` or `google_maps` |
-| `max_spots` | No | 1–200 places in the dataset |
-| `proxyConfiguration` | No | Apify Proxy settings for the social scrapers |
-| `instagram_cookies` | No | Optional Instagram session for authenticated Reels |
-
-## Output example
+### Cafes in Goa with Google Maps contact details
 
 ```json
 {
-  "search_category": "restaurants",
-  "search_location": "Nagpur",
+  "category": "cafes",
+  "location": "Goa",
+  "sources": ["instagram", "facebook", "google", "venues", "google_maps"],
+  "pipeline": "google_maps",
+  "max_spots": 100
+}
+```
+
+### Parks and gardens with Reddit community discussion
+
+```json
+{
+  "category": "parks",
+  "location": "Nagpur",
+  "sources": ["instagram", "facebook", "google", "venues", "reddit"],
+  "pipeline": "social",
+  "max_spots": 50
+}
+```
+
+### Weekly trend watch (scheduled)
+
+```json
+{
+  "category": "restaurants",
+  "location": "Dubai",
+  "sources": ["instagram", "facebook", "google", "venues"],
+  "pipeline": "social",
+  "max_spots": 100
+}
+```
+
+Save this as a task and attach an Apify schedule to run weekly.
+
+## Output
+
+### Dataset
+
+One row per place. Rows are ordered by trend score unless capped by max_spots. Places with no verified source are still returned but flagged with `verified: false`, so you can filter them out downstream.
+
+```json
+{
   "rank": 1,
   "spot": "Tandoori Villa",
   "category": "restaurants",
   "location": "Nagpur",
-  "trend_score": 86,
   "mention_count": 4,
+  "trend_score": 86,
   "sources": ["verified_poi", "instagram", "google_trends"],
+  "source_count": 3,
   "verified": true,
-  "address": "Tandoori Villa, West High Court Road, Dharampeth, Nagpur",
-  "rating": null,
-  "review_count": null,
+  "address": "West High Court Road, Dharampeth, Nagpur",
+  "rating": 4.2,
+  "review_count": 669,
+  "maps_url": "https://www.google.com/maps/place/...",
+  "phone": "+91 98765 43210",
+  "website": "https://example.com",
+  "opening_hours": "Mon–Sun: 11:00–23:00",
+  "venue_type": "Restaurant",
   "latitude": 21.1381,
   "longitude": 79.0558,
   "sample_context": "Verified venue: Tandoori Villa (Restaurant) located in Nagpur",
@@ -89,7 +156,13 @@ A typical run takes **2–5 minutes**, depending on the number of sources and ho
 }
 ```
 
-Each place is pushed as **one flat dataset item**, so exports and spreadsheet integrations stay clean.
+### SUMMARY
+
+A compact JSON record stored in the key-value store under `OUTPUT` with the search parameters, total_spots, total_raw_records, source_counts, pipeline and scraped_at.
+
+### OUTPUT
+
+The same dataset rows are also available in the key-value store for easy download as JSON, CSV, Excel or XML.
 
 ## How the trend score works
 
@@ -97,78 +170,95 @@ The Actor combines:
 
 - **Source reliability** — verified map data counts more than a single social post.
 - **Cross-source consensus** — a place mentioned on Instagram *and* confirmed by OpenStreetMap ranks highest.
-- **Search interest** — mentions in Google Trends and autocomplete.
+- **Search interest** — mentions in Google Trends and autocomplete boost the score.
 - **Ratings and reviews** — optional Google Maps data adds a popularity signal.
 - **Mention frequency** — repeated social mentions raise the score.
 - **Single-source penalty** — unverified one-off social mentions are pushed down, which filters out noise.
 
 Scores are relative to the current search. They are useful for sorting and comparison, not as an absolute metric across different runs.
 
-## Tips for the best results
+## Scheduling
 
-- Use a **city-level location** rather than a whole country — local hashtags and directories are much more informative.
-- Start with the default sources. Add **Reddit** for extra community opinions, or **Google Maps** if you have residential proxies.
-- Enable **Apify Proxy** for Instagram and Facebook runs. Residential proxies give the best success rate.
-- If a niche category returns few places, try a nearby synonym (`cafes` → `coffee shops`) or the broader category (`food`).
-- Set **Maximum places** to a small number while testing, then increase it for production runs.
+Create a schedule in Apify Console → Schedules and point it at this Actor. Use the same input JSON each time to track how trending places change week over week:
 
-## Pricing
+```json
+{
+  "category": "restaurants",
+  "location": "Nagpur",
+  "sources": ["instagram", "facebook", "google", "venues"],
+  "pipeline": "social",
+  "max_spots": 50
+}
+```
 
-This Actor is charged by **Apify compute units (CU)**, not per result. A typical 2–5 minute run on the default 2 GB memory uses a small fraction of a CU. The exact cost depends on the sources you enable and the run duration:
+A weekly run every Monday gives you a simple trending-places report without any server.
 
-- Keep the default sources for the cheapest runs.
-- Google Maps and Reddit add runtime.
-- Reuse one task and schedule it instead of running manually many times per day.
+## How much does it cost?
 
-See the **Pricing** tab on this page for the current platform rates and your plan's included compute units. New Apify accounts receive free usage credits, so you can test the Actor before paying.
+This Actor is paid per result, with a small per-run start fee:
 
-## Integrations and API
+| Event | Price |
+|-------|-------|
+| Place result | $5 per 1,000 rows ($0.005 per row) |
+| Actor start | $0.00 (free to start) |
 
-Every run can be started through the **Apify API** and the results fetched as JSON. Use the Apify **scheduler** for recurring trend reports, **webhooks** to notify your app when a run finishes, or native integrations such as **Google Sheets**, **Slack**, **Zapier** and **Make**.
+A typical 50-place run costs about **$0.25**; a 200-place run costs about **$1.00**. The per-result price includes the dataset rows and all extracted fields. Apify platform usage is included in the per-event price.
 
-This makes the Actor useful for:
-
-- Local marketing and SEO agencies building city guides.
-- Restaurant and hospitality teams tracking competitors.
-- Travel and tourism content sites.
-- Lead generation for sales teams targeting local businesses.
-- Data teams monitoring neighbourhood popularity over time.
-
-## Limitations and troubleshooting
-
-- **Instagram and Facebook change their markup and rate-limit aggressively.** If a run returns fewer social results than usual, retry later or enable a residential proxy.
-- **Some sources are optional by design.** Google Maps is browser-based and frequently blocked on datacenter IPs; the Actor automatically falls back to OpenStreetMap so you still get verified places.
-- **Instagram/Facebook login is not required** for public hashtag and directory data. Cookies are only needed for authenticated Reel downloads.
-- **Results are based on public content** at the time of the run. A place with no recent public mentions may be absent even if it is popular offline.
-- **Very small villages or highly specific categories** may return few results. Try the nearest larger city or a broader category.
-- If you get **0 places**, check the run log: it shows how many records each source returned and whether a source was blocked or timed out.
+You are charged only for places that are saved to the dataset.  
+A run that returns no places is charged only the start fee (if any).  
+Set **max_spots** to cap the cost of a run.  
+Apify's **Maximum charge** setting caps your spend per run. If the cap is reached, the Actor stops saving rows, so you are not charged for data you did not receive.
 
 ## FAQ
 
-### Is this a Google Maps scraper?
+**Do I need a proxy?**  
+Apify Proxy is on by default and recommended. Instagram and Google sometimes serve empty results or consent screens to datacenter IPs. If a run returns nothing, retry, switch the proxy group, or run without a proxy from a residential IP.
 
-Not only. Google Maps is one optional source. The Actor is designed to combine social signals with verified place data. OpenStreetMap is the default verified source because it is fast and reliable.
+**Why did I get zero places?**  
+The most common causes are a proxy/IP block, a social-platform consent screen, or a category/location with almost no public mentions. Check the run log — it shows how many records each source returned.
 
-### Can I search any country?
+**Is this an official Instagram, Facebook or Google API?**  
+No. It reads publicly available search results and directory data. It is not affiliated with, endorsed by or sponsored by Meta, Google or OpenStreetMap. "Instagram", "Facebook" and "Google" are trademarks of their respective owners, used here only to describe the data sources.
 
-Yes. Location is free text. Local hashtags, directories and search trends adapt to the location name. Results are strongest for cities with active social media communities.
+**Is scraping social media legal?**  
+That depends on your jurisdiction and your use. You are responsible for complying with each platform's Terms of Service and applicable data-protection law. Use the data for legitimate research, market intelligence or your own location planning, and do not overload the platforms' infrastructure.
 
-### Does it return contact details?
+**How many results can I get?**  
+Set max_spots up to 200. The Actor returns what the sources provide for the category and location.
 
-When available, yes: address, phone, website, opening hours, rating, reviews, coordinates and a Google Maps link. Coverage depends on the sources enabled and the place itself.
+**Can I get phone numbers and websites?**  
+Yes, when available. OpenStreetMap provides addresses and coordinates; Google Maps adds ratings, reviews, phone, website and opening hours when enabled.
 
-### Can I run it on a schedule?
+**Can I call it from Python, JavaScript or an automation tool?**  
+Yes. Every Apify Actor has a REST API and official Python and JavaScript clients. You can also connect it to Make, n8n, Zapier or the Apify MCP server for AI agents. Results land in the dataset and key-value store either way.
 
-Yes. Save the input as a task and attach an Apify schedule. Daily or weekly runs are a good way to track trending places over time.
+**Does it book tables or tickets?**  
+No. It only reads public search results and directory data. Reservations, payment and bookings are out of scope.
 
-### Is scraping Instagram and Facebook allowed?
+**Why is it slower than a pure-HTTP scraper?**  
+It drives a real browser for Instagram, Facebook and optional Google Maps, which renders the same page a person sees. That is more robust to JavaScript-only content but slower than calling an internal API directly.
 
-This Actor only reads publicly available content and does not bypass logins. You are responsible for using the data in line with the platforms' terms and your local laws.
+## Limitations
+
+- Browser-based — slower and heavier than pure-HTTP scrapers.
+- Instagram and Facebook UI changes can break selectors; retries and diagnostics are built in, but a major redesign may require an update.
+- Places are snapshots — popularity and mentions change over time.
+- Multi-source consensus improves accuracy, but no social scrape is 100% complete.
+- Not every place has a phone, website or rating — those fields are empty when unavailable.
+- Result depth is limited to what each source exposes for the category and location.
 
 ## Support
 
-Found a bug or need a change? Open an issue on the [GitHub repository](https://github.com/RajasSamarth/Social-Media-Trending-Restaurant-Scraper/issues). Include the Actor run ID and input so the problem can be reproduced.
+Found a bug or need an extra field? Open an issue on the Actor's Issues tab in Apify Console and include:
 
-## Changelog
+- your input JSON (remove secrets),
+- the run ID,
+- what you expected versus what you got.
 
-See [CHANGELOG.md](./CHANGELOG.md) for release notes.
+## Disclaimer
+
+This Actor accesses publicly available place and social-media data for legitimate research, market-intelligence and business-analysis purposes. It is not affiliated with, endorsed by or sponsored by Meta, Google LLC or OpenStreetMap. Use it in compliance with each platform's Terms of Service and all applicable laws, including data-protection regulations. The publisher is not responsible for misuse. No warranty is provided; verify place details before making decisions.
+
+## Keywords
+
+Trending places scraper, restaurant scraper, cafe scraper, place finder, trending spots, location data scraper, Instagram hashtag scraper, Facebook places scraper, Google Trends scraper, OpenStreetMap scraper, venue data API, restaurant data API, cafe data API, park scraper, tourist attraction scraper, event venue scraper, garba events scraper, place trend score, place ranking, place monitoring, Google Maps scraper alternative, business directory scraper, local business data, travel data, Apify places scraper, places dataset, trending restaurants finder, trending cafes finder, place lead generation.
