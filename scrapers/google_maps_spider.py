@@ -1,4 +1,4 @@
-"""
+﻿"""
 scrapers/google_maps_spider.py
 
 Google Maps spider using Playwright (manual launch inside async callback).
@@ -40,6 +40,8 @@ from urllib.parse import quote
 
 import scrapy
 from playwright.async_api import async_playwright
+
+from scrapers.proxy_utils import playwright_proxy
 
 
 def _parse_latlng(url):
@@ -142,7 +144,7 @@ class GoogleMapsSpider(scrapy.Spider):
     # ------------------------------------------------------------------
     def start_requests(self):
         query = quote(f"{self.category} in {self.location}")
-        url = f"https://www.google.com/maps/search/{query}/"
+        url = f"https://www.google.com/maps/search/{query}/?hl=en"
 
         yield scrapy.Request(
             url,
@@ -166,7 +168,7 @@ class GoogleMapsSpider(scrapy.Spider):
     def parse_listing(self, response):
         """Synchronous entry: runs the async Playwright scrape via asyncio.run()."""
         query = quote(f"{self.category} in {self.location}")
-        target_url = f"https://www.google.com/maps/search/{query}/"
+        target_url = f"https://www.google.com/maps/search/{query}/?hl=en"
         try:
             records = asyncio.run(self._scrape_with_playwright(target_url))
         except Exception as exc:
@@ -197,9 +199,11 @@ class GoogleMapsSpider(scrapy.Spider):
 
         # Use persistent user data directory if provided (cookies/session persist)
         launch_kwargs = {"headless": self.headless, "args": launch_args}
+        proxy = playwright_proxy("GOOGLE_MAPS_PROXY_URL")
+        if proxy:
+            launch_kwargs["proxy"] = proxy
+            self.logger.info("Google Maps: using proxy %s", proxy.get("server"))
         if self.user_data_dir:
-            import tempfile
-            import os
             os.makedirs(self.user_data_dir, exist_ok=True)
             launch_kwargs["user_data_dir"] = self.user_data_dir
 
@@ -230,10 +234,18 @@ class GoogleMapsSpider(scrapy.Spider):
                 }
                 # Only pass storage_state if user_data_dir is set (context
                 # created from persistent context doesn't accept storage_state)
-                if self.user_data_dir:
-                    context = await browser.new_context(**context_options)
-                else:
-                    context = await browser.new_context(**context_options)
+                context = await browser.new_context(**context_options)
+
+                # Pre-accept Google's consent banner. Without these cookies the
+                # first navigation often lands on consent.google.com and the
+                # results feed is never rendered (the classic "0 places" run).
+                try:
+                    await context.add_cookies([
+                        {"name": "CONSENT", "value": "YES+cb", "domain": ".google.com", "path": "/"},
+                        {"name": "SOCS", "value": "CAESHAgBEhIaAB", "domain": ".google.com", "path": "/"},
+                    ])
+                except Exception:
+                    pass
 
                 page = await context.new_page()
 
@@ -280,15 +292,36 @@ class GoogleMapsSpider(scrapy.Spider):
                         except Exception:
                             pass
 
-                    # Wait for the feed or a single-place detail pane.
+                    # Wait for the feed or a single-place detail pane. Retry once
+                    # with the plain ?q= URL if the first layout does not render.
+                    feed_selector = "div[role='feed'], a.hfpxzc, h1.DUwDvf"
+                    loaded = False
                     try:
-                        await page.wait_for_selector(
-                            "div[role='feed'], a.hfpxzc, h1.DUwDvf", timeout=20000
-                        )
+                        await page.wait_for_selector(feed_selector, timeout=20000)
+                        loaded = True
                     except Exception:
+                        pass
+                    if not loaded:
+                        try:
+                            retry_url = (
+                                "https://www.google.com/maps?q="
+                                f"{quote(f'{self.category} in {self.location}')}&hl=en"
+                            )
+                            await page.goto(retry_url, wait_until="domcontentloaded", timeout=45000)
+                            await asyncio.sleep(self.pause_sec)
+                            await page.wait_for_selector(feed_selector, timeout=15000)
+                            loaded = True
+                        except Exception:
+                            loaded = False
+                    if not loaded:
+                        try:
+                            title = await page.title()
+                            body = (await page.inner_text("body"))[:300].replace("\n", " ")
+                        except Exception:
+                            title, body = "", ""
                         self.logger.warning(
-                            "No results container found for %s in %s",
-                            self.category, self.location,
+                            "No results container found for %s in %s (url=%s, title=%s, body=%s)",
+                            self.category, self.location, page.url, title, body,
                         )
                         return results
 
@@ -313,7 +346,7 @@ class GoogleMapsSpider(scrapy.Spider):
                     feed = await page.query_selector("div[role='feed']")
 
                     # Scroll the feed until it stops growing or we hit max_results.
-                    links = await page.query_selector_all("a.hfpxzc")
+                    links = await self._query_cards(page)
                     stable = 0
                     stable_needed = 4
                     scroll_cap = min(80, max(10, (self.max_results // 2) + 5))
@@ -329,7 +362,7 @@ class GoogleMapsSpider(scrapy.Spider):
                         except Exception:
                             break
                         await asyncio.sleep(self.scroll_delay)
-                        links = await page.query_selector_all("a.hfpxzc")
+                        links = await self._query_cards(page)
                         if len(links) <= prev:
                             stable += 1
                             if stable == 2:
@@ -343,7 +376,7 @@ class GoogleMapsSpider(scrapy.Spider):
                                         "(el) => el.scrollTo(0, el.scrollHeight)", feed
                                     )
                                     await asyncio.sleep(self.scroll_delay)
-                                    links = await page.query_selector_all("a.hfpxzc")
+                                    links = await self._query_cards(page)
                                     if len(links) > prev:
                                         stable = 0
                                         continue
@@ -467,6 +500,22 @@ class GoogleMapsSpider(scrapy.Spider):
                 await browser.close()
 
         return results
+
+    async def _query_cards(self, page):
+        """Return result card anchors, tolerating Google Maps UI changes."""
+        for sel in (
+            "a.hfpxzc",
+            "div[role='feed'] a[href*='/maps/place/']",
+            "div[role='feed'] div.Nv2PK a",
+            "div[role='article'] a[href*='/maps/place/']",
+        ):
+            try:
+                cards = await page.query_selector_all(sel)
+                if cards:
+                    return cards
+            except Exception:
+                continue
+        return []
 
     def _snapshot_list(self, card):
         """Fallback when detail enrichment fails: return list-level data."""
@@ -612,3 +661,5 @@ class GoogleMapsSpider(scrapy.Spider):
     # ------------------------------------------------------------------
     def errback(self, failure):
         self.logger.error("google_maps_spider request failed: %s", failure.value)
+
+

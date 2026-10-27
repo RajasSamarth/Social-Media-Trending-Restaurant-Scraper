@@ -1,0 +1,28 @@
+# Everything that does not need to be uploaded to Apify.
+# Keep data/ref_restaurant_names.csv (used by the NLP ranker).
+.git
+.github
+.pytest_cache
+__pycache__
+*.pyc
+*.pyo
+*.log
+.env
+.vscode
+.idea
+dashboard
+test_*.py
+data/cache
+data/tmp
+data/*.xlsx
+data/*.csv
+!data/ref_restaurant_names.csv
+data/spots_*.json
+data/raw_*.json
+data/places_*.json
+data/latest_spots.*
+.actor/storage
+storage
+key_value_stores
+datasets
+request_queues

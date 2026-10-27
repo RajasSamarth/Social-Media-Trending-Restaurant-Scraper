@@ -33,6 +33,8 @@ from typing import Any, Dict, List, Optional
 from playwright.async_api import Browser, Page, async_playwright
 from rich.console import Console
 
+from scrapers.proxy_utils import playwright_proxy
+
 console = Console()
 
 USER_AGENTS = [
@@ -262,16 +264,20 @@ class FacebookScraper:
     # Browser
     # ------------------------------------------------------------------
     async def _setup_browser(self, playwright) -> Browser:
-        return await playwright.chromium.launch(
-            headless=self.headless,
-            args=[
+        launch_kwargs = {
+            "headless": self.headless,
+            "args": [
                 "--no-sandbox",
                 "--disable-setuid-sandbox",
                 "--disable-blink-features=AutomationControlled",
                 "--disable-infobars",
                 "--window-size=1366,768",
             ],
-        )
+        }
+        proxy = playwright_proxy()
+        if proxy:
+            launch_kwargs["proxy"] = proxy
+        return await playwright.chromium.launch(**launch_kwargs)
 
     async def _new_stealth_page(self, browser: Browser) -> Page:
         kwargs = dict(

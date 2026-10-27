@@ -1061,9 +1061,10 @@ class PlaceExtractor:
         spot_search_mentions = Counter()        # How many Google Trends queries mention this spot
         spot_canonical_name = {}
         spot_strict_keys = {}                   # low_key -> strict normalized key
+        spot_meta = {}                          # low_key -> address/rating/url/coords
         VERIFIED_SOURCES = {"google_maps", "event_venues", "wikipedia_sights", "verified_poi", "overpass"}
 
-        def _add_spot(name: str, source: str, val: int, context: str = "", rating: Optional[float] = None, review_count: Optional[int] = None):
+        def _add_spot(name: str, source: str, val: int, context: str = "", rating: Optional[float] = None, review_count: Optional[int] = None, meta: Optional[Dict[str, Any]] = None):
             """Register a spot mention with source-aware weighting."""
             if not name:
                 return
@@ -1092,6 +1093,11 @@ class PlaceExtractor:
                 spot_strict_keys[low] = self._normalize_name_strict(clean)
             if context and low not in spot_contexts:
                 spot_contexts[low] = context
+            if meta:
+                bucket = spot_meta.setdefault(low, {})
+                for key, value in meta.items():
+                    if value not in (None, "", []) and key not in bucket:
+                        bucket[key] = value
 
         # ------------------------------------------------------------------
         # Pass 1: direct spot fields from each scraper record
@@ -1128,7 +1134,19 @@ class PlaceExtractor:
                 val = max(val, 85)  # Google Maps places are verified businesses
 
             context = record.get("text") or f"Popular {record.get('venue_type', 'Venue')} in {loc_str}"
-            _add_spot(direct_spot, source, val, context, rating, review_count)
+            meta = {
+                "address": record.get("address"),
+                "rating": record.get("rating"),
+                "review_count": record.get("reviews"),
+                "maps_url": record.get("place_url"),
+                "phone": record.get("phone"),
+                "website": record.get("website"),
+                "hours": record.get("hours"),
+                "latitude": record.get("latitude"),
+                "longitude": record.get("longitude"),
+                "venue_type": record.get("venue_type"),
+            }
+            _add_spot(direct_spot, source, val, context, rating, review_count, meta)
 
         # ------------------------------------------------------------------
         # Pass 2: query-name cross-referencing (boost spots named in queries)
@@ -1291,9 +1309,28 @@ class PlaceExtractor:
 
         ranked_items.sort(key=lambda x: x["rank_score"], reverse=True)
 
-        from datetime import datetime
+        from datetime import datetime, timezone
 
-        now_iso = datetime.utcnow().isoformat()
+        now_iso = datetime.now(timezone.utc).isoformat()
+
+        def _as_float(value):
+            if value in (None, ""):
+                return None
+            try:
+                m = re.search(r"(\d+(?:\.\d+)?)", str(value))
+                return float(m.group(1)) if m else None
+            except (TypeError, ValueError):
+                return None
+
+        def _as_int(value):
+            if value in (None, ""):
+                return None
+            try:
+                m = re.search(r"([\d,]+)", str(value))
+                return int(m.group(1).replace(",", "")) if m else None
+            except (TypeError, ValueError):
+                return None
+
         structured = []
         for rank, item in enumerate(ranked_items[: self.top_n], start=1):
             sources = item["sources"]
@@ -1323,6 +1360,7 @@ class PlaceExtractor:
                 reference_score_bonus +
                 20
             )))
+            meta = spot_meta.get(item["low_key"], {})
             structured.append({
                 "rank": rank,
                 "spot": item["spot"],
@@ -1331,6 +1369,18 @@ class PlaceExtractor:
                 "mention_count": raw_count,
                 "trend_score": calculated_score,
                 "sources": sources,
+                "source_count": len(sources),
+                "verified": item["has_verified"],
+                "address": meta.get("address") or "",
+                "rating": _as_float(meta.get("rating")),
+                "review_count": _as_int(meta.get("review_count")),
+                "maps_url": meta.get("maps_url") or "",
+                "phone": meta.get("phone") or "",
+                "website": meta.get("website") or "",
+                "opening_hours": meta.get("hours") or "",
+                "venue_type": meta.get("venue_type") or "",
+                "latitude": meta.get("latitude"),
+                "longitude": meta.get("longitude"),
                 "sample_context": item["context"],
                 "extracted_at": now_iso,
             })

@@ -1,83 +1,92 @@
 {
-  "title": "Social Media Places Scraper Input",
+  "title": "Trending Places & Spots Scraper",
   "type": "object",
   "schemaVersion": 1,
   "properties": {
     "category": {
       "title": "Category",
       "type": "string",
-      "description": "Spot category to search for (e.g. restaurants, cafes, tourist spots, garba events)",
+      "description": "Type of place to find. Examples: restaurants, cafes, street food, parks, tourist attractions, garba events, gyms, salons.",
       "editor": "textfield",
       "default": "restaurants",
       "prefill": "restaurants",
       "example": "restaurants",
-      "sectionCaption": "Search"
+      "sectionCaption": "Search",
+      "sectionDescription": "Describe what you want to find and where. Any category and any city, region or country works."
     },
     "location": {
       "title": "Location",
       "type": "string",
-      "description": "Target location (e.g. Mumbai, Delhi, Goa, Bangalore, India, World)",
+      "description": "City, region or country to search in. Examples: Nagpur, Mumbai, Goa, Delhi, India, Dubai, London.",
       "editor": "textfield",
       "default": "India",
       "prefill": "India",
-      "example": "Mumbai"
+      "example": "Nagpur"
     },
     "sources": {
       "title": "Sources",
       "type": "array",
-      "description": "Data sources to scrape. Social-first is recommended.",
+      "description": "Where to look for places. Keep Instagram, Facebook, Google Trends and OpenStreetMap for the best results. Google Maps is optional because it is browser-based and often blocked on datacenter IPs.",
       "editor": "select",
       "items": {
         "type": "string",
-        "enum": ["venues", "google", "google_maps", "instagram", "facebook", "overpass", "reddit"],
+        "enum": ["instagram", "facebook", "google", "venues", "reddit", "google_maps", "overpass"],
         "enumTitles": [
-          "OSM Nominatim & Wikipedia (static POIs)",
-          "Google Trends & Autocomplete",
-          "Google Maps (browser scraping)",
-          "Instagram hashtags & reels (top priority)",
-          "Facebook public posts & check-ins",
-          "OpenStreetMap Overpass API",
-          "Reddit posts & comments"
+          "Instagram hashtags & posts",
+          "Facebook public posts & directories",
+          "Google Trends & autocomplete",
+          "OpenStreetMap Nominatim (verified places)",
+          "Reddit discussions",
+          "Google Maps (browser scraping, optional)",
+          "OpenStreetMap Overpass (optional)"
         ]
       },
-      "default": ["instagram", "facebook", "google", "reddit"],
-      "prefill": ["instagram", "facebook", "google", "reddit"],
-      "example": ["instagram", "facebook", "google", "reddit"]
+      "default": ["instagram", "facebook", "google", "venues"],
+      "prefill": ["instagram", "facebook", "google", "venues"],
+      "example": ["instagram", "facebook", "google", "venues"]
     },
     "pipeline": {
-      "title": "Pipeline",
+      "title": "Pipeline mode",
       "type": "string",
-      "description": "Pipeline mode. Social-first uses Instagram + Facebook + Google (recommended).",
+      "description": "Social-first is recommended. Full pipeline also enables browser scraping and extra static POI sources.",
       "editor": "select",
       "default": "social",
       "prefill": "social",
-      "example": "social",
       "enum": ["social", "optimized", "google_maps"],
       "enumTitles": [
-        "Social-first (Instagram + Facebook + Google)",
-        "Optimized (same as social)",
-        "Full pipeline (incl. browser scraping + static POIs)"
+        "Social-first (recommended)",
+        "Optimized (same as social-first)",
+        "Full pipeline (adds browser scraping)"
       ]
     },
     "max_spots": {
-      "title": "Max spots",
+      "title": "Maximum places",
       "type": "integer",
-      "description": "Maximum number of spots to return in results",
+      "description": "Maximum number of ranked places to save to the dataset.",
       "editor": "number",
       "default": 50,
       "prefill": 50,
-      "example": 50,
       "minimum": 1,
       "maximum": 200
     },
+    "proxyConfiguration": {
+      "title": "Proxy configuration",
+      "type": "object",
+      "description": "Apify Proxy settings used by the Instagram, Facebook and Google Maps scrapers. Residential proxies strongly improve success rates for Instagram and Google Maps.",
+      "editor": "proxy",
+      "sectionCaption": "Proxy & authentication",
+      "sectionDescription": "Optional settings that improve success rates on social platforms.",
+      "prefill": {
+        "useApifyProxy": true
+      }
+    },
     "instagram_cookies": {
-      "title": "Instagram Cookies (Optional)",
+      "title": "Instagram cookies (optional)",
       "type": "string",
-      "description": "Optional Netscape cookies.txt or sessionid cookie to allow authenticated reel video downloads.",
+      "description": "Optional Netscape cookies.txt content or a sessionid cookie. Only needed if you want authenticated Instagram Reel media downloads.",
       "editor": "textarea",
       "prefill": "",
-      "example": "sessionid=123456789%3A...",
-      "sectionCaption": "Authentication"
+      "example": "sessionid=123456789%3A..."
     }
   },
   "required": ["category", "location"]

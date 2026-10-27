@@ -1,5 +1,7 @@
 .git
+.github
 .gitignore
+.actorignore
 __pycache__
 *.pyc
 *.pyo
@@ -8,6 +10,16 @@ __pycache__
 .vscode
 .idea
 *.log
+.env
+dashboard
+test_*.py
 data/cache
 data/tmp
-*.xlsx
+data/*.xlsx
+data/*.csv
+!data/ref_restaurant_names.csv
+data/spots_*.json
+data/raw_*.json
+data/places_*.json
+data/latest_spots.*
+.actor/storage

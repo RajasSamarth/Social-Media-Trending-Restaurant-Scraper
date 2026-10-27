@@ -40,10 +40,10 @@
     "debug": false
   },
   "llm": {
-    "enabled": true,
+    "enabled": false,
     "provider": "openai_compatible",
     "model": "openai/gpt-oss-20b",
-    "api_key": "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",
+    "api_key": "",
     "base_url": "https://api.groq.com/openai/v1",
     "max_candidates": 10,
     "temperature": 0.1,

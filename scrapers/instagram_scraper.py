@@ -35,6 +35,7 @@ from scrapers.media_processor import (
     extract_text_from_instagram_post,
 )
 from scrapers.llm_extractor import LLMExtractor
+from scrapers.proxy_utils import playwright_proxy
 
 console = Console()
 
@@ -172,16 +173,20 @@ class InstagramScraper:
     # Browser setup
     # ------------------------------------------------------------------
     async def _setup_browser(self, playwright) -> Browser:
-        browser = await playwright.chromium.launch(
-            headless=True,
-            args=[
+        launch_kwargs = {
+            "headless": True,
+            "args": [
                 "--no-sandbox",
                 "--disable-setuid-sandbox",
                 "--disable-blink-features=AutomationControlled",
                 "--disable-infobars",
                 "--window-size=1366,768",
             ],
-        )
+        }
+        proxy = playwright_proxy()
+        if proxy:
+            launch_kwargs["proxy"] = proxy
+        browser = await playwright.chromium.launch(**launch_kwargs)
         return browser
 
     async def _new_stealth_page(self, browser: Browser) -> Page:

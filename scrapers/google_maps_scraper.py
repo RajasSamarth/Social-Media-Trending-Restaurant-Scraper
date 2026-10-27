@@ -1,4 +1,4 @@
-"""
+﻿"""
 scrapers/google_maps_scraper.py
 
 Wrapper that runs the Scrapy Google Maps spider and normalizes its output
@@ -68,7 +68,7 @@ class GoogleMapsScraper:
     def run(self, category: str = "restaurants", location: str = "India") -> List[Dict[str, Any]]:
         cat = (category or "restaurants").strip()
         loc = (location or "India").strip()
-        console.print(f"[cyan]🗺️  Google Maps: '{cat}' in '{loc}'[/cyan]")
+        console.print(f"[cyan]ðŸ—ºï¸  Google Maps: '{cat}' in '{loc}'[/cyan]")
 
         records = self._run_spider(cat, loc)
         if not records:
@@ -76,7 +76,7 @@ class GoogleMapsScraper:
             records = self._run_playwright_direct(cat, loc)
 
         normalized = [self._normalize_record(r) for r in records if r]
-        console.print(f"[green]✔ Google Maps: collected {len(normalized)} places.[/green]")
+        console.print(f"[green]âœ” Google Maps: collected {len(normalized)} places.[/green]")
         return normalized
 
     def _run_playwright_direct(self, category: str, location: str) -> List[Dict[str, Any]]:
@@ -93,7 +93,7 @@ class GoogleMapsScraper:
                 user_data_dir=self.user_data_dir,
             )
             query = quote(f"{category} in {location}")
-            target_url = f"https://www.google.com/maps/search/{query}/"
+            target_url = f"https://www.google.com/maps/search/{query}/?hl=en"
             return asyncio.run(spider._scrape_with_playwright(target_url))
         except Exception as exc:
             console.print(f"[dim]  ! Google Maps direct scrape notice: {exc}[/dim]")
@@ -148,7 +148,7 @@ class GoogleMapsScraper:
                 console.print(f"[yellow]  ! Scrapy exited {result.returncode}[/yellow]")
                 if result.stderr.strip():
                     console.print(f"[dim]{result.stderr.strip()[:500]}[/dim]")
-                # Don't return early — scrapy may still have written the output file.
+                # Don't return early â€” scrapy may still have written the output file.
         except subprocess.TimeoutExpired:
             console.print("[yellow]  ! Scrapy scrape timed out.[/yellow]")
             return []
@@ -243,7 +243,7 @@ class GoogleMapsScraper:
         if not rating:
             return 80
         try:
-            # Handle "4.5", "4.5 (120 reviews)", "4.5★"
+            # Handle "4.5", "4.5 (120 reviews)", "4.5â˜…"
             m = re.search(r"(\d+(?:\.\d+)?)", rating)
             if not m:
                 return 80
@@ -267,3 +267,4 @@ if __name__ == "__main__":  # pragma: no cover
     scraper = GoogleMapsScraper(config)
     spots = scraper.run(category="cafes", location="Nagpur")
     _c.print(_json.dumps(spots, indent=2, ensure_ascii=False)[:2000])
+

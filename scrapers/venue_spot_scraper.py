@@ -15,7 +15,7 @@ import json
 import re
 import urllib.request
 import urllib.parse
-from datetime import datetime
+from datetime import datetime, timezone
 from typing import List, Dict, Any
 from bs4 import BeautifulSoup
 
@@ -187,6 +187,11 @@ class VenueSpotScraper:
                             seen_names.add(clean_lower)
 
                             venue_type = tp.replace("_", " ").title() if tp else "Spot"
+                            try:
+                                latitude = float(it.get("lat")) if it.get("lat") else None
+                                longitude = float(it.get("lon")) if it.get("lon") else None
+                            except (TypeError, ValueError):
+                                latitude = longitude = None
                             results.append({
                                 "source": "verified_poi",
                                 "type": "place_venue",
@@ -194,7 +199,10 @@ class VenueSpotScraper:
                                 "venue_type": venue_type,
                                 "text": f"Verified venue: {clean} ({venue_type}) located in {loc_str}",
                                 "value": 90,
-                                "scraped_at": datetime.utcnow().isoformat(),
+                                "address": it.get("display_name") or "",
+                                "latitude": latitude,
+                                "longitude": longitude,
+                                "scraped_at": datetime.now(timezone.utc).isoformat(),
                             })
             except Exception:
                 pass

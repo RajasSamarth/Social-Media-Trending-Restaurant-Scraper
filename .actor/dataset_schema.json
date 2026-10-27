@@ -1,0 +1,51 @@
+{
+  "actorSpecification": 1,
+  "views": {
+    "overview": {
+      "title": "Trending places",
+      "description": "One row per ranked place, ordered by trend score.",
+      "transformation": {
+        "fields": [
+          "rank",
+          "spot",
+          "category",
+          "location",
+          "trend_score",
+          "mention_count",
+          "source_count",
+          "sources",
+          "verified",
+          "rating",
+          "review_count",
+          "address",
+          "maps_url",
+          "phone",
+          "website",
+          "latitude",
+          "longitude",
+          "search_category",
+          "search_location"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "columns": [
+            { "label": "Rank", "field": "rank" },
+            { "label": "Place", "field": "spot" },
+            { "label": "Category", "field": "category" },
+            { "label": "Location", "field": "location" },
+            { "label": "Trend score", "field": "trend_score" },
+            { "label": "Mentions", "field": "mention_count" },
+            { "label": "Sources", "field": "sources" },
+            { "label": "Verified", "field": "verified" },
+            { "label": "Rating", "field": "rating" },
+            { "label": "Reviews", "field": "review_count" },
+            { "label": "Address", "field": "address" },
+            { "label": "Google Maps URL", "field": "maps_url" }
+          ]
+        }
+      }
+    }
+  }
+}

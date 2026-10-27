@@ -1,13 +1,18 @@
-# Runtime-generated scraper output (reference CSVs are kept)
-data/spots_*.json
-data/raw_*.json
-data/*_spots.csv
-data/places_all.csv
-data/latest_spots.json
-data/latest_spots.csv
+# Runtime-generated scraper output (only reference datasets are kept)
+data/*
+!data/ref_restaurant_names.csv
+!data/All pune restaurants.csv
+!data/final mumbai restaurant data.xlsx
+!data/Finlal restaurants_nagpur_30_areas_2026-10-16.xlsx
+data/tmp/
+data/cache/
 data/instagram_cookies.txt
 data/facebook_state.json
-data/tmp/
+
+# Secrets
+.env
+.env.*
+config.local.json
 
 # Python
 __pycache__/

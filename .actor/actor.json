@@ -1,23 +1,22 @@
 {
+  "$schema": "https://apify.com/schemas/v1/actor.json",
   "actorSpecification": 1,
   "name": "social-media-places-scraper",
-  "title": "Social Media Places Scraper",
-  "description": "Scrapes trending places and spots from Instagram, Facebook, Google Trends, and OSM for any category and location. Returns verified physical venues with trend scores.",
-  "version": "1.0.0",
-  "templateId": "python-scraper",
-  "entryPoint": "apify_main.py",
-  "dockerfile": "Dockerfile",
-  "displayName": "Social Media Places Scraper",
-  "descriptionLong": "A multi-source trending places scraper that discovers verified physical establishments from Instagram hashtags, Facebook posts, Google Trends, and OpenStreetMap. Outputs ranked spots with trend scores and source attribution.",
-  "groupId": "scrapers",
-  "categories": ["scraper", "travel", "social-media", "places"],
-  "proxyConfiguration": {
-    "useApifyProxy": true
+  "title": "Trending Places & Spots Scraper",
+  "description": "Find trending restaurants, cafes, attractions and event venues for any city by combining Instagram, Facebook, Google Trends and OpenStreetMap. Returns ranked places with trend scores, addresses, ratings and coordinates.",
+  "version": "1.1.0",
+  "buildTag": "latest",
+  "meta": {
+    "templateId": "python-scraper"
   },
-  "networkPackages": ["playwright"],
+  "dockerfile": "Dockerfile",
+  "readme": "README.md",
+  "changelog": "CHANGELOG.md",
+  "input": "input_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
   "minMemoryMbytes": 1024,
   "maxMemoryMbytes": 8192,
-  "defaultMemoryMbytes": 2048,
-  "timeout": 600,
-  "input": "input_schema.json"
+  "defaultMemoryMbytes": 2048
 }

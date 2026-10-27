@@ -14,9 +14,10 @@ import sys
 import json
 import time
 from pathlib import Path
-from datetime import datetime
+from datetime import datetime, timezone
 from typing import List, Dict, Any, Optional, Tuple
-from concurrent.futures import ThreadPoolExecutor, as_completed
+from concurrent.futures import ThreadPoolExecutor
+from concurrent.futures import TimeoutError as FuturesTimeoutError
 
 # Ensure UTF-8 output on Windows consoles
 if hasattr(sys.stdout, "reconfigure"):
@@ -84,13 +85,13 @@ def run_spot_search(
     config = load_config()
 
     # Pipeline-based defaults when no explicit sources are provided.
-    # Social sources (instagram, facebook) are top priority for trending data —
-    # these are what users actually browse to find trending restaurants & spots.
-    # Google Trends adds live search context; Google Maps adds verified ratings.
-    # Overpass is intentionally NOT in the defaults (public instances are
-    # unreliable from India). Add it manually with --sources overpass if needed.
+    # Social sources (instagram, facebook) are the primary trending signal.
+    # Verified POI data (venues / Nominatim) provides canonical place names,
+    # while Google Trends adds live search context.
+    # Google Maps is opt-in: it is browser-based and frequently rate-limited
+    # from datacenter IPs, so it is not a default source.
     if pipeline in ("social", "optimized"):
-        sources = sources or ["instagram", "facebook", "google_maps", "google", "reddit"]
+        sources = sources or ["instagram", "facebook", "google", "venues", "reddit"]
     else:
         sources = sources or ["instagram", "facebook", "google_maps", "google", "venues", "reddit"]
 
@@ -156,39 +157,78 @@ def run_spot_search(
             ("reddit", lambda: RedditScraper(config).run_sync(category=cat_display, location=location))
         )
 
-    # Per-source hard timeout (seconds).  On Apify the actor timeout is usually
-    # 3600 s; we guard each scraper individually so one slow source cannot block
-    # the rest.  Instagram / Facebook / Google Maps browser scrapes are the most
-    # likely to hang (datacenter IP blocks, consent pages, etc.).
+    # Per-source hard timeout (seconds). On Apify the actor timeout is usually
+    # 600-3600 s; each scraper is capped individually so one slow source cannot
+    # block the rest. Instagram / Facebook / Google Maps browser scrapes are the
+    # most likely to hang (datacenter IP blocks, consent pages, etc.).
     _SOURCE_TIMEOUT = {
-        "instagram": 120,
-        "facebook":  90,
+        "instagram": 150,
+        "facebook": 120,
         "google_maps": 180,
-        "google":     60,
-        "venues":     60,
-        "reddit":     60,
-        "overpass":   60,
+        "google": 90,
+        "venues": 90,
+        "reddit": 150,
+        "overpass": 90,
     }
-    _DEFAULT_TIMEOUT = 90
+    _DEFAULT_TIMEOUT = 120
+
+    results_by_source: Dict[str, List[Dict[str, Any]]] = {}
 
     # Run independent scrapers concurrently (max 4 workers to respect rate limits).
-    with ThreadPoolExecutor(max_workers=min(4, len(source_jobs) or 1)) as executor:
-        future_to_name = {
-            executor.submit(_run_source_job, name, fn): name for name, fn in source_jobs
-        }
-        for future in as_completed(future_to_name):
-            name = future_to_name[future]
-            timeout = _SOURCE_TIMEOUT.get(name, _DEFAULT_TIMEOUT)
+    # NOTE: all jobs are submitted at once, then each future is awaited with its
+    # own timeout. Waiting in submission order does NOT serialise the work - the
+    # jobs still run in parallel; the timeout is measured from the shared start.
+    if source_jobs:
+        with ThreadPoolExecutor(max_workers=min(4, len(source_jobs))) as executor:
+            futures = {
+                name: executor.submit(_run_source_job, name, fn)
+                for name, fn in source_jobs
+            }
+            started = time.monotonic()
+            for name, future in futures.items():
+                timeout = _SOURCE_TIMEOUT.get(name, _DEFAULT_TIMEOUT)
+                remaining = max(1.0, timeout - (time.monotonic() - started))
+                try:
+                    records = future.result(timeout=remaining) or []
+                    results_by_source[name] = records
+                    if records:
+                        all_raw_records.extend(records)
+                        console.print(
+                            f"[green]✔ {name}: collected {len(records)} records.[/green]"
+                        )
+                    else:
+                        console.print(f"[yellow]⚠ {name}: no records returned.[/yellow]")
+                except FuturesTimeoutError:
+                    console.print(
+                        f"[yellow]⚠ {name} scraper timed out after {timeout}s — skipping.[/yellow]"
+                    )
+                except Exception as e:
+                    console.print(f"[yellow]⚠ {name} scraper notice: {e}[/yellow]")
+
+    # Fallback: if no verified source produced anything (Google Maps blocked,
+    # venues not requested, etc.), use OpenStreetMap Nominatim so the final
+    # ranking is still grounded in real, verified places.
+    _VERIFIED_SOURCES = ("google_maps", "venues", "overpass")
+    if not any(results_by_source.get(s) for s in _VERIFIED_SOURCES):
+        if "venues" not in sources:
+            console.print(
+                "[yellow]↻ No verified places from primary sources — "
+                "falling back to OpenStreetMap Nominatim.[/yellow]"
+            )
             try:
-                records = future.result(timeout=timeout)
-                if records:
-                    all_raw_records.extend(records)
-                    print(f"[green]✔ {name}: collected {len(records)} records.[/green]")
-                print()
-            except TimeoutError:
-                print(f"[!] {name} scraper timed out after {timeout}s — skipping.")
+                fallback_records = VenueSpotScraper(config).run(
+                    category=cat_display, location=location
+                ) or []
+                if fallback_records:
+                    results_by_source["venues"] = fallback_records
+                    all_raw_records.extend(fallback_records)
+                    console.print(
+                        f"[green]✔ venues (fallback): collected "
+                        f"{len(fallback_records)} records.[/green]"
+                    )
             except Exception as e:
-                print(f"[!] {name} scraper notice: {e}")
+                console.print(f"[yellow]⚠ venues fallback notice: {e}[/yellow]")
+
 
     # 5. Spot Extraction & NLP Ranking
     extractor = PlaceExtractor(config, location=location)
@@ -199,6 +239,7 @@ def run_spot_search(
     )
 
     # 6. Save Results (skip local disk writes when running on Apify — ephemeral container)
+    files: Dict[str, Any] = {}
     if save_to_disk:
         try:
             storage = DataStorage(config)
@@ -209,11 +250,16 @@ def run_spot_search(
                 location=loc_display,
                 sources=sources,
             )
+            files = {
+                "spots_json": str(paths.get("spots_path", "")),
+                "session_csv": str(paths.get("session_csv_path", "")),
+                "session_csv_filename": paths.get("session_csv_filename", ""),
+                "raw_json": str(paths.get("raw_path", "")),
+                "cumulative_csv": str(storage.data_dir / "places_all.csv"),
+                "csv": str(paths.get("session_csv_path", "")),
+            }
         except Exception as storage_exc:
-            print(f"[!] Local disk save notice (non-fatal): {storage_exc}")
-            paths = {}
-    else:
-        paths = {}
+            console.print(f"[yellow]⚠ Local disk save notice (non-fatal): {storage_exc}[/yellow]")
 
     # Clean up any leftover temp files from OCR/video processing
     cleanup_all_temp_files()
@@ -224,14 +270,8 @@ def run_spot_search(
         "location": loc_display,
         "total_spots": len(ranked_spots),
         "total_raw_records": len(all_raw_records),
+        "source_counts": {name: len(recs) for name, recs in results_by_source.items()},
         "spots": ranked_spots,
-        "scraped_at": datetime.utcnow().isoformat(),
-        "files": {
-            "spots_json": str(paths["spots_path"]),
-            "session_csv": str(paths["session_csv_path"]),
-            "session_csv_filename": paths.get("session_csv_filename", ""),
-            "raw_json": str(paths["raw_path"]),
-            "cumulative_csv": str(storage.data_dir / "places_all.csv"),
-            "csv": str(paths["session_csv_path"]),
-        },
+        "scraped_at": datetime.now(timezone.utc).isoformat(),
+        "files": files,
     }
