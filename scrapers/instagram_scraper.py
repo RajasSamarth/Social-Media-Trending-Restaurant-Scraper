@@ -33,6 +33,8 @@ from scrapers.media_processor import (
     cleanup_all_temp_files,
     extract_restaurant_names_from_texts,
     extract_text_from_instagram_post,
+    is_ocr_available,
+    is_whisper_available,
 )
 from scrapers.llm_extractor import LLMExtractor
 from scrapers.proxy_utils import playwright_proxy
@@ -96,6 +98,15 @@ class InstagramScraper:
         # downloaded/OCR'd once.
         self._seen_media_urls = set()
         self.location = ""
+
+        # Log media-processing availability once so users see why OCR/Whisper
+        # did or did not run (heavy torch deps are not in the Apify base image).
+        ocr_ok = is_ocr_available()
+        whisper_ok = is_whisper_available()
+        console.print(
+            f"[dim]  Instagram media processing: OCR={'on' if ocr_ok else 'off (deps missing)'}, "
+            f"Whisper={'on' if whisper_ok else 'off (deps missing)'}[/dim]"
+        )
 
     # ------------------------------------------------------------------
     # Hashtag generation

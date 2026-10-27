@@ -16,6 +16,9 @@
   "storages": {
     "dataset": "./dataset_schema.json"
   },
+  "proxyConfiguration": {
+    "useApifyProxy": true
+  },
   "minMemoryMbytes": 1024,
   "maxMemoryMbytes": 8192,
   "defaultMemoryMbytes": 2048
