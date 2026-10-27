@@ -2,7 +2,7 @@
 
 **Trending Places & Spots Scraper** turns a category and location search into a clean, structured dataset of verified, trending restaurants, cafes, parks, attractions, and event venues you can filter, export, and monitor.
 
-Give it a category (e.g., `restaurants`, `cafes`, `street food`, `garba events`) and a location (e.g., `Nagpur`, `Mumbai`, `Goa`, `Dubai`, `London`), and it returns one row per place with the venue name, trend score, address, rating, review count, Google Maps link, phone number, website, opening hours, coordinates, and social mention context.
+Give it a category (e.g., `restaurants`, `cafes`, `street food`) and a location (e.g., `Nagpur`, `Mumbai`, `Goa`, `Dubai`, `London`), and it returns one row per place with the venue name, trend score, address, rating, review count, Google Maps link, phone number, website, opening hours, coordinates, and social mention context.
 
 It combines live social signals from **Instagram** and **Facebook**, search interest from **Google Trends & Autocomplete**, community discussions from **Reddit**, and physical venue verification from **OpenStreetMap** and **Google Maps**. A built-in NLP engine deduplicates mentions, filters out dish names and generic spam, and ranks real establishments by overall buzz and reliability.
 
