@@ -2,7 +2,7 @@
 
 Trending Places & Spots Scraper turns a category and location into a clean, structured dataset of verified restaurants, cafes, parks, attractions and event venues you can filter, export, and monitor.
 
-Give it a category (for example `restaurants`, `cafes`, `parks`, `garba events`) and a location (for example `Nagpur`, `Mumbai`, `Goa`, `Dubai`) and it returns one row per place with the name, trend score, address, rating, review count, Google Maps link, phone, website, opening hours and coordinates where available.
+Give it a category (for example `restaurants`, `cafes`, `garba events`) and a location (for example `Nagpur`, `Mumbai`, `Goa`, `Dubai`) and it returns one row per place with the name, trend score, address, rating, review count, Google Maps link, phone, website, opening hours and coordinates where available.
 
 It combines Instagram hashtags, Facebook public posts, Google Trends search signals and OpenStreetMap verified POIs, then uses NLP to deduplicate and rank real venues by how often and where they are mentioned. Because it runs on Apify, you also get scheduling, run monitoring, proxy rotation, an API and integrations without maintaining a server.
 
@@ -40,7 +40,7 @@ Each run also writes:
 
 ## Why use this Actor?
 
-- **Real places, not directory spam.** OpenStreetMap and Google Maps verify that every result is a real physical venue, not just a platform name like Zomato or Tripadvisor.
+- **Verified places, not directory spam.** OpenStreetMap and Google Maps verify that every result is a real physical venue, not just a platform name like Zomato or Tripadvisor.
 - **Social trend signals.** Instagram hashtags and Facebook posts show what people are recommending right now, not what a static directory lists.
 - **Live search context.** Google Trends and autocomplete show what people are actively searching for in your location.
 - **NLP trend score.** Mentions are deduplicated and weighted by source reliability, so a cafe named on Instagram *and* confirmed by OpenStreetMap ranks above a one-off mention.
@@ -200,7 +200,7 @@ This Actor is paid per result, with a small per-run start fee:
 | Event | Price |
 |-------|-------|
 | Place result | $5 per 1,000 rows ($0.005 per row) |
-| Actor start | $0.00 (free to start) |
+| Actor start | $0.00 per run |
 
 A typical 50-place run costs about **$0.25**; a 200-place run costs about **$1.00**. The per-result price includes the dataset rows and all extracted fields. Apify platform usage is included in the per-event price.
 
