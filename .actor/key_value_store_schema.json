@@ -1,0 +1,12 @@
+{
+  "actorKeyValueStoreSchemaVersion": 1,
+  "title": "Key-value store schema",
+  "description": "Output files and summary records produced by the Actor.",
+  "collections": {
+    "output": {
+      "title": "Run Summary & Output",
+      "description": "Complete run summary and ranked spots JSON record",
+      "keyPrefix": "OUTPUT"
+    }
+  }
+}

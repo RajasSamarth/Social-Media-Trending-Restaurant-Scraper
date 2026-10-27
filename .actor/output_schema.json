@@ -1,0 +1,19 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Trending Places & Spots Scraper Output",
+  "description": "Ranked trending places with trend scores, addresses, ratings, contact info, and run summary metadata.",
+  "properties": {
+    "dataset": {
+      "type": "string",
+      "title": "Ranked Places Dataset",
+      "description": "Tabular dataset of extracted places, ranked by 0–100 trend score.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    },
+    "summary": {
+      "type": "string",
+      "title": "Run Summary & Output JSON",
+      "description": "Complete run summary including source breakdown counts, raw record metrics, and full spot payload stored in the key-value store.",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/OUTPUT"
+    }
+  }
+}
