@@ -26,7 +26,7 @@
     "sources": {
       "title": "Sources",
       "type": "array",
-      "description": "Where to look for places. Keep Instagram, Facebook, Google Trends and OpenStreetMap for the best results. Google Maps is optional because it is browser-based and often blocked on datacenter IPs.",
+      "description": "Where to look for places. Instagram, Facebook and Google Trends provide live social buzz and search signals. OpenStreetMap and Google Maps are optional verified place sources.",
       "editor": "select",
       "items": {
         "type": "string",
@@ -35,15 +35,15 @@
           "Instagram hashtags & posts",
           "Facebook public posts & directories",
           "Google Trends & autocomplete",
-          "OpenStreetMap Nominatim (verified places)",
+          "OpenStreetMap Nominatim (verified places, optional)",
           "Reddit discussions",
           "Google Maps (browser scraping, optional)",
           "OpenStreetMap Overpass (optional)"
         ]
       },
-      "default": ["instagram", "facebook", "google", "venues"],
-      "prefill": ["instagram", "facebook", "google", "venues"],
-      "example": ["instagram", "facebook", "google", "venues"]
+      "default": ["instagram", "facebook", "google"],
+      "prefill": ["instagram", "facebook", "google"],
+      "example": ["instagram", "facebook", "google"]
     },
     "pipeline": {
       "title": "Pipeline mode",

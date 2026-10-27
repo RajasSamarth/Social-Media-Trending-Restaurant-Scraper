@@ -68,12 +68,12 @@ Dashboard: <http://localhost:8000>
 | `instagram` | Hashtag posts and place mentions | Yes |
 | `facebook` | Public posts and local directories | Yes |
 | `google` | Google Trends + autocomplete + web snippets | Yes |
-| `venues` | OpenStreetMap Nominatim verified POIs | Yes |
+| `venues` | OpenStreetMap Nominatim verified POIs | No |
 | `reddit` | Arctic Shift archive + RSS fallback | No |
 | `google_maps` | Browser-scraped ratings and contact details | No |
 | `overpass` | OpenStreetMap Overpass POIs | No |
 
-Google Maps is opt-in because it is browser-based and frequently blocked from datacenter IPs. If no verified source returns data, the pipeline automatically falls back to OpenStreetMap.
+Google Maps and OpenStreetMap are opt-in verified sources. The default pipeline focuses on live social and search trends (Instagram, Facebook, and Google Trends).
 
 ---
 

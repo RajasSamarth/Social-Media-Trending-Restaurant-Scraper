@@ -53,9 +53,9 @@ def _validate_input(input_data: Dict[str, Any]) -> Dict[str, Any]:
     if pipeline not in VALID_PIPELINES:
         pipeline = "social"
 
-    # Default sources are the reliable, network-friendly ones. Google Maps is
-    # opt-in because it is browser-based and often blocked on datacenter IPs.
-    default_sources = ["instagram", "facebook", "google", "venues"]
+    # Default sources are the pure social and search signals (Instagram, Facebook, Google Trends).
+    # OpenStreetMap (venues) and Google Maps are opt-in verified POI sources.
+    default_sources = ["instagram", "facebook", "google"]
     raw_sources = input_data.get("sources") or default_sources
     if isinstance(raw_sources, str):
         raw_sources = [raw_sources]

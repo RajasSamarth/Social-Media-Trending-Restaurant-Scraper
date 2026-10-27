@@ -4,7 +4,7 @@
 
 Give it a category (e.g., `restaurants`, `cafes`, `street food`) and a location (e.g., `Nagpur`, `Mumbai`, `Goa`, `Dubai`, `London`), and it returns one row per place with the venue name, trend score, address, rating, review count, Google Maps link, phone number, website, opening hours, coordinates, and social mention context.
 
-It combines live social signals from **Instagram** and **Facebook**, search interest from **Google Trends & Autocomplete**, community discussions from **Reddit**, and physical venue verification from **OpenStreetMap** and **Google Maps**. A built-in NLP engine deduplicates mentions, filters out dish names and generic spam, and ranks real establishments by overall buzz and reliability.
+It combines live social signals from **Instagram** and **Facebook**, search interest from **Google Trends & Autocomplete**, and community discussions from **Reddit**, with optional physical venue verification from **OpenStreetMap** and **Google Maps**. A built-in NLP engine deduplicates mentions, filters out dish names and generic spam, and ranks real establishments by overall buzz and reliability.
 
 Because it runs on Apify, you also get scheduling, run monitoring, proxy rotation, an API, and integrations with Google Sheets, BigQuery, Make, and Zapier without maintaining a server.
 
@@ -61,7 +61,7 @@ Each run also writes:
 
 1. Enter a **category** (e.g. `restaurants`, `cafes`, `street food`, `parks`, `garba events`).
 2. Enter a **location** (e.g. `Nagpur`, `Mumbai`, `Goa`, `Dubai`, `London`).
-3. Select your **sources** (keep the default mix of Instagram, Facebook, Google Trends, and OpenStreetMap, or add Reddit and Google Maps).
+3. Select your **sources** (keep the default mix of Instagram, Facebook, and Google Trends, or add Reddit, OpenStreetMap, and Google Maps).
 4. Choose your **pipeline** mode (`social` recommended for fast discovery; `google_maps` for browser-scraped ratings and contact details).
 5. Set **Maximum places** (e.g. 50 or 100) and click **Start**.
 6. Open the **Dataset** tab to view your places, or download them as Excel, CSV, or JSON.
@@ -93,7 +93,7 @@ No login, cookies, or API keys are required.
 {
   "category": "restaurants",
   "location": "Nagpur",
-  "sources": ["instagram", "facebook", "google", "venues"],
+  "sources": ["instagram", "facebook", "google"],
   "pipeline": "social",
   "max_spots": 50
 }
@@ -117,7 +117,7 @@ No login, cookies, or API keys are required.
 {
   "category": "parks",
   "location": "Nagpur",
-  "sources": ["instagram", "facebook", "google", "venues", "reddit"],
+  "sources": ["instagram", "facebook", "google", "reddit"],
   "pipeline": "social",
   "max_spots": 50
 }
@@ -129,7 +129,7 @@ No login, cookies, or API keys are required.
 {
   "category": "tourist attractions",
   "location": "Dubai",
-  "sources": ["instagram", "facebook", "google", "venues"],
+  "sources": ["instagram", "facebook", "google"],
   "pipeline": "social",
   "max_spots": 100
 }
@@ -221,7 +221,7 @@ You can track rising venues and trending spots over time by creating a scheduled
 {
   "category": "cafes",
   "location": "Mumbai",
-  "sources": ["instagram", "facebook", "google", "venues"],
+  "sources": ["instagram", "facebook", "google"],
   "pipeline": "social",
   "max_spots": 50
 }

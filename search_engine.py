@@ -86,14 +86,12 @@ def run_spot_search(
 
     # Pipeline-based defaults when no explicit sources are provided.
     # Social sources (instagram, facebook) are the primary trending signal.
-    # Verified POI data (venues / Nominatim) provides canonical place names,
-    # while Google Trends adds live search context.
-    # Google Maps is opt-in: it is browser-based and frequently rate-limited
-    # from datacenter IPs, so it is not a default source.
+    # Google Trends adds live search context.
+    # OpenStreetMap (venues) and Google Maps are opt-in verified POI sources.
     if pipeline in ("social", "optimized"):
-        sources = sources or ["instagram", "facebook", "google", "venues", "reddit"]
+        sources = sources or ["instagram", "facebook", "google"]
     else:
-        sources = sources or ["instagram", "facebook", "google_maps", "google", "venues", "reddit"]
+        sources = sources or ["instagram", "facebook", "google_maps", "google"]
 
     loc_display = location.strip() if location.strip() else "Global / Worldwide"
     cat_display = category.strip() if category.strip() else "Trending Spots"
@@ -205,15 +203,15 @@ def run_spot_search(
                 except Exception as e:
                     console.print(f"[yellow]⚠ {name} scraper notice: {e}[/yellow]")
 
-    # Fallback: if no verified source produced anything (Google Maps blocked,
-    # venues not requested, etc.), use OpenStreetMap Nominatim so the final
-    # ranking is still grounded in real, verified places.
+    # Fallback: only if a verified source was explicitly requested (venues, google_maps, overpass)
+    # but returned zero records, retry OpenStreetMap Nominatim. If verified sources were not
+    # requested, do not force OpenStreetMap into the pipeline.
     _VERIFIED_SOURCES = ("google_maps", "venues", "overpass")
-    if not any(results_by_source.get(s) for s in _VERIFIED_SOURCES):
-        if "venues" not in sources:
+    if any(s in sources for s in _VERIFIED_SOURCES) and not any(results_by_source.get(s) for s in _VERIFIED_SOURCES):
+        if "venues" in sources:
             console.print(
-                "[yellow]↻ No verified places from primary sources — "
-                "falling back to OpenStreetMap Nominatim.[/yellow]"
+                "[yellow]↻ Requested verified sources returned no records — "
+                "attempting OpenStreetMap Nominatim fallback.[/yellow]"
             )
             try:
                 fallback_records = VenueSpotScraper(config).run(

@@ -3,7 +3,7 @@
   "actorSpecification": 1,
   "name": "social-media-places-scraper",
   "title": "Trending Places & Spots Scraper",
-  "description": "Find trending restaurants, cafes, attractions and event venues for any city by combining Instagram, Facebook, Google Trends and OpenStreetMap. Returns ranked places with trend scores, addresses, ratings and coordinates.",
+  "description": "Find trending restaurants, cafes, attractions and event venues for any city by combining Instagram, Facebook and Google Trends. Returns ranked places with trend scores, addresses, ratings and coordinates.",
   "version": "1.1.0",
   "buildTag": "latest",
   "meta": {
